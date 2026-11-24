@@ -29,3 +29,13 @@ Most of these tokens are context re-sent on each tool call (cache reads), not ne
 5. No solutions invented? Yes. The notes stay factual, and insight lines are tagged with a confidence level.
 
 Weak spot: some articles still show legacy-editor screenshots (Write/Style tabs), while new workspaces get the Visual Editor since 2026-08-03. The notes record what the images show, so editor version needs care when combining notes.
+
+## Actual full run (2026-11-24, 15:25 to 15:41 Tbilisi, measured)
+| Part | Articles | Images read | Sonnet subagent tokens |
+|---|---|---|---|
+| Test (above) | 10 | 78 | 425,025 |
+| First-publish set with images, 38 agents | 114 | 860 | 3,256,023 |
+| Text-only set, 23 agents of 12 articles | 276 | 0 | 2,272,379 |
+| **Total** | **400** | **938** | **5,953,427** |
+
+The estimate was about 5M tokens for the first-publish set. The actual was 3.26M plus about 0.36M from the test, because batching 2 to 4 articles per agent and opening images in parallel cut the cost per image from about 4.6K to about 3.3K tokens. The text-only pass (Eugene's choice at 15:30) replaced an estimated 11.5M with 2.27M.
