@@ -28,3 +28,6 @@ Power-user speed in the editor and more earnings per send.
 
 ## Why it matters for first-post activation
 - 'From your very first send' is rare first-send language; still aimed at people who have already decided to send.
+
+## What the images show
+- Only the recurring header banner, no other images.

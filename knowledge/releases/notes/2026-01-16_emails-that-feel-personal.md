@@ -14,3 +14,6 @@ Personalisation at scale for advanced senders.
 
 ## Why it matters for first-post activation
 - One example is nudging readers who haven't completed an onboarding survey; advanced, not first-post.
+
+## What the images show
+- **[case]** In the post editor, a product block's menu offers Ungroup, Comment, 'Visibility settings', Anchor, Reset text formatting, Duplicate, Copy to clipboard, Delete. 'Dynamic content conditions' panel has Meets ANY/ALL toggle, a search box, a condition ('Never purchased a prod...' 415 subscribers) to toggle on, and 'Create dynamic content condition'; tooltip says 415 subscribers will see the section. (`01_dynamic-content.gif`, ui-animation)

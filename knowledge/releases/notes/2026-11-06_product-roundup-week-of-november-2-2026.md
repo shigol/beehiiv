@@ -26,3 +26,6 @@ Become a video platform too, and keep polishing paid-subscription lifecycle tool
 
 ## Why it matters for first-post activation
 - Draft links without a signup wall: a draft can be shared for feedback before a first publish (a possible confidence step).
+
+## What the images show
+- Only the recurring header banner, no other images.

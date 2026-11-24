@@ -14,3 +14,6 @@ Multi-publication operators.
 
 ## Numbers beehiiv claims (as stated in the post, not verified)
 - Publication limits: Launch and Scale up to 3, Max up to 10, Enterprise custom (stated)
+
+## What the images show
+- Dashboard with a publication switcher at top-left. Opening it shows a search box; typing 'Cre' then 'Creators To' filters a list (Always Creating, Canada Sky Drop, Connect Creators, Connect Freelancers, Creators Toolbox) and selecting one loads that publication's dashboard. (`01_Clipboard-20260113-212252-588.gif`, ui-animation)

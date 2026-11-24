@@ -26,3 +26,6 @@ Work through the backlog of daily-use requests while deepening AI coverage of ev
 ## Why it matters for first-post activation
 - Review-page checks reduce first-send fear (broken links, missing subject).
 - Instant paid recs give a way to earn with zero audience-building effort, but only after you have a publication.
+
+## What the images show
+- Only the recurring header banner, no other images.

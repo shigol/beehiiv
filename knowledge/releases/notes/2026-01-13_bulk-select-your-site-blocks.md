@@ -11,3 +11,6 @@
 
 ## The bet behind it (our reading, not stated by beehiiv unless quoted)
 Website builder speed.
+
+## What the images show
+- **[case]** Website builder for creatorstoolbox.com showing a Layers panel (Hero Section, Columns, Left Container, Container, Post, Subscribe form, Right Container). A block toolbar with a 'Select previous block' tooltip is used to select blocks, and a Design panel shows block settings. (`01_jan13.gif`, ui-animation)

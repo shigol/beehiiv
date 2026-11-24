@@ -1,0 +1,1871 @@
+[
+{
+"file": "ai-discovery/01_AI_Discovery___newsletter___thumbnail.png",
+"kind": "marketing-graphic",
+"desc": "'AI DISCOVERY' graphic: a 'md.file' panel (llms.txt-style markdown listing a publication and its posts) beside a Creator Spotlight website, with AI-app icons (Claude, ChatGPT, others) down the left side.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d047fa5d-8c40-4250-957b-04eb8eac34df/AI_Discovery___newsletter___thumbnail.png"
+},
+{
+"file": "ai-discovery/02_AEO.gif",
+"kind": "ui-animation",
+"desc": "Post editor Web step showing 'AEO settings' ('Add schema.org markup to help search engines and AI assistants understand this post. You can add multiple types.'): click 'Add schema block', open 'Schema type' dropdown (FAQ, Video, Event, Recipe, Review, Product, Course), choose FAQ or Product with fields like 'Product name' and 'Price (USD)'. Also 'Post Visibility' settings below.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ebba8636-842f-4c4d-a71f-7e1937b85c47/AEO.gif"
+},
+{
+"file": "ai-discovery/03_beehiiv-schema-blocks_1.gif",
+"kind": "ui-animation",
+"desc": "Schema block forms in AEO settings: 'How-to' (Title 'How can I add schema.org markup?', Steps with 'Add step'), 'Video' (Title, Thumbnail URL, Upload date), and 'FAQ' (Question 1 'What is beehiiv?', Answer 1 'Newsletters. Podcasts. Community. One platform.', 'Add question'), each with 'Add schema block'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2a85d3cc-8de9-41b5-88f1-fb2cc84e5906/beehiiv-schema-blocks_1.gif"
+},
+{
+"file": "ai-discovery/04_Group_8.png",
+"kind": "ui-screenshot",
+"desc": "Creator Spotlight author page for Francis Zierer ('Lead Editor at Creator Spotlight', X and LinkedIn icons) with a grid of his posts tagged Profile and Essay.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/667a8931-f58b-42f7-8fb2-e9762b988ba6/Group_8.png"
+},
+{
+"file": "ai-discovery/05_image.png",
+"kind": "ui-screenshot",
+"desc": "'AI crawlers' analytics for mail.bigdeskenergy.com, filters 'All crawlers' and 'Last 4 weeks' (Googlebot 8.16K): Crawler requests 8.16K, Pages loaded 2.09K, Blocked requests 0, AI crawler share 0.3%, Unique crawlers 1, a time chart, 'Top crawled pages' and 'Response status codes' (200 OK 6,630; 403 Forbidden (blocked) 1,201).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d0104507-f334-4af1-929e-8cd46df462e2/image.png"
+},
+{
+"file": "ai-discovery/06_image.png",
+"kind": "ui-screenshot",
+"desc": "Digital product page 'The Newsletter Playbook for Founders' (Big Desk Energy): image carousel, $10.00 (was $25.00), 'Buy now', 4.8 rating from 9 reviews with customer comments, and a 'What's included' list.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0c7ff6b1-54d2-46ef-9aca-88499f8d01f3/image.png"
+},
+{
+"file": "ai-discovery/07_image.png",
+"kind": "ui-screenshot",
+"desc": "beehiiv sidebar app with a 'New chat' AI assistant screen ('What do you want to do?'), prompt box 'Copilot, how can I make more money from my audience?', a 'Skills' menu, 'Auto' model selector and suggestion chips 'Analyze', 'Brainstorm', 'Grow', 'Monetize'. Sidebar shows Publish (Newsletter, Website, Podcasts, Community), Audience, Monetize sections.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a32fc3c2-7528-4a81-bfc5-00f3d98aab96/image.png"
+},
+{
+"file": "ai-discovery/08_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube thumbnail 'The 4 Claude Skills Behind My Newsletter', showing a presenter, the Claude logo and a Claude skills settings screen with a post-editing skill ('Step 1 - Read and map the draft').",
+"case": true,
+"url": "https://i.ytimg.com/vi/k6zhxfwuFh8/hqdefault.jpg"
+},
+{
+"file": "automations-v3/01_image__514_.png",
+"kind": "marketing-graphic",
+"desc": "'AUTOMATIONS V3' header over the automation builder: 'IF Segment action' and 'OR Segment action' triggers merging into a 'Send email' step, with a 'Select an action' menu: Send email; Send webhook, Update subscription; Wait until, Time delay; True/false branch, Enroll in automation. Web/Email toggle and Publish button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5da33c84-12fd-4b0b-91e5-8e7da5cc5d8a/image__514_.png"
+},
+{
+"file": "automations-v3/02_image.png",
+"kind": "ui-screenshot",
+"desc": "Automation builder 'Select a trigger' list: Subscription events (Signed up, Email submitted, Survey submitted, Poll submitted, Referral action, Segment action), Paid subscriptions (Upgraded, Downgraded), Other (Added by API, Manual, Unengaged). Overview/Workflow tabs and Publish button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ff8af5d7-cefe-4f9e-8773-c1f717f79b8d/image.png"
+},
+{
+"file": "automations-v3/03_true_false.gif",
+"kind": "ui-animation",
+"desc": "Live 'welcome series' automation with a True/False branch: clicking a 'Send email' step opens a side panel with 'Properties' and 'Activity' tabs; Activity shows 'Completed subscribers' and 'Waiting subscribers' lists (e.g. 8,558 completed) with a link to view email analytics.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9792fc57-fd77-4ea7-99f5-190c89b159d4/true_false.gif"
+},
+{
+"file": "automations-v3/04_toggles.gif",
+"kind": "ui-animation",
+"desc": "Automation Overview page for 'welcome series': Open rate 49.90%, Completed subscribers 149,158, In-progress 11,801, toggling between 'Journey' (Subscriber journey bar chart and table) and 'Performance' (Email performance area chart and per-email table with recipients, opens, CTR).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/57b14637-b057-4797-a293-a39ac935b281/toggles.gif"
+},
+{
+"file": "automations-v3/05_image.png",
+"kind": "chart-or-stats",
+"desc": "Commission comparison table by platform: Patreon 10%, Gumroad 10%, Substack 10%, Beacons 9%, Etsy 6.5%, Buy me a coffee 5%.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2c838057-d1f4-4ec7-9371-ee87d617f8b8/image.png"
+},
+{
+"file": "automations-v3/06_digital_discounts.gif",
+"kind": "ui-animation",
+"desc": "Products overview (connected to Stripe) with 'Discounts' under Insights & growth; empty state 'No discount codes', then 'New discount code' form (name 'NYE 2026 Sale', first time transaction only, product, Percentage type, max redemptions) and the resulting list showing '26% off on first time transactions'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8229c2b3-5004-4f50-afa6-6857cdc777c8/digital_discounts.gif"
+},
+{
+"file": "automations-v3/07_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube thumbnail 'DIGITAL PRODUCTS on beehiiv' showing a man next to the product creation form for 'The Newsletter Playbook for Founders'.",
+"case": false,
+"url": "https://i.ytimg.com/vi/JAZPKJUCtPI/hqdefault.jpg"
+},
+{
+"file": "automations-v3/08_daily-ai-credits.gif",
+"kind": "ui-animation",
+"desc": "AI HTML block in the website builder: a blank prompt panel ('Describe what you want to create - it will appear instantly as a preview', suggestions like 'Create a live countdown timer', 'Create a pricing table') and an input 'Enter a prompt to generate or modify HTML...' with a requests counter (e.g. '5.0% requests'). It generates a scrolling logo ticker and the user refines it with follow-up prompts.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ff308d08-dc0e-446b-a0e2-55e588388252/daily-ai-credits.gif"
+},
+{
+"file": "automations-v3/09_vibecoding.gif",
+"kind": "ui-animation",
+"desc": "Website builder: an AI HTML Block (BETA) dialog with Code/Preview tabs generates an infinitely scrolling logo ticker (greylock, NEA, Sequoia, Notion, Retool, OpenAI, Linear) via chat prompts with 'Applied' and 'Restore' options; the ticker is then shown live on the Big Desk Energy homepage.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f8d4ced8-3f2c-4efe-a078-f270c1d8db63/vibecoding.gif"
+},
+{
+"file": "automations-v3/10_robots.gif",
+"kind": "ui-animation",
+"desc": "Website builder Settings > Search Engine Optimization (also General, Login, Pixels, GDPR, Redirects): a 'robots.txt' editor with Custom content and 'Upload txt file', showing User-agent rules (GPTBot, ChatGPT-User, CCBot, anthropic-ai, Claude-Web, Google-Extended) set to Disallow: /, a sitemap line, and 'Save robots.txt' button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/24cb8fbc-dd3e-4227-8792-f7fcfdc97124/robots.gif"
+},
+{
+"file": "automations-v3/11_image.png",
+"kind": "ui-screenshot",
+"desc": "Custom fonts settings: 'Import from Adobe Fonts' field to paste a Typekit embed link with 'Import' button, and '3 / 10 font families uploaded' list (Annabelle, Chelsea Market Watercolor, Lato) with weights, WOFF2 format, 'Adobe Fonts' tag and project ID.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f3091de3-c732-48f4-92d1-0513e78d7635/image.png"
+},
+{
+"file": "automations-v3/12_insert_from_URL.png",
+"kind": "ui-screenshot",
+"desc": "Empty image block in the editor with dashed outline: 'Drag and drop or' and three buttons 'Upload an image', 'Use from library', 'Insert from URL'; plus and drag handles at left.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7e8fab1f-f007-400b-a3b8-0be1e685c5dc/insert_from_URL.png"
+},
+{
+"file": "automations-v3/13_Alignment.gif",
+"kind": "ui-animation",
+"desc": "In the post editor, a columns block of three images labeled 'Top aligned', 'Bottom aligned' and 'Middle aligned'; the column settings popup shows '2 Columns / 3 Columns', width fields (Left, Middle, Right), 'Mobile behavior: Stack columns' toggle, and a per-column vertical alignment dropdown (Top, Middle, Bottom).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/29ba9732-5df7-4087-a67e-7c1d3bce1e5c/Alignment.gif"
+},
+{
+"file": "automations-v3/14_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube thumbnail 'CREATE AN AUTOMATION on beehiiv' showing a presenter with headphones beside the 'Select a trigger' list (Signed up, Email submitted, Survey submitted, Poll submitted).",
+"case": false,
+"url": "https://i.ytimg.com/vi/LKy66wNwRWY/hqdefault.jpg"
+},
+{
+"file": "automations-v3/15_Top_Boosts_GIF__1_.gif",
+"kind": "marketing-graphic",
+"desc": "Animation frames on blue background: a pink rocket flies up, then turns into an orange streak, above the text 'TOP BOOSTS OF THE WEEK'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/35996448-4e97-4be0-ae3f-6c2acf26a6c2/Top_Boosts_GIF__1_.gif"
+},
+{
+"file": "automations-v3/16_topboosts_16dec.png",
+"kind": "marketing-graphic",
+"desc": "beehiiv 'TOP BOOSTS' card featuring the newsletter 'MARKETINGALEC' with its pastel gradient 'M' logo.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/357c0271-7575-4eb0-8675-ff4605295b2c/topboosts_16dec.png"
+},
+{
+"file": "automations-v3/17_topboosts_16dec1.png",
+"kind": "marketing-graphic",
+"desc": "beehiiv 'TOP BOOSTS' card featuring the newsletter 'SILLY MONEY' with a green money-bag logo.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bd5d34f3-cb7e-40d8-8233-aca0943c9bc6/topboosts_16dec1.png"
+},
+{
+"file": "automations-v3/18_topboosts_16dec2.png",
+"kind": "marketing-graphic",
+"desc": "beehiiv 'TOP BOOSTS' card featuring the newsletter 'CONTRARIAN THINKING' with its 'CT' oval logo.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cbec102e-c038-4545-ac18-379f4e3fa3fb/topboosts_16dec2.png"
+},
+{
+"file": "automations-v3/19_topboosts_16dec3.png",
+"kind": "marketing-graphic",
+"desc": "beehiiv 'TOP BOOSTS' card featuring 'ELECTE'S NEWSLETTER' with a grey bar-chart logo.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c3bcf5ee-5924-4617-ac6a-dc0c4fb4a7a6/topboosts_16dec3.png"
+},
+{
+"file": "automations-v4/01_image__545_.png",
+"kind": "marketing-graphic",
+"desc": "'AUTOMATIONS V4' header over the automation builder for 'Paid Subscription Downgrade Retention Flow' with three paths (Path 1: 50%, Path 2: 25%) each with a 'Send email' step; a Properties panel shows an 'A/B test' toggle on with 'EMAIL A' and 'EMAIL B' at 50% and 'Add another email'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/90affe37-db5d-44ba-b907-c397bc421c38/image__545_.png"
+},
+{
+"file": "automations-v4/02_a_b-test.gif",
+"kind": "ui-animation",
+"desc": "In the automation builder a 'Send email' action's properties panel has an 'A/B test' toggle. Turning it on adds Email A and Email B with percentages and 'Create email'; 'Add another email' adds Email C and splits become 34/33/33, with a lock icon per email and 'Split evenly'. A warning says 'At least two emails are required for this action.'",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6c420a95-34bd-4b3c-9dd2-18762bb8fed9/a_b-test.gif"
+},
+{
+"file": "automations-v4/03_Multi-Split_Branch.gif",
+"kind": "ui-animation",
+"desc": "Adding a step opens a 'Flow control' menu (True/false branch, Multi-split branch, Random cohort branch, Enroll in automation, Exit automation). Choosing 'Multi-split branch' shows paths by 'Data type' (Attribute or Segment) with Path 1 'Instagram', Path 2 'LinkedIn', and 'All others'; 'Add another path'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2d16777b-5696-4945-880d-89ab8b606035/Multi-Split_Branch.gif"
+},
+{
+"file": "automations-v4/04_Random_Cohort_Branch.gif",
+"kind": "ui-animation",
+"desc": "Selecting 'Random cohort branch' from the flow control menu in the automation builder. Properties show Paths with percentages (50/50/0, then 34/33/33), 'Add another path', 'Split evenly', and optional Conditions; the branches then appear in the canvas.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/816eba6c-07eb-4b1a-a7c7-be944e411c0f/Random_Cohort_Branch.gif"
+},
+{
+"file": "automations-v4/05_Reconnect_Branches.gif",
+"kind": "ui-animation",
+"desc": "Automation builder: an 'Exit automation' node is selected with a 'Delete exit' button; a banner says 'To delete this exit, select where you want to reconnect this path. Click on a [+] button in your workflow to reconnect.' with 'Cancel'. The flow is then reconnected to another step.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ecbafa7e-cd40-4545-8cfd-e5844103561b/Reconnect_Branches.gif"
+},
+{
+"file": "automations-v4/06_Early_Exit_Action.gif",
+"kind": "ui-animation",
+"desc": "Automation builder: hovering the 'Exit' end node shows a tooltip about subscribers exiting. A 'Select an action' menu (Send email, Update subscription, Send webhook, Wait until) and Flow control menu with 'Exit automation' add an 'Exit automation' node mid-flow, with Properties 'Delete exit'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e66f04a9-40e2-4766-a91c-b1c605106325/Early_Exit_Action.gif"
+},
+{
+"file": "automations-v4/07_Drag_and_Drop.gif",
+"kind": "ui-animation",
+"desc": "Automation builder where a 'Send email' step is dragged and dropped to a different position relative to a 'True/false branch', ending with a toast 'Steps reordered successfully'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b460ce7a-2e22-4a4e-acac-e515b506f13f/Drag_and_Drop.gif"
+},
+{
+"file": "automations-v4/08_Bulk_Actions.gif",
+"kind": "ui-animation",
+"desc": "Automation builder: multiple steps are selected (a bar shows '2 selected', then '3 selected' with 'Delete' and 'Deactivate'). A dialog 'Deactivate automation steps' asks to confirm deactivating 3 steps, and a toast says 'Successfully deactivated 3 steps'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8d0daf0f-5357-46a1-8b7c-d667266fc3bd/Bulk_Actions.gif"
+},
+{
+"file": "automations-v4/09_image.png",
+"kind": "ui-screenshot",
+"desc": "'Select a trigger' list in a new automation. Subscription events: Signed up, Email submitted, Survey submitted, Poll submitted, Referral action, Segment action. Paid subscriptions: Upgraded, Downgraded. Other: Added by API, Manual, Unengaged.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/54b1ea9e-e893-47c0-a37d-7d71ff7b8159/image.png"
+},
+{
+"file": "automations-v4/10_image.png",
+"kind": "ui-screenshot",
+"desc": "'Schedule' dialog with options 'Schedule for later', 'Schedule recurring series' (selected), 'Publish now'. Fields: start and end date, Frequency 'Daily', Time 12:30, Timezone, plus 'When to create post and notify you?' set to '12 hour(s) before...' so a draft post is created for adding ads. Button 'Schedule recurring series'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1e3af066-7af5-42f4-828a-a3ff6021fd24/image.png"
+},
+{
+"file": "automations-v4/11_RSS-Feed.gif",
+"kind": "ui-animation",
+"desc": "Post editor with an RSS feed block listing articles with 'View Article' buttons. The block toolbar opens 'Layout' (Articles to show, Starts from, Show thumbnail, Thumbnail Position, Article Layout), 'Attributes' toggles (Show title, publication date, categories, author, description, full article) and a CTA style menu; the block becomes a card grid.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/427ffbe4-081d-4b89-9569-08590add5e68/RSS-Feed.gif"
+},
+{
+"file": "automations-v4/12_image.png",
+"kind": "ui-screenshot",
+"desc": "Product page for a free download 'Beehiiv 101 Quick Launch Guide' with a 'Download' button, a 5.0 review rating, a review by Katie Haviland, and description 'launch fast, set up revenue correctly'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1c9e3507-31ab-4eb0-bb6a-53f2f6f2fee3/image.png"
+},
+{
+"file": "automations-v4/13_image__537_.png",
+"kind": "chart-or-stats",
+"desc": "'Keep what's yours' fee comparison graphic: platform fee on digital product sales is 0% for beehiiv, versus -5% Podia, -9% Beacons, and -10% each for Gumroad, Skool, Patreon, Substack and Discord.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3ad84f3a-404e-442e-a35d-debaab453abb/image__537_.png"
+},
+{
+"file": "automations-v4/14_image.png",
+"kind": "ui-screenshot",
+"desc": "Public storefront product page for 'The Newsletter Playbook for Founders' on the Big Desk Energy site: image carousel, nav (Resources, Content, Archive, Advertise, Chat, Shop), price '$10.00' struck from '$25.00', 'Buy now' button, 5.0 rating from 5 reviews, 'Link / Media' tag.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/75c2b0e8-4c72-4886-8b9d-1442fde96177/image.png"
+},
+{
+"file": "beehiiv-mcp/01_PU____beehiivmcp.png",
+"kind": "marketing-graphic",
+"desc": "Blue graphic: a 'beehiiv MCP' box connected to six AI-app icon tiles (ChatGPT, Copilot-style, Claude asterisk highlighted, Perplexity-style, Gemini star, and a cube logo).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fc4fc472-78fa-4d66-a39b-816b2bf0b7e4/PU____beehiivmcp.png"
+},
+{
+"file": "beehiiv-mcp/02_claude.png",
+"kind": "ui-screenshot",
+"desc": "OAuth consent screen connecting Claude to beehiiv: 'Claude wants to access your workspace', 'Read access to your workspace data.' (locked on) and a checked 'Write access to your workspace data.', with 'Grant Access' and 'Cancel'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/315e697d-c4bf-4ecf-bc97-c2581edd87dc/claude.png"
+},
+{
+"file": "beehiiv-mcp/03_claude-2.gif",
+"kind": "ui-animation",
+"desc": "Claude chat demo: user asks 'Who are my most engaged free subscribers on beehiiv, and what do they have in common?'; Claude asks 'Which publication do you want to analyze?' (list; 'Creators Toolbox' chosen), requests permission to use 'Get subscription from beehiiv' ('Always allow' / 'Deny'), then returns a written analysis.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7fec5643-9e95-4ff7-b88e-479f9c15740d/claude-2.gif"
+},
+{
+"file": "beehiiv-mcp/04_sign_up.gif",
+"kind": "ui-animation",
+"desc": "Settings > Signup Flows editor with a flow canvas: a 'Signed up' trigger, a 'Recommendations modal' step, then 'Select a page' dialog (Default pages / Dynamic pages / Custom pages, with Home, Subscribe, Link in bio, Upgrade, Archive, Authors, Tag, Survey) and a 'Go to Welcome' / survey redirect step; hint 'Most signup flows are 2-3 steps long'. Ends with 'Saved'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/31a69420-ed0a-49ea-815b-2c5eedc17d16/sign_up.gif"
+},
+{
+"file": "beehiiv-mcp/05_analytics.gif",
+"kind": "ui-animation",
+"desc": "Website section of the dashboard for 'Creators Toolbox': Website overview, a modal 'Set up meta titles and descriptions so search engines can index your pages' listing pages with 'No custom SEO metadata set up' and 'Fix' buttons, then 'Website analytics' with unique visitors, page views, sessions, bounce rate, session duration and Pages/Traffic tables.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/daaeed48-4fa1-4959-a72b-d32c9e670908/analytics.gif"
+},
+{
+"file": "beehiiv-mcp-v2/01_image__563_.png",
+"kind": "marketing-graphic",
+"desc": "Blue graphic: 'beehiiv MCP V2' box connected to six AI-app icon tiles (ChatGPT, Copilot-style, Claude asterisk highlighted, Perplexity-style, Gemini star, cube logo).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d4c876ea-0a78-45ac-819c-e457b8a014e1/image__563_.png"
+},
+{
+"file": "beehiiv-mcp-v2/02_twitter_screenshot_2036810854855823409_1777406452_1d35feb3.jpeg",
+"kind": "social-proof",
+"desc": "Tweet by Tyler Denk (@denk_tweets), Mar 25, 2026: 'yesterday we launched the @beehiiv MCP... I've extracted more insights about my audience and who actually engages with my content than ever before.' Includes a screenshot of an audience analysis (acquisition breakdown: Facebook ads ~68%, newsletter referrals ~14%; gender, age, professional profile, income). 92 likes.",
+"case": true,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/7bec3401-1718-41a7-a4ba-bd834379276c/twitter_screenshot_2036810854855823409_1777406452_1d35feb3.jpeg"
+},
+{
+"file": "beehiiv-mcp/02_claude.png",
+"kind": "ui-screenshot",
+"desc": "OAuth consent screen connecting Claude to beehiiv: 'Claude wants to access your workspace', 'Read access to your workspace data.' (locked on) and a checked 'Write access to your workspace data.', with 'Grant Access' and 'Cancel'.",
+"case": true,
+"dup_of": "beehiiv-mcp/02_claude.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/315e697d-c4bf-4ecf-bc97-c2581edd87dc/claude.png"
+},
+{
+"file": "beehiiv-mcp-v2/04_image__565_.png",
+"kind": "marketing-graphic",
+"desc": "Grid of twelve MCP coverage areas: Workspace, Publications, Posts, Subscriptions, Segments, Automations, Polls, Surveys, Podcasts, Products, Documentation, Content tags.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9b7c1811-40c3-4418-abd5-d59da55ef316/image__565_.png"
+},
+{
+"file": "beehiiv-mcp-v2/05_twitter_screenshot_2043686122585194645_1777409589_1b92c3d4.jpeg",
+"kind": "social-proof",
+"desc": "Tweet by Richard Patey, Apr 13, 2026: built a Claude Code skill that drafts his weekly newsletter from beehiiv performance data via the beehiiv MCP ('3 minutes. 85% there on attempt two'), next building a Cowork skill to push the draft into beehiiv. Screenshot shows 'Used beehiiv integration', top-performing posts with open/click rates and a saved draft file.",
+"case": true,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/a44f0bff-53bb-4354-9bcf-7dcbf5b4d2cc/twitter_screenshot_2043686122585194645_1777409589_1b92c3d4.jpeg"
+},
+{
+"file": "beehiiv-mcp-v2/06_twitter_screenshot_2036714067566477504_1777409661_32039b4d.jpeg",
+"kind": "social-proof",
+"desc": "Tweet by Louis Corneloup, Mar 25, 2026: tested beehiiv's MCP; used it to calculate subscriber LTV per acquisition channel, analyze newsletter performance and flag deliverability drops, and analyze acquisition channels' OR/CTR. 12 likes.",
+"case": true,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/abe34464-6c8d-45fb-9f65-095577e62c4e/twitter_screenshot_2036714067566477504_1777409661_32039b4d.jpeg"
+},
+{
+"file": "beehiiv-mcp-v2/07_twitter_screenshot_2037138040012021975_1777409712_3b8111ed.jpeg",
+"kind": "social-proof",
+"desc": "Tweet by Sahin (@Sahin_OG), Mar 26, 2026: pipeline 'beehiiv -> MCP -> Claude AI -> HTML report', then turned into a motion-graphics video; video frame shows '2,470 subscriber records analyzed'. Quoted tweet: connect beehiiv MCP, ask AI, get a full audit of acquisition channels, post history, churn, referral partners. 18 likes.",
+"case": true,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/5707ce0c-95bf-4a90-b505-a2f69e54b68f/twitter_screenshot_2037138040012021975_1777409712_3b8111ed.jpeg"
+},
+{
+"file": "beehiiv-mcp-v2/08_image.png",
+"kind": "ui-screenshot",
+"desc": "Public podcast page on the 'Creator Spotlight' site for 'Ep. 107: Inside the business of ghostwriting ft. Maxie McCoy' with embedded YouTube video, audio player (1:02:50), 'Listen on' platform links and 'Recent episodes'; nav includes a 'Watch' tab.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1496196d-2c68-4190-850b-e4cf0c2c5301/image.png"
+},
+{
+"file": "beehiiv-mcp-v2/09_subscribe_forms-2.gif",
+"kind": "ui-animation",
+"desc": "Subscribe form builder for 'New subscribe form': Content tab (Title 'Creators Toolbox', Subtitle, form fields Email/First Name/Phone Number, button text) then Style tab, picking Header 'Title' and font styling (Inter, Bold, 24px), then 'Save changes' menu ('Save & get embed code' / 'Save changes') and an 'Embed this form' dialog with embed code.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cccdbbbc-d521-4bc8-aed0-79b8c4a6ead5/subscribe_forms-2.gif"
+},
+{
+"file": "beehiiv-mcp-v2/10_subscribe_forms.gif",
+"kind": "ui-animation",
+"desc": "Subscribe form builder Style tab: Embed 'Layout' dialog with Regular/Slim tabs and options Inline, Slide left, Slide right, Popup, Sticky top, Sticky bottom; plus 'Trigger' (Immediately) and 'Frequency' ('Show every visit' / 'Show after 4 days') settings and Background styling.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/63b729ac-22ba-4bb5-ba65-d16179c5fc64/subscribe_forms.gif"
+},
+{
+"file": "beehiiv-mcp-v2/11_audience_templates.gif",
+"kind": "ui-animation",
+"desc": "'Post template library' (Start writing / My templates; 'Quick start templates', 'New template', 'Default template') then the template builder with Colors/Typography/Spacing/Borders, then the post Audience step: Email audience tiers, 'Include and exclude segments' toggle with included/excluded segment pickers, and Web audience tiers.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6ab2df94-fa4e-4a86-80c1-82c4da9249ce/audience_templates.gif"
+},
+{
+"file": "bulk-actions-for-posts/01_bulk-actions.gif",
+"kind": "ui-animation",
+"desc": "Posts list: select posts with checkboxes ('2 selected', 'Deselect'), open 'Bulk actions' menu (Add tags, Remove tags, Add authors, Remove authors, Hide from feed, Show in feed, Archive, Unarchive, Delete), confirm 'Hide from feed' dialog, then a '2 posts updated' toast appears.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9038721d-8e72-45bf-bbe4-ad12d95a948a/bulk-actions.gif"
+},
+{
+"file": "bulk-select-your-site-blocks/01_jan13.gif",
+"kind": "ui-animation",
+"desc": "Website builder for creatorstoolbox.com showing a Layers panel (Hero Section, Columns, Left Container, Container, Post, Subscribe form, Right Container). A block toolbar with a 'Select previous block' tooltip is used to select blocks, and a Design panel shows block settings.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7b4f1202-a3b3-47a5-97d7-6f42369d2963/jan13.gif"
+},
+{
+"file": "click-triggers-send-api-and-more/01_Click_triggers___newsletter___thumbnail.png",
+"kind": "marketing-graphic",
+"desc": "'CLICK TRIGGERS' graphic: automation 'Add trigger' menu listing Survey submitted, Link clicked (highlighted, 'When a subscriber clicks a link in your posts or emails'), Poll submitted, Referral action, Segment action, Subscribed to newsletter list; side panel with 'Click source' and URL matching; an email with a link being clicked.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/eba4684f-f609-421c-be4c-23a653ce36ee/Click_triggers___newsletter___thumbnail.png"
+},
+{
+"file": "click-triggers-send-api-and-more/02_Link_Trigger.gif",
+"kind": "ui-animation",
+"desc": "Automation builder: open trigger list (Signed up, Email submitted, Survey submitted, Link clicked, Poll submitted, Referral action, Segment action, Subscribed to newsletter list, Upgraded, Downgraded, Product purchased), choose 'Link clicked', set Click source ('Any post'), URL matching and Link URL, then add a 'Send email' action step.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3909b73d-9e69-4830-8830-bd0c6447396d/Link_Trigger.gif"
+},
+{
+"file": "click-triggers-send-api-and-more/03_Screenshot_2026-08-03_at_7.23.37_PM.png",
+"kind": "ui-screenshot",
+"desc": "Newsletter email excerpt: 'The Newsletter Playbook for Founders was born...' followed by an embedded YouTube video 'How to create Digital Products in beehiiv (Tutorial)' showing the product-creation form.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8465872e-c57d-42ca-8798-76f3a7c05a3e/Screenshot_2026-08-03_at_7.23.37_PM.png"
+},
+{
+"file": "click-triggers-send-api-and-more/04_group-subs.gif",
+"kind": "ui-animation",
+"desc": "Tier 'Advanced settings': 'Additional purchase options' with toggles 'Gift subscription' and 'Group subscription' (annual only), then 'Minimum group size' 12 seats and 'Discount per seat (optional)' 40.0%. Checkout shows Individual/Group toggle and a 'Purchase in bulk' form: $21.00 per seat/year, email, group name, number of seats 100, 'Pay'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7e8c277d-d12e-4ebb-9d1f-3a965607ce9f/group-subs.gif"
+},
+{
+"file": "click-triggers-send-api-and-more/05_Group_6__1_.png",
+"kind": "ui-screenshot",
+"desc": "Two-step custom group subscription form. 'Group details': Group name, Tier ('Supporter'), Admin email, Publication contact email, Notes. 'Billing and pricing': Billing method 'Credit card' (Stripe payment link), cadence 'Annual', Set price by 'Per seat' $99.00, 1000 seats = $99,000 / year.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ca32b3e3-239f-4eaf-8b54-1c5e14ff4779/Group_6__1_.png"
+},
+{
+"file": "click-triggers-send-api-and-more/06_Screenshot_2026-08-05_at_7.52.28_PM.png",
+"kind": "ui-screenshot",
+"desc": "'Payment link generated' modal: 'Share this link with the group admin to complete payment. The group subscription will become active once payment is received.' Shows a payment link field (workspaces.beehiiv.com/subscribe/redeem_deal/...), 'Copy' and 'Done'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5299a579-fa23-43c9-a7be-ce0d000fb11a/Screenshot_2026-08-05_at_7.52.28_PM.png"
+},
+{
+"file": "click-triggers-send-api-and-more/07_Random_Chort_Sending.gif",
+"kind": "ui-animation",
+"desc": "Post Audience step with 'Limit send size' toggle ('Send this post to a random portion of your selected audience'): 'Send to' options 'Percentage of recipients' (e.g. 1%) or 'Fixed number of recipients'; then 'Review and publish' with Subject line 'Random Cohort Sending' and a 'Schedule' button opening 'When should this publish?'. Also 'Exclude recipients from previous posts'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0b13a77e-cc45-4010-b1a6-85122d33082d/Random_Chort_Sending.gif"
+},
+{
+"file": "click-triggers-send-api-and-more/08_image.png",
+"kind": "ui-screenshot",
+"desc": "Post editor in the Compose step (Audience, Compose, Email, Web, Review) with 'Next' and 'Preview'. Post titled 'Color got loud.' with a side quote selected; right 'Style > Post > Side quote' panel (Typography, Fill, Layout, Spacing) and a 'Border color' picker (#2A3BFF). 'Email post / Web post' toggle at bottom, collaborator avatars JD, SS, PR.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e9b4c0b7-0c9e-420e-a392-fcbbfa483287/image.png"
+},
+{
+"file": "community/01_Screenshot_2026-07-14_at_11.49.24_AM.png",
+"kind": "marketing-graphic",
+"desc": "'Summer Release 26' title card with beehiiv logo over colored parallelogram shapes.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7fd758a5-7097-4ea9-87d1-d826bb0c9894/Screenshot_2026-07-14_at_11.49.24_AM.png"
+},
+{
+"file": "community/02_Screenshot_2026-07-14_at_11.51.05_AM.png",
+"kind": "marketing-graphic",
+"desc": "Section title card reading 'Community' on a peach background with colored vertical stripes.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/218a7c0f-add8-47b1-bc09-0401832ffa9b/Screenshot_2026-07-14_at_11.51.05_AM.png"
+},
+{
+"file": "community/03_image.png",
+"kind": "ui-screenshot",
+"desc": "Community setup wizard (steps Community basics, Access, Content, Design), 'Community access' step: 'Free community' (logged-in members can read, create posts, comment) checked, versus 'Paid community' with badge 'Stripe connection required'. 'Next' button.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d3881c45-4314-466d-9ef5-e1afbc7f866d/image.png"
+},
+{
+"file": "community/04_image.png",
+"kind": "ui-screenshot",
+"desc": "Community setup wizard 'Content' step: 'Newsletter posts' with 'Sync posts' (Recommended; each new post becomes a discussion), 'Add past posts' dropdown ('Last 5 posts'), 'Sync website comments', and 'Podcasts' with 'Sync podcasts' toggle.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a8097374-b1b8-4576-a1df-dbf68c9f14c6/image.png"
+},
+{
+"file": "community/05_image.png",
+"kind": "ui-screenshot",
+"desc": "Community setup wizard 'Design' step: 'Color palette' with Background #FFFFFF, Text on background #000000, Accent #3644D6, Text on accent #FFFFF, an 'Import from website' button and sample palette presets; live preview of a 'Big Desk Energy' community feed with channels (Newsletter, Podcast, General, Hiring, SF, NYC, LA, ATL, DC). 'Finish' button.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/907ba035-55da-4eb8-b38a-43512866b6b6/image.png"
+},
+{
+"file": "community/06_image.png",
+"kind": "ui-screenshot",
+"desc": "Community feed on a teal-themed 'Big Desk Energy' site: sidebar (Community Feed, Messages, Notifications, Channels), a post image with emoji reaction picker (thumbs up, heart, laugh, fire, 100), comments, and a 'Join the conversation' / 'Post' bar.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e2b49fa2-4c5f-41db-b415-9bf93b7712d2/image.png"
+},
+{
+"file": "community/07_image.png",
+"kind": "ui-screenshot",
+"desc": "Community post view in channel 'Wealth Strategies' by Olivia Grant ('Stop calling your 12-person company a \"team.\" It's a company.') with like/comment/repost/share counts, a reply composer with emoji and image icons and a 'Post' button, and a reply from Garrett Foley.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/35cadace-e9e4-4599-ba1b-1ea2f3997614/image.png"
+},
+{
+"file": "community/08_image.png",
+"kind": "ui-screenshot",
+"desc": "Two mobile screens of community direct messages: a 'Messages' inbox listing individual and group conversations (e.g. 'Portfolio builders', 'Liam, Evan & Maya') and a group chat thread with a 'Write a message' field, shown on bigdeskenergy.com.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/256d8714-621a-468e-9b19-1077803dfd96/image.png"
+},
+{
+"file": "community/09_image.png",
+"kind": "ui-screenshot",
+"desc": "Dashboard 'Community' overview page (status 'Live') with sidebar sub-items Overview, Content, Members, Design, Settings and 'Community performance' metrics: Active members 4.6k, Posts created 1.6k, Comments/replies 8.8k, Member participation 38.9%, trend chart, 'Top posts' and 'Popular channels'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0be58406-ad0b-4458-9e7d-dec320bdd540/image.png"
+},
+{
+"file": "community/10_Screenshot_2026-07-14_at_1.05.07_PM.png",
+"kind": "marketing-graphic",
+"desc": "Section title card reading 'Copilot' on a lavender background with colored side stripes.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d07dde6b-8064-4662-82a8-0fe439e2ff6c/Screenshot_2026-07-14_at_1.05.07_PM.png"
+},
+{
+"file": "community/11_image__604_.png",
+"kind": "ui-screenshot",
+"desc": "beehiiv Copilot 'New chat' screen: 'What do you want to do?', input 'Copilot, how can I make more money from my audience?', 'Skills' menu, 'Auto' model selector, suggestion chips 'Analyze', 'Brainstorm', 'Grow', 'Monetize'. Left sidebar: Publish, Audience, Monetize sections and Search (Cmd+K).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ea3b5587-ba62-48fe-869f-c4a892aa6e85/image__604_.png.png"
+},
+{
+"file": "community/12_image.png",
+"kind": "ui-screenshot",
+"desc": "Copilot chat rendering an inline report in response to 'Can you show me some stat groups too? Above a card? Like a full inline report?': stat cards (Subscribers 24,510, Open Rate 48.7%, Revenue $8,940), an 'Engagement Trend (fake data)' chart, key-value rows, and 'View Posts' / 'View Segments' buttons; text mentions a 'StatGroup'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2c78c722-b819-4b2b-8554-79681512f4ce/image.png"
+},
+{
+"file": "community/13_Screenshot_2026-07-14_at_1.05.17_PM.png",
+"kind": "marketing-graphic",
+"desc": "Section title card reading 'Visual Editor' on an olive background with colored side stripes.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fb5c1340-970e-4e67-9cde-032cdd943737/Screenshot_2026-07-14_at_1.05.17_PM.png"
+},
+{
+"file": "click-triggers-send-api-and-more/08_image.png",
+"kind": "ui-screenshot",
+"desc": "Post editor in the Compose step (Audience, Compose, Email, Web, Review) with 'Next' and 'Preview'. Post titled 'Color got loud.' with a side quote selected; right 'Style > Post > Side quote' panel (Typography, Fill, Layout, Spacing) and a 'Border color' picker (#2A3BFF). 'Email post / Web post' toggle at bottom, collaborator avatars JD, SS, PR.",
+"case": true,
+"dup_of": "click-triggers-send-api-and-more/08_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e9b4c0b7-0c9e-420e-a392-fcbbfa483287/image.png"
+},
+{
+"file": "community/15_bigger_Frame_2087325804.png",
+"kind": "marketing-graphic",
+"desc": "Promotional card: 'One platform. Fully connected. Now 20% off.'",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/098f3251-d8bb-40f3-acb1-bb82a44c6eb3/bigger_Frame_2087325804.png"
+},
+{
+"file": "community/16_Screenshot_2026-07-14_at_1.06.21_PM.png",
+"kind": "marketing-graphic",
+"desc": "Section title card reading 'Programmatic Ads' on a peach background with colored side stripes.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5ce01b29-3c51-43b9-b0e6-9f78e2247942/Screenshot_2026-07-14_at_1.06.21_PM.png"
+},
+{
+"file": "community/17_image.png",
+"kind": "ui-screenshot",
+"desc": "'Available ad offers' modal inside the editor: earn per click (CPC) or per 1,000 views (CPM); accept up to 5 ads at a time with 5 days to publish each. Search and 'Categories' filter; offer cards such as Wispr Flow ($3.25 per 1,000 opens), Roku ($8.00), Attio ($2.50 per click), HubSpot ($2.75 per click) with a 'Claim' button and estimated earnings.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0d24c3f0-7741-442b-826d-e87522d30708/image.png"
+},
+{
+"file": "community/18_image.png",
+"kind": "ui-screenshot",
+"desc": "Post editor (Compose step; Draft | Synced; Write/Style toggle) with two dashed 'Programmatic ad slot' blocks labeled 'With logo' and 'Without logo': 'This slot will be filled with the best-fit ad when you publish. Feel free to drag and drop this where you'd like it to display in your newsletter.'",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8f40169d-4295-4a6c-a6a8-e06b5ecba56c/image.png"
+},
+{
+"file": "community/19_Screenshot_2026-07-14_at_1.06.47_PM.png",
+"kind": "marketing-graphic",
+"desc": "Section title card reading 'Everything Else' on a gray-green background with colored side stripes.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e8a09bb2-0a59-456b-bde3-1b2294c748d3/Screenshot_2026-07-14_at_1.06.47_PM.png"
+},
+{
+"file": "community/20_STILL_2_A.png",
+"kind": "video-thumbnail",
+"desc": "Still of a presenter in a loft space with pill labels around him: Newsletters, Websites, Paid Subscriptions, AI Tools, Community, Podcasts, Digital Products, Monetization.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cf93f2ea-32ab-4041-b381-b27a7b3dabca/STILL_2_A.png"
+},
+{
+"file": "connect-your-whole-stack/01_integrations_pu.png",
+"kind": "marketing-graphic",
+"desc": "'New Integrations' hub graphic with 11 app logos beneath: ManyChat, Meta, WordPress, Claude, ChatGPT, Make, Linktree, Discord, Zapier, LinkedIn, and an X-style logo. Claude and ChatGPT icons correspond to the MCP connector.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/804e75fb-930b-4a0b-a159-0dc0671ba3f6/integrations_pu.png"
+},
+{
+"file": "connect-your-whole-stack/02_download-2.jpg",
+"kind": "ui-screenshot",
+"desc": "'Pixels' settings panel ('Manage your tracking pixels used for ads and analytics') with fields 'Meta Pixel ID' (1234567890), 'X (Twitter) Pixel ID' and 'TikTok Pixel ID', each with a help line about tracking conversions from that ad campaign.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/54321a3b-0a65-4001-ac64-f0564801bef5/download-2.jpg"
+},
+{
+"file": "connect-your-whole-stack/03_Screenshot_2026-10-14_at_4.03.52_PM.png",
+"kind": "ui-screenshot",
+"desc": "Integrations > Meta page: 'Connected', 'Workspace-wide', 'Meta dataset' dropdown (ChargeKit), 'Send a test event' with 'Test event code' and 'Send test event' button, and 'Delivery status' showing 1,284 conversions delivered (Queued 6, Suppressed 18, Skipped 4, Failed 0).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/98153ce5-bc8b-4646-834b-03886b6e4e1f/Screenshot_2026-10-14_at_4.03.52_PM.png"
+},
+{
+"file": "connect-your-whole-stack/04_beehiiv_x_hubspot.jpg",
+"kind": "marketing-graphic",
+"desc": "Graphic of the beehiiv logo plus the HubSpot logo on a dark purple background, announcing the HubSpot integration.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5f62c0b8-76a5-445a-9de0-528ba773938f/beehiiv_x_hubspot.jpg"
+},
+{
+"file": "connect-your-whole-stack/05_beehiiv_x_WP.jpg",
+"kind": "ui-screenshot",
+"desc": "WordPress block editor ('New Post', 'Type / to choose a block') with a beehiiv sidebar panel: toggle 'Send to newsletter' ('Queue this post for delivery via beehiiv when published.'), Post template dropdown, 'Refresh templates' button, and 'Snippet newsletter' toggle.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4246ada7-4551-4178-8a42-d02f5bb07ac8/beehiiv_x_WP.jpg"
+},
+{
+"file": "connect-your-whole-stack/06_HUdLnGcagAA-56r.jpg",
+"kind": "marketing-graphic",
+"desc": "Graphic with the beehiiv logo centered between four AI app icons (Gemini star, ChatGPT, Claude, and an X/Grok-style mark), representing connecting beehiiv to AI assistants via MCP.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/97823efa-088d-4a54-94de-cc4af676ff99/HUdLnGcagAA-56r.jpg"
+},
+{
+"file": "connect-your-whole-stack/07_manychat.gif",
+"kind": "ui-animation",
+"desc": "Settings > Integrations > 'Available apps' (WordPress, Linktree, Discord, Stocktwits, Shopify Content Ingestion, Webflow): searching 'manychat' and clicking 'Learn more' opens a 'Connect ManyChat to beehiiv' dialog with video and 'Install app', then the ManyChat install page with 'Install' button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ab4a9e3f-552f-4f49-b91f-c7c9ea5a7cc5/manychat.gif"
+},
+{
+"file": "connect-your-whole-stack/08_adintro.gif",
+"kind": "ui-animation",
+"desc": "In the post editor, adding a sponsored ad (Lovable): an angle picker, then an 'Introduce this ad to your readers (Optional)' box for a one- or two-sentence intro in your own voice, with preview and 'Confirm & add to post'. The intro and ad block then appear in the post composer.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/430d3d17-4cc1-4044-8313-fcf342e2645a/adintro.gif"
+},
+{
+"file": "connect-your-whole-stack/09_cb12027c-70b3-415d-b924-789707a15c55.png",
+"kind": "marketing-graphic",
+"desc": "Two sponsor logo cards on a dark blue grid background: 'Lovable' and 'Alaska' (Alaska Airlines), with sparkle accents.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/783e6f85-666a-4681-80b6-f29fb99aef01/cb12027c-70b3-415d-b924-789707a15c55.png"
+},
+{
+"file": "connect-your-whole-stack/10_unifiedsender.gif",
+"kind": "ui-animation",
+"desc": "Settings > Emails 'Email sending details': 'Brand name', 'Sender name' builder with dropdowns (Workspaces / Author's first name / Author's full name), 'from' and a second name field, 'Shorten' link, live 'From:' preview, 'Reply-to address' list, and a 'Saved!' toast.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7f9d3433-3114-49cd-b6af-34941bd4d7b8/unifiedsender.gif"
+},
+{
+"file": "connect-your-whole-stack/11_APIKey.gif",
+"kind": "ui-animation",
+"desc": "Settings > API: existing API key list, 'Create New API Key' opens 'New API key' dialog with 'Name' and 'Publications' (All publications or limited to selected publication), 'Create new key', then 'Copy API key' dialog warning the key can't be retrieved again with 'Copy' and 'I've saved the key'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ba49d7ba-0bee-4145-8a1a-2f142d033343/APIKey.gif"
+},
+{
+"file": "digital-products-v2/01_PU___digital_products__1_.png",
+"kind": "marketing-graphic",
+"desc": "'DIGITAL PRODUCTS' header graphic: a product page 'Design Systems Starter Kit' ($40.00 USD struck from $25.00, 4.0 from 8 reviews, 'Buy Now') with a pending 'Review' card showing 'Delete', 'Reject' and 'Approve' buttons.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/345163ec-b2a6-483e-bd40-f3468188ac33/PU___digital_products__1_.png"
+},
+{
+"file": "digital-products-v2/02_fee_breakdown_digital_products.png",
+"kind": "chart-or-stats",
+"desc": "'Keep what's yours' platform fee comparison: beehiiv 0%, Podia 5%, Beacons 9%, and Gumroad, Skool, Patreon, Substack, Discord each 10%.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bb5a9291-a033-420e-bcaa-5f545397a96f/fee_breakdown_digital_products.png"
+},
+{
+"file": "digital-products-v2/03_page.png",
+"kind": "ui-screenshot",
+"desc": "Product page for '4K Wallpaper for MacBook Pro' by Tyler Denk: image gallery, '$10.00 USD' struck from '$25.00 USD', 'Buy Now', 'What's included' list, and 4.0 rating (1,245 reviews) with star distribution (183/24/56/12/0) and reader reviews.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/abffc443-55ea-48c4-a265-37b9f36cb352/page.png"
+},
+{
+"file": "digital-products-v2/04_image.png",
+"kind": "ui-screenshot",
+"desc": "Products > Reviews moderation page ('Approve, reject, or delete reviews'): settings 'Send automated review email' Enabled and 'Auto approve reviews' Disabled, tabs All/Pending/Accepted/Rejected, filters by product and rating, and a table of three accepted 5-star reviews.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9244066c-2c91-49ea-bf91-045e890c3520/image.png"
+},
+{
+"file": "digital-products-v2/05_mockup.png",
+"kind": "ui-screenshot",
+"desc": "Two phone mockups of checkout for 'Founder Session w/ Tyler Denk' at mail.bigdeskenergy.com: 'Choose a currency:' toggle (CA$1,419.29 or $1,000.00), 'Add promotion code' button, subtotal/total due, and 'Apple Pay' and 'link' payment buttons.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/38d81319-0520-474d-bd59-b591f9cd4882/mockup.png"
+},
+{
+"file": "digital-products-v2/06_new-discount-code.gif",
+"kind": "ui-animation",
+"desc": "Products > Discounts: 'New discount code' form with 'Discount name' (Summer 2026 Sale), 'Promotion code' (SUMMER2026), 'First time transaction only' toggle, 'Products' selector, Discount type Percentage or Fixed amount, percentage, expiration date picker and max redemptions, then 'Create discount code'; list shows status Active.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/fb37fed6-1963-45e3-a400-056bbeae9c7b/new-discount-code.gif"
+},
+{
+"file": "digital-products-v2/07_revenue_breakdown_digital_products.png",
+"kind": "chart-or-stats",
+"desc": "'$1,000 in sales? Here's what you'll take home' bar comparison: beehiiv $1,000, Podia $950, Beacons $910, and Gumroad, Skool, Patreon, Substack, Discord each $900; footnote '*before Stripe processing fees'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e49c9664-20e5-4b55-b6e6-8a0f15f6e58a/revenue_breakdown_digital_products.png"
+},
+{
+"file": "digital-products-v2/08_insert-from-editor.gif",
+"kind": "ui-animation",
+"desc": "Inserting a product into a post in the editor: typing '/pro' in the composer shows a slash menu with Monetize > 'Product' and Premium > 'Referral Program'; choosing Product opens 'Select a product' (Founder Session w/ Tyler Denk, The Newsletter Playbook for Founders, 'Add a product'), and a product card with image, description and '$1,000.00 USD' button is inserted.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0d4a3f6b-66e7-41a0-bdaf-bb38cdcd5e29/insert-from-editor.gif"
+},
+{
+"file": "digital-products-v2/09_image.png",
+"kind": "ui-screenshot",
+"desc": "Public storefront page for 'The Newsletter Playbook for Founders' on the Big Desk Energy site with carousel, '$10.00' (was $25.00), 'Buy now' and 5.0 rating (5 reviews).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cc54b5a9-adf9-4a49-8b8a-b94bb437157c/image.png"
+},
+{
+"file": "digital-products-v2/10_image.png",
+"kind": "ui-screenshot",
+"desc": "Automation builder showing trigger 'IF Product purchased' ('Triggered when a subscriber purchases The Newsletter Playbook for Founders') followed by a 'Time delay' of 2 days; Properties panel has Product dropdown 'Specific product(s)', a Live product chip, and optional Conditions with 'Add condition'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/90158557-92a5-4830-8b3a-eae4a2bd6bdd/image.png"
+},
+{
+"file": "dynamic-content/01_dynamic_content.png",
+"kind": "marketing-graphic",
+"desc": "'DYNAMIC CONTENT' header over the post composer (Compose/Audience/Email/Web/Review steps, post 'The Art of Slow Mornings') with a 'Dynamic content' popup showing a 'Paid & active subs' toggle and 'Add a dynamic content condition'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ed7644cb-26ce-492b-aeb1-cf98a8147fc7/dynamic_content.png"
+},
+{
+"file": "dynamic-content/02_dynamic-content.gif",
+"kind": "ui-animation",
+"desc": "In the post editor, a product block's menu offers Ungroup, Comment, 'Visibility settings', Anchor, Reset text formatting, Duplicate, Copy to clipboard, Delete. 'Dynamic content conditions' panel has Meets ANY/ALL toggle, a search box, a condition ('Never purchased a prod...' 415 subscribers) to toggle on, and 'Create dynamic content condition'; tooltip says 415 subscribers will see the section.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/42455bcc-8500-4046-8d0b-f1700c9038b1/dynamic-content.gif"
+},
+{
+"file": "dynamic-content/03_image.png",
+"kind": "ui-screenshot",
+"desc": "Automation builder 'Select a trigger' list. Subscription events: Signed up, Email submitted, Survey submitted, Poll submitted, Referral action, Segment action. Paid subscriptions: Upgraded, Downgraded. Other: Added by API, Manual, Unengaged.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a16d2114-12ee-49ce-b15f-d86adf5d79b9/image.png"
+},
+{
+"file": "dynamic-content/04_image.png",
+"kind": "ui-screenshot",
+"desc": "Automations list page with tabs All/Draft/Live/Inactive/Finishing, search, Trigger filter and 'Date added' sort menu (Date added, Date edited, Automation name, Enrolled, In progress, Completed subscribers; Newest/Oldest first). Table shows trigger, status, enrolled, open rate and CTR per automation.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2a6e2ce7-4b07-40b0-89e5-03d3d2c8c918/image.png"
+},
+{
+"file": "dynamic-content/05_carousel.gif",
+"kind": "ui-animation",
+"desc": "Advanced website builder: selecting an image/media block (a 'Music' widget) and changing the Media settings: layout toggle to carousel, columns count (1/2), pagination, arrow color, to turn a set of images into a carousel with a '1/4' counter.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7e754852-8913-483b-95d9-bb3f4ff077d4/carousel.gif"
+},
+{
+"file": "dynamic-content/06_insert_from_layers.gif",
+"kind": "ui-animation",
+"desc": "Advanced website builder Layers panel: right-clicking a layer shows a menu (Rename, Duplicate, Insert block above, Insert block within, Insert block below, Move up, Move down, Move out, Move in, Delete); 'Insert block below' opens a searchable list of Layout blocks (Columns, Container, Divider) and Text blocks (Heading 1-4).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8a14c40c-f3cd-49b6-9798-51f0e04a74ec/insert_from_layers.gif"
+},
+{
+"file": "bulk-actions-for-posts/01_bulk-actions.gif",
+"kind": "ui-animation",
+"desc": "Posts list: select posts with checkboxes ('2 selected', 'Deselect'), open 'Bulk actions' menu (Add tags, Remove tags, Add authors, Remove authors, Hide from feed, Show in feed, Archive, Unarchive, Delete), confirm 'Hide from feed' dialog, then a '2 posts updated' toast appears.",
+"case": false,
+"dup_of": "bulk-actions-for-posts/01_bulk-actions.gif",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9038721d-8e72-45bf-bbe4-ad12d95a948a/bulk-actions.gif"
+},
+{
+"file": "dynamic-content/02_dynamic-content.gif",
+"kind": "ui-animation",
+"desc": "In the post editor, a product block's menu offers Ungroup, Comment, 'Visibility settings', Anchor, Reset text formatting, Duplicate, Copy to clipboard, Delete. 'Dynamic content conditions' panel has Meets ANY/ALL toggle, a search box, a condition ('Never purchased a prod...' 415 subscribers) to toggle on, and 'Create dynamic content condition'; tooltip says 415 subscribers will see the section.",
+"case": true,
+"dup_of": "dynamic-content/02_dynamic-content.gif",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/42455bcc-8500-4046-8d0b-f1700c9038b1/dynamic-content.gif"
+},
+{
+"file": "find-your-publications-faster/01_Clipboard-20260113-212252-588.gif",
+"kind": "ui-animation",
+"desc": "Dashboard with a publication switcher at top-left. Opening it shows a search box; typing 'Cre' then 'Creators To' filters a list (Always Creating, Canada Sky Drop, Connect Creators, Connect Freelancers, Creators Toolbox) and selecting one loads that publication's dashboard.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0640ea9b-b41d-4416-b65d-1aed2ec5fe24/Clipboard-20260113-212252-588.gif"
+},
+{
+"file": "group-subscriptions/01_PU____group_subscriptions.png",
+"kind": "marketing-graphic",
+"desc": "'GROUP SUBSCRIPTIONS' header over a sample publication site 'The Research Digest' with a toggle 'Individual / Group / Gift' and three group plans: Classroom $168/seat/year, Department $144 (Most popular), Institution $108.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9eff20b2-1634-4542-8b34-759b84bbe494/PU____group_subscriptions.png"
+},
+{
+"file": "click-triggers-send-api-and-more/04_group-subs.gif",
+"kind": "ui-animation",
+"desc": "Tier 'Advanced settings': 'Additional purchase options' with toggles 'Gift subscription' and 'Group subscription' (annual only), then 'Minimum group size' 12 seats and 'Discount per seat (optional)' 40.0%. Checkout shows Individual/Group toggle and a 'Purchase in bulk' form: $21.00 per seat/year, email, group name, number of seats 100, 'Pay'.",
+"case": false,
+"dup_of": "click-triggers-send-api-and-more/04_group-subs.gif",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7e8c277d-d12e-4ebb-9d1f-3a965607ce9f/group-subs.gif"
+},
+{
+"file": "group-subscriptions/03_CleanShot_2026-06-23_at_18.10.22.png",
+"kind": "ui-screenshot",
+"desc": "Subscriber settings tab 'Group subscriptions' showing 'New York Public Library' on 'Pro plan' at $127.50 per seat/year, total $3,825.00/year, renews June 23, 2027, with '30 seats available' and an 'Invite members' button and 'Manage plan' menu.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2163f217-83b2-4698-a900-37d9477cddde/CleanShot_2026-06-23_at_18.10.22.png"
+},
+{
+"file": "group-subscriptions/04_paid-subs-tiers-group-subs.png",
+"kind": "ui-screenshot",
+"desc": "Paid subscriptions 'Group subscriptions' tab: a table of groups (Acme Corp, Globex Team, Initech Readers, Umbrella Group, Stark Industries, etc.) with columns Status (Active, Past due, Cancelled, Cancels at renewal), Seats filled, Price per seat/year, Tier (Silver, Gold, Platinum) and Renews on, plus search and filters.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6404326c-3952-4323-b85c-82413bcd70f4/paid-subs-tiers-group-subs.png"
+},
+{
+"file": "group-subscriptions/05_3-step-again.gif",
+"kind": "ui-animation",
+"desc": "Three-step tier creation wizard: 'Tier details' (Tier name, Preview text), 'Pricing' (Currency, Recurring subscription toggle, Monthly price $10.00, Button text, Benefits, live preview card), and 'Advanced settings' (Gift subscription, Group subscription, redirect, integrations), ending with 'Back' and 'Create'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e6355f13-ecde-48e6-82c8-f54fb416b3b3/3-step-again.gif"
+},
+{
+"file": "group-subscriptions/06_paid-subs-overview-revenue.png",
+"kind": "chart-or-stats",
+"desc": "Paid subscriptions overview with tabs Revenue, Subscriptions, Plans, Offers, Paywall. Cards: Revenue $118,434 (+10.2%), MRR growth $416,924 (upgrades vs downgrades bars, tooltip Jun 3 Upgrades $25,545 / Downgrades $10,420), MRR $134,829, ARR $1,617,943.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d874a53b-fc29-4bab-b69a-101c01a55393/paid-subs-overview-revenue.png"
+},
+{
+"file": "group-subscriptions/07_paid-subs-overview-subscriptions.png",
+"kind": "chart-or-stats",
+"desc": "Paid subscriptions overview 'Subscriptions' tab with filter chips 'Paid subscriptions', 'Complimentary access', 'Trials'. Shows Active subscriptions 7,815 (+11.3%) and Paid subscription growth +21,520 with a May 28 tooltip: Upgrades 451, New trial 475, Complimentary 291, Downgrades 92, Expired trial 257.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/02c0725c-cdfd-4d71-a3e2-cef84125dfcf/paid-subs-overview-subscriptions.png"
+},
+{
+"file": "group-subscriptions/08_image.png",
+"kind": "chart-or-stats",
+"desc": "Paid subscriptions 'Plans' tab, 'Billing cadence breakdown' (toggle Billing cadence / Tiers). Table of plan types with subscriptions, MRR, avg. duration: Donation 2,433; Annual 2,422 ($49,578); Quarterly 2,114 ($51,138); Monthly 2,110 ($48,825); One-time 1,856.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1e1e9649-55c5-46fe-bd75-5a8c9b53b6f4/image.png"
+},
+{
+"file": "group-subscriptions/09_Screenshot_2026-06-24_at_8.57.18_AM.png",
+"kind": "ui-screenshot",
+"desc": "Dashboard page for premium podcast 'Feed Forward 2.0' (Live) with tabs Episodes, Analytics, Distribution. Distribution shows a 'Private RSS feed' note and 'Spotify Open Access' with Spotify 'Connected' and 'View show on Spotify'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8f7370a1-4797-462b-96aa-6ab6a6d88f58/Screenshot_2026-06-24_at_8.57.18_AM.png"
+},
+{
+"file": "group-subscriptions/10_SOA.gif",
+"kind": "ui-animation",
+"desc": "Spotify Open Access flow: in Spotify, a locked episode of 'Feed Forward 2.0' triggers a popup 'Love this show? Support the creator with a subscription' with 'Get access'. Then a 'Link a Ainsley's Newsletter account to Spotify' screen with 'Link Account', then a beehiiv page 'Subscribe to unlock on Spotify' with Bronze, Gold, Silver tiers.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5e4da8ee-4906-4957-bdf6-47e70c5682e3/SOA.gif"
+},
+{
+"file": "group-subscriptions/11_var4.png",
+"kind": "marketing-graphic",
+"desc": "Event banner 'SUMMER RELEASE 26' with beehiiv logo and 'JULY 16, 1PM ET | RSVP HERE'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/edc62767-b095-439a-a6b8-ae8cdb98fef7/var4.png"
+},
+{
+"file": "group-subscriptions/12_twitter_screenshot_2067229523028873228_1781825737_c1562ee8.jpeg",
+"kind": "social-proof",
+"desc": "Tweet by Kris (@wifiimoolah), Jun 17, 2026: 'Created a test draft directly from Claude and I feel this is gonna be a game changer for @beehiiv. crazy times to build a creator business!'",
+"case": true,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/76664b62-1fc6-4a98-a74b-4adc140cc92c/twitter_screenshot_2067229523028873228_1781825737_c1562ee8.jpeg"
+},
+{
+"file": "group-subscriptions/13_twitter_screenshot_2067610007776940425_1781825816_17e14fb5.jpeg",
+"kind": "social-proof",
+"desc": "Tweet by Milly Tamati (@MillyTamati), Jun 18, 2026: 'idk if you realize HOW GOOD THIS MCP IS'.",
+"case": true,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/c14db329-8acc-4225-8315-5726f75a3b64/twitter_screenshot_2067610007776940425_1781825816_17e14fb5.jpeg"
+},
+{
+"file": "group-subscriptions/14_1778278553145.jpeg",
+"kind": "photo",
+"desc": "Large group photo of the beehiiv team posing outdoors at sunset by a wooden arch near the ocean.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bab0a732-af78-4bfe-ba55-db796b6ad054/1778278553145.jpeg"
+},
+{
+"file": "bulk-actions-for-posts/01_bulk-actions.gif",
+"kind": "ui-animation",
+"desc": "Posts list: select posts with checkboxes ('2 selected', 'Deselect'), open 'Bulk actions' menu (Add tags, Remove tags, Add authors, Remove authors, Hide from feed, Show in feed, Archive, Unarchive, Delete), confirm 'Hide from feed' dialog, then a '2 posts updated' toast appears.",
+"case": false,
+"dup_of": "bulk-actions-for-posts/01_bulk-actions.gif",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9038721d-8e72-45bf-bbe4-ad12d95a948a/bulk-actions.gif"
+},
+{
+"file": "dynamic-content/06_insert_from_layers.gif",
+"kind": "ui-animation",
+"desc": "Advanced website builder Layers panel: right-clicking a layer shows a menu (Rename, Duplicate, Insert block above, Insert block within, Insert block below, Move up, Move down, Move out, Move in, Delete); 'Insert block below' opens a searchable list of Layout blocks (Columns, Container, Divider) and Text blocks (Heading 1-4).",
+"case": false,
+"dup_of": "dynamic-content/06_insert_from_layers.gif",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8a14c40c-f3cd-49b6-9798-51f0e04a74ec/insert_from_layers.gif"
+},
+{
+"file": "introducing-tip-jar/01_94307e15-9350-47a8-a62b-1ca81ec559db.png",
+"kind": "marketing-graphic",
+"desc": "Hero graphic 'TIP JAR: Readers can tip you now.' with notification cards such as 'Henry sent a tip +$9', 'Ella sent a tip +$22' and 'Sarah sent a $25 tip' with note 'Your newsletter got me through a rough week. Thank you!'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/48fade4c-63bd-457d-885f-bb10aaeebc38/94307e15-9350-47a8-a62b-1ca81ec559db.png"
+},
+{
+"file": "introducing-tip-jar/02_f779c8cd-d3d4-47e7-b36d-26dc3820f5ac.png",
+"kind": "ui-screenshot",
+"desc": "Tip jar block rendered inside a newsletter post: heading 'Support my drug addiction*' on a teal card with preset buttons '$5', '$10', '$25', an 'Other amount' link and 'Join 1 reader who has tipped', following the author's appeal text.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d7471b4b-3872-4d79-b652-74583dbaa645/f779c8cd-d3d4-47e7-b36d-26dc3820f5ac.png"
+},
+{
+"file": "introducing-tip-jar/03_ae468238-c3bf-4eb4-8069-56ec6900d70b.png",
+"kind": "ui-screenshot",
+"desc": "'Recent tips' table (163 tips) with columns Date, Supporter, Email, Amount, Card fee and Note; example rows show $10, $20, $5, $25 tips with reader notes, and a 'Load more' button. Names and emails are blurred.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4afe2058-1942-4e93-a260-68dd6ca1271d/ae468238-c3bf-4eb4-8069-56ec6900d70b.png"
+},
+{
+"file": "introducing-tip-jar/04_6414e420-16b1-42f2-8bcd-3b7659ed1a1f.png",
+"kind": "social-proof",
+"desc": "Tweet from Kaleigh Moore (@kaleighf): 'OMG I just earned my first $10 with the @beehiiv tip jar tool', noting 8 months of weekly sends, with a contribute link at kaleigh-moore.beehiiv.com/contributions.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c6e096f3-8b32-4833-8f90-8b6faada7adc/6414e420-16b1-42f2-8bcd-3b7659ed1a1f.png"
+},
+{
+"file": "introducing-tip-jar/05_e2373485-bea2-4be6-a040-a4c1fac130ae.png",
+"kind": "ui-screenshot",
+"desc": "Side-by-side labelled 'WEBSITE BUILDER' (template setup step 'Update color palette' with 'Generate with AI' button) and 'ADVANCED WEBSITE BUILDER' (Layers tree of Section/Container/Columns, Design and Chat tabs, Layout padding/gap/columns settings).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/61ddc24b-9690-4f9b-8ed9-b6aca77adbd5/e2373485-bea2-4be6-a040-a4c1fac130ae.png"
+},
+{
+"file": "introducing-tip-jar/06_5c9b6e4f-6bad-4970-8212-323e6b8cd37f.png",
+"kind": "ui-screenshot",
+"desc": "Website builder template setup step 'Color palette' (steps: Template, Color palette, Typography, Review): five editable colors (Background, Text on background, Text on primary, Border, Primary), buttons 'Generate with AI' and 'Use current theme', color palette presets, and a live preview of 'The Studio' site. 'Previous' and 'Next' buttons.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/69c819dd-b2b4-40b6-a213-fca918420208/5c9b6e4f-6bad-4970-8212-323e6b8cd37f.png"
+},
+{
+"file": "introducing-tip-jar/07_tip-jar-pu-reader-love-section-v2.gif",
+"kind": "ui-animation",
+"desc": "In the website builder Subscribe page, 'Add custom HTML section' opens a 'Custom HTML section' dialog with Code/Preview tabs and an Agent chat panel. A prompt asks for a row of 3 reader testimonials in brand colors; the Agent replies 'Add Reader Testimonials Row', generates HTML, preview shows the cards, then 'Add' inserts them on the page.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e40d4b92-c868-42f9-9e7b-0f312c1ab63c/tip-jar-pu-reader-love-section-v2.gif"
+},
+{
+"file": "introducing-tip-jar/08_d3e4f1b0-34b7-4110-8419-84d4f643a3b6.png",
+"kind": "ui-screenshot",
+"desc": "Advanced website builder: Layers panel (Section, Divider, Container, Columns), center canvas showing a Creator Spotlight homepage, top bar 'Home', 'Copy Url', 'Saved', 'Publish...', and right 'Design'/'Chat' tabs with Columns layout settings (Padding 0, Gap 64, Columns 6, column widths in %).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/cb732aab-f96d-4de0-9d49-ba18261d4285/d3e4f1b0-34b7-4110-8419-84d4f643a3b6.png"
+},
+{
+"file": "introducing-tip-jar/09_HVFqrXkXMAAoSdJ.jpg",
+"kind": "marketing-graphic",
+"desc": "Dark purple graphic with the beehiiv hive logo in a black tile at center, flanked by four app-icon tiles (Gemini-style star, OpenAI/ChatGPT logo, an asterisk-like burst, and another circular logo). Suggests beehiiv connecting to multiple AI apps.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8a467dd6-4573-47bd-a6f8-ed4e9986f77e/HVFqrXkXMAAoSdJ.jpg"
+},
+{
+"file": "introducing-very-good-downloads/01_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube thumbnail of a presenter with headset and microphone beside a product-grid screen and a 'BY beehiiv' logo, introducing digital downloads.",
+"case": false,
+"url": "https://i.ytimg.com/vi/hQ4-zsos6Lw/hqdefault.jpg"
+},
+{
+"file": "media-library/01_image__541_.png",
+"kind": "marketing-graphic",
+"desc": "Header graphic titled 'MEDIA LIBRARY' showing Settings > Media with 'Library' and 'Import' tabs, folder tabs ('All', 'Folder 1', 'Folder 2'), 'Search media', filters (File type, Publication, Web page, Post), image grid, and an image editor with Crop/Resize/Adjust/Draw. Giphy, Unsplash and Getty logos shown.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3cdfc68c-12ab-4b39-af3f-4441621da7e6/image__541_.png"
+},
+{
+"file": "media-library/02_Media-Library-Multi-Publications.gif",
+"kind": "ui-animation",
+"desc": "Media picker with tabs 'Workspace', 'Giphy', 'Unsplash', 'Getty Images'; the user opens the 'Publication' filter, searches 'Creat', and selects 'Creators Toolbox' to filter media across publications. Buttons include 'Upload', 'Generate image', 'Date added'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/325110c2-31ce-47df-8d3a-00e3eed4e0eb/Media-Library-Multi-Publications.gif"
+},
+{
+"file": "media-library/03_Media-Library-Folders.gif",
+"kind": "ui-animation",
+"desc": "Creating a folder in the media library: a 'Create new folder' dialog with 'Folder name' and 'Create' button, then a 'New folder' tab appears next to 'All' showing 'This folder doesn't have any media yet.' with an 'Upload' menu (Upload from computer / Upload from URL).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c385496d-099d-46cb-99d2-f03e999f7e8d/Media-Library-Folders.gif"
+},
+{
+"file": "media-library/04_Media-Library-Search-and-Filter.gif",
+"kind": "ui-animation",
+"desc": "Media library sorting and search: the 'Date added' menu offers Sort by Date added, Date last added to a post, Date last added to a web page, File name, with Newest first / Oldest first. Typing 'logo' in 'Search media' narrows the list, then 'logo banner.png' leaves one result.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8514d0b4-cf88-48f5-baad-414bbbb3a116/Media-Library-Search-and-Filter.gif"
+},
+{
+"file": "media-library/05_Media-Library-Bulk-Actions.gif",
+"kind": "ui-animation",
+"desc": "Bulk actions: checking several files shows a bar with '3 selected', 'Copy to folder', 'Move to folder' and 'Delete 3 media'. Move to folder lists 'Library' and 'New folder'; a toast confirms the move and the files show in 'New folder'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/dc35d7aa-3300-40e0-bd9f-868ce2728858/Media-Library-Bulk-Actions.gif"
+},
+{
+"file": "media-library/06_Media-Gallery-Editing-Images.gif",
+"kind": "ui-animation",
+"desc": "Built-in image editor on a bee photo: right panel has Crop (Orientation, Aspect ratio, Flip, Rotate), Resize, Adjust, and Draw (tool, color #EF4444, brush size). The image is cropped, red circle and X marks are drawn, then 'Save as copy' shows 'Saving...'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1e1bbf5f-fde0-43e8-afdf-88e194ae56c0/Media-Gallery-Editing-Images.gif"
+},
+{
+"file": "media-library/07_Media-Gallery-Generate-Image.gif",
+"kind": "ui-animation",
+"desc": "AI image generation from the media gallery: 'Generate image' dialog with a prompt ('A thumbnail about how beehiiv is releasing an all-new media library'), aspect ratio selector '3:2' and '0/100 requests used'. It produces a 'beehiiv RELEASES All-New Media Library' image, with 'Ask a follow up' field and a Save button.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9a39e57b-60ac-4560-97df-bd9339a5728d/Media-Gallery-Generate-Image.gif"
+},
+{
+"file": "media-library/08_image.png",
+"kind": "ui-screenshot",
+"desc": "Website analytics (BETA) dashboard, 'Last 3 months': Unique visitors 33.71K (+599.3%), Page views 93.84K, Sessions 40.61K, Bounce rate 46.15%, Session duration 1m 31s, with area chart and 'Pages' and 'Traffic' (Referrers/Sources/Mediums/Campaigns) tables.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6f974b57-a290-4b44-a49c-7d55a7d6e221/image.png"
+},
+{
+"file": "automations-v4/13_image__537_.png",
+"kind": "chart-or-stats",
+"desc": "'Keep what's yours' fee comparison graphic: platform fee on digital product sales is 0% for beehiiv, versus -5% Podia, -9% Beacons, and -10% each for Gumroad, Skool, Patreon, Substack and Discord.",
+"case": false,
+"dup_of": "automations-v4/13_image__537_.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3ad84f3a-404e-442e-a35d-debaab453abb/image__537_.png"
+},
+{
+"file": "automations-v4/14_image.png",
+"kind": "ui-screenshot",
+"desc": "Public storefront product page for 'The Newsletter Playbook for Founders' on the Big Desk Energy site: image carousel, nav (Resources, Content, Archive, Advertise, Chat, Shop), price '$10.00' struck from '$25.00', 'Buy now' button, 5.0 rating from 5 reviews, 'Link / Media' tag.",
+"case": false,
+"dup_of": "automations-v4/14_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/75c2b0e8-4c72-4886-8b9d-1442fde96177/image.png"
+},
+{
+"file": "meet-beehiiv-hex/01_9f03afd4-8b57-4f8f-aeb2-1e13b3e8bb32.png",
+"kind": "marketing-graphic",
+"desc": "Dark graphic labelled 'BEEHIIV HEX' with the headline 'FASTER SENDS. BETTER DELIVERY.' and an illustrated hexagonal server box with pink hex grid.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4841b40b-8da3-45ee-999b-f349ee0f4b98/9f03afd4-8b57-4f8f-aeb2-1e13b3e8bb32.png"
+},
+{
+"file": "meet-beehiiv-hex/02_fe5c20a0-cf7d-4092-a0d3-beae9179ce80.png",
+"kind": "marketing-graphic",
+"desc": "Side-by-side comparison. 'Shared sending: Other emails going out from the same servers' lists Morning Markets Brief (You) plus spam such as 'YOU WON A FREE iPHONE!!'. 'beehiiv Hex: Only beehiiv newsletters on the same servers' lists Morning Markets Brief, Big Desk Energy, Creator Spotlight, Local Sports Weekly, Daily Recipe Club.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/55177847-bcfb-4a15-8701-3c87057c29d0/fe5c20a0-cf7d-4092-a0d3-beae9179ce80.png"
+},
+{
+"file": "meet-beehiiv-hex/03_68f1d7e1-81d1-41be-ba13-4f6179b1e4ca.png",
+"kind": "marketing-graphic",
+"desc": "Graphic of a 'Morning Markets Brief' subscribe form ('you@example.com', 'Subscribe') connected by '1.8s' to an inbox showing a 'Welcome! Here's what to expect' email arriving 'now'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8f6c8bf7-eed3-4402-ac0e-0a33fb7e7d0b/68f1d7e1-81d1-41be-ba13-4f6179b1e4ca.png"
+},
+{
+"file": "meet-beehiiv-hex/04_image.png",
+"kind": "chart-or-stats",
+"desc": "Card 'INDEPENDENT CHECK': beehiiv ranks '#1 of 7 platforms for landing in Gmail's Primary tab' at 82.7%, ahead of Substack 69.8% and Kit 68.8%. Source: EmailTooltester Email Detective data.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4e61018a-6686-4c2a-a717-5024b0f6515f/image.png"
+},
+{
+"file": "meet-beehiiv-hex/05_c19c182f-99b9-4be2-a2f2-bbf9922c6940.png",
+"kind": "chart-or-stats",
+"desc": "Diagram comparing 'LONG TRACKING LINKS' (132KB: 84KB content + 48KB links; Gmail clips at 102KB, so the sponsor is hidden) with 'BEEHIIV HEX SHORT LINKS' (92KB: 84KB content + 8KB links; sponsor 'seen by every reader').",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d44655fe-391b-4ddb-976e-1f3c80307187/c19c182f-99b9-4be2-a2f2-bbf9922c6940.png"
+},
+{
+"file": "meet-beehiiv-hex/06_4f0d7334-1880-4a34-bf96-19fecb5747e5.png",
+"kind": "chart-or-stats",
+"desc": "'DELIVERY LOG' graphic listing timestamped '250 accepted' lines to gmail.com, yahoo.com, icloud.com and aol.com, each with an IP suffix and a delivery time of 0.6s to 1.8s.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5fb5307c-ed0d-491c-afa2-782c87eb7555/4f0d7334-1880-4a34-bf96-19fecb5747e5.png"
+},
+{
+"file": "more-connected-communities/01_Community_Notifications___newsletter___thumbnail__3_.png",
+"kind": "marketing-graphic",
+"desc": "Header 'MORE CONNECTED COMMUNITIES' with bell, envelope and chat icons beside a Gmail window showing an email 'Big Desk Energy | 3 new comments on your post' from Tyler Denk with a 'View the conversation' button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c15832b3-0715-41b3-8f0f-fd8d993bba48/Community_Notifications___newsletter___thumbnail__3_.png"
+},
+{
+"file": "more-connected-communities/02_Ordering_Onboarding_Questions.gif",
+"kind": "ui-animation",
+"desc": "Community settings 'Profile fields' page, then an onboarding editor with 'Step 1' and 'Step 2' lists of fields (First name, Last name, Headline, Location; Company, Title, Interests, Birthday). A field is dragged from one step to the other, a preview of the 'Welcome, Michael!' form updates, and 'Save changes' is clicked.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4b5960f1-0b8e-4aae-8f8a-39ef4eb749a1/Ordering_Onboarding_Questions.gif"
+},
+{
+"file": "more-connected-communities/03_Location_typeahead.gif",
+"kind": "ui-animation",
+"desc": "Community onboarding form with 'Headline (optional)' and 'Location (optional)' fields. Typing 'New York' shows a dropdown ('New York City, New York, United States', 'New York, United States', 'New York metropolitan area'); selecting one fills the field, and 'Continue' becomes 'Saving...'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0b061a27-e7a6-4d6a-8ff7-641c581add86/Location_typeahead.gif"
+},
+{
+"file": "more-connected-communities/04_Member_Directory.gif",
+"kind": "ui-animation",
+"desc": "Community 'Member directory' settings with a toggle 'Add a member directory to your community'. The cursor switches it on, showing a preview of the Members list (Online now, Near you, All) with profile fields checkboxes (Headline, Location, Company, Title, Interests, Birthday) and 'Manage profile fields'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f5e022f4-5531-4b48-bf07-334c13783a90/Member_Directory.gif"
+},
+{
+"file": "more-connected-communities/05_Email.png",
+"kind": "ui-screenshot",
+"desc": "Gmail inbox showing the community notification email 'Big Desk Energy | 3 new comments on your post' from Tyler Denk, with a comment from Ruth Delgado, a 'View the conversation' button, and footer links 'Manage notification preferences' and 'Unsubscribe from community notifications'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7bd4ef21-2747-4644-a5ec-f82c549bc06a/Email.png"
+},
+{
+"file": "more-connected-communities/06_Email_notifications.gif",
+"kind": "ui-animation",
+"desc": "Community 'Settings' page with an 'Email notifications' section of toggles: 'New direct and group messages', 'New comments on your post', 'New reactions on your post', 'Replies to your comment', 'New followers', 'Badges you earn'. The cursor switches several off and on; also 'Allow direct messages' and 'Show my profile in the member directory'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/978cd94c-e3ce-459d-a0df-fa2ca2801246/Email_notifications.gif"
+},
+{
+"file": "more-connected-communities/07_compressedcommunity.gif",
+"kind": "ui-animation",
+"desc": "Community feed on desktop shows a prompt to get the community on your phone with a 'Scan with your phone' QR code, then an 'Install the app' sheet with iOS Add to Home Screen steps, ending with the feed on the phone and 'Push notifications enabled'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/60f6e923-41d3-4f46-ba58-8cd2995eb488/compressedcommunity.gif"
+},
+{
+"file": "more-connected-communities/08_Screenshot_2026-09-16_at_4.36.01_PM.png",
+"kind": "ui-screenshot",
+"desc": "Phone lock screen at 9:41 showing a push notification 'New comment on your post' with the comment 'Eleanor Rigby: \"This Series A deck has changed my life\"'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ac2f6a04-7ab8-46e8-a63a-0ad2bcc2b219/Screenshot_2026-09-16_at_4.36.01_PM.png"
+},
+{
+"file": "more-connected-communities/09_image__59_.png",
+"kind": "ui-screenshot",
+"desc": "Dialog 'Manage role for Tyler Denk' with 'Community role' radio options: 'Community admin', 'Community manager' (selected), 'Community moderator', 'Community member', each with a description, plus 'Cancel' and 'Save' buttons.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/edc79a5f-55af-4465-ba07-8c46bb054704/image__59_.png"
+},
+{
+"file": "on-demand-ads/01_image__17_.png",
+"kind": "marketing-graphic",
+"desc": "'ON-DEMAND ADS' header over a post Compose screen with an 'Available ad offers' modal (AG1, Roku, Attio, Rippling, HubSpot with a 'Claim' button, e.g. 'Earn $2.25 per click'). A panel 'Select the angle that best matches your audience' (With logo / Without logo) has 'Confirm & add to post'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b2d9b850-915a-454d-ac7f-7755a0dc00fb/image__17_.png"
+},
+{
+"file": "on-demand-ads/02_adnetwork.gif",
+"kind": "ui-animation",
+"desc": "In the post editor, typing '/ads' opens a Monetize menu with 'Ad Network' and 'Direct Sponsorships'. Choosing an offer (Attio) shows 'Select the angle that best matches your audience' with With logo/Without logo and a preview; confirming inserts an 'Advertisement' block with 'View details' and a note to drag it where wanted.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0a8717f6-f7d8-40b1-bd0c-75da2b805eeb/adnetwork.gif"
+},
+{
+"file": "on-demand-ads/03_image.png",
+"kind": "marketing-graphic",
+"desc": "Dark slide 'Trusted by some of the top brands...' with a grid of advertiser logos including Netflix, AG1, Polymarket, Google, HubSpot, Roku, Intercom, Notion, TaylorMade, Rippling, Attio and many others.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0b6a6651-b2aa-491c-b6e1-3e437b733f7f/image.png"
+},
+{
+"file": "on-demand-ads/04_image.png",
+"kind": "ui-screenshot",
+"desc": "Ads 'Available offers' page with tabs Available offers, Claimed (2), Published, Canceled, Expired and a sidebar (Ad Network: Overview, Offers, Reports, Preferences; Direct Sponsorships). Grid of offers such as 'Earn $3.37 per click'; up to 5 accepted at a time, 5 days to publish.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d94595d5-0372-4682-a470-c5732d1f2869/image.png"
+},
+{
+"file": "on-demand-ads/05_image.png",
+"kind": "ui-screenshot",
+"desc": "Ad Network overview: '19 available offers' with 'Review', this month's earnings $832.30 (3 ads run), last month's $561.02, earnings last 12 months $12,747.84 chart, 'Claimed ads' list (Attio, Proton Mail), and an 'Available offers' preview with 'View all offers'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d42cde93-3190-4e26-858f-23a7b4c6dd45/image.png"
+},
+{
+"file": "on-demand-ads/06_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube thumbnail 'MONETIZE YOUR NEWSLETTER WITH beehiiv' with a presenter wearing headphones and an earnings chart showing $15,433.36.",
+"case": false,
+"url": "https://i.ytimg.com/vi/ELxfeUy81Vk/hqdefault.jpg"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/01_paid_recs_marketplace.png",
+"kind": "marketing-graphic",
+"desc": "'PAID RECOMMENDATIONS' graphic of the Recommendations > Marketplace page ('Discover publications to recommend'): filters 'Auto-accepts you', 'No geo limits', 'More filters', 'Best match'; cards such as The Green Thumb, Growth Ledger and The Paper Trail with buttons 'Recommend for free' and 'Recommend for $2.75 / subscriber' or 'Apply for $4.10 / subscriber'. Sidebar: Outgoing/Incoming recommendations, Marketplace (New), Invites, Applications.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/99cbfb74-f7a5-404e-bdd7-3b4f0d89e138/paid_recs_marketplace.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/02_Something_Big_is_Happening.png",
+"kind": "other",
+"desc": "Plain solid blue circle on a black background, likely a publication logo; no text.",
+"case": false,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/13ad6246-3f59-4b0b-a64e-674fcedfbb35/Something_Big_is_Happening.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/03_Indicator.png",
+"kind": "other",
+"desc": "Lowercase letter 'i' in white with blue 3D shading on a yellow square, likely a publication logo.",
+"case": false,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/9f3ca678-660c-4d97-8b78-f547f63cba1a/Indicator.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/04_AI_Rollout.png",
+"kind": "marketing-graphic",
+"desc": "Square logo tile reading 'The AI Rollout' in white serif type on a dark background with a blue underline; a newsletter brand logo.",
+"case": false,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/f0b7bb24-1e81-4964-9334-454cce9fb39c/AI_Rollout.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/05_TaxStache.png",
+"kind": "marketing-graphic",
+"desc": "Square logo tile for 'TaxStache': yellow-green mustache-shaped lettering on a purple background; a newsletter brand logo.",
+"case": false,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/7b18e22f-6fb5-464f-b88a-d8af61a4c2fd/TaxStache.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/06_Macro_Talk.png",
+"kind": "marketing-graphic",
+"desc": "Square logo tile showing a white italic 'M' inside a speech-bubble outline on black; a publication logo (Macro Talk).",
+"case": false,
+"url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/b09229d4-f165-4d4e-90bc-28e41783a3db/Macro_Talk.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/07_image.png",
+"kind": "ui-screenshot",
+"desc": "Screenshot of a newsletter section titled 'beehiiv AI (Agent + MCP)' announcing Copilot renamed to beehiiv Agent, with 'Memory' and 'Subagents' bullets and a Agent 'What do you want to do?' chat screen with Analyze/Brainstorm/Grow/Monetize chips. A floating Agent panel reviews the draft ('Fix before sending' warning about placeholder URLs and [IMAGE: ...] text), with an 'Auto' mode selector.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d76ce574-c729-4f87-9981-1937c413f0e0/image.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/08_image__619_.png",
+"kind": "ui-screenshot",
+"desc": "Side-by-side mock of beehiiv MCP in ChatGPT and Claude. ChatGPT: 'How much did I earn from ads last month?' with 'Used beehiiv' and an 'AD EARNINGS - LAST 30 DAYS $1,284' bar chart. Claude: 'Draft a Community post for Friday's issue' returns a '# general' draft with 'Want me to post it?'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/281d6937-ca20-46d7-a859-daaa9b198c82/image__619_.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/09_9.28.26_community_tag.gif",
+"kind": "ui-animation",
+"desc": "Six frames of a Community post titled '@Mentions in Community': the user clicks 'Write a comment...', types 'Great work @tyler', picks 'Tyler Denk' from a suggestion popup, then clicks 'Post'; the mention appears highlighted in the comment.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/acb92f29-6801-4d7d-938c-50c52b96378d/9.28.26_community_tag.gif"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/10_podcast-wall_final-A.png",
+"kind": "marketing-graphic",
+"desc": "Collage wall of podcast cover art, including 'Call Me Back with Dan Senor', 'The Rebooting Show', 'Buff Stampede Radio', 'Ball Up Top', 'The Generalist World Pod', 'Explaining Brazil' and 'American Colony'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e6a64798-9071-4511-bcf4-cddd291249d0/podcast-wall_final-A.png"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/11_9.28.26_import_flow.gif",
+"kind": "ui-animation",
+"desc": "Subscriber import flow: 'Upload subscriber list' (Upload a CSV / Paste emails), 'Map fields', 'Onboard subscribers' (enroll in an automation such as 'Welcome Sequence', tag the batch), 'Review & confirm' with 1 subscriber ready and a terms dialog 'By importing subscribers, you agree...' with 'I agree', then Settings > 'Subscribers import' with Historical imports.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/22fdbfba-e892-4ffd-9881-d8356e9043ff/9.28.26_import_flow.gif"
+},
+{
+"file": "paid-recs-beehiiv-ai-and-more/12_9.28.26_date_picker.gif",
+"kind": "ui-animation",
+"desc": "Dashboard date-range picker: from 'Last 3 months' a dropdown opens with presets (All time, Last 24 hours, Last 7 days, Last 4 weeks, Last 3 months, Last 12 months, Month to date, Quarter to date, Year to date) plus a two-month calendar; a custom range 'Feb 01, 2026 - Sep 28, 2026' updates the stats and subscriber growth chart.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/914a2a82-4481-4042-a7b5-4910dbe3a5db/9.28.26_date_picker.gif"
+},
+{
+"file": "podcasts/01_podcasts_PH_thumbnial.png",
+"kind": "marketing-graphic",
+"desc": "'PODCASTS' header graphic: a podcast episode page (Ep. 103, Creator Spotlight) with audio player and 'Listen on' buttons (Apple Podcasts, Spotify, YouTube, Pocket Casts, Overcast, Castro), plus analytics cards 'Listening app' (452 unique listeners, Apple Podcasts 62.6%) and 'Top cities (downloads)'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bea6071e-cdb6-42c0-a9be-5abde87bfd55/podcasts_PH_thumbnial.png"
+},
+{
+"file": "podcasts/02_image.png",
+"kind": "ui-screenshot",
+"desc": "Podcast setup card with a placeholder illustration (microphone and three waveform tiles) and two buttons: 'Create new podcast' and 'Import podcast', captioned 'Create a new podcast from scratch or import an existing podcast.'",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/af7cc042-0186-42bc-98cd-dbe2b98926fe/image.png"
+},
+{
+"file": "podcasts/03_image.png",
+"kind": "ui-screenshot",
+"desc": "Public podcast page on the 'Creator Spotlight' publication for 'Ep. 96: How a local newsletter became a $100k+ business ft. Marissa Lovell', with audio player, 'Timestamps' list (00:00 to 55:09), 'Listen on' links (Apple Podcasts, Spotify, YouTube, Pocket Casts, Overcast, Castro) and 'Recent episodes'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ae241333-508c-4a29-86dc-efe791c695d6/image.png"
+},
+{
+"file": "podcasts/04_transcript.gif",
+"kind": "ui-animation",
+"desc": "Six-frame sequence of a podcast episode page with an interactive transcript: the page loads, then the transcript with timestamps (e.g. 11:14, 20:21) is scrolled and a line is highlighted as the cursor clicks timestamps, zooming into the text.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2ae3a0a3-620e-4141-bfa5-96e79ae1726d/transcript.gif"
+},
+{
+"file": "podcasts/05_image.png",
+"kind": "ui-screenshot",
+"desc": "Podcast analytics: 'Performance over time' (Downloads 447, Plays 1.20K), 'Episode rankings' with Downloads/Plays toggle, 'Listening app' (365 unique listeners, Apple Podcasts 66.2%), and 'Top countries' map and list (United States 75.6%, Finland 6%, Canada 3.4%).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/173f6686-5317-43fd-a96d-1cbcd3964c77/image.png"
+},
+{
+"file": "podcasts/06_PU____monetization_comparison__2_.png",
+"kind": "chart-or-stats",
+"desc": "Dark bar graphic 'Podcast monetization and platform fees': beehiiv 0%, Patreon -8%, Substack -10%, Captivate -12%, Buzzsprout -15%; Transistor, Simplecast and Castos labeled 'No native monetization'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/06e543ea-b705-4ada-9d69-e1757c14625c/PU____monetization_comparison__2_.png"
+},
+{
+"file": "podcasts/07_image__555_.png",
+"kind": "chart-or-stats",
+"desc": "Podcast plan limits table: Launch (free) 1 episode/month and 1 show; Scale 4 episodes/month and 1 show; Max unlimited episodes and 3 shows; Enterprise unlimited episodes and unlimited shows.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/bed4ff77-0ee9-422e-80b8-41b94049fc00/image__555_.png"
+},
+{
+"file": "podcasts/08_PU___showcase__1_.png",
+"kind": "marketing-graphic",
+"desc": "Grid of ten podcast cover images, including 'Lunch with Jamie', 'The Gen She Podcast', 'Sweat Equity', 'The Rebooting Show', 'The Creator Spotlight Podcast', 'Womansplain', 'Not Right Now', 'The Most Important Question', 'AI Report' and '505'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0a2e5a74-eccd-4857-950c-91962a3f8b2b/PU___showcase__1_.png"
+},
+{
+"file": "podcasts/09_image.png",
+"kind": "ui-screenshot",
+"desc": "Publication dashboard for Big Desk Energy with left nav: Dashboard, Publish (Newsletter, Website, Podcasts), Audience (Subscribers, Automations), Monetize (Ad Network, Boosts, Products, Subscriptions), Grow (Boosts, Recommendations, Referral program). Shows 129,431 active subscribers, 'Subscriber growth +5,142' and 'Last post performance'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c916f580-9919-4960-8bec-8c095daa9c33/image.png"
+},
+{
+"file": "podcasts/10_New-template.png",
+"kind": "ui-screenshot",
+"desc": "Post composer in the 'Style' tab (steps: Compose, Audience, Email, Web, Review) with an 'Email Style Preview' of a post titled 'Create your own podcasts'. Right panel has Write/Style toggle, Basic/Advanced, and sections Background, Email Header (Title, Subtitle, Image, Byline, Topline, Alignment, Padding, Code), Body, Widgets, Email Footer.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/08aa27d9-acd9-46e9-8135-11aa9bd67e38/New-template.png"
+},
+{
+"file": "podcasts-that-pay/01_image__23_.png",
+"kind": "marketing-graphic",
+"desc": "'PODCAST ADS: MAKE MONEY FROM EVERY EPISODE' graphic with a smiling woman at a microphone and an overlay of an episode waveform ('Inside the Mix: How Great Podcasts Get Made', '3 ad breaks \u2022 8 ad spots') with ad markers and '+$XXXXX'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/75f50645-1319-4918-aca3-c8f259246c07/image__23_.png"
+},
+{
+"file": "podcasts-that-pay/02_AddMidrollAd.gif",
+"kind": "ui-animation",
+"desc": "Podcast 'Ad locator' for 'Test Episode': click the waveform to set a point, press 'Add mid-roll here', and a row 'Mid-roll 1' with timestamp 00:13.631 and ad spots appears. Spots increase 1 to 2; buttons include 'Add pre-roll', 'Add post-roll', 'Save ad locations'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3d652831-666a-46da-998b-4f419ec8e958/AddMidrollAd.gif"
+},
+{
+"file": "podcasts-that-pay/03_Apply_to_Back_Catalog.gif",
+"kind": "ui-animation",
+"desc": "Podcast settings 'Your default ad breaks': pre-roll and post-roll steppers (Max 10) and 'Mid-rolls per episode', with a toggle 'Apply to my back catalog'. Enabling it opens a dialog 'Apply ad breaks to your back catalog?' with 'Apply ad breaks'; toast 'Default ad breaks saved'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6e62e028-67fd-4adc-8ee3-e7d4a98c54a7/Apply_to_Back_Catalog.gif"
+},
+{
+"file": "podcasts-that-pay/04_Flight_Selection.gif",
+"kind": "ui-animation",
+"desc": "Ad campaign setup 'Flight' step with tabs Details, Flight, Targeting, Creative. Set 'Campaign timeline' dates via a calendar, enter 'Total impressions' (100,000), choose 'Campaign delivery pacing' ('Accelerated' default or 'Evenly'), and enable a 'Frequency cap' (each listener hears this ad at most N times every N days).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3aadbeb3-e89e-4a5d-bc89-6a2ac2619ddb/Flight_Selection.gif"
+},
+{
+"file": "podcasts-that-pay/05_programmatic_settings.png",
+"kind": "ui-screenshot",
+"desc": "'Programmatic ads' dialog: 'Let beehiiv automatically fill your available ad spots with relevant ads.' Toggle 'Fill unsold slots automatically' (Recommended, on), 'Blocked categories' (0 exclusions) with a 'Search ad categories...' field, and Cancel/Save.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/36f03f98-aea5-433c-9f1e-29b63ab4dc44/programmatic_settings.png"
+},
+{
+"file": "podcasts-that-pay/06_programmatic_ad_earnings.png",
+"kind": "chart-or-stats",
+"desc": "Podcast earnings with tabs 'Programmatic ads' and 'Direct ad campaigns'. 'Programmatic performance' (last 12 months, estimated until certified three months after month close): Estimated earnings $1,248.34, Estimated impressions 168,240, Average eCPM $7.42, with a rising line chart.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/b26020f6-e5f7-4249-a6fc-bb6ed86cd8c1/programmatic_ad_earnings.png"
+},
+{
+"file": "podcasts-that-pay/07_campaign_reports.png",
+"kind": "chart-or-stats",
+"desc": "Campaign report for 'Your Sponsor - Q4 Campaign' (Completed, Sep 27 to Oct 26, 2026, Mid-roll, Accelerated pacing): impressions delivered 53,260, Shows 1, daily line chart with Export. 'Booking details': Booked CPM $25.00, booked revenue $1,331.50, IO-1042.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/677777f7-08c8-40d6-a0d9-69e10dc5a240/campaign_reports.png"
+},
+{
+"file": "podcasts-that-pay/08_68cf23d9-e63f-4499-a0b0-b67ddb26d39a.png",
+"kind": "marketing-graphic",
+"desc": "beehiiv logo next to an 'iab. TECH LAB Standards Compliant Verified' badge on a dark background.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/af1d92d1-805b-48f1-b29c-9aedcf3155cb/68cf23d9-e63f-4499-a0b0-b67ddb26d39a.png"
+},
+{
+"file": "podcasts-that-pay/09_f0b35627-9e1a-4329-b12a-0d127b4d6db5.png",
+"kind": "marketing-graphic",
+"desc": "'The Generalist World Pod' hosted by Milly Tamati shown with two cards: 'THE EPISODE' (audio player 'Gathering is my art', 32:35) and 'THE NEWSLETTER' (post 'Gathering is my art', 2 min read), showing a podcast episode paired with a newsletter post.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a9a267e2-8463-49bf-aed7-61214662128c/f0b35627-9e1a-4329-b12a-0d127b4d6db5.png"
+},
+{
+"file": "podcasts-that-pay/10_pods_on_beehiiv.png",
+"kind": "marketing-graphic",
+"desc": "Collage of podcast cover art from shows on beehiiv, including Call Me Back, Denoised, L.A. World, AI Report, Not Right Now, For the Long Run and The Generalist World Pod.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/5b859f63-3c85-4850-89f2-487597f1d260/pods_on_beehiiv.png"
+},
+{
+"file": "podcasts-that-pay/11_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube tutorial thumbnail 'TUTORIALS: MONETIZE YOUR PODCAST WITH ADS' with a presenter and a waveform marked 'Pre-roll', 'Mid-roll', 'Post-roll'.",
+"case": false,
+"url": "https://i.ytimg.com/vi/FCM2Vj8z0ls/hqdefault.jpg"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/01_HVHmApyWMAArS0N.jpg",
+"kind": "photo",
+"desc": "Hand holding a phone showing the beehiiv mobile editor: top bar with 'Next' and 'Preview' buttons, 'Synced' status, search/undo/redo icons, a post titled 'We've officially got a dog! Meet Rio' with an image and an 'Add block' control.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3e7402e8-efdb-4dd3-bbf4-d640c6ea208d/HVHmApyWMAArS0N.jpg"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/02_Screenshot_2026-10-22_at_2.36.34_PM.png",
+"kind": "ui-screenshot",
+"desc": "'Email sending details' settings card with 'Brand name' field, 'Sender name' dropdowns (\"Author's first name\" 'by' brand) with a 'Shorten' option, a From preview, 'Reply-to address' dropdown with '+ Add new', and a 'Default' reply-to address list.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/9366e20e-988f-4b02-b1c3-3e361935b41b/Screenshot_2026-10-22_at_2.36.34_PM.png"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/03_download-3.jpg",
+"kind": "ui-screenshot",
+"desc": "'Send a test email' modal: 'Send to' checkboxes for two addresses, 'Add more emails' (up to 10), and an optional 'Preview as a subscriber' dropdown ('Search tiers and conditions', 'Subscriber tier' > 'Free subscriber'). Buttons 'Cancel' and 'Send to 1 recipient'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/24058dec-0274-48a3-9149-45a23bbeb1dd/download-3.jpg"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/04_HVHBmeIWgAAx3Sm.png",
+"kind": "ui-screenshot",
+"desc": "'Review and publish' step of the post flow (steps Compose, Audience, Email, Review) with a yellow warning 'DMARC is not setup correctly' and 'DMARC setup guide' link. Rows: 'Publish to Email Only', 'Subject line:', 'Template Style: Default template'; a 'Schedule' button.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8a3175c9-8ed8-437b-99d8-4e968536e795/HVHBmeIWgAAx3Sm.png"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/05_HVBItWvXQAACl7Y.jpg",
+"kind": "ui-screenshot",
+"desc": "Analytics dashboard with a date-range picker open: presets 'All time', 'Last 24 hours', 'Last 7 days', 'Last 4 weeks', 'Last 3 months', 'Last 12 months', 'Month to date', 'Quarter to date', 'Year to date', plus a two-month calendar. Behind it: 456,720 active subscribers, 40.18% open rate, +10,590 subscriber growth.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7f828c1b-bae0-407e-be83-3f94523de8d7/HVBItWvXQAACl7Y.jpg"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/06_HVLtJuYWYAAEy8k.png",
+"kind": "ui-screenshot",
+"desc": "Poll setting toggle 'Save the answer to a custom field' ('When a subscriber votes, store their choice on a text custom field') with a 'Custom field' dropdown listing 'Company' and 'Event interest' (both Text).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/459d4e3a-7309-44a1-92f1-81a8222caa60/HVLtJuYWYAAEy8k.png"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/07_HVCRvrqWgAEODMO.jpg",
+"kind": "ui-screenshot",
+"desc": "'Manage seats' modal for a group subscription: 'Number of seats' 100, price per seat $20.00/year, annual total $2,000.00/year from next renewal (Jun 20, 2026), prorated charge today $200.00, note 'Adding 20 seats'. Buttons 'Cancel' and 'Confirm changes'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e9f5dd58-77e9-422a-bd91-69884fcede6e/HVCRvrqWgAEODMO.jpg"
+},
+{
+"file": "introducing-tip-jar/09_HVFqrXkXMAAoSdJ.jpg",
+"kind": "marketing-graphic",
+"desc": "Dark purple graphic with the beehiiv hive logo in a black tile at center, flanked by four app-icon tiles (Gemini-style star, OpenAI/ChatGPT logo, an asterisk-like burst, and another circular logo). Suggests beehiiv connecting to multiple AI apps.",
+"case": true,
+"dup_of": "introducing-tip-jar/09_HVFqrXkXMAAoSdJ.jpg",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8a467dd6-4573-47bd-a6f8-ed4e9986f77e/HVFqrXkXMAAoSdJ.jpg"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/09_HVMNCOpWQAAI7IR.jpg",
+"kind": "ui-screenshot",
+"desc": "Custom domain setup wizard (steps Domain options, Web domain, Email domain, Setup method, Domain ownership, Records verification) asking 'What email domain do you want to use?', with a guided-tour tooltip 'Enter the email sending subdomain, such as email.yourdomain.com' (4 of 15). Fields: 'Email domain or subdomain', 'Sending address'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/05463995-6045-418f-8531-350575babb28/HVMNCOpWQAAI7IR.jpg"
+},
+{
+"file": "product-roundup-week-of-october-19-2026/10_HVQrTzqXEAAUSK0.jpg",
+"kind": "ui-screenshot",
+"desc": "Subscriber import flow (steps 'Upload subscriber list', 'Map fields', 'Onboard subscribers', 'Review & confirm'): 'Upload a CSV' vs 'Paste emails', file migration_list.csv with '12,482 rows detected', a preview table, and a 'Download template' button.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f2fa4343-34e7-4bca-afa0-df983d03f7ae/HVQrTzqXEAAUSK0.jpg"
+},
+{
+"file": "recommendations-reimagined/01_Recommendation_Network___newsletter___thumbnail.png",
+"kind": "marketing-graphic",
+"desc": "'RECOMMENDATION NETWORK' header over a 'Thank you for subscribing!' popup on a sample site, 'We also recommend these newsletters' with UX for AI (1765 readers subscribed this month), The Founder Brief and Pixels and Priorities, each with 'Subscribe', plus 'Subscribe to all' and 'Skip'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/f9fe8231-8751-4213-9a8a-9d0f8afd452c/Recommendation_Network___newsletter___thumbnail.png"
+},
+{
+"file": "recommendations-reimagined/02_rec-update.gif",
+"kind": "ui-animation",
+"desc": "Recommendations setup: a discovery modal with filters (Category, Language, Size, Last posted, Audience location, CPA), a 'Publication Tags' selector and 'Publications similar to yours'. Then a dialog 'We've selected 4 fast-growing publications in your niche for you' with slots (Swap/remove) and buttons 'I'll do it later' and 'Publish recommendations'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ff5a9221-7d12-4aeb-82a7-403ca92f13cb/rec-update.gif"
+},
+{
+"file": "recommendations-reimagined/03_paidrecommend.gif",
+"kind": "ui-animation",
+"desc": "Recommendation discovery list with a 'Paid' filter; each publication has 'Recommend for free' and 'Recommend for $X.XX / subscriber' buttons. Selecting one opens 'Apply to recommend This Week in Pinball' with stats, an optional message field and 'Submit application'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6b023b08-a360-4320-b633-a13f3ba22b76/paidrecommend.gif"
+},
+{
+"file": "recommendations-reimagined/04_faster-rec.gif",
+"kind": "ui-animation",
+"desc": "Sample subscribe flow on a 'Big Desk Energy' site: entering an email and pressing 'Start' immediately shows a 'Thank you for subscribing!' recommendations popup (Status, The New Things, Do Good Crew, Breaker) with 'Subscribe' buttons turning to 'Subscribed', plus 'Subscribe to all' and 'Skip'/'Next'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2f69ea71-9436-495f-9e39-87baaee20af5/faster-rec.gif"
+},
+{
+"file": "recommendations-reimagined/05_image.png",
+"kind": "ui-screenshot",
+"desc": "'Edit slot' dialog for recommendations with preview 'What new subscribers will see' ('Thank you for subscribing!' list) and a slot dropdown with options: 'Rotate' (randomly rotates), 'Pinned', 'Smart' (automatically fill with best matches), 'Your publication', 'None'. Pro tip about using rotate; Cancel/Publish.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/146e02dd-235e-4458-94d1-39b569ad469f/image.png"
+},
+{
+"file": "recommendations-reimagined/06_image.png",
+"kind": "ui-screenshot",
+"desc": "'Incoming recommendations' dashboard: 1,086 actively recommending you, 120,368 subscribers gained, available funds $12.50 with 'Add funds' and 'Invite publications'. Tabs Recommendations, Paid insights, Paid offer, and a table of publications with status (Active, Insufficient funds), type, subscribers verified, open rate, CPA.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/22555298-29ff-41c4-9682-46cca44bc40b/image.png"
+},
+{
+"file": "recommendations-reimagined/07_recsmake.gif",
+"kind": "ui-animation",
+"desc": "Recommendations onboarding: 'Get recommended by other publications' with options 'Get recommended for free' (Invite) and 'Create paid offer'. Offer details step has Cost per acquisition ($2.50), eligible countries, newsletter list, then 'Auto accept' with Advanced conditions (Category includes...) and an 'Add funds' step with auto-deposit; button 'Create offer'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/4e68ecb2-fa0c-4d21-99bc-f7fc0f7b5490/recsmake.gif"
+},
+{
+"file": "recommendations-reimagined/08_image.png",
+"kind": "chart-or-stats",
+"desc": "Recommendations 'Paid insights' tab: Subscribers verified 80,657 and Total spend $201,642.50 charts (Jan 2024 to Jun 2026), 'Highest driver of growth' Evolving AI Insights (5,158 subscribers, 'Recommend back'), plus 'Top performers' and 'Underperformers' lists with $2.50 CPA.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e54c3d39-0969-43b6-ab49-e912333c2e65/image.png"
+},
+{
+"file": "recommendations-reimagined/09_nl.gif",
+"kind": "ui-animation",
+"desc": "Creating a newsletter list: 'Newsletter lists' empty state with 'Create a newsletter list', then a form with List cover art, 'Newsletter list name' ('Very Cool List'), Description, and auto-subscribe toggle. Next steps: 'Migrate your subscribers' options (All, Some, None), 'Connect entry points', and a 'Subscriber migration complete' list view.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/371170b0-4218-4190-a1b8-1f33b0a2f6da/nl.gif"
+},
+{
+"file": "recommendations-reimagined/10_nl-select.gif",
+"kind": "ui-animation",
+"desc": "In the post editor ('Cool Post'), clicking 'Next' goes to the Audience step. Under 'Email audience', a 'Newsletter list (optional)' dropdown defaults to 'Everyone (no list selected)' and is changed to 'Very Cool List', updating Tiers to 'All subscribers to Very Cool List (3 subscribers)'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ddc39123-ab3a-41c7-be3e-807c3b1b41f4/nl-select.gif"
+},
+{
+"file": "recommendations-reimagined/11_Linktree_PU_GIF_-_7_July_2026.gif",
+"kind": "ui-animation",
+"desc": "Linktree 'Audience integrations' page with tiles beehiiv sync, Klaviyo sync, Kit sync, Mailchimp sync, Google Sheets sync. Clicking beehiiv sync opens a 'Connect your account' panel, a beehiiv authorization screen with a permission list, then 'beehiiv connected' and a publication selector.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/431132e3-aa11-469c-b961-87104c6b59c9/Linktree_PU_GIF_-_7_July_2026.gif"
+},
+{
+"file": "recommendations-reimagined/12_sre_2.png",
+"kind": "marketing-graphic",
+"desc": "Event banner 'SUMMER RELEASE 26' with beehiiv logo and 'JULY 16, 1PM ET' on colored parallelograms.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6c3476c9-2521-40eb-85c9-7ed6a21fd13d/sre_2.png"
+},
+{
+"file": "recommendations-reimagined/13_PU_Prefix_image_V2__1_.png",
+"kind": "marketing-graphic",
+"desc": "Dark hexagon grid of podcast analytics partner logos: Podtrac, Podscribe, Spotify Ad Analytics, Claritas, OP3, Podcorn, AdsWizz, Magellan AI, Blubrry, PodRoll, swap.fm, Veritonic.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/e75afe61-25fa-4610-86fd-c074f3279ec8/PU_Prefix_image_V2__1_.png"
+},
+{
+"file": "recommendations-reimagined/14_image.png",
+"kind": "ui-screenshot",
+"desc": "'Custom link parameters' settings: 'Automatic custom link parameters' toggle on, parameter rows 'email' = 'Email hash (SHA256)' and 'name' = 'first name', 'Add parameter', and a preview URL 'https://example.com?email={{subscriber_email_hash_sha256}}&name={{first_name}}'. 'Save changes'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/95b509e3-96b4-4086-be50-20caa38a485b/image.png"
+},
+{
+"file": "upgrade-your-podcast/01_Podcasts___newsletter___thumbnail_v2.png",
+"kind": "marketing-graphic",
+"desc": "'PODCAST UPGRADES' header over a podcast episode page 'Inside the Mix: How Great Podcasts Get Made' with a preview player and 'Subscribe to keep listening / Upgrade' paywall, plus a 'Create teaser' panel with a waveform trimmer (Start 00:00, End 01:30, Duration 01:30; minimum 15 seconds, max 10 minutes).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/a575bc6c-100a-49a1-8aef-7ab2ac359025/Podcasts___newsletter___thumbnail_v2.png"
+},
+{
+"file": "upgrade-your-podcast/02_PodcastAutomation.gif",
+"kind": "ui-animation",
+"desc": "Automation builder: 'Select a trigger' list now includes 'Podcast episode published' and 'Subscribed to newsletter list'. Trigger set to a show, then a 'Send email' step; a 'Post template library' opens (Friday edition template, Tuesday template, Default template) and the email editor inserts a podcast audio block.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/7e8c0a63-74df-44a4-8f0b-94f078f8b0cb/PodcastAutomation.gif"
+},
+{
+"file": "upgrade-your-podcast/03_PremiumPodSnippet.gif",
+"kind": "ui-animation",
+"desc": "Podcast episode 'What Headphones Should I Wear?' dashboard, then the episode editor (Details, Transcript tabs, 'Replace audio', 'Edit in website builder'). Under 'Premium episode' (All paid subscribers) a 'Teaser clip (optional)' with 'Trim from episode' opens 'Create teaser' with a waveform trimmer, Start/End/Duration, 'Save teaser'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/1e58fc1e-896e-4288-ae33-6a098113feb8/PremiumPodSnippet.gif"
+},
+{
+"file": "upgrade-your-podcast/04_Screenshot_2026-07-27_at_11.41.13_AM.png",
+"kind": "ui-screenshot",
+"desc": "Public podcast episode page 'Inside the Mix: How Great Podcasts Get Made' (The Waveform) with a 5:02 audio player labelled 'Preview', a 'Recent episodes' list, and a paywall 'Subscribe to keep listening' with an 'Upgrade' button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/aa02277f-f461-481b-a4ac-6f18e9fb6bd3/Screenshot_2026-07-27_at_11.41.13_AM.png"
+},
+{
+"file": "upgrade-your-podcast/05_image.png",
+"kind": "ui-screenshot",
+"desc": "'Podcast import details' dialog 'Ready to import your podcast': Current host Acast, Episodes in feed 100-250, Format Audio, Monetization 'I bake ads into the episodes', Podcast Feed block No; field 'Podcast RSS feed URL' and buttons 'Back' and 'Submit for import'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/29173486-ff46-4584-bdef-735a8449bb49/image.png"
+},
+{
+"file": "upgrade-your-podcast/06_youtube-thumb.jpg",
+"kind": "video-thumbnail",
+"desc": "YouTube thumbnail 'MY PATH TO 120,000 SUBSCRIBERS' with a presenter, a Big Desk Energy logo, an 'Outgoing recommendations' dashboard (74,035 subscribers, $9,923.45) and a recommendations popup.",
+"case": false,
+"url": "https://i.ytimg.com/vi/F31tD75wn7c/hqdefault.jpg"
+},
+{
+"file": "community/15_bigger_Frame_2087325804.png",
+"kind": "marketing-graphic",
+"desc": "Promotional card: 'One platform. Fully connected. Now 20% off.'",
+"case": false,
+"dup_of": "community/15_bigger_Frame_2087325804.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/098f3251-d8bb-40f3-acb1-bb82a44c6eb3/bigger_Frame_2087325804.png"
+},
+{
+"file": "webinars/01_webinars_PH_thumbnial.png",
+"kind": "marketing-graphic",
+"desc": "'WEBINARS' header over a mock video-call interface with a 'HOST' tile, participant tiles, 'REC', 'LIVE' and attendee count '63' badges, a control bar and a red 'Leave' button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/83ef191c-3088-4a02-888c-356d082f6595/webinars_PH_thumbnial.png"
+},
+{
+"file": "webinars/02_Screenshot_2026-04-20_at_17.47.59.png",
+"kind": "ui-screenshot",
+"desc": "beehiiv webinar room 'Website Team Weekly Sync | Apr 20' with 14 participants in a grid, a 'Host' tile (Mike Schwartz), 'REC' and 'LIVE' indicators, a bottom control bar and a red 'Leave' button.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6a231407-2a2f-4066-ba6d-2af25e473b71/Screenshot_2026-04-20_at_17.47.59.png"
+},
+{
+"file": "webinars/03_image.png",
+"kind": "ui-screenshot",
+"desc": "'Choose a product type' dialog: 'Link / Media', 'File / Download', 'Coaching / 1:1', and 'Webinar' (selected, 'Sell tickets to a live webinar with limited seats'). Note: only digital products are supported.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/6229269f-9119-4a48-8644-8024591ec9a0/image.png"
+},
+{
+"file": "webinars/04_webinar.gif",
+"kind": "ui-animation",
+"desc": "Creating a webinar product: choose 'Link / Media' type menu then a product details form (Product name, Description, preview with '[product image]'), calendar integration with Event date, Event time, Timezone, Number of seats (100), reminder emails, a 'Select a time' dialog, and 'Save draft' menu with 'Publish'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/02fccf00-ba57-4191-af93-d1e44c054da8/webinar.gif"
+},
+{
+"file": "webinars/05_insert-product.gif",
+"kind": "ui-animation",
+"desc": "In the post editor ('New post'), typing '/prod' shows a Monetize menu with 'Product'. Choosing it opens 'Select a product' with a search and a list (e.g., 'Founder Session w/ Tyler Denk', 'Add a product'), and a product card with image, description and a '$99.00 USD' button is inserted.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/82b8a874-8194-44b2-9509-70d3ebf5fec0/insert-product.gif"
+},
+{
+"file": "automations-v4/13_image__537_.png",
+"kind": "chart-or-stats",
+"desc": "'Keep what's yours' fee comparison graphic: platform fee on digital product sales is 0% for beehiiv, versus -5% Podia, -9% Beacons, and -10% each for Gumroad, Skool, Patreon, Substack and Discord.",
+"case": false,
+"dup_of": "automations-v4/13_image__537_.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/3ad84f3a-404e-442e-a35d-debaab453abb/image__537_.png"
+},
+{
+"file": "webinars/07_image__559_.png",
+"kind": "marketing-graphic",
+"desc": "Banner reading 'PODCAST MCP' with the beehiiv logo over an audio waveform on a dark purple background.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ad63fb01-c682-48ef-aaf6-774caf54ca1f/image__559_.png"
+},
+{
+"file": "podcasts/02_image.png",
+"kind": "ui-screenshot",
+"desc": "Podcast setup card with a placeholder illustration (microphone and three waveform tiles) and two buttons: 'Create new podcast' and 'Import podcast', captioned 'Create a new podcast from scratch or import an existing podcast.'",
+"case": true,
+"dup_of": "podcasts/02_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/af7cc042-0186-42bc-98cd-dbe2b98926fe/image.png"
+},
+{
+"file": "podcasts/03_image.png",
+"kind": "ui-screenshot",
+"desc": "Public podcast page on the 'Creator Spotlight' publication for 'Ep. 96: How a local newsletter became a $100k+ business ft. Marissa Lovell', with audio player, 'Timestamps' list (00:00 to 55:09), 'Listen on' links (Apple Podcasts, Spotify, YouTube, Pocket Casts, Overcast, Castro) and 'Recent episodes'.",
+"case": false,
+"dup_of": "podcasts/03_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ae241333-508c-4a29-86dc-efe791c695d6/image.png"
+},
+{
+"file": "podcasts/05_image.png",
+"kind": "ui-screenshot",
+"desc": "Podcast analytics: 'Performance over time' (Downloads 447, Plays 1.20K), 'Episode rankings' with Downloads/Plays toggle, 'Listening app' (365 unique listeners, Apple Podcasts 66.2%), and 'Top countries' map and list (United States 75.6%, Finland 6%, Canada 3.4%).",
+"case": false,
+"dup_of": "podcasts/05_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/173f6686-5317-43fd-a96d-1cbcd3964c77/image.png"
+},
+{
+"file": "podcasts/06_PU____monetization_comparison__2_.png",
+"kind": "chart-or-stats",
+"desc": "Dark bar graphic 'Podcast monetization and platform fees': beehiiv 0%, Patreon -8%, Substack -10%, Captivate -12%, Buzzsprout -15%; Transistor, Simplecast and Castos labeled 'No native monetization'.",
+"case": false,
+"dup_of": "podcasts/06_PU____monetization_comparison__2_.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/06e543ea-b705-4ada-9d69-e1757c14625c/PU____monetization_comparison__2_.png"
+},
+{
+"file": "webinars/12_metered-paywalls.gif",
+"kind": "ui-animation",
+"desc": "Subscriptions settings 'Paywalls' with 'Metered access' ('Set up metered access'). Settings ask 'How many posts can free users access before they need to upgrade?' (3 posts per month) with an optional offer dropdown (None, 100% off, 7-Day Free Trial, 25% off your plan); Style tab for the subscribe modal and usage banner 'You're reading 1 of 3 premium posts this month' with 'Upgrade now'.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ea5d274d-5b5e-4b1d-b2a8-6fcddeb4d1e8/metered-paywalls.gif"
+},
+{
+"file": "webinars/13_paid-trials.gif",
+"kind": "ui-animation",
+"desc": "'Paid Subscription Offers' list, then 'Create Offer' form with Tier, Terms 'Paid trial', Trial length (7 days), Trial price ($2.99), Billing cadence, Custom terms and an advanced option to email readers before the trial expires. Toast 'Paid subscription offer created successfully' with 'Paid Trial - All Tiers' added.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8aeebb9a-fc4b-426a-a523-0782e5e7ec68/paid-trials.gif"
+},
+{
+"file": "podcasts/08_PU___showcase__1_.png",
+"kind": "marketing-graphic",
+"desc": "Grid of ten podcast cover images, including 'Lunch with Jamie', 'The Gen She Podcast', 'Sweat Equity', 'The Rebooting Show', 'The Creator Spotlight Podcast', 'Womansplain', 'Not Right Now', 'The Most Important Question', 'AI Report' and '505'.",
+"case": false,
+"dup_of": "podcasts/08_PU___showcase__1_.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/0a2e5a74-eccd-4857-950c-91962a3f8b2b/PU___showcase__1_.png"
+},
+{
+"file": "write-access-is-here/01_PU___beehiivmcpv3.png",
+"kind": "marketing-graphic",
+"desc": "Purple graphic with a 'beehiiv MCP V3' box branching to six icon tiles (pencil, document, donut chart, flow diagram, bar chart, gear), suggesting write, content, analytics, automation and settings capabilities.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/d9ef3f02-5f81-447b-8de0-a577e9d6d9b8/PU___beehiivmcpv3.png"
+},
+{
+"file": "write-access-is-here/02_Screenshot_2026-06-10_at_6.26.05_PM.png",
+"kind": "chart-or-stats",
+"desc": "Report generated from the beehiiv MCP, dated June 10, 2026: '555 people subscribed today', 78% from newsletter recommendations, 18% from Facebook ads, 66 referring newsletters. Includes donut charts for source and inbox provider (Gmail 70%) and bar charts of top referral partners (Exec Sum, The Open Letter, Evolving AI, Creator Spotlight).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/40acbc3f-ec64-43ef-bf11-87a6b2437336/Screenshot_2026-06-10_at_6.26.05_PM.png"
+},
+{
+"file": "write-access-is-here/03_write-mcp.gif",
+"kind": "ui-animation",
+"desc": "Claude prompt 'Draft my next newsletter / Topic: How content creators are leveraging ai' is submitted; Claude works ('Crafting fresh angles and sourcing new visuals strategically'), then the beehiiv posts list shows new drafts tagged 'MCP created' and 'Draft', and a generated article with a 'Get the next issue' button.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/717ff063-5116-4cd0-8231-3101c12693e8/write-mcp.gif"
+},
+{
+"file": "write-access-is-here/04_commandpallet.gif",
+"kind": "ui-animation",
+"desc": "Command palette opens over the beehiiv dashboard, the user types 'Create an automation', and results show 'Create new automation' (Run) and 'Create new automation from template', plus Navigation and knowledge-base article links. Initial list includes 'Create new post' and 'Create new post from template'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/8a10ffd0-4ee9-48ff-83d5-7a12a7e8c379/commandpallet.gif"
+},
+{
+"file": "write-access-is-here/05_image__591_.png",
+"kind": "marketing-graphic",
+"desc": "Keyboard shortcut cheat sheet. Command palette: Cmd+K open/close. Search: '/' then P (posts), S, E, A, F, D, '?' for knowledge base. Go to: G then D/P/S/E/A/W/L. Create: C then P (new post), S (segment), A (automation), D (digital product).",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/c5f02ec0-4073-4213-a129-1ca75b6ebae7/image__591_.png"
+},
+{
+"file": "write-access-is-here/06_var1.png",
+"kind": "marketing-graphic",
+"desc": "Event graphic for 'Summer Release 26' with beehiiv logo, 'JULY 16, 1PM EST | RSVP HERE' over colored parallelogram shapes.",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/97801238-a9c6-4e61-a330-3ccaea4c87ec/var1.png"
+},
+{
+"file": "podcasts/02_image.png",
+"kind": "ui-screenshot",
+"desc": "Podcast setup card with a placeholder illustration (microphone and three waveform tiles) and two buttons: 'Create new podcast' and 'Import podcast', captioned 'Create a new podcast from scratch or import an existing podcast.'",
+"case": true,
+"dup_of": "podcasts/02_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/af7cc042-0186-42bc-98cd-dbe2b98926fe/image.png"
+},
+{
+"file": "podcasts/03_image.png",
+"kind": "ui-screenshot",
+"desc": "Public podcast page on the 'Creator Spotlight' publication for 'Ep. 96: How a local newsletter became a $100k+ business ft. Marissa Lovell', with audio player, 'Timestamps' list (00:00 to 55:09), 'Listen on' links (Apple Podcasts, Spotify, YouTube, Pocket Casts, Overcast, Castro) and 'Recent episodes'.",
+"case": false,
+"dup_of": "podcasts/03_image.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ae241333-508c-4a29-86dc-efe791c695d6/image.png"
+},
+{
+"file": "podcasts/04_transcript.gif",
+"kind": "ui-animation",
+"desc": "Six-frame sequence of a podcast episode page with an interactive transcript: the page loads, then the transcript with timestamps (e.g. 11:14, 20:21) is scrolled and a line is highlighted as the cursor clicks timestamps, zooming into the text.",
+"case": false,
+"dup_of": "podcasts/04_transcript.gif",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/2ae3a0a3-620e-4141-bfa5-96e79ae1726d/transcript.gif"
+},
+{
+"file": "write-access-is-here/10_image.png",
+"kind": "ui-screenshot",
+"desc": "'Podcast analytics' page with 'Shows' and 'Last 30 days' filters, 'Export CSV', 'Performance overtime' line chart (Downloads 27.6K, Unique listeners 14.4K, both +24.3%, 'Group by: Day') and a 'Geolocation' map with Country/City toggle (Italy 40%, India 40%, Australia 10%).",
+"case": false,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/291ec16a-ec5e-464e-aa5d-b894c7aabff1/image.png"
+},
+{
+"file": "podcasts/06_PU____monetization_comparison__2_.png",
+"kind": "chart-or-stats",
+"desc": "Dark bar graphic 'Podcast monetization and platform fees': beehiiv 0%, Patreon -8%, Substack -10%, Captivate -12%, Buzzsprout -15%; Transistor, Simplecast and Castos labeled 'No native monetization'.",
+"case": false,
+"dup_of": "podcasts/06_PU____monetization_comparison__2_.png",
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/06e543ea-b705-4ada-9d69-e1757c14625c/PU____monetization_comparison__2_.png"
+},
+{
+"file": "write-access-is-here/12_image.png",
+"kind": "ui-screenshot",
+"desc": "OAuth consent screen linking Claude to beehiiv: 'Claude wants to access your workspace' with permissions 'Read access to your workspace data.' (locked on) and a checked 'Write access to your workspace data.', buttons 'Grant Access' and 'Cancel'.",
+"case": true,
+"url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/ed7832d1-e399-43d2-9f40-6159eba6ebef/image.png"
+}
+]

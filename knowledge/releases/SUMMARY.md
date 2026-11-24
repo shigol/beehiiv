@@ -1,6 +1,6 @@
 # Releases: summary
 
-Coverage: 35 of 35 release posts from 2025-12-17 to 2026-11-20 read and noted, and 35 of 35 raw texts saved (measured 2026-11-24). Raw files were checked against the browser text by character count: 34 match within 3 characters; the Nov 16 roundup differs by 133 because we added markdown headings. Gaps: images were counted but not described (alt text is empty on all of them), and paragraph breaks were lost in most raw files. Week 6 of the roundup series had not been published yet.
+Coverage: 35 of 35 release posts from 2025-12-17 to 2026-11-20 read and noted, and 35 of 35 raw texts saved (measured 2026-11-24). Raw files were checked against the browser text by character count: 34 match within 3 characters; the Nov 16 roundup differs by 133 because we added markdown headings. Images: 264 of 264 in-post images described (243 unique; header banners skipped), in `raw/images/DESCRIPTIONS.md` and a "What the images show" section in each note; 79 are flagged as relevant to the case. Originals (708 MB) are not committed; `raw/images/fetch_images.py` re-downloads them, and 6-frame previews are in `raw/image-previews/`. Gaps: paragraph breaks were lost in most raw files. Week 6 of the roundup series had not been published yet.
 
 Files: [POSTS.md](POSTS.md) (list and access log), [TIMELINE.md](TIMELINE.md) (newest first, with tags), [THEMES.md](THEMES.md), `notes/` (one per release).
 
@@ -18,6 +18,7 @@ Files: [POSTS.md](POSTS.md) (list and access log), [TIMELINE.md](TIMELINE.md) (n
 - Many 2026 features give a new creator something to publish or earn before a first newsletter post: an AI website (Dec 2025), a free digital product as a lead magnet (Mar 2026), recommendations that bring subscribers without sending (Jul 2026), Tip Jar (Nov 2026). These could compete with the first post, or lead into it.
 - Some AI features already build things from your own content: digital products from your posts (Aug), show notes and newsletter drafts from podcast transcripts (Oct), and an AI onboarding checklist (Oct). Tyler's own routine is to draft, polish in Claude, then have Claude create the post in his template (Jun).
 - The things that would help a beginner (MCP write access, digital products, Tip Jar, automations) mostly sit behind paid plans. Most new users are probably on the free plan, which we haven't checked.
+- What the screenshots add (from `raw/images/DESCRIPTIONS.md`): the post flow is Compose, Audience, Email, Web, Review. A 'Post template library' offers 'Quick start templates'. The Agent can review a draft and show 'Fix before sending' warnings (placeholder URLs, [IMAGE] text). The Write Access demo has Claude draft a whole newsletter from a one-line topic, and the AI-written sample contains the heading 'The blank page is mostly solved'. The Oct 19 send-test modal can preview the email as a chosen subscriber tier.
 - The "MCP Created" badge (Nov 20) means beehiiv can now tell which posts were made through AI clients.
 
 ## Open questions

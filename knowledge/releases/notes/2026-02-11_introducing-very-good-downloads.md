@@ -16,3 +16,6 @@ Social proof and inspiration through a gallery of real creators' pages.
 ## Why it matters for first-post activation
 - A gallery of real examples is a pattern beehiiv uses for products; an equivalent for first posts would be an inspiration surface (note only).
 - Plan names here: Scale, Max, Enterprise; later posts say Lite, Max, Pro, Enterprise, so plans were renamed during 2026 (check).
+
+## What the images show
+- YouTube thumbnail of a presenter with headset and microphone beside a product-grid screen and a 'BY beehiiv' logo, introducing digital downloads. (`01_youtube-thumb.jpg`, video-thumbnail)
