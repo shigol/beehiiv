@@ -1,6 +1,6 @@
 # Outdated Mobbin flows (excluded)
 
-Rule (Eugene, 2026-11-24 17:39 Tbilisi): looking at onboarding that is not from the last 3 months "is not good, misleading, and confusing". Only flows captured on or after 2026-08-24 are used. This file lists what was excluded so nobody re-reads it.
+Rule (Eugene, 2026-11-24 17:39 Tbilisi): looking at onboarding that is not from the last 3 months "is not good, misleading, and confusing". Only flows captured on or after 2026-05-24 are used (Eugene, 17:39: "the last 6 months is good"). This file lists what was excluded so nobody re-reads it.
 
 | App | Flow | Mobbin link | Why excluded |
 |---|---|---|---|
