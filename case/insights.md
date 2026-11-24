@@ -28,6 +28,7 @@ Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; t
 - An AI onboarding guide exists in Claude, ChatGPT and Grok ("help me set up my publication", Oct 2026, S3, H).
 - New accounts get a 14-day Pro trial with no card (S1, H). The overlap between the trial and the 14-day publishing window is notable: during the window most people are on Pro.
 - **Tension:** Darren says successful publishers mostly don't write with LLMs (S4, M), while Tyler drafts with Claude himself (S3, H) and bets the company on the Agent and MCP (S2, H).
+- Tyler on X, 2026-08-18: "we aren't building AI to replace human creation, we're building AI to run your business so you can spend more time creating"; in the same post, 26% of paying customers use the Agent or MCP (S2 X, H: `knowledge/founder/x/TOP-POSTS.md`). His framing favours AI for setup and admin over AI writing the post.
 - **Open:** which plan are first publishers on when they publish (trial vs free)? Is the 3x MCP effect selection (power users) or cause?
 
 ## 2. Gates and trust checks before value
@@ -103,11 +104,12 @@ Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; t
 - Darren: consistency and cadence matter (S4, M), so "what to write" is also "what to write every week".
 - beehiiv already markets AI as the answer to the blank page: its Write Access demo has Claude draft a full newsletter from a one-line topic, and the sample post's heading reads "The blank page is mostly solved" (S3 images, H: [write-access-is-here](https://product.beehiiv.com/p/write-access-is-here)). Power users already build their own draft-from-data flows (S3, M).
 - The Agent can review a draft and flag "Fix before sending" issues, so a pre-publish safety net exists today (S3 images, M).
+- **Tension:** Tyler says AI is for running the business, not replacing creation (Aug 18 X post, cluster 1), while the product's own demo says the blank page is "mostly solved". An AI-writes-your-first-post idea would cut against his stated line.
 - **Tension:** the AI that could help here sits on paid plans (cluster 1), and Darren believes good publishers mostly don't write with LLMs.
 - **Open:** do template users differ from blank-page users before they choose (self-selection again)?
 
 ## Gaps in the evidence
 - The live walkthrough is blocked at SMS phone verification, so the steps after signup are not yet observed first-hand.
-- Reddit, Product Hunt and G2 couldn't be read (blocked even from the Mac browser). Tyler's X needs a signed-in browser.
+- Reddit, Product Hunt and G2 couldn't be read (blocked even from the Mac browser). Tyler's X is now covered: 372 posts with 40+ likes, Nov 2025 to Nov 2026 (`knowledge/founder/x/`).
 - The 281 support articles outside the first-publish set were read as text only (Eugene's pick, 15:30). Their images are saved raw but not described.
 - Help articles disagree on which timezone a scheduled post uses (13092095196567 vs 41483954973207). Still to verify live.

@@ -22,5 +22,4 @@ Collected 2026-11-24 from insights.md, critique.md and the five knowledge SUMMAR
 15. What does the beehiiv Agent say to a brand-new account with no posts? *Walkthrough.*
 16. What lifecycle emails does a new signup receive in the first 14 days? *The +1 inbox, once signup completes.*
 17. Can a post be written and sent on mobile web today? *Mobile walkthrough.*
-18. Tyler's most-engaged X posts in the last 90 days. *Eugene signs in to X in the browser pane once.*
-19. What never-publishers say in public. *Reddit, blocked from both the cloud and the Mac browser so far.*
+18. What never-publishers say in public. *Reddit, blocked from both the cloud and the Mac browser so far.*

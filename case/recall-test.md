@@ -20,7 +20,7 @@ Run 2026-11-24 (Tbilisi) after all streams finished. Each answer is given from t
 11. **Tyler's named weak spot (Oct 2026)?** Growth and marketing; product and engineering are "cracked". [founder-death-spiral](https://mail.bigdeskenergy.com/p/founder-death-spiral).
 12. **Tyler's metaphor against Substack?** beehiiv is Shopify, Substack is Amazon; no take rate, ever. `knowledge/founder/VIEWS.md`.
 13. **Company numbers?** ~$50M annualized revenue, 60K+ active users, ~130 staff, unprofitable with 3+ years runway, ~$100M run-rate target for 2027. `knowledge/founder/FACTS.md` (conflicts noted there).
-14. **His words for activation?** "first impression", "friction", customers "who can't figure out how to use the platform". `knowledge/founder/PHRASES.md`. *Caveat:* X posts not ranked (needs sign-in).
+14. **His words for activation?** "first impression", "friction", customers "who can't figure out how to use the platform". `knowledge/founder/PHRASES.md`. X posts are now ranked in `knowledge/founder/x/TOP-POSTS.md`.
 
 ## CMO (Darren, S4)
 15. **Darren's prior role and start date?** Ex-Calendly VP Marketing, Hugo co-founder; beehiiv's first CMO since March 2026. [Adweek](https://www.adweek.com/media/exclusive-beehiiv-taps-former-calendly-exec-as-its-first-cmo/).
