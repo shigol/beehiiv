@@ -24,6 +24,8 @@ Eugene said the old docs were hard to read: "It's not how people speak." Write t
 4. After each finding, say in a plain sentence why it matters.
 5. Keep every number, date, quote and source link. Still no fluff and no obvious points.
 6. Write the grade in words, for example "Confidence: medium."
+7. Never make the reader decode our own labels. Say what a thing is in words: "one new user on Reddit", not "R4"; "the section on AI below", not "theme 1". If an id helps someone check the source, put it as a small link or in brackets at the end of the line.
+8. The test: a smart person who has never seen this repo should understand every line on the first read.
 
 Bad: "Account locks cluster around the first send (about 20 of ~60 1-star Trustpilot reviews); no exit-survey reason captures them."
 Good: "About 20 of the 60 one-star Trustpilot reviews say beehiiv locked the account around the first send. None of the exit-survey answers cover this, so beehiiv's own data probably misses it."

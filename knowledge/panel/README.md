@@ -5,10 +5,10 @@ As of 2026-11-24. Confidence is high when it comes from beehiiv's own pages, med
 | Name | Who | Confidence | What to expect |
 |---|---|---|---|
 | Tyler | Tyler Denk, CEO and cofounder | High | See [founder/](../founder/README.md). He cares about beehiiv's defences, dollars and speed. Use his words, such as "first impression" and "friction". |
-| Darren | Darren Chait, CMO since Mar 2026 | High | See [cmo/](../cmo/README.md). He wants big swings and habit, and asks "what activation means". |
+| Darren | Darren Chait, CMO since March 2026 | High | See [cmo/](../cmo/README.md). He wants big swings and habit, and asks "what activation means". |
 | Jake | Very likely Jacob "Jake" Hurd, cofounder on the engineering side | Medium to high | Questions on email infrastructure and whether ideas can be built. He leads one of two email bets that launch early in Q1 2027. |
 | Shreya | Not known (Product) | Low | The only lead is a "Shreya Srikanth" on the blog's author list, with no bio. Expect questions on how the metric is defined, trade-offs and experiment design. |
-| Sisi | Not known (Design) | None | Expect questions on the first-run flow and on craft. Show screens, not only metrics. |
+| Sisi | Not known (Design) | None | Expect questions on the first-time flow and on craft. Show screens, not only metrics. |
 
 ## Findings that are not obvious
 

@@ -6,7 +6,7 @@ Each finding has a grade for its evidence. A is a controlled test. B is a number
 
 ## 1. Where the line between free and paid sits today (22 tools, [pricing-matrix.md](pricing-matrix.md))
 
-1. **Kit lets free users sell, and beehiiv makes them pay first.** Kit's free plan goes up to 10,000 subscribers. It allows paid newsletters and digital products for a 3.5% plus 30 cents fee, and a custom domain. On beehiiv, paid subscriptions start at Lite, which costs $49 at 1,000 subscribers and takes 0%. beehiiv's free plan stops at 2,500 subscribers. Ghost has no free plan, and paid subscriptions start on its Publisher plan at $29. Kit raised its free limit from 1,000 to 10,000 subscribers in Oct 2024. It raised its first paid plan from $29 to $39 in Sept 2025, a rise of 34%. _Grade D, live. The dates come from secondary sources._
+1. **Kit lets free users sell, and beehiiv makes them pay first.** Kit's free plan goes up to 10,000 subscribers. It allows paid newsletters and digital products for a 3.5% plus 30 cents fee, and a custom domain. On beehiiv, paid subscriptions start at Lite, which costs $49 at 1,000 subscribers and takes 0%. beehiiv's free plan stops at 2,500 subscribers. Ghost has no free plan, and paid subscriptions start on its Publisher plan at $29. Kit raised its free limit from 1,000 to 10,000 subscribers in October 2024. It raised its first paid plan from $29 to $39 in September 2025, a rise of 34%. _Grade D, live. The dates come from secondary sources._
 
 2. **Gamma does not lock exports.** Free users can export to PDF, PowerPoint, PNG and Google Slides. The limits are elsewhere: a Gamma badge, 10 slides per prompt (100 on Plus), and 400 credits that never refill. A referral adds 200 more, up to 2,000. _Grade D, live._
 
@@ -22,7 +22,7 @@ Each finding has a grade for its evidence. A is a controlled test. B is a number
 
 8. **beehiiv is the odd one out on branding.** You can only remove "Powered by beehiiv" on its second paid plan, Pro at $95. Kit removes its branding on the first paid plan. Ghost shows no branding on any plan. Among 8 video tools, 6 make removing the watermark the first thing you pay for. _Grade D, live._
 
-9. **Promotions on live pages are often out of date.** On 2026-11-24, ElevenLabs still showed "First month for $1, ends September 30" next to a Black Friday sale. Canva is running 50% off Pro for 3 months, ending 4 Dec 2026. _Grade D, live._
+9. **Promotions on live pages are often out of date.** On 2026-11-24, ElevenLabs still showed "First month for $1, ends September 30" next to a Black Friday sale. Canva is running 50% off Pro for 3 months, ending 4 December 2026. _Grade D, live._
 
 ## 2. Changes that were reversed, and what happened next
 

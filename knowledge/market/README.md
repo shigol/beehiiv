@@ -26,15 +26,15 @@ Confidence is high when it comes from a company's own page. It is medium when se
 
 ## Public numbers: findings that are not obvious (detail in [metrics.md](metrics.md))
 
-1. **10,000 signups a week is about 520,000 a year, yet beehiiv has only 60,000+ active users and 15,000 to 20,000 paying.** The signup figure is from the case. The others are Tyler's, from Jul and Nov 2026. So most signups never become active users. _Confidence: high for the inputs, medium for the sum._
+1. **10,000 signups a week is about 520,000 a year, yet beehiiv has only 60,000+ active users and 15,000 to 20,000 paying.** The signup figure is from the case. The others are Tyler's, from July and November 2026. So most signups never become active users. _Confidence: high for the inputs, medium for the sum._
 
 2. **Newsletters launched in 2025 took a median of 66 days to earn their first dollar.** This is from beehiiv's State of Newsletters 2026 report. _Confidence: high._
 
 3. **The median paid newsletter turns 0.62% of its readers into paying ones.** That is from beehiiv's own 2026 report. The top 10% in finance reach about 20%. Substack claims 5% to 10%. _Confidence: high._
 
-4. **Tyler's revenue figures leave out ads.** In Jun 2026 he said "$30M ARR excl. Ad Network and Boosts". A year earlier, the research firm Sacra put revenue at $30M with ads included. Sacra said ads and Boosts were about 33% of revenue in Jun 2025. In Nov 2026 revenue was running at about $50M a year, "almost 100% YoY". _Confidence: high for the quotes, medium for the comparison._
+4. **Tyler's revenue figures leave out ads.** In June 2026 he said "$30M ARR excl. Ad Network and Boosts". A year earlier, the research firm Sacra put revenue at $30M with ads included. Sacra said ads and Boosts were about 33% of revenue in June 2025. In November 2026 revenue was running at about $50M a year, "almost 100% YoY". _Confidence: high for the quotes, medium for the comparison._
 
-5. **Prices have moved.** In 2023 the plans were free, $42 and $84. In Feb 2026 they were reported as $43 and $96. Now Lite is $49 and Pro is $95, billed yearly. _Confidence: high._
+5. **Prices have moved.** In 2023 the plans were free, $42 and $84. In February 2026 they were reported as $43 and $96. Now Lite is $49 and Pro is $95, billed yearly. _Confidence: high._
 
 6. **Many key numbers are not public anywhere.** That includes the signup-to-first-post rate, the free and paid mix, weekly signups, churn, net revenue retention and the cost to acquire a customer. Every activation number we have comes from the case PDF. _Confidence: high, based on what is missing._
 

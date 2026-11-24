@@ -31,11 +31,11 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 | 11 | "I don't know what to write" (31%, the top exit reason) | Writing the post | No experience, just exploring | Medium |
 
 **How the exit survey maps to the themes.** 1,200 people who never published answered it.
-- "I don't know what to write" (31%) is theme 11.
-- "Too few subscribers" (24%) is theme 5.
-- "Just exploring" (19%) is themes 4 and 10.
-- "The editor or design is too complex" (14%) is theme 3.
-- "Still setting up my website or branding" (12%) is theme 4.
+- "I don't know what to write" (31%) is covered in the section with the same name, the last one below.
+- "Too few subscribers" (24%) is covered in the section with the same name.
+- "Just exploring" (19%) is covered under "Too many features pull new users away from the post" and "How Tyler and Darren will hear it".
+- "The editor or design is too complex" (14%) is covered under "A first post takes five tabs".
+- "Still setting up my website or branding" (12%) is covered under "Too many features pull new users away from the post".
 
 ## 1. The free plan lacks the AI help that goes with publishing
 - Tyler said in August 2026: "I don't think AI writing is good at all, and I don't think that many people enjoy reading it." The in-app Copilot reached 10% of users in its first week. It was built for "user education, debugging and analysis", not for writing. (High, his words: `knowledge/founder/talks/the-current-qa-2026-08.md`.)
@@ -47,10 +47,10 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 - New accounts get a 14-day Pro trial with no card (help center, high). Most first posts also happen in the first 14 days. So during that window, most people are on Pro, not Free.
 - **Tension:** Darren says successful publishers mostly don't write with AI (market, medium). Yet Tyler drafts with Claude himself (releases, high), and he is betting the company on the Agent and MCP (Tyler, high).
 - Tyler wrote on X on 2026-08-18: "we aren't building AI to replace human creation, we're building AI to run your business so you can spend more time creating". In the same post he said 26% of paying customers use the Agent or MCP (Tyler, high: `knowledge/founder/x/TOP-POSTS.md`). So he favours AI that does setup and admin over AI that writes the post.
-- **Open:** which plan are people on when they publish their first post, trial or Free? Is the 3x MCP effect real, or are keen power users just more likely to use MCP?
+- **Open:** which plan are people on when they publish their first post, trial or Free? Does connecting an AI assistant really cause 3 times as much publishing? Or are keen power users just more likely to connect one?
 
 ## 2. Checks and gates come before any value
-- On Reddit, 7 of 32 threads are about suspended accounts or weak support (R9 to R15). Two are brand-new newsletters. One (R12) was banned right after a first publish. A free user says only the AI bot answers them (R11). (Low to medium, because people chose to post: `knowledge/market/sentiment/reddit.md`.)
+- On Reddit, 7 of 32 threads are about suspended accounts or weak support Two are brand-new newsletters. One person was banned right after publishing for the first time. A free user says only the AI bot answers them. (Low to medium, because people chose to post: `knowledge/market/sentiment/reddit.md`.)
 - Signup asks for an email code, and then **forces you to verify a phone number by text message, with no way to skip**. Without it, the app sends you back to the login page. We found this in our own walkthrough on 2026-11-24, where it blocked us (`knowledge/product/onboarding/desktop-walkthrough.md`, screen 4).
 - Automated checks can pause sending without saying why (help center, medium). On Trustpilot, the most common one-star story is an account locked right after paying or after the first post. About 20 of the roughly 60 one-star reviews we read say this (market, low to medium, because reviewers chose to complain). beehiiv asks some users for ID or a LinkedIn profile at signup, at the first payment, or when they import a large list (market, medium).
 - ID checks (an ID plus a QR code scan) unlock API keys, paid recommendations and the Ad Network. They do not block publishing (help center, high).
@@ -67,7 +67,7 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 
 ## 4. Too many features pull new users away from the post
 - Tyler: "Now people churn 'cause we have, like, too many features." His fix: "show them the right features at the right time in their customer journey" (high, his words: `knowledge/founder/talks/creator-spotlight-ep85.md`).
-- In 7 of 32 Reddit threads, the website and branding stop people from writing. R4 is lost in the dashboard on a 15-day clock, and asks for a guide from "I just made an account" to "send your first issue" (low to medium).
+- In 7 of 32 Reddit threads, the website and branding stop people from writing. One new user said they were lost in the dashboard while their 15-day trial ran out. They asked for a guide from "I just made an account" to "send your first issue" (low to medium).
 - The job post names three first "aha moments": "first post sent, first subscribers imported, website live". So leadership counts a live website as activation. But our evidence says the website pulls people with no experience away from the post (high for their wording).
 - Tyler says users tell him "we do too much" (Tyler, medium). About 90% of the "roast" complaints were about the website builder and the Ad Network (Tyler, medium). The website builder is also the most common complaint on Trustpilot (market, medium).
 - When you create a publication, you land on the General Info settings page, not in the editor (help center, medium). The dashboard is empty until you publish (help center, high). The setup checklist asks for a website and subscribers before the writer has written anything (market, medium).
@@ -77,7 +77,7 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 - **Open:** what share of people with no experience touch the website builder before their first post?
 
 ## 5. "Too few subscribers" (24% of the exit survey)
-- Worry about growing the list is the biggest Reddit theme, in 10 of 32 threads. New writers report 22 to 136 subscribers after weeks. R18 asks what a trial is for "without any followers". In 5 threads, writers with no budget are told to go to Substack, where readers can find them (low to medium).
+- Worry about growing the list is the biggest Reddit theme, in 10 of 32 threads. New writers report 22 to 136 subscribers after weeks. One person asks what a trial is for "without any followers". In 5 threads, writers with no budget are told to go to Substack, where readers can find them (low to medium).
 - People with no experience have only 12 subscribers at their first send in the typical case ([funnel.md](funnel.md)).
 - The case counts a post that is "sent or published to an audience", so a post that only goes to the website already counts. The problem is not the definition. It is whether a writer with no subscribers ever gets through to publish.
 - **When you click publish, an empty email list blocks the post with an error.** The help center says: "If you select an Email Audience but there are currently no active subscribers in it, beehiiv blocks the post from publishing or scheduling and shows an error." Its fix is to untick every email option and publish to the website only (help center, high: [31813557023255](https://beehiivhelp.zendesk.com/hc/en-us/articles/31813557023255)). The Audience tab starts on "Email and web" with all free subscribers picked (help center, medium). So on the default settings, a writer with no subscribers hits this error at the very last step.
@@ -106,7 +106,7 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 - **Open:** does publishing cause people to pay, or do keen users simply do both? Would "a second post within 30 days" be a better early sign of paying?
 
 ## 8. Human help works, but free users can't reach it
-- When help is missing, beginners pay for it. R4 hired a Fiverr freelancer to set up the template and domain. On Reddit, staff replies point to docs, webinars, or say it is "on our radar". Staff or former staff reply in 8 of 32 threads (low).
+- When help is missing, beginners pay for it. One new user paid a freelancer on Fiverr to set up the template and domain. On Reddit, staff replies point to docs, webinars, or say it is "on our radar". Staff or former staff reply in 8 of 32 threads (low).
 - Tyler's first way to activate users was personal. He approved every signup and sent a personal note (Tyler, high). About 12 positive Trustpilot reviews say the Jumpstart webinars are when setup clicked (market, medium). People moving from another platform publish fast after help with setup (market, low).
 - Free users outside the trial can't open support tickets. The Agent is the only help they can reach (help center, high).
 - **Open:** how many new users attend Jumpstart, and do they publish more?
@@ -120,7 +120,7 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 - Their taste, from the job post: "a scrappier onboarding that converts better beats a beautiful one that doesn't." The pace they expect: "from a data insight to a hypothesis to a working prototype in a day". Their values: "Maniacal sense of urgency" and "User-obsessed" (high: `case/role.md`).
 - Tyler wants "outcome based marketing", not a "new shiny feature". His core promise is to help creators "grow faster and make more money". He also said: "The ad network is going to be the story over the next two years. That's our big bet." (high, his words).
 - Jake is very likely Jake Hurd, a cofounder. He writes release notes on product.beehiiv.com and leads one of the two email projects for Q1 2027. Shreya and Sisi are not public (`knowledge/panel/README.md`).
-- beehiiv.com/about, read on 2026-11-24, says 188,000+ publications, 509 million+ readers and 129 employees. Tyler says 60,000+ active users and 15,000 to 20,000 paying, which is about 25% to 35% of active users. The job post says the company is growing "almost 100% YoY", close to $50M a year. The full table, with dates and conflicts, is in `knowledge/market/metrics.md`.
+- beehiiv.com/about, read on 2026-11-24, says more than 188,000 publications, more than 509 million readers and 129 employees. Tyler says 60,000+ active users and 15,000 to 20,000 paying, which is about 25% to 35% of active users. The job post says the company is growing "almost 100% YoY", which means almost doubling each year, close to $50M a year. The full table, with dates and conflicts, is in `knowledge/market/metrics.md`.
 - **Tyler's words:** "friction", "first impression", "the next hundred thousand people who sign up". He ships at 90% and fixes fast. He sees AI as a way to get 5 times more done while staff is frozen. He wants numbers shared, and in dollars (Tyler, high). See `knowledge/founder/PHRASES.md`.
 - **Publishing also brings in new users.** Every post carries "Powered by beehiiv". And the Recommendation Network only shows publications that posted in the last 60 days (help center and Tyler, medium). So a first post feeds Tyler's growth engine, not only paid conversion.
 - **Tyler's moats:** how fast beehiiv ships, taking no cut of revenue, an open platform, and the story he tells. Anything that strengthens creators owning their audience, or beehiiv's AI infrastructure, fits (Tyler, medium).
@@ -136,9 +136,9 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 - Darren says writing regularly matters (market, medium). So "what do I write?" is also "what do I write every week?".
 - beehiiv already markets AI as the answer to the blank page. In its Write Access demo, Claude drafts a full newsletter from a one-line topic, and the sample post's heading reads "The blank page is mostly solved" (release images, high: [write-access-is-here](https://product.beehiiv.com/p/write-access-is-here)). Power users already build their own flows that draft posts from their data (releases, medium).
 - The Agent can review a draft and flag "Fix before sending" problems. So a safety check before publishing already exists (release images, medium).
-- **Tension:** Tyler says AI is for running the business, not for replacing creation (his August 18 X post, theme 1). Yet the product's own demo says the blank page is "mostly solved". An idea where AI writes your first post would go against his public line.
-- **Tension:** the AI that could help here sits on paid plans (theme 1). And Darren believes good publishers mostly don't write with AI.
-- **Open:** are people who use templates different from people who start blank, even before they choose? If so, the 1.6x is partly about who they are.
+- **Tension:** Tyler says AI is for running the business, not for replacing creation (his X post of 2026-08-18, in the AI section above). Yet the product's own demo says the blank page is "mostly solved". An idea where AI writes your first post would go against his public line.
+- **Tension:** the AI that could help here sits on paid plans (see the AI section above). And Darren believes good publishers mostly don't write with AI.
+- **Open:** are people who use templates different from people who start blank, even before they choose? If so, the template effect is partly about who these people are.
 
 ## Gaps in the evidence
 - Our live walkthrough stopped at the text-message check. So every screen after signup comes from the help docs. We have not seen any of them ourselves.

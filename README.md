@@ -34,9 +34,9 @@ Details and sources are in section 3 of [BRIEF.md](BRIEF.md).
 5. Until 2026-10-19, people published real posts just to test them. That is beehiiv's own description. So before that date the metric counted some tests as real posts.
 6. The job post names three moments of value: "first post sent, first subscribers imported, website live". Our evidence says the website competes with the first post for a new user's attention.
 7. Tyler and Darren both say in public that AI should not write the post. Tyler said "I don't think AI writing is good at all". Yet beehiiv's own demo says "The blank page is mostly solved", and the top reason people give for not publishing is "don't know what to write" (31%).
-8. Free users get AI that can only read, and they cannot open support tickets. Yet people who use the MCP connection during onboarding publish 3 times as often.
-9. The 14% who call the editor too complex probably mean the website builder. On Reddit, complaints about the website builder outnumber complaints about the post editor 7 to 3. The post editor is the most praised step.
-10. About 20 of the 60 one-star Trustpilot reviews say beehiiv locked the account around the first send. None of the exit-survey answers cover this, so beehiiv's own data probably misses it.
+8. Free users get AI that can only read, and they cannot open support tickets. Yet people who connect beehiiv to an outside AI assistant, such as Claude, during onboarding publish 3 times as often. We don't know if the AI causes that.
+9. The 14% who call the editor too complex probably mean the website builder. On Reddit, complaints about the website builder outnumber complaints about the post editor 7 to 3. The post editor is the most praised part of the product.
+10. About 20 of the roughly 60 one-star Trustpilot reviews say beehiiv locked the account around the first send. None of the exit-survey answers cover this, so beehiiv's own data probably misses it.
 11. Tyler said: "Now people churn 'cause we have, like, too many features." Yet only 1 of 35 releases in 12 months was about a new user's first steps.
 12. beehiiv's own comparison page admits that Substack is better at bringing writers new readers. Kit lets free users sell paid newsletters. On beehiiv you need the $49 Lite plan.
 13. People who were readers before they signed up convert to paid at 6.4%, against 3.7% for others (Darren). Every post carries "Powered by beehiiv", so a first post also brings in new users.

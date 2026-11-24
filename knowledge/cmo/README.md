@@ -4,7 +4,7 @@ Darren became beehiiv's first CMO in March 2026 ([Adweek](https://www.adweek.com
 
 We used public material only, in 6 groups of sources ([sources/](sources/)). All quotes are word for word. The sources named after each quote are:
 - Demand Genius: the [Demand Genius podcast](https://demand-genius.com/podcast/darren-chait-newsletter-growth-playbook)
-- Demand Day: his talk at [Demand Day, Nov 2026](https://demandcollective.substack.com/p/recordings-slides-the-demand-day-0a1)
+- Demand Day: his talk at [Demand Day, November 2026](https://demandcollective.substack.com/p/recordings-slides-the-demand-day-0a1)
 - GrowthTalent: an [interview on GrowthTalent](https://www.growthtalent.org/insights/darren-chait-on-why-calendly-s-viral-growth-still-requires-growth-f)
 - How to Web: a [talk at How to Web](https://www.howtoweb.co/plg-strategies-at-calendly/)
 

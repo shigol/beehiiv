@@ -14,7 +14,7 @@ The panel is Tyler Denk (CEO), Darren Chait (CMO), Jake (very likely Jake Hurd, 
 
 ## 2. The case numbers ([case/funnel.md](case/funnel.md))
 
-beehiiv gets 10,000 signups a week, and 19.0% of them publish. Publishers become paying customers at 15.6% (297 of 1,900). Everyone else converts at 1.85%. That gap is the 8.4x in the case. Users who only send tests convert at 3.0% (45 of 1,500). Users who never send anything convert at 1.6%.
+beehiiv gets 10,000 signups a week, and 19.0% of them publish. Publishers become paying customers at 15.6% (297 of 1,900). Everyone else converts at 1.85%. That gap is the "8.4 times" in the case. Users who only send tests convert at 3.0% (45 of 1,500). Users who never send anything convert at 1.6%.
 
 The case splits signups by what people say they want to do. For each group: signups a week, share of signups who publish, share of post creators who publish, share who pay, and revenue per user.
 
@@ -26,11 +26,11 @@ The case splits signups by what people say they want to do. For each group: sign
 | Business | 500 | 14.0% | 35% | 1.6% | $135 |
 | Just exploring | 1,300 | 3.8% | 19% | 0.5% | $45 |
 
-The no-experience group is where the volume is. Each week 1,562 of them write a post but never publish it. The migrating group is where the money is.
+The group with no experience is the biggest. Each week 1,562 of them write a post but never publish it. The migrating group is where the money is.
 
 By product, newsletters bring 7,800 signups a week and 21.8% publish. Podcasts bring 900 and 10.6% publish. Digital products bring 1,300 and 8.1% publish.
 
-Two what-if numbers show where the lever is. If no-experience users who start a post published at 46% instead of 32%, beehiiv would gain about 318 publishers a week, and the overall rate would rise from 19.0% to 22.2%. If more of them finished onboarding (70% instead of 64%), it would add only about 69.
+Two what-if sums show where the bigger gain is. Take people with no experience who start a post. If they published as often as experienced writers do (46% instead of 32%), beehiiv would gain about 318 publishers a week, and the overall rate would rise from 19.0% to 22.2%. If instead more of them finished onboarding (70% instead of 64%), it would add only about 69 publishers a week. So the bigger gain is in getting started posts published, not in getting people through onboarding.
 
 Timing matters a lot. 85% of first posts happen in the first 14 days. After day 14 the chance of a first post drops below 5%. The median time to a first post is 3 days for migrators, 6 for experienced writers, 7 for businesses and 9 for people starting from scratch.
 
@@ -38,7 +38,7 @@ The audience at the first send is tiny for new writers. The median is 4,800 subs
 
 57% of people sign up on a phone, but 84% of first posts are sent from a computer.
 
-Three things go with higher publishing, but none of them is proven to cause it. Starting from a template goes with 1.6x more publishing. Using AI in the first draft goes with 1.3x. Using beehiiv through an AI assistant (the MCP connection) during onboarding goes with 3x.
+Three things go with higher publishing, but none of them is proven to cause it. Starting from a template goes with 1.6 times as much publishing. Using AI in the first draft goes with 1.3 times as much. Connecting beehiiv to an outside AI assistant, such as Claude or ChatGPT, during onboarding goes with 3 times as much. beehiiv calls this connection MCP, and the rest of this file uses that name.
 
 beehiiv asked 1,200 people who did not publish why. 31% did not know what to write. 24% had too few subscribers. 19% were just exploring. 14% found the editor or design too complex. 12% were still setting up the website or branding.
 
@@ -56,81 +56,81 @@ beehiiv asked 1,200 people who did not publish why. 31% did not know what to wri
 
 6. **beehiiv's leadership counts three moments of value, not one.** The job post names them as "first post sent, first subscribers imported, website live". The case only measures the first. Our evidence suggests the website actually pulls new writers away from the post. _Confidence: high. Source: [role](case/role.md)._
 
-7. **Tyler is publicly against AI writing.** He said "I don't think AI writing is good at all" (Aug 2026) and "we aren't building AI to replace human creation, we're building AI to run your business". Darren said successful publishers "are not usually producing complete newsletter content with LLMs". Yet beehiiv's own Write Access demo says "The blank page is mostly solved", and Tyler drafts in Claude himself. Any AI idea has to sit inside this tension. _Confidence: high. Source: [founder](knowledge/founder/README.md)._
+7. **Tyler is publicly against AI writing.** He said "I don't think AI writing is good at all" (August 2026) and "we aren't building AI to replace human creation, we're building AI to run your business". Darren said successful publishers "are not usually producing complete newsletter content with LLMs". Yet beehiiv's own Write Access demo says "The blank page is mostly solved", and Tyler drafts in Claude himself. Any AI idea has to sit inside this tension. _Confidence: high. Source: [founder](knowledge/founder/README.md)._
 
-8. **Free users cannot use AI to do anything.** On the Free plan, the Agent and the MCP connection can only read. The Lite plan can draft. Only Pro and Enterprise can send. MCP write access became paid on 2026-06-16. Free users outside the trial cannot open support tickets either. This is odd because using MCP during onboarding goes with 3x more publishing. _Confidence: high. Source: [product](knowledge/product/README.md)._
+8. **Free users cannot use AI to do anything.** On the Free plan, beehiiv's built-in AI assistant (the Agent) and the MCP connection can only read. The Lite plan can draft. Only Pro and Enterprise can send. Since 2026-06-16, letting an outside AI assistant write in beehiiv costs money. Free users outside the trial cannot open support tickets either. This is odd, because people who connect an AI assistant during onboarding publish 3 times as often. _Confidence: high. Source: [product](knowledge/product/README.md)._
 
 9. **The free 14-day Pro trial covers the same 14 days in which first posts happen.** No card is needed for the trial. So most first posts are probably written on Pro, not on Free. The trial allows one post a day, and test emails go only to yourself. _Confidence: high._
 
-10. **The 14% who call the "editor complex" probably mean the website builder.** On Reddit, complaints about the website builder outnumber complaints about the post editor 7 to 3. The post editor is the most praised step. In a thread asking people to roast beehiiv, about 90% of 200+ replies were about the website builder or the Ad Network. _Confidence: medium. Source: [sentiment](knowledge/market/sentiment/README.md)._
+10. **The 14% who call the "editor complex" probably mean the website builder.** On Reddit, complaints about the website builder outnumber complaints about the post editor 7 to 3. The post editor is the most praised part of the product. When Tyler asked people to roast beehiiv in public, about 90% of more than 200 replies were about the website builder or the Ad Network. _Confidence: medium. Source: [sentiment](knowledge/market/sentiment/README.md)._
 
-11. **beehiiv often locks accounts around the first send.** About 20 of the roughly 60 one-star Trustpilot reviews say this. One reads "they lock account after publishing first post". A Reddit user was banned right after their first publish. None of the exit-survey answers cover a locked account, so beehiiv's own data probably misses this. _Confidence: low to medium. Source: [sentiment](knowledge/market/sentiment/README.md)._
+11. **Some new users say beehiiv locked their account around the first send.** About 20 of the roughly 60 one-star Trustpilot reviews say this. One reads "they lock account after publishing first post". A Reddit user was banned right after their first publish. None of the exit-survey answers cover a locked account, so beehiiv's own data probably misses this. _Confidence: low to medium. Source: [sentiment](knowledge/market/sentiment/README.md)._
 
 12. **Tyler says users now churn because there are too many features.** His words: "Now people churn 'cause we have, like, too many features." His fix is "the right features at the right time in their customer journey". Yet only 1 of 35 releases in the last 12 months was mainly about a new user's first steps. _Confidence: high. Source: [founder](knowledge/founder/README.md)._
 
 13. **beehiiv admits Substack wins on discovery.** Its own comparison page says "Substack works if you ... want its built-in network to send you readers". Kit's free plan lets users sell paid newsletters up to 10,000 subscribers. On beehiiv, paid newsletters need Lite at $49. _Confidence: high. Source: [market](knowledge/market/README.md)._
 
-14. **Signups who came in as readers convert to paid at 6.4%, against 3.7% for others.** Darren shared this in Nov 2026. His newsletter Big Desk Energy drives about 16,000 signups and about 2,000 paying customers. Every post carries "Powered by beehiiv", so a first post is also a way to acquire new users. These are correlations. _Confidence: high. Source: [cmo](knowledge/cmo/README.md)._
+14. **Signups who came in as readers convert to paid at 6.4%, against 3.7% for others.** Darren shared this in November 2026. Tyler's newsletter, Big Desk Energy, brings in about 16,000 signups and about 2,000 paying customers. Every post carries "Powered by beehiiv", so a first post is also a way to acquire new users. These numbers show a link, not a cause. _Confidence: high. Source: [cmo](knowledge/cmo/README.md)._
 
-15. **beehiiv gets about 520,000 signups a year but has only 60,000+ active users and 15,000 to 20,000 paying.** Those are Tyler's numbers. Newsletters started in 2025 took a median of 66 days to earn their first dollar. No activation rate is public anywhere. _Confidence: high for the inputs. Source: [metrics](knowledge/market/metrics.md)._
+15. **beehiiv gets about 520,000 signups a year but has only 60,000+ active users and 15,000 to 20,000 paying.** Those are Tyler's numbers. The typical newsletter started in 2025 took 66 days to earn its first dollar. No activation rate is public anywhere. _Confidence: high for the inputs. Source: [metrics](knowledge/market/metrics.md)._
 
-## 4. Insight clusters (full version: [case/insights.md](case/insights.md))
+## 4. The 11 themes in the insight bank (full version: [case/insights.md](case/insights.md))
 
-1. **AI help is locked on the Free plan.** We are sure about the lock but not about its effect. The tension is between AI that sets things up and teaches, which fits Tyler and the job post, and AI that writes, which goes against what Tyler and Darren say. An AI onboarding guide has existed in Claude, ChatGPT and Grok since Oct 2026.
-2. **Checks come before any value.** These include the phone code, ID requests (government ID, LinkedIn or X) at signup, at the first payment or on large imports, and automatic send pauses. Kit blocks the first send until you add a mailing address. beehiiv fills in its footer for you. _Confidence: medium._
+1. **AI help is locked on the Free plan.** We are sure about the lock but not about its effect. The tension is between AI that sets things up and teaches, which fits Tyler and the job post, and AI that writes, which goes against what Tyler and Darren say. An AI onboarding guide has existed in Claude, ChatGPT and Grok since October 2026.
+2. **Checks come before any value.** These include the phone code, ID requests (government ID, LinkedIn or X) at signup, at the first payment or on large imports, and automatic pauses on sending. Kit blocks the first send until you add a mailing address. beehiiv fills in its footer for you. _Confidence: medium._
 3. **A first post takes five tabs.** They are Compose, Audience, Email, Web (with about 10 optional groups) and Review. The main button says "Schedule". Ghost takes 4 steps and Substack one page. The Visual Editor has been the default since 2026-08-03. _Confidence: high._
-4. **Too many features compete for the first session.** The website, digital products, community, podcast and Tip Jar all ask to be set up first, ahead of the post. Onboarding was reworked in Aug 2026, but we have not seen the live version. _Confidence: medium._
-5. **New writers have too few subscribers.** This drives the empty-audience error and the silent revert to draft. We know the rules but have not seen a user hit them. Since Jul 2026, recommendations can bring in subscribers before any post. The Recommendation Network has more than 20M subscribers, but a publication only shows up in it if it posted in the last 60 days.
+4. **Too many features compete for the first session.** The website, digital products, community, podcast and Tip Jar all ask to be set up first, ahead of the post. Onboarding was reworked in August 2026, but we have not seen the live version. _Confidence: medium._
+5. **New writers have too few subscribers.** This is where the two rules in findings 1 and 2 bite: the error on an empty email list, and the scheduled post that quietly goes back to draft. We know the rules from the help docs, but we have not seen a user hit them. Since July 2026, recommendations can bring in subscribers before any post. The Recommendation Network has more than 20 million subscribers, but a publication only shows up in it if it posted in the last 60 days.
 6. **People sign up on phones but publish on computers.** The mobile editor only arrived on 2026-10-19. beehiiv told a Trustpilot reviewer "our editor does currently prioritize a desktop experience". The job post names the "mobile-to-desktop handoff" as a problem. A QR code handoff already exists for Community. _Confidence: medium._
-7. **The metric itself needs questioning.** Tests were published as real posts before Oct 19. Since 2026-11-20 an "MCP Created" badge lets first posts be split by where they were made. We do not know if the 8.4x is caused by publishing or just reflects who publishes. A second post within 30 days might predict payment better. _Confidence: high._
-8. **Human help works, but free users cannot reach it.** About 12 Trustpilot reviews credit the Jumpstart webinars. Tyler's first activation tactic was approving every signup by hand and sending a personal note. _Confidence: medium._
+7. **The metric itself needs questioning.** Before 2026-10-19, some people published real posts just to test them. Since 2026-11-20 an "MCP Created" badge lets first posts be split by where they were made. We do not know if publishing makes people pay, or if keen people simply do both. A second post within 30 days might predict payment better. _Confidence: high._
+8. **Human help works, but free users cannot reach it.** About 12 Trustpilot reviews credit the Jumpstart webinars. In beehiiv's early days, Tyler got new users going by approving every signup by hand and sending each a personal note. _Confidence: medium._
 9. **Migrators already publish, but they still need a first email.** They are 15% of signups, 46% publish and they bring $118 per user. Imported posts go to the web only and are never emailed, so the first real send is still ahead of them. Migrating to a paid plan takes about 30 steps. _Confidence: high._
 10. **How leadership thinks.** "A scrappier onboarding that converts better beats a beautiful one." They want to go "from a data insight to a hypothesis to a working prototype in a day". Tyler wants results measured in dollars. Darren wants big swings. _Confidence: high._
-11. **31% don't know what to write.** Templates go with 1.6x more publishing, and quick-start templates open in one click. Tyler's advice is to "never start from a blank page" and to use repeatable formats. beehiiv's AI can draft from podcasts and old posts, but a new writer has neither. _Confidence: medium._
+11. **31% don't know what to write.** Templates go with 1.6 times as much publishing, and quick-start templates open in one click. Tyler's advice is to "never start from a blank page" and to use repeatable formats. beehiiv's AI can draft from podcasts and old posts, but a new writer has neither. _Confidence: medium._
 
 ## 5. Product facts that matter ([knowledge/product](knowledge/product/README.md))
 
-- Current plans: Free up to 2,500 subscribers and one seat. Lite costs $49 a month (paid yearly) and goes up to 100,000 subscribers. Pro costs $95 and is marked "Most Popular". Enterprise is priced on request. beehiiv takes 0% of subscription revenue, and Stripe charges 2.9% plus 30 cents. Earlier prices were $42 and $84 (2023), then $43 and $96 (Feb 2026). You can only remove beehiiv branding on Pro.
-- On Free you can send 4 test emails, only to yourself. Automations, including welcome emails, are paid. Paid "/" blocks such as AI Writer, AI Image, polls and RSS sit next to the free ones in the same menu.
+- Current plans: Free up to 2,500 subscribers and one seat. Lite costs $49 a month (paid yearly) and goes up to 100,000 subscribers. Pro costs $95 and is marked "Most Popular". Enterprise is priced on request. beehiiv takes 0% of subscription revenue, and Stripe charges 2.9% plus 30 cents. Earlier prices were $42 and $84 (2023), then $43 and $96 (February 2026). You can only remove beehiiv branding on Pro.
+- On Free you can send 4 test emails, only to yourself. Automations, including welcome emails, are paid. In the editor's "/" menu, paid items such as AI Writer, AI Image, polls and RSS sit right next to the free ones.
 - Nothing rewarding shows up until after you post. The website says "No posts synced", the dashboard is empty, and "Last post performance" needs 3 posts.
 - Two editors and two website builders exist side by side. The old ones are for publications created before 2025-07-15. "Publish" can mean a post, a website, or a web-only import.
-- Two help docs disagree about which timezone a scheduled post uses (A13092095196567 and A41483954973207).
+- Two help articles disagree about which time zone a scheduled post uses ([one](https://beehiivhelp.zendesk.com/hc/en-us/articles/13092095196567) says the publication's, [the other](https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207) says the browser's).
 
 ## 6. Tyler Denk ([knowledge/founder](knowledge/founder/README.md))
 
 - He is a product CEO. He writes every release post and uses the product for his own newsletter of about 131,000 readers. He is blunt, swears, leads with stories and ships at 90%. In his words: "I'd rather make a mediocre first impression today and fix it fast, so the next hundred thousand people who sign up to beehiiv get to experience the better version."
 - In 51 issues he never says "activation" or "first post". He says "first impression", "friction", and customers "who can't figure out how to use the platform". Use his words, not ours.
-- In Oct 2026 he called growth his weak spot. He said product and engineering are "cracked" (very strong) but growth and marketing are not.
-- His numbers: revenue was $376K in 2022, $5M in 2023, $15M in 2024 and $27M in 2025. In 2026 it runs at about $50M a year, and the 2027 target is $90M. Monthly recurring revenue was $3M in Nov 2026. beehiiv has 60,000+ active users, 15,000 to 20,000 paying customers and about 130 staff, with hiring frozen since Mar 2026. It burns about $700K a month and has more than 3 years of runway. It sends about 6 billion emails a month, with 99.1% delivery and about 41% opens.
-- On AI: 26% of paying customers use the Agent or MCP (Aug 2026). Copilot reached 10% adoption in its first week. He claims "5x output per employee". Teams must show they tried AI before they can hire.
-- His bets: "The ad network is going to be the story over the next two years." Ben Hargett and Jake Hurd each lead an email-focused bet that launches early in Q1 2027.
-- What he sees as beehiiv's defences: speed of shipping, a 0% take that will "never" change, no lock-in, open APIs, owned audiences (he compares beehiiv to Shopify and Substack to Amazon) and AI infrastructure. Every new account gets a referral program turned on by default.
+- In October 2026 he called growth his weak spot. He said product and engineering are "cracked" (very strong) but growth and marketing are not.
+- His numbers: revenue was $376K in 2022, $5M in 2023, $15M in 2024 and $27M in 2025. In 2026 it runs at about $50M a year, and the 2027 target is $90M. Monthly recurring revenue was $3M in November 2026. beehiiv has 60,000+ active users, 15,000 to 20,000 paying customers and about 130 staff, with hiring frozen since March 2026. It burns about $700K a month and has more than 3 years of runway. It sends about 6 billion emails a month, with 99.1% delivery and about 41% opens.
+- On AI: 26% of paying customers use the Agent or an outside AI assistant through MCP (August 2026). Copilot, the first version of the in-app AI assistant, was used by 10% of users in its first week. He claims AI gives "5x output per employee", meaning five times as much work per person. Teams must show they tried AI before they can hire.
+- His bets: "The ad network is going to be the story over the next two years." Ben Hargett and Jake Hurd each lead a big email project that launches early in Q1 2027.
+- What he sees as beehiiv's defences: speed of shipping, taking 0% of creators' revenue, which he says will "never" change, no lock-in, open APIs, owned audiences (he compares beehiiv to Shopify and Substack to Amazon) and AI infrastructure. Every new account gets a referral program turned on by default.
 - He likes proof that small lists can earn: "$1m ARR agency in 10 months off a list of 920 subscribers", and a farming newsletter with 2,500 subscribers making $15K a month.
-- What he has done on onboarding: he approved every early signup by hand. He called 20 people who moved from Mailchimp (Feb 2026). He could not find the subscribe-form setting for 20 minutes (Jun 2026). He announced a "newly-optimized onboarding flow" (Aug 2026). From 2026-10-19 he ran a 6-week sprint on the backlog and shipped 40 fixes in about 2 weeks. He never writes about creating posts on a phone.
+- What he has done on onboarding: he approved every early signup by hand. He called 20 people who moved from Mailchimp (February 2026). He could not find the subscribe-form setting for 20 minutes (June 2026). He announced a "newly-optimized onboarding flow" (August 2026). From 2026-10-19 he ran a 6-week push to clear old bugs and shipped 40 fixes in about 2 weeks. He never writes about creating posts on a phone.
 
 ## 7. Darren Chait ([knowledge/cmo](knowledge/cmo/README.md))
 
-- CMO since Mar 2026. Before that he was VP Marketing at Calendly and a cofounder of Hugo. He says "the best CMOs think like CFOs". In his first week he builds a funnel breakdown that includes "what activation means".
+- CMO since March 2026. Before that he was VP Marketing at Calendly and a cofounder of Hugo. He says "the best CMOs think like CFOs". In his first week he builds a funnel breakdown that includes "what activation means".
 - On small fixes: "it is very hard to double a business by making a small change to a checkout flow ... that will not be enough."
 - On growth loops: "It is not naturally a viral loop." "Only a small percentage of subscribers are going to become great creators tomorrow."
 - On habit: "If you get going, but it's not part of your process, your habit, you're not going to retain." He praises "showing up for 148 Tuesdays".
-- He asks: "Do PLG-acquired users know what they're signing up for and why they need it?" He sees signing up as a "platform decision".
+- He asks: "Do PLG-acquired users know what they're signing up for and why they need it?" PLG means users who find and sign up for a product on their own. He sees signing up as a "platform decision", not a quick try.
 - On brand he says "brand is the biggest moat you have in 2026". He also says "we don't want to rent attention" and "the newsletter itself is the demo."
 
 ## 8. The rest of the panel ([knowledge/panel](knowledge/panel/README.md))
 
-- Jake Hurd is a cofounder. He was engineer number 4 at Morning Brew and is one of 5 authors on product.beehiiv.com. He leads an unannounced email bet for early Q1. Expect questions on whether ideas can be built and on email infrastructure.
+- Jake Hurd is a cofounder. He was engineer number 4 at Morning Brew and is one of 5 authors on product.beehiiv.com. He leads an email project that has not been announced yet and launches early in Q1 2027. Expect questions on whether ideas can be built and on email infrastructure.
 - We could not identify Shreya or Sisi. The only lead is a "Shreya Srikanth" on the blog's author list, with no bio. It is worth asking the recruiter.
 
 ## 9. The role ([case/role.md](case/role.md))
 
 beehiiv's public job post for "Senior Product Manager, Growth" covers everything from signup to paid. The new PM will "take over an active roadmap of onboarding and conversion experiments on day one". The metrics are "trial start rate, activation, and paid conversion". The friction points named are "the mobile-first experience and mobile-to-desktop handoff, trial start, checkout".
 
-The post also asks the PM to "Build agent-first onboarding ... via our MCP". It wants users to "experience our most valuable features — like automations, custom domains, and team collaboration — before they hit a paywall". The PM must "tell the difference between a mix shift and a real product regression". The tools are Metabase, Amplitude and FullStory. The company says it will "approach $50M in annualized revenue ... almost 100% YoY".
+The post also asks the PM to "Build agent-first onboarding ... via our MCP". It wants users to "experience our most valuable features — like automations, custom domains, and team collaboration — before they hit a paywall". The PM must "tell the difference between a mix shift and a real product regression". That means telling a change in who signs up apart from a real problem in the product. The tools are Metabase, Amplitude and FullStory. The company says it will "approach $50M in annualized revenue ... almost 100% YoY". That means it is almost doubling each year.
 
 ## 10. Release dates that matter ([knowledge/releases](knowledge/releases/README.md))
 
-The MCP connection grew in steps. It launched read-only on 2026-03-24 and became free for everyone on 2026-04-30. Write access came on 2026-06-16 and later became paid. The Claude and ChatGPT connector came on 2026-09-29 and Grok on 2026-10-15. The onboarding guide came on 2026-10-19. Scheduling sends came on 2026-11-06, and publishing websites on 2026-11-19.
+The MCP connection to outside AI assistants grew in steps. It launched read-only on 2026-03-24 and became free for everyone on 2026-04-30. Write access came on 2026-06-16 and later became paid. The Claude and ChatGPT connector came on 2026-09-29 and Grok on 2026-10-15. The onboarding guide came on 2026-10-19. Scheduling sends came on 2026-11-06, and publishing websites on 2026-11-19.
 
 Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20. The Visual Editor went into beta on 2026-07-16 and became stable on 2026-08-06. The mobile editor and the move of the Send test button both came on 2026-10-19. Recommendations were rebuilt on 2026-07-09. Tip Jar launched on 2026-11-19. The "MCP Created" badge came on 2026-11-20. The main menu changed to "Publish, Audience, Monetize, Grow" on 2026-04-02.
 
@@ -140,26 +140,26 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 - Substack's setup checklist asks you to connect Stripe before your launch post. Mailchimp shows a checkmark for each required field. No competitor says in public why its users don't publish.
 - On Reddit we read 32 threads. 10 worry about growing an audience. 7 treat the website as something to finish before posting. 7 are about account locks and support. 6 hit plan limits before publishing. 5 feel overwhelmed. 5 were told to use Substack instead. Only 2 say they don't know what to write, and none mention phones.
 - Trustpilot has 418 reviews with an average of 3.9 stars. 65% are five stars and 24% are one star.
-- Public scale on beehiiv.com/about (read 2026-11-24): 188,000+ publications, 509M+ readers, 99B+ emails and $75M+ earned by creators. beehiiv was valued at $225M at its Series B. In beehiiv's 2026 report, the median paid newsletter turns 0.62% of its readers into paying ones.
+- Public scale on beehiiv.com/about (read 2026-11-24): 188,000+ publications, more than 509 million readers, more than 99 billion emails and more than $75 million earned by creators. beehiiv was valued at $225M at its Series B. In beehiiv's 2026 report, the median paid newsletter turns 0.62% of its readers into paying ones.
 
 ## 12. How other products turn free users into paying ones ([knowledge/conversion](knowledge/conversion/README.md))
 
 1. Kit lets free users sell paid newsletters up to 10,000 subscribers, for a 3.5% plus 30 cents fee. beehiiv only allows paid subscriptions from Lite ($49) and only removes its branding on Pro ($95). Among 8 video tools, 6 make removing the watermark the first thing you pay for. _Grade D._
 2. AI tools give a one-time pack of free credits that never refills. Runway gives 125, Gamma 400 and Async 10 (paid Async gets 450 a month). Descript moved to one-time credits on 2025-09-24, at the same time as it opened its AI agent to free users. _Grade D._
-3. Duolingo folded its AI tier (Max) into its main paid plan, Super. It says this was "good for revenue" and reached about 10x more people. Notion moved AI up to its Business plan at $20. Both say revenue went up. _Grades B and C._
+3. Duolingo folded its AI tier (Max) into its main paid plan, Super. It says this was "good for revenue" and reached about 10 times as many people. Notion moved AI up to its Business plan at $20. Both say revenue went up. _Grades B and C._
 4. Gamma went from 5,000 to 50,000 signups a day after 12 people spent 3 months rebuilding "the first 30 seconds". The evidence is about signups, not payments. _Grade B, claimed._
 5. Of the 92 pieces of evidence we collected, only 2 are controlled tests, and neither comes from a software company. _Measured by us._
 6. Kit's first free plan (2020, landing pages only) failed within about 3 months. Its later free plan came from a survey showing that 5,000 of about 8,000 monthly trial signups had no website. Conversion then came in at 4.5% to 5%, against a plan of 3%. _Grade B._
 7. Opus Clip lets free users export in full HD, but the clips expire after 3 days. The limit is time, not quality. _Grade D._
 8. RevenueCat found that trials of 17 days or more converted at 42.5%, against 25.5% for shorter ones. Yet nearly half of apps use trials of 4 days or less. Stronger apps may simply choose longer trials. Apps that require payment before any use converted at 10.7% by day 35, against 2.1% for apps with a free tier. _Grade B._
-9. Canva has about 31M paying users out of 265M monthly users, about 11.7%. At Figma, 70% of new Organization and Enterprise customers already had someone on a Professional plan. _Grade B._
+9. Canva has about 31 million paying users out of 265 million monthly users, about 11.7%. At Figma, 70% of new Organization and Enterprise customers already had someone on a Professional plan. _Grade B._
 
 ## 13. Biggest open questions ([case/open-questions.md](case/open-questions.md))
 
-1. How many first-post attempts hit the empty-audience error or the silent revert to draft?
+1. How many first-post attempts hit the empty-list error, or quietly go back to draft?
 2. What dates does the case data cover? In particular, is it from before or after the new editor (2026-08-03), the mobile editor and the Send test move (2026-10-19)?
 3. Which plan are first publishers on, the trial or Free?
-4. Is the 3x MCP effect measured against a control group, or does it just reflect who chooses MCP?
+4. Does connecting an AI assistant really cause 3 times as much publishing? Or do keen users simply connect one more often? Was it measured against a control group?
 5. At which of the 5 tabs do people give up?
 6. How many signups drop at the phone code step, and are they inside the 64% who "finished onboarding"?
 7. Do account locks happen mostly in the first 14 days?
@@ -167,4 +167,4 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 
 ## 14. What we have not seen
 
-We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the Aug 2026 rework, writing on a phone, or the lifecycle emails. We have not seen competitors' first-run screens, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2, and we do not know who Shreya and Sisi are.
+We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2, and we do not know who Shreya and Sisi are.
