@@ -115,7 +115,7 @@ beehiiv asked 1,200 people who did not publish why. 31% did not know what to wri
 - On growth loops: "It is not naturally a viral loop." "Only a small percentage of subscribers are going to become great creators tomorrow."
 - On habit: "If you get going, but it's not part of your process, your habit, you're not going to retain." He praises "showing up for 148 Tuesdays".
 - He asks: "Do PLG-acquired users know what they're signing up for and why they need it?" He sees signing up as a "platform decision".
-- On brand: "brand is the biggest moat you have in 2026"; "we don't want to rent attention"; "the newsletter itself is the demo."
+- On brand he says "brand is the biggest moat you have in 2026". He also says "we don't want to rent attention" and "the newsletter itself is the demo."
 
 ## 8. The rest of the panel ([knowledge/panel](knowledge/panel/README.md))
 
