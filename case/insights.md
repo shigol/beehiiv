@@ -1,0 +1,90 @@
+# Insight bank: first non-test post (draft v1)
+
+Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first-publish set; still running), S2 (founder, 51 of 51 issues), S3 (releases, 35 of 35), S4 (CMO and market), and the onboarding walkthrough (4 screens, `knowledge/product/onboarding/`). Funnel math is in [funnel.md](funnel.md).
+
+**This is a map, not an answer.** Each cluster gives the evidence, the tensions, and what we still don't know. No experiments are chosen here (Eugene: "do not lock on the answer yet"). Confidence: H = vendor doc or measured, M = several sources agree, L = one source or self-selected reviewers.
+
+## At a glance
+| # | Cluster | Funnel step | Segments most affected | Strength |
+|---|---|---|---|---|
+| 1 | Free plan lacks the AI help that correlates with publishing | create | no-exp, exploring | H |
+| 2 | Gates and trust checks before value | signup to publish | all, importers | M |
+| 3 | The first post is a 5-tab journey | create to publish | no-exp | H |
+| 4 | Breadth pulls new users away from the post | onboarding | no-exp, business | M |
+| 5 | "Too few subscribers": answers exist but sit behind the post or a plan | publish | no-exp (median 12 subs) | M |
+| 6 | Mobile signup, desktop publishing | create | mobile 57% | M |
+| 7 | Tests, test posts, and what the metric counts | test, publish | all | H |
+| 8 | Human help works, but free users can't reach it | onboarding | no-exp, migrating | M |
+| 9 | Migrators: high intent, long setup | onboarding | migrating | H |
+| 10 | Leadership lens: how Tyler and Darren will hear it | all | all | H |
+
+## 1. Free plan lacks the AI help that correlates with publishing
+- The case says AI in the first draft gives 1.3x publishing, and MCP-assisted onboarding gives 3x ([funnel.md](funnel.md)).
+- On Free, the beehiiv Agent and MCP are read-only. Lite can draft, and only Pro and Enterprise can publish (S1, H: [MCP](https://beehiivhelp.zendesk.com/hc/en-us/articles/41262491804439), [Agent](https://beehiivhelp.zendesk.com/hc/en-us/articles/42007566162455)). MCP write access has been paid-only since 2026-06-16 (S3, M).
+- AI Writer and AI Image sit in a "Premium" group in the slash menu (S1, M).
+- An AI onboarding guide exists in Claude, ChatGPT and Grok ("help me set up my publication", Oct 2026, S3, H).
+- New accounts get a 14-day Pro trial with no card (S1, H). The overlap between the trial and the 14-day publishing window is notable: during the window most people are on Pro.
+- **Tension:** Darren says successful publishers mostly don't write with LLMs (S4, M), while Tyler drafts with Claude himself (S3, H) and bets the company on the Agent and MCP (S2, H).
+- **Open:** which plan are first publishers on when they publish (trial vs free)? Is the 3x MCP effect selection (power users) or cause?
+
+## 2. Gates and trust checks before value
+- Signup needs an email code and then **mandatory SMS phone verification, with no skip**. Without it, the app sends you back to Login. Measured in our walkthrough on 2026-11-24, where it blocked us (`knowledge/product/onboarding/desktop-walkthrough.md`, screen 4).
+- Automated checks can pause sending without specifics (S1, M). Account locks right after payment or the first post are the most repeated 1-star Trustpilot pattern, about 20 of ~60 read (S4, L to M, self-selected). Identity requests (ID, LinkedIn) come at signup, first payment or large imports (S4, M).
+- Kit hard-gates the first send on a mailing address and a verified From address (S4, H). beehiiv instead fills in its own footer address (S1, H).
+- **Open:** what share of signups drop at the phone step? Is it in the 64% "completed onboarding" figure? Are locks concentrated in the 14-day window?
+
+## 3. The first post is a 5-tab journey
+- Compose, Audience, Email, Web and Review, moved through with Next. The Web tab has about 10 optional groups (S1, H). Ghost's first post takes 4 steps, and Substack's is a single page (S4, M).
+- Many defaults help: subject, slug and meta are auto-filled, and style and visibility default sensibly (S1, M). The publish dialog leads with Schedule, with Publish now as the secondary option (S1, M).
+- New workspaces open in the Visual Editor since 2026-08-03 (S1, H). Tyler admitted the old editor was "pretty mid" and hired an owner for it (S2, H). The editor is the most praised step in reviews (S4, M).
+- Help docs are mid-update, so the documented steps may not match what new users see (S1, S4, M).
+- **Open:** where in the 5 tabs do creators who abandon stop? (Needs event data.)
+
+## 4. Breadth pulls new users away from the post
+- Tyler: users say "we do too much" (S2, M). Website builder plus Ad Network made up about 90% of the "roast" complaints (S2, M). The website builder is the most-cited pain on Trustpilot (S4, M).
+- Creating a publication lands you in General Info settings, not the editor (S1, M). The dashboard is empty until you publish (S1, H). The checklist asks for a website and subscribers before a writer has written (S4, M).
+- 2026 launches give other "first things to publish": a website, a digital product, community, podcast, Tip Jar (S3, M). Only 1 of 35 releases focused mainly on the first run (S3, M).
+- Onboarding and DNS setup were reworked in Aug 2026 (S2, H).
+- **Open:** what share of no-exp signups touch the website builder before their first post?
+
+## 5. "Too few subscribers" (24% of the exit survey)
+- No-exp creators have a median of 12 subscribers at first send ([funnel.md](funnel.md)).
+- Recommendations can bring subscribers before any post is sent (S3, M), and the Recommendation Network has 20M+ subscribers (S2, M). Unlike Substack, beehiiv has no built-in reader network (Tyler's "Shopify vs Amazon", S2, M).
+- Tyler believes small lists can earn (920 subscribers to a $1M agency, S2, M). Tip Jar monetizes small audiences but needs a paid plan and a website (S3, M).
+- Substack prompts sharing right after the first publish (S4, M). Every beehiiv post also carries "Powered by beehiiv", which Tyler credits with tens of thousands of signups (S2, M). So publishing is also an acquisition channel.
+- **Open:** do Boosts or Recommendations work for a publication with no posts?
+
+## 6. Mobile signup, desktop publishing
+- 57% of signups are on mobile, but 84% of first posts are sent from desktop ([funnel.md](funnel.md)).
+- The mobile editor only shipped on 2026-10-19 (S3, M). beehiiv replied on Trustpilot that its editor "prioritize[s] a desktop experience" (S4, L). Tyler never wrote about mobile creation in 12 months (S2, M).
+- beehiiv already built a desktop-to-mobile QR handoff for Community (S3, L).
+- **Open:** is the case data from before or after 2026-10-19? (It affects how big the mobile gap still is.) Not yet walked: mobile signup (blocked at SMS).
+
+## 7. Tests, test posts, and what the metric counts
+- In Oct 2026 beehiiv saw people **publishing real posts just to test them**, and moved "Send test" next to Schedule (S3, H). So before that date, some "non-test posts" may have been tests.
+- Free plans get 4 test emails, and trials send tests to yourself only (S1, S4, M). Trials allow 1 post per day (S1, M).
+- Test-only users convert at 3.0%, against 1.6% for those who never sent anything ([funnel.md](funnel.md)).
+- The "MCP Created" badge (Nov 2026) lets first posts be cut by creation surface (S3, H).
+- Darren lists "what activation means" as something to rebuild (S4, L). He frames value as consistency and cadence (S4, M), so the first post starts a habit.
+- **Open:** is the 8.4x causal or selection? Would "second post within 30 days" be a better leading indicator?
+
+## 8. Human help works, but free users can't reach it
+- Tyler's first activation play was white-glove: approving signups and sending personal notes (S2, H). About 12 positive Trustpilot reviews name Jumpstart webinars as the moment setup clicked (S4, M). Migrators publish fast after assisted setup (S4, L).
+- Free users outside the trial can't open support tickets; the Agent is the only help (S1, H).
+- **Open:** how many new users attend Jumpstart, and do they publish more?
+
+## 9. Migrators: high intent, long setup
+- Migrators are 15% of signups, with 46% publishing and $118 ARPU, the most valuable segment ([funnel.md](funnel.md)).
+- Paid migration takes about 30 steps, with Stripe and up to 72 hours. Imported posts are web-only and never emailed, so a migrator still needs a fresh first send. Many platforms have no content import at all (S1, H).
+- Early-2026 Mailchimp influx: Tyler interviewed 20 migrants to fix onboarding (S2, H). Kit and Substack publish "leave beehiiv" guides (S4, L).
+
+## 10. Leadership lens
+- **Tyler's words:** friction, "first impression", "the next hundred thousand people who sign up", ship at 90% and fix fast, AI as a 5x multiplier with headcount frozen. He wants numbers public and in dollars (S2, H). See `knowledge/founder/PHRASES.md`.
+- **Tyler's moats:** product velocity, no take rate, open platform, narrative. Anything that strengthens owned audience or AI infrastructure fits (S2, M).
+- **Darren:** prefers big swings over incremental funnel fixes. Habit is the retention threat, and he wants to know whether users "know what they're signing up for" (S4, M). See `knowledge/cmo/VIEWS.md`.
+- **Timing:** two email-focused cofounder bets launch in early Q1 2027 (S2, M). An Oct to Nov "crush the backlog" sprint is running on core email and the editor (S2, S3, M).
+
+## Gaps in the evidence
+- The live walkthrough is blocked at SMS phone verification, so the steps after signup are not yet observed first-hand.
+- Reddit, Product Hunt and G2 couldn't be read (blocked even from the Mac browser). Tyler's X needs a signed-in browser.
+- S1 is still reading the remaining ~300 support articles.
