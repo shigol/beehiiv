@@ -11,7 +11,7 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 o
 | 2 | Gates and trust checks before value | signup to publish | all, importers | M |
 | 3 | The first post is a 5-tab journey | create to publish | no-exp | H |
 | 4 | Breadth pulls new users away from the post | onboarding | no-exp, business | M |
-| 5 | "Too few subscribers": a zero-subscriber user can't email-publish at all, and the answers sit behind the post or a plan | publish | no-exp (median 12 subs) | H |
+| 5 | "Too few subscribers": the default first-post path errors for a zero-subscriber writer, and a scheduled post can quietly revert to draft | publish | no-exp (median 12 subs) | rule H, lived experience unobserved |
 | 6 | Mobile signup, desktop publishing | create | mobile 57% | M |
 | 7 | Tests, test posts, and what the metric counts | test, publish | all | H |
 | 8 | Human help works, but free users can't reach it | onboarding | no-exp, migrating | M |
@@ -54,7 +54,10 @@ Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; t
 
 ## 5. "Too few subscribers" (24% of the exit survey)
 - No-exp creators have a median of 12 subscribers at first send ([funnel.md](funnel.md)).
-- **beehiiv blocks publishing to an email audience with no active subscribers.** A scheduled post falls back to web only, or **silently reverts to draft** if it was email-only (S1, H: [41483954973207](https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207)). A brand-new writer with 0 subscribers cannot do an email send at all, and may see their first scheduled post disappear back into drafts.
+- The case counts a post "sent or published to an audience", so a web-only post already counts. The issue is not the definition. It is whether a 0-subscriber writer's attempt ever reaches publish.
+- **At click time, an empty email audience blocks the post with an error.** "If you select an Email Audience but there are currently no active subscribers in it, beehiiv blocks the post from publishing or scheduling and shows an error." The fix the docs give is to uncheck every Email Audience option to publish web-only (S1, H: [31813557023255](https://beehiivhelp.zendesk.com/hc/en-us/articles/31813557023255)). The Audience tab defaults to "Email and web" with All free subscribers selected (S1, M), so on the default settings a 0-subscriber writer hits this error at the last step.
+- **At send time, an email-only scheduled post with no active subscribers goes back to draft "without notification"** ([41483954973207](https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207)). If email and web were both picked, it publishes web-only instead ([31813557023255](https://beehiivhelp.zendesk.com/hc/en-us/articles/31813557023255)). Since the click-time check blocks a list that is already empty, the silent revert hits a list that empties between scheduling and send (an unsubscribe, a segment recalculation, pending double opt-in). For a writer with 1 to 12 subscribers that is plausible. That user believes they published, and the case counts them as a non-publisher.
+- **Evidence strength:** both rules come from two current vendor help articles that agree (H for the rule). We have not seen the error text, how often either case happens, or whether the account owner counts as a subscriber. Our walkthrough stopped at SMS. The lived experience is unobserved.
 - Recommendations can bring subscribers before any post is sent (S3, M), and the Recommendation Network has 20M+ subscribers (S2, M). Unlike Substack, beehiiv has no built-in reader network (Tyler's "Shopify vs Amazon", S2, M).
 - Tyler believes small lists can earn (920 subscribers to a $1M agency, S2, M). Tip Jar monetizes small audiences but needs a paid plan and a website (S3, M).
 - Substack prompts sharing right after the first publish (S4, M). Every beehiiv post also carries "Powered by beehiiv", which Tyler credits with tens of thousands of signups (S2, M). So publishing is also an acquisition channel.
@@ -72,7 +75,7 @@ Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; t
 - Test-only users convert at 3.0%, against 1.6% for those who never sent anything ([funnel.md](funnel.md)).
 - The "MCP Created" badge (Nov 2026) lets first posts be cut by creation surface (S3, H).
 - Darren lists "what activation means" as something to rebuild (S4, L). He frames value as consistency and cadence (S4, M), so the first post starts a habit.
-- **Open:** does a web-only publish count as a "non-test post"? With cluster 5's zero-subscriber block, this definition decides whether 0-subscriber writers can ever count.
+- **Open:** how many first-post attempts end in the empty-audience error or a silent revert to draft? These are real attempts that the metric records as non-publishers.
 - **Open:** is the 8.4x causal or selection? Would "second post within 30 days" be a better leading indicator?
 
 ## 8. Human help works, but free users can't reach it

@@ -25,7 +25,7 @@ Evidence that was in the repo but unused: templates give 1.6x publishing (case),
 - **Every multiplier is a correlation** (8.4x, 1.6x, 1.3x, 3x). The bank marks cluster 1 "H" because the plan gating is a vendor fact, but the *link* to publishing is a self-selected correlation. Split the confidence: gating H, effect L.
 - **No-exp is the volume lever**, and migrators are the value lever. The what-if math shows no-exp publish-given-create at 32% is where ~318 extra publishers a week sit. The bank lists segments per cluster but doesn't rank clusters by how many users they touch. A rough sizing column would help the panel.
 - **Cluster 5's zero-subscriber block is the sharpest fact we have**, but we have not seen the screen. Until we see what a 0-subscriber user meets at Review, it is a documented rule, not an observed experience.
-- **Definitions drive the number.** If a web-only publish doesn't count as "non-test", a 0-subscriber writer can't count at all. This is the first question to ask the panel, before any experiment.
+- **Failed attempts hide in the number.** The case counts web-only posts, so the definition is not in doubt. The open point is how many writers try to publish and fail: the empty-audience error on the default settings, or the silent revert to draft at send time. (Corrected after Eugene's pushback; the earlier "first question for the panel" framing was wrong.)
 - **Data vintage.** The case doesn't date its data. Three releases (Visual Editor Aug 3, mobile editor and test-send move Oct 19) may already have shifted the baseline.
 
 ## Engineer hat (what is cheap, what is hard, what we might have wrong)

@@ -3,7 +3,7 @@
 Collected 2026-11-24 from insights.md, critique.md and the five knowledge SUMMARY files. Ordered by how much each answer would change the case. "Who answers" says where the answer can come from.
 
 ## Ask the panel (definitions and data only they have)
-1. Does a web-only publish count as a "non-test post"? This decides whether a 0-subscriber writer can ever count. *Panel.*
+1. How many first-post attempts hit the empty-audience error at Review, or revert silently to draft at send time? Those are real attempts that count as non-publishers. *Event data.* (The case already counts web-only posts: "sent or published to an audience".)
 2. What date range is the case data from? Before or after the Visual Editor (2026-08-03), the mobile editor and the test-send move (2026-10-19)? *Panel.*
 3. Which plan are users on when they publish their first post: the 14-day Pro trial or Free? *Panel data.*
 4. Is the 3x MCP effect (and 1.3x AI, 1.6x template) measured against any control? *Panel.*
@@ -16,7 +16,7 @@ Collected 2026-11-24 from insights.md, critique.md and the five knowledge SUMMAR
 
 ## We can answer ourselves (needs access or a walk-through)
 11. What does the live onboarding home look like after the Aug 2026 rework? Does it have a "write your first post" step? *Walkthrough, needs a phone number for SMS.*
-12. What does a 0-subscriber user see at Review: an error, a web-only nudge, or nothing? *Walkthrough.*
+12. What does the empty-audience error at Review say, and does it point to web-only? Does the account owner count as a subscriber? *Walkthrough.*
 13. Which timezone do scheduled posts use (publication default or browser)? *Walkthrough.*
 14. Current plan rules for MCP and the Agent on Free, Lite and Pro, with today's date. *Pricing page.*
 15. What does the beehiiv Agent say to a brand-new account with no posts? *Walkthrough.*
