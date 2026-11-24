@@ -22,6 +22,8 @@ Build expert knowledge of beehiiv (the product, founder Tyler Denk, CMO Darren C
 
 Briefs per stream: [stream-briefs.md](stream-briefs.md).
 
+Next stream (draft, awaiting review): free-to-paid conversion knowledge base, plan in [../knowledge/conversion/PLAN.md](../knowledge/conversion/PLAN.md).
+
 ## Measured so far
 - Source counts (2026-11-24, 14:50 to 15:10): 400 articles / 57 sections / 2,979 images (2,913 unique), 50 BDE issues in 12 months, 35 to 36 releases in 12 months.
 - 10-article test (S1, 15:24): about 71K Sonnet tokens per article with images, about 13.6K per text-only article; quality 5 of 5. The full support-center estimate went from about 3M to about 16.5M tokens. Deep reading of the non-first-publish articles is held pending Eugene's OK on cost.
