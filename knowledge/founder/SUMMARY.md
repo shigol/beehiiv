@@ -10,7 +10,7 @@ Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start he
 | Quotes in synthesis files | 206 of 206 verbatim (incl. X) | `python3 -I scripts/check_synthesis_quotes.py` |
 | Interviews and articles | 5 read | TechCrunch (Nov 2025), Press Gazette (Feb 2026), Sounds Profitable (Apr 2026), Peter Kafka's Channels transcript (Jul 2026), Feed Me (Dec 2024, partly paywalled) |
 | X posts, 2025-11-24 to 2026-11-24 | 372 posts with 40+ likes (replies excluded) | Pulled signed in, read-only, 2026-11-24 ~17:30. Ranked lists and case-relevant posts: [x/TOP-POSTS.md](x/TOP-POSTS.md); full data: [x/posts-2025-11-24_to_2026-11-24.tsv](x/posts-2025-11-24_to_2026-11-24.tsv). Texts are cut at "Show more" |
-| Audio podcasts (Prof G, Mixergy, The Peel, Founders Journal, etc.) | not read | Audio-only or older than 12 months; low value against cost |
+| Podcasts and talks, May 2025 to Nov 2026 | 15 found, 4 read in full | [talks/SUMMARY.md](talks/SUMMARY.md), [talks/INDEX.md](talks/INDEX.md). Auto-captions, no speaker labels. YouTube captions blocked from the cloud; 6 shows have show notes only |
 
 ## What matters most about Tyler
 1. **He is a product CEO first.** Runs product himself, answers support tickets, dogfoods via his own 131K-reader newsletter, and treats product velocity as the company's DNA (from late cofounder Andrew Platkin). [BELIEFS §1-2](BELIEFS.md)
@@ -28,6 +28,12 @@ Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start he
 4. His beliefs give ready arguments against the exit-survey blockers: small lists earn real money (counter to the too-few-subscribers exit reason); repeatable formats and "never start from a blank page" (counter to the don't-know-what-to-write reason); the Agent/MCP is an existing bet for AI drafting.
 5. Mobile creation is absent from his writing; the mobile-signup vs desktop-publish gap would be news to this narrative.
 6. Constraints he would apply: ship in days not months, no new headcount, must fit "We're a newsletter platform first and foremost" and his moat story (velocity, no take rate, open, AI infrastructure).
+
+## New from talks (2026-11-24, [talks/SUMMARY.md](talks/SUMMARY.md))
+1. "Now people churn 'cause we have, like, too many features." His fix: "show them the right features at the right time in their customer journey".
+2. Against AI writing: "I don’t think AI writing is good at all" (Aug 2026). Copilot hit 10% adoption in week one, for education, debugging and analysis.
+3. He wants "outcome based marketing", not "new shiny feature". The referral program is on by default for every new account, his own default-on activation pattern.
+4. "The ad network is going to be the story over the next two years. That’s our big bet."
 
 ## Open questions (for the panel or later streams)
 1. What are the two email-focused cofounder bets launching early Q1 2027 (Ben and Jake)? Could they overlap a first-post experiment? ([hacker-house-mexico](https://mail.bigdeskenergy.com/p/hacker-house-mexico))

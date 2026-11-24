@@ -10,6 +10,17 @@ Stream S4, compiled 2026-11-24. Facts with sources live in `competitors/` and `s
 - **Switching dominates public talk.** Most public posts are about moving from Substack (or Kit) to beehiiv, and the reasons are fees, customization and design. Few posts come from brand-new writers. Source: `sentiment/THEMES.md`
 - **The editor is the most praised step.** "Writing on Beehiiv is a beautiful experience." Complaints are a busy UI and no live preview while composing. Source: `sentiment/threads.md` (T1, T7, T8)
 
+### Reddit (added 2026-11-24, `sentiment/reddit.md`)
+- Growth worry dominates: 10 of 32 threads. New writers report 22 to 136 subscribers after weeks; maps to "too few subscribers".
+- Website and branding act as a gate before writing: 7 of 32. Builder complaints outnumber post-composer complaints 7 to 3.
+- Suspensions and weak support are a theme of their own (7 of 32), including a ban right after a first publish (R12). Free users say only the AI bot answers.
+- Beginners call the product overwhelming (5 of 32). That complicates the "easy setup" praise in THEMES.md.
+- Zero-budget writers are steered to Substack for organic reach (5 of 32); beehiiv is recommended for tools and monetization.
+- No thread is about mobile writing. "Don't know what to write" is explicit in only 2 threads, probably because of the sample.
+
+### Public metrics (added 2026-11-24, `metrics.md`)
+- About 110 sourced numbers, each with its date and who states it (self, press or estimate), plus a timeline, 12 conflicts, and a "not public" list. Headline: 188K+ publications, 509M+ readers, 129 employees (beehiiv.com/about); 60K+ active users and 15-20K paying (Tyler); about $50M annualized revenue at "almost 100% YoY" (job post).
+
 ## What matters for first-post activation
 - No competitor publicly says why new users don't publish. That is an absence across all five platforms. Source: `competitors/COMPARISON.md`
 - Substack's setup asks for only name, publication name, URL and a one-line description before the editor, but its 6-step checklist puts connecting Stripe before the launch post, while its copy advises posting free first. Source: `competitors/substack.md`
@@ -32,7 +43,7 @@ Stream S4, compiled 2026-11-24. Facts with sources live in `competitors/` and `s
 - Competitors: 15 of 16 planned items. Kit Getting started was read in the browser. Kit signup fields are still missing because of a bot check.
 - Raw extracts: 39 competitor pages. Five are model summaries, not verbatim, because direct fetch returned 403 (substack-import-posts, kit-first-newsletter, kit-broadcasts, kit-pricing, kit-ai). Their headers say so.
 - Sentiment: 14 sources (the 12 threads and blogs, plus Trustpilot and Capterra), against a target of 20 to 30. Trustpilot was read across 8 of 10 targeted pages (about 110 reviews read, about 60 quoted), and Capterra in full (16 reviews). Trustpilot's 5-star pages are under-sampled. Two Product Hunt threads are marked UNVERIFIED, since they are summaries with no verbatim quotes.
-- **Reddit: 0.** Reddit is blocked both from the cloud (403) and in the built-in browser on Eugene's Mac (the browser refuses reddit.com).
+- **Reddit: 32 threads, 421 comments** (added 2026-11-24) via public archive APIs (Arctic Shift, PullPush; reddit.com itself stays blocked). Selected from 952 archived posts mentioning beehiiv since 2025-05 (471 candidates in `sentiment/raw/reddit-candidates.csv`). Scripts: `tools/reddit/`.
 - **Other blocked sources:** Product Hunt and G2 run a bot check, even in the Mac browser. Kit's signup page (app.kit.com) does the same. support.substack.com and TrustRadius return 403 to direct fetch.
 - **Not observed:** first-hand signup and onboarding screens for any platform, and competitors' welcome emails.
 
