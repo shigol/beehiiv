@@ -5,7 +5,7 @@ url: https://product.beehiiv.com/p/product-roundup-week-of-november-16-2026
 datePublished: 2026-11-20T15:31:22.954Z
 author: Tyler Denk
 images: 2
-captured: 2026-11-24, built-in browser on Eugene's Mac (page innerText, nav and footer removed)
+captured: 2026-11-24, built-in browser on Eugene's Mac (page innerText, nav and footer removed; markdown headings and bullets added by us, wording unchanged)
 ---
 Week 5 of 6.
 

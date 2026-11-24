@@ -1,6 +1,6 @@
 # Releases: summary
 
-Coverage: 35 of 35 release posts from 2025-12-17 to 2026-11-20 read and noted (measured 2026-11-24). Raw text for each is in `raw/posts/`; the sitemap snapshot is in `raw/`. Gaps: images were counted but not described (alt text is empty on all of them), and paragraph breaks were lost in the raw text. Week 6 of the roundup series had not been published yet.
+Coverage: 35 of 35 release posts from 2025-12-17 to 2026-11-20 read and noted, and 35 of 35 raw texts saved (measured 2026-11-24). Raw files were checked against the browser text by character count: 34 match within 3 characters; the Nov 16 roundup differs by 133 because we added markdown headings. Gaps: images were counted but not described (alt text is empty on all of them), and paragraph breaks were lost in most raw files. Week 6 of the roundup series had not been published yet.
 
 Files: [POSTS.md](POSTS.md) (list and access log), [TIMELINE.md](TIMELINE.md) (newest first, with tags), [THEMES.md](THEMES.md), `notes/` (one per release).
 
