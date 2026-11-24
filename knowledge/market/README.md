@@ -1,26 +1,44 @@
-# Market: competitors, public numbers, sentiment
+# Market: competitors, public numbers and what users say
 
-Three parts: competitors (this page), [metrics.md](metrics.md) (about 110 public numbers with dates and conflicts), [sentiment/](sentiment/README.md) (Reddit, Trustpilot, reviews). Grades: H = vendor page, M = several sources, L = one or self-selected.
+This area has three parts. This page covers competitors. [metrics.md](metrics.md) has about 110 public numbers, with dates and conflicts. [sentiment/](sentiment/README.md) covers Reddit, Trustpilot and reviews.
 
-## Non-obvious findings: competitors
-1. **beehiiv concedes discovery to Substack on its own comparison page:** "Substack works if you have not started monetizing and want its built-in network to send you readers." ([beehiiv.com/comparisons/substack](https://www.beehiiv.com/comparisons/substack)). Reddit agrees: zero-budget writers are steered to Substack in 5 of 32 threads. (H)
-2. **beehiiv never sells time to first post.** All four comparison pages open "the dynamic and modern alternative to X, focused on newsletter growth and monetization" and lead on fees (0% vs Substack's 10%); the only first-post promise is "send your first newsletter within minutes" ([competitors/beehiiv-comparisons.md](competitors/beehiiv-comparisons.md)). (H)
-3. **Kit lets free users sell; beehiiv doesn't.** Kit Free: up to 10,000 subscribers, paid newsletters at 3.5% + 30c. beehiiv: paid subscriptions start at Lite ($49), free capped at 2,500. Ghost has no free plan ($18 Starter; paid subs from $29). Mailchimp free to 250 contacts. (H, live 2026-11-24)
-4. **Kit hard-gates the first send** on a mailing address and a verified From address; beehiiv fills in its own footer address instead ([competitors/kit.md](competitors/kit.md)). (H)
-5. **Substack's setup checklist puts connecting Stripe before the launch post**, while its own copy advises posting free first ([competitors/substack.md](competitors/substack.md)). Substack prompts sharing right after the first publish. (H)
-6. **Mailchimp shows an in-flow checklist with a checkmark per required field** (To, From, Subject, Send time, Content) ([Mailchimp help](https://mailchimp.com/help/create-a-regular-email-campaign/)). beehiiv's 5 tabs have no such progress view. (H)
-7. **Switching costs run both ways:** Substack and Ghost both ship importers for beehiiv content; Kit and Substack publish "leave beehiiv" guides. (H)
-8. **No competitor says publicly why new users don't publish.** All five checked: nothing. (H, absence)
-9. **The one first-hand onboarding teardown found** says the checklist (customize website, get first subscriber) is premature: "Who's going to subscribe to an empty newsletter?" and the signup self-segmentation screen "puzzled me" ([alexdebecker teardown](https://alexdebecker.substack.com/p/product-teardown-beehiiv)). (L, one source)
+Confidence is high when it comes from a company's own page. It is medium when several sources agree. It is low when there is only one source, or when people chose to speak up.
 
-## Non-obvious findings: public numbers (detail in [metrics.md](metrics.md))
-1. **10,000 signups a week (case) is about 520K a year against 60K+ active users and 15-20K paying** (Tyler, Jul and Nov 2026). Most signups never become active users. (H inputs, M arithmetic)
-2. **Median time to first dollar for newsletters launched in 2025: 66 days** (beehiiv, State of Newsletters 2026). (H)
-3. **Paid newsletters' median reader-to-paid conversion is 0.62%** in beehiiv's own 2026 report (top 10% in finance about 20%), against Substack's claimed 5-10%. (H)
-4. **Tyler's ARR excludes ads:** "$30M ARR excl. Ad Network and Boosts" (Jun 2026) vs Sacra's $30M including ads a year earlier. Ads plus Boosts were about 33% of revenue (Sacra, Jun 2025). Annualized revenue about $50M (Nov 2026), "almost 100% YoY". (H/M)
-5. **Prices moved:** free / $42 / $84 (2023), $43 / $96 (Feb 2026 as reported), $49 / $95 now (Lite / Pro, billed yearly). (H)
-6. **Not public anywhere:** signup-to-first-post rate, free vs paid mix, signups per week, churn, NRR, CAC. Every activation number we have is from the case PDF. (H, absence)
+## Competitors: findings that are not obvious
+
+1. **beehiiv's own comparison page admits Substack is better at bringing in readers.** It says: "Substack works if you have not started monetizing and want its built-in network to send you readers." ([beehiiv.com/comparisons/substack](https://www.beehiiv.com/comparisons/substack)). Reddit agrees. In 5 of 32 threads, writers with no budget are told to go to Substack. This matters because a new writer with 12 subscribers is exactly the person who needs readers. _Confidence: high._
+
+2. **beehiiv never sells how fast you can publish.** All four comparison pages open with "the dynamic and modern alternative to X, focused on newsletter growth and monetization", and lead on fees (0% against Substack's 10%). The only promise about a first post is "send your first newsletter within minutes" ([competitors/beehiiv-comparisons.md](competitors/beehiiv-comparisons.md)). _Confidence: high._
+
+3. **Kit lets free users sell, and beehiiv does not.** Kit's free plan goes up to 10,000 subscribers and allows paid newsletters for a 3.5% plus 30 cents fee. On beehiiv, paid subscriptions start at Lite ($49), and the free plan stops at 2,500 subscribers. Ghost has no free plan. It starts at $18, and paid subscriptions start at $29. Mailchimp is free up to 250 contacts. We checked the live pages on 2026-11-24. _Confidence: high._
+
+4. **Kit blocks the first send until you add a mailing address and confirm your sender address.** beehiiv fills in its own footer address instead ([competitors/kit.md](competitors/kit.md)). So beehiiv already removes one step that a rival forces. _Confidence: high._
+
+5. **Substack's setup checklist asks you to connect Stripe before your launch post.** Yet its own advice says to post for free first ([competitors/substack.md](competitors/substack.md)). Right after the first publish, Substack asks you to share the post. _Confidence: high._
+
+6. **Mailchimp shows a checklist inside the flow, with a checkmark for each required field.** The fields are To, From, Subject, Send time and Content ([Mailchimp help](https://mailchimp.com/help/create-a-regular-email-campaign/)). beehiiv's 5 tabs have no view of progress like this. _Confidence: high._
+
+7. **Switching is easy in both directions.** Substack and Ghost both offer importers for beehiiv content. Kit and Substack publish guides on how to leave beehiiv. _Confidence: high._
+
+8. **No competitor says in public why new users don't publish.** We checked all five and found nothing. _Confidence: high, based on what is missing._
+
+9. **The only first-hand teardown of beehiiv's onboarding we found calls the checklist premature.** The checklist asks you to customise the website and get a first subscriber. The author asks: "Who's going to subscribe to an empty newsletter?" They also say the signup screen asking what kind of user you are "puzzled me" ([alexdebecker teardown](https://alexdebecker.substack.com/p/product-teardown-beehiiv)). _Confidence: low, one source._
+
+## Public numbers: findings that are not obvious (detail in [metrics.md](metrics.md))
+
+1. **10,000 signups a week is about 520,000 a year, yet beehiiv has only 60,000+ active users and 15,000 to 20,000 paying.** The signup figure is from the case. The others are Tyler's, from Jul and Nov 2026. So most signups never become active users. _Confidence: high for the inputs, medium for the sum._
+
+2. **Newsletters launched in 2025 took a median of 66 days to earn their first dollar.** This is from beehiiv's State of Newsletters 2026 report. _Confidence: high._
+
+3. **The median paid newsletter turns 0.62% of its readers into paying ones.** That is from beehiiv's own 2026 report. The top 10% in finance reach about 20%. Substack claims 5% to 10%. _Confidence: high._
+
+4. **Tyler's revenue figures leave out ads.** In Jun 2026 he said "$30M ARR excl. Ad Network and Boosts". A year earlier, the research firm Sacra put revenue at $30M with ads included. Sacra said ads and Boosts were about 33% of revenue in Jun 2025. In Nov 2026 revenue was running at about $50M a year, "almost 100% YoY". _Confidence: high for the quotes, medium for the comparison._
+
+5. **Prices have moved.** In 2023 the plans were free, $42 and $84. In Feb 2026 they were reported as $43 and $96. Now Lite is $49 and Pro is $95, billed yearly. _Confidence: high._
+
+6. **Many key numbers are not public anywhere.** That includes the signup-to-first-post rate, the free and paid mix, weekly signups, churn, net revenue retention and the cost to acquire a customer. Every activation number we have comes from the case PDF. _Confidence: high, based on what is missing._
 
 ## Deep files
-- [competitors/COMPARISON.md](competitors/COMPARISON.md): signup-to-first-post table for beehiiv, Substack, Kit, Ghost, Mailchimp. Per platform: [substack](competitors/substack.md), [kit](competitors/kit.md), [ghost](competitors/ghost.md), [mailchimp](competitors/mailchimp.md), [beehiiv's comparison pages](competitors/beehiiv-comparisons.md).
-- Raw pages: [archive/raw/competitors/](../../archive/raw/competitors/), [archive/raw/market-metrics/](../../archive/raw/market-metrics/).
+
+- [competitors/COMPARISON.md](competitors/COMPARISON.md) compares the path from signup to first post on beehiiv, Substack, Kit, Ghost and Mailchimp. One file each: [substack](competitors/substack.md), [kit](competitors/kit.md), [ghost](competitors/ghost.md), [mailchimp](competitors/mailchimp.md), and [beehiiv's comparison pages](competitors/beehiiv-comparisons.md).
+- The raw pages are in [archive/raw/competitors/](../../archive/raw/competitors/) and [archive/raw/market-metrics/](../../archive/raw/market-metrics/).

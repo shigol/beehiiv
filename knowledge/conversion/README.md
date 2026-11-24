@@ -1,53 +1,83 @@
-# Free-to-paid conversion: what other products do (22 tools, 92 evidence cards)
+# How other products turn free users into paying ones (22 tools, 92 evidence cards)
 
-Research finished 2026-11-24. Facts and readings only, no recommendation for beehiiv. Evidence grades: A = controlled test, B = company-stated number with a base, C = claim without a number or base, D = observed on a live page, no outcome data. "Live" = pricing page read 2026-11-24.
+We finished this research on 2026-11-24. It holds facts and readings only. It does not recommend anything for beehiiv.
 
-## 1. Where the fence sits, from live pages today (22 tools, [pricing-matrix.md](pricing-matrix.md))
-1. **Kit lets free users sell; beehiiv makes them pay first.** Kit Free: up to 10,000 subscribers, paid newsletters and digital products at 3.5% + 30c, custom domain. beehiiv: paid subscriptions start at Lite ($49 at 1,000 subs, 0% take), free capped at 2,500. Ghost has no free plan and paid subscriptions start at Publisher ($29). Kit raised its free cap from 1,000 to 10,000 in Oct 2024 and its first paid plan from $29 to $39 (+34%) in Sept 2025. (D, live; dates secondary)
-2. **Gamma does not gate export.** Free exports PDF, PPTX, PNG and Google Slides. The fences are the badge, 10 slides per prompt (100 on Plus) and 400 credits that never refresh (200 more per referral, 2,000 max). (D, live)
-3. **Free credits that never come back are a deliberate pattern in AI tools.** Runway 125 once, Gamma 400 once, Async (ex-Podcastle) 10 for life against 450 a month on its first paid plan (45x). Descript switched its free AI credits from monthly to lifetime on 2025-09-24, while opening its AI agent to free users the same day. (D; Descript changelog)
-4. **How big free is versus the first paid plan varies 2.5x across AI tools.** Free renewing allowance as a share of the first paid plan: Suno 60%, Opus Clip 40%, ElevenLabs 33%, Lovable 23%. Suno's free user gets 60% of the credits but 0 song downloads and no commercial rights: the fence is on taking the output away, not on making it. (D, our arithmetic)
-5. **Opus Clip lets free users render 1080p, then makes the clips expire in 3 days.** Resolution is not the fence; time is. (D, live)
-6. **Value per dollar falls at the top of some ladders.** Suno credits per $: 250 (Pro $10), 333 (Premier $30), 125 (top $120), so the top tier costs 4x Premier for 1.5x the credits. Lovable Business ($50) has the same 100 credits as Pro ($25). Captions is flat at about 20 credits per $ across four tiers. Runway rewards size: 52, 80, then 125 per $. (D, live)
-7. **The cheapest ChatGPT plan now carries ads.** Go is $7 (launched at $8 on 2026-01-16) and "may include ads". Free still has unlimited GPT-6 text chats; reasoning models, projects and custom GPTs start at Plus ($20). Pro is now "from $118" against $200 in January. (D, live)
-8. **beehiiv is the outlier on branding.** "Powered by" removal sits at its second paid tier (Pro $95). Kit removes it at the first paid tier; Ghost is white-label on every plan; 6 of 8 video tools make watermark removal their first paid unlock. (D, live)
-9. **Promotions are stale on live pages.** ElevenLabs still shows "First month for $1, ends September 30" on 2026-11-24, beside a Black Friday sale. Canva is running 50% off Pro for 3 months (ends 4 Dec 2026). (D, live)
+Each finding has a grade for its evidence. A is a controlled test. B is a number a company stated, with a clear base. C is a claim without a number or a base. D is something we saw on a live page, with no data on results. "Live" means we read the pricing page on 2026-11-24.
 
-## 2. Reversals and what happened after
-10. **Descript moved AI down and credits to lifetime in one change** (2025-09-24). Free got 60 media minutes a month and 100 lifetime AI credits, and its AI agent Underlord opened to free; paid users stayed on old plans "for now". No outcome published. (C)
-11. **Kit's first free plan failed within about three months.** In 2020 it offered a landing-page-only plan, with broadcasts unlocked by referrals. It "didn't come across as compelling" and was replaced by free broadcasts. When it moved to freemium, staged rollout cost $45k of MRR in downgrades, against Nathan Barry's estimate of $480k if done at once. Conversion came in at 4.5-5% against a 3% plan. (B, founder-stated, about mid-2020)
-12. **Kit's freemium came from a signup survey.** 5,000 of about 8,000 monthly trial signups said they had no website, so Kit built a free landing page instead of pushing the trial. (B, about 2020)
-13. **Duolingo folded Max (its AI tier) into Super.** A/B tested as "good for revenue", about 10x the reach, and Max shrank to a single-digit share (Q3 call, 2026-11-03). The same quarter, daily users grew +29% but paid subscribers only +14% and still slowing, despite trials lengthened from 7 days to a month. (B / C)
-14. **Notion went the other way: AI moved up to Business ($20).** Free and Plus get an AI trial only. Credited with revenue gains by Sacra's estimate, not by Notion. (C)
-15. **Lovable changed pricing about ten times in a year with no visible backlash (claimed). Cursor changed once** (Pro to a $20 usage pool at API rates) **and had to apologise and refund.** (C)
-16. **Midjourney closed its free trial in March 2023** over compute cost and abuse, and has not reopened it. (C)
-17. **Calendly's CEO says its sales team was converting people who would have self-served**, and that sales calls the free plan its "#1 competitor". Since its first paywall in 2014, Calendly says it has "never removed features from the free plan". (C, 2025-08-26)
+## 1. Where the line between free and paid sits today (22 tools, [pricing-matrix.md](pricing-matrix.md))
+
+1. **Kit lets free users sell, and beehiiv makes them pay first.** Kit's free plan goes up to 10,000 subscribers. It allows paid newsletters and digital products for a 3.5% plus 30 cents fee, and a custom domain. On beehiiv, paid subscriptions start at Lite, which costs $49 at 1,000 subscribers and takes 0%. beehiiv's free plan stops at 2,500 subscribers. Ghost has no free plan, and paid subscriptions start on its Publisher plan at $29. Kit raised its free limit from 1,000 to 10,000 subscribers in Oct 2024. It raised its first paid plan from $29 to $39 in Sept 2025, a rise of 34%. _Grade D, live. The dates come from secondary sources._
+
+2. **Gamma does not lock exports.** Free users can export to PDF, PowerPoint, PNG and Google Slides. The limits are elsewhere: a Gamma badge, 10 slides per prompt (100 on Plus), and 400 credits that never refill. A referral adds 200 more, up to 2,000. _Grade D, live._
+
+3. **AI tools often give free credits once and never refill them.** Runway gives 125 once. Gamma gives 400 once. Async (once called Podcastle) gives 10 for life, against 450 a month on its first paid plan, 45 times more. On 2025-09-24, Descript changed its free AI credits from monthly to one-time. On the same day it opened its AI agent to free users. _Grade D. The Descript date is from its changelog._
+
+4. **The free allowance compared with the first paid plan varies by 2.5 times across AI tools.** Suno's free plan gives 60% of the first paid plan's monthly credits. Opus Clip gives 40%, ElevenLabs 33% and Lovable 23%. But Suno's free users get no song downloads and no commercial rights. So Suno puts the limit on taking the result away, not on making it. _Grade D, our own sums._
+
+5. **Opus Clip lets free users export in full HD, but the clips expire after 3 days.** The limit is time, not quality. _Grade D, live._
+
+6. **At the top of some price ladders you get less for each dollar.** Suno gives 250 credits per dollar on Pro ($10) and 333 on Premier ($30), but only 125 on its top plan ($120). So the top plan costs 4 times Premier for 1.5 times the credits. Lovable Business ($50) has the same 100 credits as Pro ($25). Captions stays at about 20 credits per dollar across four plans. Runway rewards bigger plans, with 52, then 80, then 125 credits per dollar. _Grade D, live._
+
+7. **ChatGPT's cheapest paid plan now has ads.** ChatGPT Go costs $7. It launched at $8 on 2026-01-16 and "may include ads". The free plan still has unlimited text chats with GPT-6. Reasoning models, projects and custom GPTs start at Plus ($20). Pro now starts "from $118", against $200 in January. _Grade D, live._
+
+8. **beehiiv is the odd one out on branding.** You can only remove "Powered by beehiiv" on its second paid plan, Pro at $95. Kit removes its branding on the first paid plan. Ghost shows no branding on any plan. Among 8 video tools, 6 make removing the watermark the first thing you pay for. _Grade D, live._
+
+9. **Promotions on live pages are often out of date.** On 2026-11-24, ElevenLabs still showed "First month for $1, ends September 30" next to a Black Friday sale. Canva is running 50% off Pro for 3 months, ending 4 Dec 2026. _Grade D, live._
+
+## 2. Changes that were reversed, and what happened next
+
+10. **Descript moved AI down to free and made credits one-time, in one change on 2025-09-24.** Free users got 60 media minutes a month and 100 one-time AI credits. Its AI agent, Underlord, opened to free users. Paying users stayed on their old plans "for now". Descript has not published any results. _Grade C._
+
+11. **Kit's first free plan failed within about three months.** In 2020 Kit offered a free plan with landing pages only. Users could unlock email broadcasts by referring others. It "didn't come across as compelling", and Kit replaced it with free broadcasts. Kit then moved everyone to a free-plus-paid model in stages. Users who downgraded cost $45K in monthly revenue. Founder Nathan Barry estimated it would have cost $480K if done all at once. Conversion came in at 4.5% to 5%, against a plan of 3%. _Grade B, stated by the founder, around mid-2020._
+
+12. **Kit's free plan came from a signup survey.** 5,000 of about 8,000 monthly trial signups said they had no website. So Kit built a free landing page tool instead of pushing the trial. _Grade B, around 2020._
+
+13. **Duolingo folded Max, its AI plan, into its main paid plan, Super.** Duolingo says an A/B test showed it was "good for revenue", and it reached about 10 times more people. Max had shrunk to a single-digit share of subscribers (earnings call, 2026-11-03). In the same quarter, daily users grew 29% but paid subscribers grew only 14%, and growth kept slowing. That happened even though trials were lengthened from 7 days to a month. _Grades B and C._
+
+14. **Notion went the other way and moved AI up to its Business plan ($20).** Free and Plus users only get an AI trial. The research firm Sacra estimates this raised revenue. Notion has not said so itself. _Grade C._
+
+15. **Lovable changed its pricing about ten times in a year with no visible backlash, at least by its own account. Cursor changed once and had to apologise and refund.** Cursor moved Pro to a $20 pool of usage charged at API rates. _Grade C._
+
+16. **Midjourney closed its free trial in March 2023** because of compute costs and abuse. It has not reopened it. _Grade C._
+
+17. **Calendly's CEO says its sales team was converting people who would have bought on their own.** Calendly's sales team calls the free plan its "#1 competitor". Since its first paywall in 2014, Calendly says it has "never removed features from the free plan". _Grade C, 2025-08-26._
 
 ## 3. Numbers that change the picture
-18. **Gamma: 5,000 to 50,000 signups a day after a 3-month onboarding rebuild** aimed only at "the first 30 seconds" (12 people). The evidence is about signups and word of mouth, not about payment. 600k payers out of 50M users is 1.2%, but that is cumulative, not a conversion rate. (B claimed, a16z 2025-11-11)
-19. **Figma: 70% of new Organization and Enterprise customers already had a Professional user** (S-1, 2025). The paid seat spreads; viewers stay free. (B)
-20. **Lovable: 40-50% of hackathon and partner cohorts pay after the free offer ends.** These are hand-picked, engaged users with no denominator, so this is not a benchmark. (C, Verna at Stripe Sessions 2026)
-21. **Canva: about 31M paid out of 265M monthly users, about 11.7%**, an unusually high paid share for a free-first product (TechCrunch 2026-02-18, our arithmetic). (B)
-22. **Creator-to-reader conversion is lower than platforms claim.** beehiiv's own 2026 report gives a 0.62% median for paid newsletters (top 10% in finance about 20%). Substack says 5-10%; an independent dataset says a 3% median (2026-09-04). (B)
-23. **Patreon: 80% of members who cancel stay as free members** (undated). Kit's base plan had 12% monthly churn, with "not ready" as a top reason (2019). (B)
-24. **Paywall placement in apps:** most apps get under 80% of installs to ever see the paywall, and one developer's apps saw 20-30%. Rootd's revenue went up 5x by moving the paywall to the start of onboarding. (B claimed, RevenueCat)
-25. **Trial length:** trials of 17 days or more converted 42.5% against 25.5% for shorter ones, yet nearly half of apps use 4 days or less (RevenueCat 2026). Stronger apps may simply pick longer trials. (B)
 
-## 4. Contradictions to hold open
-- **Hard paywall vs free:** hard paywalls convert 10.7% vs 2.1% by day 35 with the same year-one retention (RevenueCat, 115k apps). One app gained 75% value per user moving to freemium; another lost over half its conversion (Phil Carter).
-- **Locking more:** Headspace locked up to 100% of content and gained payers with no drop in engagement; Duolingo says friction "is at odds with user growth" and moves features back to free.
-- **Trial vs freemium:** card-required trials convert about 30%, but up to 80% of people leave at the card screen, and per visitor the gap "gets wiped out" (Poyar).
-- **AI placement:** Duolingo moved AI down, Notion moved it up, and both claim revenue gains.
+18. **Gamma went from 5,000 to 50,000 signups a day after a 3-month onboarding rebuild.** A team of 12 worked only on "the first 30 seconds". The evidence is about signups and word of mouth, not about payment. Gamma has 600,000 paying users out of 50 million users, which is 1.2%. But that counts everyone ever, so it is not a conversion rate. _Grade B, claimed in an a16z piece on 2025-11-11._
 
-Full list of 11: [critique.md](critique.md) §f.
+19. **At Figma, 70% of new Organization and Enterprise customers already had someone on a Professional plan.** This is from Figma's 2025 IPO filing. Paid seats spread through a company, while viewers stay free. _Grade B._
 
-## 5. Evidence quality
-- After the audit only 2 of 92 cards are grade A, and neither is software: a bookseller field test (hardback raised paperback revenue 8.9%) and an iOS games study. **No software company in the pool has a published controlled test.** 21 self-reported claims were graded down.
-- Coverage: about 106 of 134 listed sources read, 22 live pricing pages, 10 of 10 deep companies, 8 of 14 light companies. 92 cards sit in **62 pool rows** ([ideas/POOL.md](ideas/POOL.md)), with 9 patterns in [patterns.md](patterns.md).
-- Gaps: no dated first-hand view of how products help a beginner make their first thing (Eugene chose to skip sign-ups, 2026-11-24). YouTube and podcast transcripts were blocked. Detail: [GAPS.md](GAPS.md).
+20. **At Lovable, 40% to 50% of hackathon and partner groups pay after the free offer ends.** These were hand-picked, engaged users, and there is no base number. So this is not a benchmark. _Grade C, from a talk by Lovable's Verna at Stripe Sessions 2026._
+
+21. **Canva has about 31 million paying users out of 265 million monthly users, about 11.7%.** That is an unusually high paid share for a product that starts free. _Grade B, from TechCrunch on 2026-02-18, with our own sums._
+
+22. **Newsletters turn fewer readers into paying ones than platforms claim.** beehiiv's own 2026 report gives a median of 0.62% for paid newsletters. The top 10% in finance reach about 20%. Substack says 5% to 10%. An independent dataset says the median is 3% (2026-09-04). _Grade B._
+
+23. **At Patreon, 80% of members who cancel stay on as free members.** This is undated. Kit's base plan lost 12% of customers a month in 2019, and "not ready" was a top reason. _Grade B._
+
+24. **In apps, where the paywall sits makes a big difference.** In most apps, fewer than 80% of people who install ever see the paywall. In one developer's apps, only 20% to 30% saw it. The app Rootd raised revenue 5 times by moving the paywall to the start of onboarding. _Grade B, claimed by RevenueCat._
+
+25. **Longer trials go with higher conversion.** Trials of 17 days or more converted at 42.5%, against 25.5% for shorter ones. Yet nearly half of apps use trials of 4 days or less (RevenueCat 2026). Stronger apps may simply choose longer trials. _Grade B._
+
+## 4. Contradictions to keep open
+
+- **Paying up front or a free tier.** Apps that require payment up front convert at 10.7% by day 35, against 2.1% for apps with a free tier. Both keep users equally well over the first year (RevenueCat, 115,000 apps). Yet one app gained 75% more value per user by moving to a free tier, and another lost over half its conversion (Phil Carter).
+- **Locking more content.** Headspace locked up to 100% of its content and gained paying users, with no drop in use. Duolingo says friction "is at odds with user growth" and moves features back to free.
+- **Trial or free plan.** Trials that need a card convert about 30%. But up to 80% of people leave at the card screen, so per visitor the gap "gets wiped out" (Kyle Poyar).
+- **Where AI sits.** Duolingo moved AI down to a cheaper plan and Notion moved it up. Both say revenue went up.
+
+The full list of 11 is in [critique.md](critique.md), section f.
+
+## 5. How strong the evidence is
+
+- After our audit, only 2 of the 92 cards are grade A, and neither is about software. One is a field test at a bookseller, where adding a hardback raised paperback revenue 8.9%. The other is a study of iOS games. **No software company in our set has published a controlled test.** We graded down 21 claims that companies made about themselves.
+- Coverage: we read about 106 of the 134 sources we listed, 22 live pricing pages, all 10 companies we planned to study in depth and 8 of 14 we planned to study lightly. The 92 cards sit in **62 rows of ideas** ([ideas/POOL.md](ideas/POOL.md)), and [patterns.md](patterns.md) has 9 patterns.
+- Gaps: we have no recent, first-hand view of how products help a beginner make their first thing, because Eugene chose not to sign up for other tools (2026-11-24). YouTube and podcast transcripts were blocked. Detail is in [GAPS.md](GAPS.md).
 
 ## Deep files
-- [pricing-matrix.md](pricing-matrix.md): 22 creator and AI tools, free vs paid, value ladders, where each limit sits.
-- [ideas/POOL.md](ideas/POOL.md): 62 idea rows from 92 evidence cards (one card per file in [ideas/](ideas/)).
-- [patterns.md](patterns.md): 9 cross-company patterns. [critique.md](critique.md): audit and the 11 contradictions. [GAPS.md](GAPS.md): what is missing.
-- Archived: company deep-dives [archive/conversion/companies/](../../archive/conversion/companies/), Mobbin captures [archive/conversion/mobbin/](../../archive/conversion/mobbin/) (its `outdated/` folder is older than 6 months: never cite it), ~160 raw sources and source indexes [archive/raw/conversion/](../../archive/raw/conversion/), plan and recall test [archive/process/conversion/](../../archive/process/conversion/).
+
+- [pricing-matrix.md](pricing-matrix.md) covers 22 creator and AI tools: what is free and what is paid, how value changes up the price ladder, and where each limit sits.
+- [ideas/POOL.md](ideas/POOL.md) has 62 rows of ideas from 92 evidence cards. Each card is its own file in [ideas/](ideas/).
+- [patterns.md](patterns.md) has 9 patterns across companies. [critique.md](critique.md) has our audit and the 11 contradictions. [GAPS.md](GAPS.md) lists what is missing.
+- In the archive: company deep dives are in [archive/conversion/companies/](../../archive/conversion/companies/). Screens saved from Mobbin are in [archive/conversion/mobbin/](../../archive/conversion/mobbin/). Its `outdated/` folder is older than 6 months, so never cite it. About 160 raw sources and their indexes are in [archive/raw/conversion/](../../archive/raw/conversion/). The plan and recall test are in [archive/process/conversion/](../../archive/process/conversion/).
