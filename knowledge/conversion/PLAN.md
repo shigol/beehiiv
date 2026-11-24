@@ -1,6 +1,6 @@
 # Plan: free-to-paid conversion knowledge base
 
-Status: **draft for Eugene's review, 2026-11-24 17:45 Tbilisi.** Nothing below runs until he approves.
+Status: **approved and running since 2026-11-24 17:35 Tbilisi.** Eugene, 17:32: "Investigate articles, videos, and anything on the topic of converting free to paid from the best companies" and use the Mobbin connector to look at the actual experience. Recommended defaults taken: full plan, company list as below, +1 tie-break kept.
 Thread: "Plan free-to-paid conversion research". Eugene, 2026-11-24: "I'm not a big fan of just copy-pasting tactics. I just want us to have a pool of ideas... hopefully those that score more are AI-native companies, creator economy companies."
 
 ## 1. Goal and limits
@@ -20,6 +20,7 @@ Thread: "Plan free-to-paid conversion research". Eugene, 2026-11-24: "I'm not a 
 | `ideas/POOL.md` | The idea pool table (one row per idea, with scores) |
 | `ideas/<id>.md` | Idea cards (format in section 5) |
 | `patterns.md` | Cross-company patterns ("this works when...") and counter-cases |
+| `mobbin/` | Screen and flow notes per company, with image previews |
 | `critique.md` | Checkpoint notes |
 
 ## 3. Sources, in tiers
@@ -32,6 +33,8 @@ Evidence strength follows the tier. Text only, no images (images made S1 cost 5x
 | T3 Practitioner writing | Named operators explaining what they did | Lenny's Newsletter (and podcast transcripts), Elena Verna, Reforge (Casey Winters, Brian Balfour), Kyle Poyar, Wes Bush/ProductLed, Andrew Chen, a16z, Patrick Campbell | The "why it worked" and the conditions |
 | T4 Company voices | Growth/eng blogs, founder interviews, conference talks | Canva, Notion, Figma Config, Descript, Gamma (Grant Lee), Lovable (Anton Osika), Cursor, Midjourney, OpenAI pricing changes, Calendly | First-hand mechanism, often without numbers |
 | T5 Academic | Peer-reviewed freemium and pricing work | Gu, Kannan & Ma (2018) on selling premium in freemium; Kumar, HBR "Making Freemium Work" (2014); work on reverse trials, default effects, endowment, goal-gradient | Causal evidence and boundary conditions |
+| T4b Videos and podcasts | Transcripts of talks and interviews (YouTube auto-captions, Lenny's Podcast transcripts) | Canva, Notion, Figma, Gamma, Lovable, Descript founders and growth leads; Elena Verna, Kyle Poyar talks | Mechanisms told first-hand. Transcripts saved to `sources/raw/` |
+| T7 Product experience (Mobbin) | Real screens and flows: onboarding to first value, paywalls, upgrade prompts, pricing modals, trial ends, cancel flows | Every Tier A company that Mobbin has, plus Tier B where useful | What users actually see. Notes in `mobbin/<company>.md`, previews in `mobbin/img/` |
 | T6 Community | Indie Hackers, X, Hacker News | Founders sharing paywall tests and pricing changes | Counter-cases and failures. Reddit is blocked from cloud and Eugene's Mac (S4 finding), so skipped |
 
 Discovery: web search per company and per topic, then a source list in `sources/INDEX.md` before any deep reading.
