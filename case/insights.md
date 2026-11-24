@@ -1,6 +1,6 @@
 # Insight bank: first non-test post (draft v1)
 
-Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first-publish set; still running), S2 (founder, 51 of 51 issues), S3 (releases, 35 of 35), S4 (CMO and market), and the onboarding walkthrough (4 screens, `knowledge/product/onboarding/`). Funnel math is in [funnel.md](funnel.md).
+Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 of 400 articles; images read for the 119 first-publish articles, 938 of 938), S2 (founder, 51 of 51 issues), S3 (releases, 35 of 35), S4 (CMO and market), and the onboarding walkthrough (4 screens, `knowledge/product/onboarding/`). Funnel math is in [funnel.md](funnel.md).
 
 **This is a map, not an answer.** Each cluster gives the evidence, the tensions, and what we still don't know. No experiments are chosen here (Eugene: "do not lock on the answer yet"). Confidence: H = vendor doc or measured, M = several sources agree, L = one source or self-selected reviewers.
 
@@ -11,7 +11,7 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first
 | 2 | Gates and trust checks before value | signup to publish | all, importers | M |
 | 3 | The first post is a 5-tab journey | create to publish | no-exp | H |
 | 4 | Breadth pulls new users away from the post | onboarding | no-exp, business | M |
-| 5 | "Too few subscribers": answers exist but sit behind the post or a plan | publish | no-exp (median 12 subs) | M |
+| 5 | "Too few subscribers": a zero-subscriber user can't email-publish at all, and the answers sit behind the post or a plan | publish | no-exp (median 12 subs) | H |
 | 6 | Mobile signup, desktop publishing | create | mobile 57% | M |
 | 7 | Tests, test posts, and what the metric counts | test, publish | all | H |
 | 8 | Human help works, but free users can't reach it | onboarding | no-exp, migrating | M |
@@ -30,6 +30,7 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first
 ## 2. Gates and trust checks before value
 - Signup needs an email code and then **mandatory SMS phone verification, with no skip**. Without it, the app sends you back to Login. Measured in our walkthrough on 2026-11-24, where it blocked us (`knowledge/product/onboarding/desktop-walkthrough.md`, screen 4).
 - Automated checks can pause sending without specifics (S1, M). Account locks right after payment or the first post are the most repeated 1-star Trustpilot pattern, about 20 of ~60 read (S4, L to M, self-selected). Identity requests (ID, LinkedIn) come at signup, first payment or large imports (S4, M).
+- ID verification (ID plus a QR scan) gates API keys, paid recommendations and the Ad Network, not publishing (S1, H).
 - Kit hard-gates the first send on a mailing address and a verified From address (S4, H). beehiiv instead fills in its own footer address (S1, H).
 - **Open:** what share of signups drop at the phone step? Is it in the 64% "completed onboarding" figure? Are locks concentrated in the 14-day window?
 
@@ -44,11 +45,13 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first
 - Tyler: users say "we do too much" (S2, M). Website builder plus Ad Network made up about 90% of the "roast" complaints (S2, M). The website builder is the most-cited pain on Trustpilot (S4, M).
 - Creating a publication lands you in General Info settings, not the editor (S1, M). The dashboard is empty until you publish (S1, H). The checklist asks for a website and subscribers before a writer has written (S4, M).
 - 2026 launches give other "first things to publish": a website, a digital product, community, podcast, Tip Jar (S3, M). Only 1 of 35 releases focused mainly on the first run (S3, M).
-- Onboarding and DNS setup were reworked in Aug 2026 (S2, H).
+- The onboarding home (per the help screenshot) shows four equal rows: settings, import, website and design. It has a "Skip onboarding" button and **no "write your first post" row** (S1, M: [14492963813143](https://beehiivhelp.zendesk.com/hc/en-us/articles/14492963813143)). Website pages later show "Needs action" with a shortcut to publish a first post (S1, M).
+- Onboarding and DNS setup were reworked in Aug 2026 (S2, H), so the live home may differ. Still to verify in the walkthrough.
 - **Open:** what share of no-exp signups touch the website builder before their first post?
 
 ## 5. "Too few subscribers" (24% of the exit survey)
 - No-exp creators have a median of 12 subscribers at first send ([funnel.md](funnel.md)).
+- **beehiiv blocks publishing to an email audience with no active subscribers.** A scheduled post falls back to web only, or **silently reverts to draft** if it was email-only (S1, H: [41483954973207](https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207)). A brand-new writer with 0 subscribers cannot do an email send at all, and may see their first scheduled post disappear back into drafts.
 - Recommendations can bring subscribers before any post is sent (S3, M), and the Recommendation Network has 20M+ subscribers (S2, M). Unlike Substack, beehiiv has no built-in reader network (Tyler's "Shopify vs Amazon", S2, M).
 - Tyler believes small lists can earn (920 subscribers to a $1M agency, S2, M). Tip Jar monetizes small audiences but needs a paid plan and a website (S3, M).
 - Substack prompts sharing right after the first publish (S4, M). Every beehiiv post also carries "Powered by beehiiv", which Tyler credits with tens of thousands of signups (S2, M). So publishing is also an acquisition channel.
@@ -66,6 +69,7 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first
 - Test-only users convert at 3.0%, against 1.6% for those who never sent anything ([funnel.md](funnel.md)).
 - The "MCP Created" badge (Nov 2026) lets first posts be cut by creation surface (S3, H).
 - Darren lists "what activation means" as something to rebuild (S4, L). He frames value as consistency and cadence (S4, M), so the first post starts a habit.
+- **Open:** does a web-only publish count as a "non-test post"? With cluster 5's zero-subscriber block, this definition decides whether 0-subscriber writers can ever count.
 - **Open:** is the 8.4x causal or selection? Would "second post within 30 days" be a better leading indicator?
 
 ## 8. Human help works, but free users can't reach it
@@ -87,4 +91,5 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, first
 ## Gaps in the evidence
 - The live walkthrough is blocked at SMS phone verification, so the steps after signup are not yet observed first-hand.
 - Reddit, Product Hunt and G2 couldn't be read (blocked even from the Mac browser). Tyler's X needs a signed-in browser.
-- S1 is still reading the remaining ~300 support articles.
+- The 281 support articles outside the first-publish set were read as text only (Eugene's pick, 15:30). Their images are saved raw but not described.
+- Help articles disagree on which timezone a scheduled post uses (13092095196567 vs 41483954973207). Still to verify live.
