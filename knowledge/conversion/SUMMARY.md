@@ -1,6 +1,6 @@
 # Free-to-paid conversion: what we found that isn't obvious
 
-Version 2, 2026-11-24 18:30 Tbilisi. It replaces v1, which Eugene called "very high-level and obvious" (17:59). The rule for this page: every line is a specific finding with a number, a date and a source, and something a seasoned growth PM would not already know. Truisms are cut. These are facts and readings only; nothing here says what beehiiv should do (knowledge phase, Eugene 2026-11-24).
+Version 2, 2026-11-24 18:01 Tbilisi. It replaces v1, which Eugene called "very high-level and obvious" (17:59). The rule for this page: every line is a specific finding with a number, a date and a source, and something a seasoned growth PM would not already know. Truisms are cut. These are facts and readings only; nothing here says what beehiiv should do (knowledge phase, Eugene 2026-11-24).
 
 Evidence grades: A = controlled test, B = company-stated number with a base, C = claim without a number or base, D = observed on a live page, no outcome data. "Live" = pricing page read 2026-11-24.
 
