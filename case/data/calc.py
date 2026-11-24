@@ -102,8 +102,12 @@ def sz(label,dp_by_seg):
     print(f"\n{label}: +{dp:.0f} publishers/wk = +{dp*52:,.0f}/yr; overall publish rate 19.0% -> {19+dp/100:.1f}%")
     for name,paid in (("naive 8.4x gap (13.8 points)",naive),("segment model, fully causal",model),("segment model, half causal",model/2)):
         print(f"   {name:30s}: +{paid:5.1f} paid/wk, +{paid*52:6,.0f}/yr, +${paid*52*arpu*12/1e6:.2f}M ARR/yr (ARPU ${arpu:.0f}, no churn)")
-# per-segment marginal paid per publisher from the r=4.68 model
-r=4.68
+# per-segment marginal paid per publisher from the shared-multiplier model (exact r, solved as above)
+lo,hi=1.0,200.0
+for _ in range(100):
+    m=(lo+hi)/2
+    (lo,hi)=(m,hi) if pubpaid(m,I)<297 else (lo,m)
+r=(lo+hi)/2
 MODEL={k:(v[5]/(v[4]*r+(v[0]-v[4])))*(r-1) for k,v in I.items()}
 print("\n== SIZING")
 sz("A. No experience: publish|create 32% -> 46% (Experienced level)",{'No experience':2302*0.46-740})

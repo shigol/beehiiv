@@ -73,7 +73,7 @@ save(fig,"5-audience-vs-free-cap.png","Medians from the case PDF. Free cap from 
 # 6 sizing
 fig,ax=plt.subplots(figsize=(10,4.3))
 sc=["A. No-exp: publish of\ncreators 32% to 46%\n(+319 publishers/wk)","B. 20% of test-only\nusers publish\n(+300/wk)","E. Migrators: publish\nof creators 66% to 76%\n(+108/wk)","C. No-exp onboarding\n64% to 70%\n(+72/wk)"]
-naive=[2285,2150,774,518]; model=[806,1335,1279,183]; half=[403,667,640,91]
+naive=[2285,2150,774,518]; model=[807,1335,1280,183]; half=[403,668,640,91]
 import numpy as np; x=np.arange(4); w=0.26
 for k,(vals,lab) in enumerate(((naive,"If every publisher gains the full 8.4x gap"),(model,"Segment model, publishing fully causal"),(half,"Segment model, half causal"))):
     b=ax.bar(x+(k-1)*w,vals,w,color=C[k],edgecolor=BG,linewidth=2,label=lab)
