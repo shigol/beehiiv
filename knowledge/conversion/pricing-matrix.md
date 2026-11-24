@@ -75,7 +75,7 @@ Dating rule: older than 2026-05-24 is History. Own-site articles are claims.
 - **Canva:** `companies/canva.md`: First Round 2021 and 2025-08-20 (History), TechCrunch 2026-02-18 ($4B revenue, 31M+ paid users).
 - **Lovable:** `companies/lovable.md`: blog 2026-06-13; Elena Verna at Stripe Sessions 2026 (freemium as marketing budget; double-digit conversion claimed).
 - **ChatGPT/OpenAI:** `companies/chatgpt-openai.md`: Go launch and ad plans, January 2026 (History).
-- **ElevenLabs:** RevenueCat Sub Club write-up, 2026-02-04 (current? no: before 2026-05-24, so History): ElevenReader moved from tokens and credits to selling listening time, "materially better conversion" (claimed, no numbers). `sources/raw/elevenlabs-revenuecat-subclub-2026.md`.
+- **ElevenLabs:** RevenueCat Sub Club write-up, 2026-02-04 (before 2026-05-24, so History): ElevenReader moved from tokens and credits to selling listening time, "materially better conversion" (claimed, no numbers). `sources/raw/elevenlabs-revenuecat-subclub-2026.md`.
 - **Suno:** no company writing; Contrary Research (updated 2026-08-13, third party): 100M users and about 2M paid, $300M ARR as of Feb 2026, so about 2% paid share (our arithmetic). `sources/raw/suno-contrary.md`.
 - **Perplexity, ChatGPT conversion rates:** SaaStr (undated 2026) quotes ChatGPT 2 to 5% and Perplexity 2 to 3% (third party). `sources/raw/saastr-freemium-ai-edition.md`.
 - **Riverside, Runway, CapCut, Opus Clip, HeyGen, Captions, VEED, Async, Claude, Ghost (beyond 2017 ChartMogul story):** one search each, nothing from the company on free-to-paid; stopped. Ghost 2017-03-30 (History) is in `companies/light-passes.md`.
