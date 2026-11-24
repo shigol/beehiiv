@@ -1,6 +1,6 @@
 # The role: beehiiv "Senior Product Manager, Growth" (public job posting)
 
-Source: https://4dayweek.io/job/senior-product-manager-growth-at-beehiiv-d6b33fcc ("Posted 28 days ago", read 2026-11-24 13:42 UTC). Raw verbatim text: [knowledge/panel/raw/job-sr-pm-growth-4dayweek.md](../archive/raw/panel/job-sr-pm-growth-4dayweek.md). Quotes below are verbatim. This is context for how the panel will judge the case, not an answer to it.
+Source: https://4dayweek.io/job/senior-product-manager-growth-at-beehiiv-d6b33fcc ("Posted 28 days ago", read 2026-11-24 13:42 UTC). Raw verbatim text: [archive/raw/panel/job-sr-pm-growth-4dayweek.md](../archive/raw/panel/job-sr-pm-growth-4dayweek.md). Quotes below are verbatim. This is context for how the panel will judge the case, not an answer to it.
 
 ## What the posting says the job is
 - Scope: "from the moment someone signs up to the moment they become a paying customer—signup, onboarding, activation, upsells, and trial-to-paid conversion." "It's yours, end to end." The surface "hasn't had a single owner before".
@@ -21,7 +21,7 @@ Source: https://4dayweek.io/job/senior-product-manager-growth-at-beehiiv-d6b33fc
 - Values: "There's no room for B players", "Maniacal sense of urgency ⚡: speed is our superpower.", "Say what you think with positive intent", "User-obsessed", "Ego comes second, winning comes first".
 
 ## Related public postings found (not read in full)
-- VP Growth: https://dynamitejobs.com/company/beehiiv/remote-job/vp-growth (raw: knowledge/panel/raw/job-vp-growth.md)
+- VP Growth: https://dynamitejobs.com/company/beehiiv/remote-job/vp-growth (raw: archive/raw/panel/job-vp-growth.md)
 - Product Designer (mid-level): https://app.joinrise.co/jobs/beehiiv-product-designer-mid-level-ulhk (page renders client-side; no text captured)
 
 ## How the posting maps to the insight clusters

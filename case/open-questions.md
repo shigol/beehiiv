@@ -1,6 +1,6 @@
 # Open questions for the case
 
-Collected 2026-11-24 from insights.md, critique.md and the five knowledge SUMMARY files. Ordered by how much each answer would change the case. "Who answers" says where the answer can come from.
+Ordered by how much each answer would change the case. "Who answers" says where the answer can come from.
 
 ## Ask the panel (definitions and data only they have)
 1. How many first-post attempts hit the empty-audience error at Review, or revert silently to draft at send time? Those are real attempts that count as non-publishers. *Event data.* (The case already counts web-only posts: "sent or published to an audience".)
@@ -22,4 +22,4 @@ Collected 2026-11-24 from insights.md, critique.md and the five knowledge SUMMAR
 15. What does the beehiiv Agent say to a brand-new account with no posts? *Walkthrough.*
 16. What lifecycle emails does a new signup receive in the first 14 days? *The +1 inbox, once signup completes.*
 17. Can a post be written and sent on mobile web today? *Mobile walkthrough.*
-18. What never-publishers say in public. *Reddit, blocked from both the cloud and the Mac browser so far.*
+18. What never-publishers say in public. Reddit is now covered (32 threads, [sentiment](../knowledge/market/sentiment/README.md)) but self-selected; never-publishers rarely post. *Interviews or the exit survey.*

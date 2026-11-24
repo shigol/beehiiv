@@ -1,0 +1,18 @@
+# Sentiment: what users say in public
+
+Sources: Reddit, 32 threads and 421 comments (2025-05 to 2026-10, via public archives, quotes checked against raw text) in [reddit.md](reddit.md); Trustpilot, about 110 of 418 reviews (read 2026-11-24) in [trustpilot.md](trustpilot.md); 12 blogs and threads in [threads.md](threads.md), summarised in [THEMES.md](THEMES.md); Capterra 16 reviews. All self-selected: people with a problem or a platform decision write; never-publishers mostly don't. Grade L to M throughout.
+
+## Non-obvious findings
+1. **The "editor complex" exit reason (14%) is probably the website builder, not the post editor.** Builder complaints beat post-composer complaints 7 to 3 of 32 Reddit threads, and the post editor is the most praised step in reviews ("Writing on Beehiiv is a beautiful experience."). About 90% of Tyler's 200+ "roast" replies were the website builder or the Ad Network.
+2. **Account locks cluster around the first send.** Reddit: 7 of 32 threads are suspensions or weak support; two are brand-new newsletters (R9 "just started", R10 two weeks in) and one is a ban right after a first publish (R12). Trustpilot: locks right after payment or the first post are the most repeated 1-star pattern, about 20 of ~60 1-star reviews read ("they lock account after publishing first post"; restricted "with zero subscribers imported, zero emails sent", then asked for ID, LinkedIn or X). No exit-survey reason covers a locked user.
+3. **Website and branding act as a gate before writing** in 7 of 32 threads. R1 sends issue one but won't tell anyone until the design is fixed; R4 pays a Fiverr contractor for the template and domain, and asks for a guide from "I just made an account" to "send your first issue" on a 15-day clock.
+4. **"Don't know what to write" (31%, the top survey reason) appears in only 2 of 32 threads.** Sample gap: people with no topic don't post platform questions. Don't read Reddit as evidence it is rare.
+5. **Subscriber growth is the biggest worry (10 of 32).** New writers report 22, under 50, 87 or 136 subscribers after weeks; R18 asks what the trial is for "if you start a brand new newsletter without any followers".
+6. **Paying before publishing happens:** R17 paid about $95 for 2 months, set up DNS and sent tests, but never moved the list. Trial clocks and plan limits hit before the first post in 6 of 32 threads. A Trustpilot reviewer built templates and a website, then found they "cannot publish them without upgrading to Pro ... I decided to forego launching my newsletter".
+7. **Human help is what makes setup click.** About 12 positive Trustpilot reviews name Jumpstart webinars ("a great way to ... get started with confidence"); migrators with a call or an engineer report publishing "within the hour". Free users outside the trial say only the AI bot answers (R11).
+8. **beehiiv answered a mobile complaint on Trustpilot:** "our editor does currently prioritize a desktop experience." No Reddit thread is about mobile writing (people who quit on a phone don't post).
+9. **Trustpilot is bimodal:** 3.9 stars, 65% 5-star and 24% 1-star; beginners often praise ease ("Brand new to all of it--beehiiv has made the learning curve enjoyable").
+10. **Staff answer on Reddit** in 8 of 32 threads, mostly pointing to docs, webinars or "on our radar"; a former employee defends account actions as ToS breaches.
+
+## Not covered
+Product Hunt and G2 (bot checks even in the Mac browser). Trustpilot 5-star pages under-sampled. Raw: [archive/raw/sentiment/](../../../archive/raw/sentiment/) (incl. 471 ranked Reddit candidates); scripts in [archive/tools/reddit/](../../../archive/tools/reddit/).

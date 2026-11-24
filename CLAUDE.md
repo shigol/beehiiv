@@ -1,0 +1,17 @@
+# Rules for Claude in this repo
+
+This repo is Eugene's beehiiv knowledge base for the Growth PM case. It is the source of truth.
+
+## Answering questions (fast)
+1. Read [BRIEF.md](BRIEF.md) first. Answer from it whenever it covers the question.
+2. If you need more, use [INDEX.md](INDEX.md) to find the one deep file, and open only that.
+3. Never re-read the whole repo for a question. `archive/` is raw material: open it only to verify an exact quote or number.
+4. Cite the file you answered from.
+
+## Writing
+1. Lead with specific, non-obvious findings: numbers, dates, quotes, sources. No truisms a seasoned growth PM already knows.
+2. Every claim has a grade (H/M/L, or A-D for conversion) and a source link.
+3. One fact in one place. When you add a finding, update the area README and, if it is essential, BRIEF.md in the same commit.
+4. Product UX evidence must be from the last 6 months. Never cite `archive/conversion/mobbin/outdated/`.
+5. Raw sources go in `archive/raw/<area>/`, process notes in `archive/process/`. Nothing found or crawled is deleted.
+6. Pull with rebase before every push; push to main.
