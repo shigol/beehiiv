@@ -98,6 +98,8 @@ Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; t
 - Tyler's own beliefs: "never start from a blank page" and repeatable formats (S2, M). His routine is to draft, polish in Claude, then have Claude build the post in his template (S3, H).
 - beehiiv already generates drafts from existing content: newsletter drafts from podcast transcripts and digital products from posts (S3, M). A new writer has no existing content to start from.
 - Darren: consistency and cadence matter (S4, M), so "what to write" is also "what to write every week".
+- beehiiv already markets AI as the answer to the blank page: its Write Access demo has Claude draft a full newsletter from a one-line topic, and the sample post's heading reads "The blank page is mostly solved" (S3 images, H: [write-access-is-here](https://product.beehiiv.com/p/write-access-is-here)). Power users already build their own draft-from-data flows (S3, M).
+- The Agent can review a draft and flag "Fix before sending" issues, so a pre-publish safety net exists today (S3 images, M).
 - **Tension:** the AI that could help here sits on paid plans (cluster 1), and Darren believes good publishers mostly don't write with LLMs.
 - **Open:** do template users differ from blank-page users before they choose (self-selection again)?
 
