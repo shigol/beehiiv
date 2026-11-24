@@ -1,0 +1,5 @@
+URL: https://help.kit.com/en/articles/2934648-creating-sending-and-publishing-broadcasts
+Fetched: 2026-11-24
+Note: WebFetch returns a model-summarized extract of the page, not the verbatim page; saved as returned.
+
+Send > Broadcasts > "+ New Broadcast". Subject line (emoji ok), optional preview text, write in email editor (autosaves). AI subject lines: write email first, click sparkle icon. Templates: sidebar Email tab > "Browse templates"; click to edit colors/fonts. A/B test via flask icon (content tests need Creator Pro). Preview email: desktop/mobile, preview as subscriber, or send test email. "Continue" goes to Publish page. Send now (default) or pencil icon to schedule. Publish to web: standalone public page; requires thumbnail and alt text; can limit to paid subscribers or feature; slug/meta under Advanced. Warnings: version history paid only; Creator plan locks broadcast while teammate edits; recipients default to all confirmed subscribers (filters available); choose From address if several; final button label changes with send/schedule/publish choices.

@@ -1,0 +1,7 @@
+# Search log (2026-11-24, WebSearch standard mode)
+Queries and notable result URLs:
+1. "Substack help getting started publish first post" -> on.substack.com/p/start-basics; faq.substack.com/p/setting-up-your-substack; substack.com/get-started; on.substack.com/p/setting-up-your-substack-for-the; on.substack.com/p/start-passion-project; blog.hubspot.com/marketing/how-to-use-substack (third party)
+2. "Kit ConvertKit getting started create first broadcast help" -> help.kit.com/en/articles/5379931; intercom.help/convertkit/en/collections/2362611-getting-started-with-kit; convertkit.com/guides/how-to-create-newsletter; intercom.help/convertkit/en/articles/2934648-the-broadcast-content-page; emailtooltester.com kit tutorial (third party)
+3. "Ghost docs publishing first post getting started setup checklist" -> ghost.org/resources/how-to-publish-your-first-post/; ghost.org/resources/how-to-setup-your-ghost-publication; docs.ghost.org/publishing; docs.ghost.org/index.md
+4. "Substack help center import subscribers from another platform..." -> support.substack.com/hc/en-us/articles/360037830351; on.substack.com/p/switch-newsletter; docs.ghost.org/migration/substack; docs.ghost.org/migration/beehiiv; ghost.org/help/importing-to-ghost.md; beehiiv support migration articles
+5. "Kit help center broadcast editor send test email schedule AI writing assistant" -> help.kit.com/en/articles/2934648; help.kit.com/en/collections/5018276-send; kit.com/ai; intercom.help/convertkit/en/articles/2943289-the-email-editor-overview-faqs
