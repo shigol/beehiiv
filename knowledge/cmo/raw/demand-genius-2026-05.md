@@ -1,7 +1,7 @@
 # Raw extract
 
 URL: https://demand-genius.com/podcast/darren-chait-newsletter-growth-playbook
-Fetched: 2026-11-24 11:27 UTC
+Fetched: 2026-11-24 11:28 UTC
 HTTP: 200
 Method: direct fetch, verbatim visible text (scripts/styles stripped)
 
