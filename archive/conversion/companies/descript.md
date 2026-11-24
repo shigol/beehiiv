@@ -3,11 +3,11 @@
 Dating rule (Eugene, 2026-11-24): "Current" = source on or after 2026-05-24 or live-checked 2026-11-24. I did not live-check descript.com pricing, and the plan sources I read are 2025. Plan details are History with dates.
 
 ## Business and pricing model
-Edit video and audio by editing a transcript; AI co-editor "Underlord". Subscription seats plus usage pools. Sacra estimate: about $55M ARR late 2024, up 75% (estimate, [raw](sources/raw/descript-sacra-research.md)).
+Edit video and audio by editing a transcript; AI co-editor "Underlord". Subscription seats plus usage pools. Sacra estimate: about $55M ARR late 2024, up 75% (estimate, [raw](../../raw/conversion/raw/descript-sacra-research.md)).
 
 ## History (dated)
-- 2025-09-24 changelog: Free plan moved to 60 media minutes per month and 100 lifetime AI credits (one-time, not monthly); Underlord and image generation opened to Free users; paid users stayed on old plans "for now" ([raw](sources/raw/descript-changelog.md)).
-- Help Center "legacy and sunset plan" page (deprecated, hidden page; migration starting 2025-11-17): Hobbyist 600 media min + 400 AI credits/month; Creator 1,800 + 800; Business 2,400 + 1,500; top-ups for Creator and Business; no rollover. Replaced transcription-hours and per-feature AI-use caps with two pools. Stated reason: "our costs and the value we deliver have increased" and old prices did not cover them; some legacy prices rise to match current ([raw](sources/raw/descript-help-concerns.md)). Guidance: "If you're still not sure, start with the Hobbyist plan."
+- 2025-09-24 changelog: Free plan moved to 60 media minutes per month and 100 lifetime AI credits (one-time, not monthly); Underlord and image generation opened to Free users; paid users stayed on old plans "for now" ([raw](../../raw/conversion/raw/descript-changelog.md)).
+- Help Center "legacy and sunset plan" page (deprecated, hidden page; migration starting 2025-11-17): Hobbyist 600 media min + 400 AI credits/month; Creator 1,800 + 800; Business 2,400 + 1,500; top-ups for Creator and Business; no rollover. Replaced transcription-hours and per-feature AI-use caps with two pools. Stated reason: "our costs and the value we deliver have increased" and old prices did not cover them; some legacy prices rise to match current ([raw](../../raw/conversion/raw/descript-help-concerns.md)). Guidance: "If you're still not sure, start with the Hobbyist plan."
 - Earlier: transcription hours per seat with add-on hours at $2/hour; feature-specific AI-use caps by tier.
 
 ## Aha moment (company's words)

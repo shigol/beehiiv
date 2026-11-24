@@ -1,6 +1,6 @@
 # The role: beehiiv "Senior Product Manager, Growth" (public job posting)
 
-Source: https://4dayweek.io/job/senior-product-manager-growth-at-beehiiv-d6b33fcc ("Posted 28 days ago", read 2026-11-24 13:42 UTC). Raw verbatim text: [knowledge/panel/raw/job-sr-pm-growth-4dayweek.md](../knowledge/panel/raw/job-sr-pm-growth-4dayweek.md). Quotes below are verbatim. This is context for how the panel will judge the case, not an answer to it.
+Source: https://4dayweek.io/job/senior-product-manager-growth-at-beehiiv-d6b33fcc ("Posted 28 days ago", read 2026-11-24 13:42 UTC). Raw verbatim text: [knowledge/panel/raw/job-sr-pm-growth-4dayweek.md](../archive/raw/panel/job-sr-pm-growth-4dayweek.md). Quotes below are verbatim. This is context for how the panel will judge the case, not an answer to it.
 
 ## What the posting says the job is
 - Scope: "from the moment someone signs up to the moment they become a paying customer—signup, onboarding, activation, upsells, and trial-to-paid conversion." "It's yours, end to end." The surface "hasn't had a single owner before".

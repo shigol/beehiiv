@@ -1,6 +1,6 @@
 # beehiiv release timeline, Dec 2025 to Nov 2026
 
-Source: the 35 posts on https://product.beehiiv.com published 2025-12-17 to 2026-11-20 (list in POSTS.md). Dates are each post's `datePublished` (measured). 'Bet' is our reading unless quoted in the note. Every row links to its note in `notes/` and the raw text in `raw/posts/`.
+Source: the 35 posts on https://product.beehiiv.com published 2025-12-17 to 2026-11-20 (list in POSTS.md). Dates are each post's `datePublished` (measured). 'Bet' is our reading unless quoted in the note. Every row links to its note in `notes/` and the raw text in `../../archive/raw/releases/posts/`.
 
 Case tags: FIRST-RUN, ONBOARDING, EDITOR, TEMPLATES, AI, AGENT, MCP, MOBILE (a release gets a tag when it touches that area at all).
 

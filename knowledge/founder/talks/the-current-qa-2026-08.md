@@ -2,7 +2,7 @@
 
 - Date: "August 11" (year inferred as 2026: the Q&A follows the summer release event, whose Press Gazette coverage has a post ID after the Feb 2026 Press Gazette interview, and the page footer shows 2026). Written Q&A, not audio.
 - URL: https://www.thecurrent.com/opinion/why-beehiiv-is-launching-programmatic-ads-ceo-tyler-denk
-- Raw: `raw/the-current-qa-2026-08.md`. Text status: full text (edited for length, per the page).
+- Raw: `../../../archive/raw/founder-talks/the-current-qa-2026-08.md`. Text status: full text (edited for length, per the page).
 
 ## Summary (mine, not quotes)
 - Summer release: Community, Copilot (in-app AI assistant), programmatic ads, redesigned visual editor.

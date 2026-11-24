@@ -12,8 +12,8 @@ Run 2026-11-24 (Tbilisi) after all streams finished. Each answer is given from t
 
 ## Releases (S3)
 7. **Which release is mainly about the first run?** Product Roundup, week of 2026-10-19: mobile editor, Send test next to Schedule, guided domain setup, onboarding guide in Claude, ChatGPT and Grok. `knowledge/releases/notes/2026-10-23_product-roundup-week-of-october-19-2026.md`.
-8. **How did MCP evolve?** Read-only in March, free for all in April, post writing in June, one-click connector in September, website publishing in November; 18 of 35 releases mention it. `knowledge/releases/SUMMARY.md`. *Caveat:* write access is paid-only today per the help center; confirm the June date against the pricing page.
-9. **What does the "MCP Created" badge (Nov 20) enable?** Cutting posts by creation surface. `knowledge/releases/SUMMARY.md`.
+8. **How did MCP evolve?** Read-only in March, free for all in April, post writing in June, one-click connector in September, website publishing in November; 18 of 35 releases mention it. `knowledge/releases/README.md`. *Caveat:* write access is paid-only today per the help center; confirm the June date against the pricing page.
+9. **What does the "MCP Created" badge (Nov 20) enable?** Cutting posts by creation surface. `knowledge/releases/README.md`.
 10. **When did new workspaces default to the Visual Editor?** 2026-08-03. [A26311866535575](https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575).
 
 ## Founder (Tyler, S2)
@@ -32,4 +32,4 @@ Run 2026-11-24 (Tbilisi) after all streams finished. Each answer is given from t
 19. **Top 1-star Trustpilot pattern?** Account locks and ID requests around signup, first payment or first post. [Trustpilot 1-star](https://www.trustpilot.com/review/www.beehiiv.com?stars=1).
 
 ## Case (funnel)
-20. **Top exit reason and its share?** "Don't know what to write", 31% of n=1,200. [funnel.md](funnel.md).
+20. **Top exit reason and its share?** "Don't know what to write", 31% of n=1,200. [funnel.md](../../case/funnel.md).

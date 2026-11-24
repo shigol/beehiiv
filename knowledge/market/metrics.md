@@ -1,6 +1,6 @@
 # beehiiv public numbers (metrics)
 
-Compiled 2026-11-24. Research only. Raw page text for every independent source is in `raw-metrics/` (fetched verbatim with `tools/fetch_raw.py`). Source type key: **self** = beehiiv or Tyler Denk stating it; **press** = named outlet (usually quoting beehiiv); **estimate** = third-party model, not company data; **case** = from the Growth PM case PDF, not public.
+Compiled 2026-11-24. Research only. Raw page text for every independent source is in `../../archive/raw/market-metrics/` (fetched verbatim with `archive/tools/fetch_raw.py`). Source type key: **self** = beehiiv or Tyler Denk stating it; **press** = named outlet (usually quoting beehiiv); **estimate** = third-party model, not company data; **case** = from the Growth PM case PDF, not public.
 
 Limits: Crunchbase, Wefunder and Business Wire returned 403 or closed the connection, and I did not bypass them. Business Insider, Fortune, Semafor, The Information, Forbes, Inc. article text and the Axios story were not fetched (Axios 403 on fetch tool; the others did not surface in search). Careers page returned no text. A "wrapped" post was not found; the closest are the beehiiv "State of Newsletters" reports.
 

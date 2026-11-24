@@ -1,7 +1,7 @@
 # Creator Spotlight Podcast, Ep. 85: "Why beehiiv is betting big on the content economy" (host Francis Zierer)
 
 - Date: about Nov to Dec 2025 (inferred: the host says "the winter release event happened just last week" and "we're recording this before the winter release event" in the same file). Format: in-person recording, beehiiv's own podcast (host is a beehiiv employee, "my boss").
-- Source: auto-generated transcript (VTT) from beehiiv's podcast host. Raw: `raw/creator-spotlight-ep85.vtt.md`; joined text used for quotes: `raw/creator-spotlight-ep85.txt.md`. No speaker labels; Tyler vs host attribution below is inferred from context and marked where unsure.
+- Source: auto-generated transcript (VTT) from beehiiv's podcast host. Raw: `../../../archive/raw/founder-talks/creator-spotlight-ep85.vtt.md`; joined text used for quotes: `../../../archive/raw/founder-talks/creator-spotlight-ep85.txt.md`. No speaker labels; Tyler vs host attribution below is inferred from context and marked where unsure.
 - URL: https://rss.beehiiv.com/podcasts/transcriptions/019d1c70-644e-7956-ab07-c898097dd109.vtt (show page: audible.ca "Ep. 85: Why beehiiv is betting big on the content economy ft. Tyler Denk")
 - Text status: full transcript (auto-caption), about 87K characters.
 

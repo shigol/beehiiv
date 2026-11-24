@@ -5,9 +5,9 @@ Dating rule (Eugene, 2026-11-24): "Current" = source on or after 2026-05-24 or l
 ## Business and pricing model
 Workspace of docs, databases, AI. Seat-based Free / Plus / Business / Enterprise; since May 2026 a credit line for Custom Agents. PLG top of funnel, enterprise features on top.
 
-## Current (Sacra, fetched 2026-11-24, data to about Aug 2026; [raw](sources/raw/notion-sacra.md); Sacra estimates and a vendor blog, so secondhand)
+## Current (Sacra, fetched 2026-11-24, data to about Aug 2026; [raw](../../raw/conversion/raw/notion-sacra.md); Sacra estimates and a vendor blog, so secondhand)
 - Plus $10, Business $20 per seat per month; Free plan has unlimited pages/blocks for individuals but block limits for teams (Sacra's description, undated; treat with caution).
-- Full AI (Notion Agent, Meeting Notes, Enterprise Search) sits on Business; Free and Plus get limited trial-level AI (Carly blog 2026-06-30, [raw](sources/raw/notion-carly-ai-pricing-change.md); a competitor's blog).
+- Full AI (Notion Agent, Meeting Notes, Enterprise Search) sits on Business; Free and Plus get limited trial-level AI (Carly blog 2026-06-30, [raw](../../raw/conversion/raw/notion-carly-ai-pricing-change.md); a competitor's blog).
 - May 2026: Notion credits at $10 per 1,000, add-on to Business and Enterprise, consumed by Custom Agents; credits reset monthly with no rollover; agents auto-pause when exhausted (Sacra).
 - Sacra estimate: $865M ARR July 2026 vs $610M end 2025; company disclosed more than 50% of ARR from AI-enabled customers at end 2025 (as relayed by Sacra; claimed).
 

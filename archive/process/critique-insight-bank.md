@@ -1,6 +1,6 @@
 # Critique round 1 of the insight bank
 
-Written 2026-11-24 (Tbilisi) against [insights.md](insights.md) v2 and [funnel.md](funnel.md). One round, four hats, then 5 Whys on the weakest claims. No experiments are proposed here (Eugene: "do not lock on the answer yet"). Fixes already applied to insights.md are marked **Fixed**.
+Written 2026-11-24 (Tbilisi) against [insights.md](../../case/insights.md) v2 and [funnel.md](../../case/funnel.md). One round, four hats, then 5 Whys on the weakest claims. No experiments are proposed here (Eugene: "do not lock on the answer yet"). Fixes already applied to insights.md are marked **Fixed**.
 
 ## The biggest gap found: the top exit reason had no cluster
 The exit survey (n=1,200) ranks the reasons people didn't publish. Mapping them to the clusters shows the largest one was missing:
@@ -67,4 +67,4 @@ Evidence that was in the repo but unused: templates give 1.6x publishing (case),
 - **Fixed:** added the exit-survey map to the at-a-glance table.
 - **Fixed:** cluster 1 confidence split (gating H, effect on publishing L).
 - **Fixed:** cluster 10 gets the publishing-as-acquisition line.
-- Open questions moved to [open-questions.md](open-questions.md).
+- Open questions moved to [open-questions.md](../../case/open-questions.md).

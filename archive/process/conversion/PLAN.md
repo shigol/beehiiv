@@ -13,15 +13,15 @@ Thread: "Plan free-to-paid conversion research". Eugene, 2026-11-24: "I'm not a 
 | Path | Holds |
 |---|---|
 | `PLAN.md` | This plan |
-| `SUMMARY.md` | What matters most, 1 page, written last |
+| `../../../knowledge/conversion/README.md` | What matters most, 1 page, written last |
 | `sources/INDEX.md` | Every source: tier, link, date, read or skipped with reason |
-| `sources/raw/` | Verbatim text via `tools/fetch_raw.py` |
+| `../../raw/conversion/raw/` | Verbatim text via `archive/tools/fetch_raw.py` |
 | `companies/<name>.md` | One file per company: model, numbers, moves, sources |
-| `ideas/POOL.md` | The idea pool table (one row per idea, with scores) |
+| `../../../knowledge/conversion/ideas/POOL.md` | The idea pool table (one row per idea, with scores) |
 | `ideas/<id>.md` | Idea cards (format in section 5) |
-| `patterns.md` | Cross-company patterns ("this works when...") and counter-cases |
-| `mobbin/` | Screen and flow notes per company, with image previews |
-| `critique.md` | Checkpoint notes |
+| `../../../knowledge/conversion/patterns.md` | Cross-company patterns ("this works when...") and counter-cases |
+| `../../conversion/mobbin/` | Screen and flow notes per company, with image previews |
+| `../../../knowledge/conversion/critique.md` | Checkpoint notes |
 
 ## 3. Sources, in tiers
 Evidence strength follows the tier. Text only, no images (images made S1 cost 5x more per article).
@@ -33,8 +33,8 @@ Evidence strength follows the tier. Text only, no images (images made S1 cost 5x
 | T3 Practitioner writing | Named operators explaining what they did | Lenny's Newsletter (and podcast transcripts), Elena Verna, Reforge (Casey Winters, Brian Balfour), Kyle Poyar, Wes Bush/ProductLed, Andrew Chen, a16z, Patrick Campbell | The "why it worked" and the conditions |
 | T4 Company voices | Growth/eng blogs, founder interviews, conference talks | Canva, Notion, Figma Config, Descript, Gamma (Grant Lee), Lovable (Anton Osika), Cursor, Midjourney, OpenAI pricing changes, Calendly | First-hand mechanism, often without numbers |
 | T5 Academic | Peer-reviewed freemium and pricing work | Gu, Kannan & Ma (2018) on selling premium in freemium; Kumar, HBR "Making Freemium Work" (2014); work on reverse trials, default effects, endowment, goal-gradient | Causal evidence and boundary conditions |
-| T4b Videos and podcasts | Transcripts of talks and interviews (YouTube auto-captions, Lenny's Podcast transcripts) | Canva, Notion, Figma, Gamma, Lovable, Descript founders and growth leads; Elena Verna, Kyle Poyar talks | Mechanisms told first-hand. Transcripts saved to `sources/raw/` |
-| T7 Product experience (Mobbin) | Real screens and flows: onboarding to first value, paywalls, upgrade prompts, pricing modals, trial ends, cancel flows | Every Tier A company that Mobbin has, plus Tier B where useful | What users actually see. **Only flows captured in the last 6 months, on or after 2026-05-24** (Eugene, 2026-11-24 17:39, widened from 3 months at 17:39); older ones are listed in `mobbin/outdated/INDEX.md` and never cited. Where none is recent, the live logged-out pages are read in the browser instead |
+| T4b Videos and podcasts | Transcripts of talks and interviews (YouTube auto-captions, Lenny's Podcast transcripts) | Canva, Notion, Figma, Gamma, Lovable, Descript founders and growth leads; Elena Verna, Kyle Poyar talks | Mechanisms told first-hand. Transcripts saved to `../../raw/conversion/raw/` |
+| T7 Product experience (Mobbin) | Real screens and flows: onboarding to first value, paywalls, upgrade prompts, pricing modals, trial ends, cancel flows | Every Tier A company that Mobbin has, plus Tier B where useful | What users actually see. **Only flows captured in the last 6 months, on or after 2026-05-24** (Eugene, 2026-11-24 17:39, widened from 3 months at 17:39); older ones are listed in `../../conversion/mobbin/outdated/INDEX.md` and never cited. Where none is recent, the live logged-out pages are read in the browser instead |
 | T6 Community | Indie Hackers, X, Hacker News | Founders sharing paywall tests and pricing changes | Counter-cases and failures. Reddit is blocked from cloud and Eugene's Mac (S4 finding), so skipped |
 
 Discovery: web search per company and per topic, then a source list in `sources/INDEX.md` before any deep reading.
@@ -67,10 +67,10 @@ Tier B runs only if Tier A is still adding new ideas (saturation rule, section 8
 | 2. Tier A + core practitioner + T1/T5 | Raw fetch by script, extraction to company files and cards | 4 Sonnet agents in parallel; Haiku for raw cleanup |
 | CP1 | Critique (section 7); decide on Tier B by saturation | Opus |
 | 3. Tier B (if it passes) | Light reads | Sonnet/Haiku |
-| 4. Synthesis | `POOL.md`, `patterns.md`, `SUMMARY.md` | Opus |
+| 4. Synthesis | `POOL.md`, `../../../knowledge/conversion/patterns.md`, `../../../knowledge/conversion/README.md` | Opus |
 | CP2 | Final critique and recall test | Opus |
 
-Raw pages are fetched by `tools/fetch_raw.py`, which costs no model tokens. Long filings are read for the relevant sections only (business model, key metrics, risk factors on conversion).
+Raw pages are fetched by `archive/tools/fetch_raw.py`, which costs no model tokens. Long filings are read for the relevant sections only (business model, key metrics, risk factors on conversion).
 
 ## 7. Self-critique checkpoints
 - **CP0 (after pilot):** are cards giving reasons and conditions, or just tactics? Cost per useful idea against the estimate.

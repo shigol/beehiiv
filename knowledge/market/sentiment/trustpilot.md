@@ -124,7 +124,7 @@ Format: date | stars | country | "quote" | URL
 | Free vs paid gating / pricing surprise | 3 | 9 | |
 
 ## Capterra (https://www.capterra.com/p/249823/beehiiv/reviews/, fetched 2026-11-24)
-16 reviews, 4.4 overall; ease of use 4.4; customer service 4.4. `?page=2` returns HTTP 404 because all 16 are on page 1. Raw: `raw/capterra-reviews-p1.md`.
+16 reviews, 4.4 overall; ease of use 4.4; customer service 4.4. `?page=2` returns HTTP 404 because all 16 are on page 1. Raw: `../../../archive/raw/sentiment/capterra-reviews-p1.md`.
 Onboarding / editor / first-send quotes:
 - Apr 13, 2026 | 5.0 | "Very easy to set up and use, even for beginners ... Generous free plan that lets you get started before paying" (cons: "It can take a little time to learn the more advanced growth and monetization features")
 - Jan 21, 2026 | 3.0 | "setting up emails, editing content, and managing my list never feels overwhelming ... I also appreciate how quickly you can get started" / "I wish there was more flexibility with customisation, especially around design and automation."

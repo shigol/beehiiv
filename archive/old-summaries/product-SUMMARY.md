@@ -1,6 +1,6 @@
 # beehiiv support center: summary
 
-Source: the 400 articles of the beehiiv help center (Zendesk API, en-us), pulled and read on 2026-11-24. I read 119 first-publish articles with every screenshot (938 images) and 281 other articles as text only, as Eugene chose. Every fact links to its article (`A<id>` = `https://beehiivhelp.zendesk.com/hc/en-us/articles/<id>`). Full notes: [INDEX.md](INDEX.md). Interpretations: [case/insights-inbox/S1.md](../../case/insights-inbox/S1.md), 329 lines.
+Source: the 400 articles of the beehiiv help center (Zendesk API, en-us), pulled and read on 2026-11-24. I read 119 first-publish articles with every screenshot (938 images) and 281 other articles as text only, as Eugene chose. Every fact links to its article (`A<id>` = `https://beehiivhelp.zendesk.com/hc/en-us/articles/<id>`). Full notes: [INDEX.md](../../knowledge/product/article-notes.md). Interpretations: [case/insights-inbox/S1.md](../process/insights-inbox/S1.md), 329 lines.
 
 ## 1. What matters most about the product (from the docs)
 1. **Two editors live side by side.** Since 2026-08-03, every new workspace opens in the Visual Editor, a single canvas where writing and styling happen together. Older workspaces may still use the legacy editor (Write and Style tabs) ([A26311866535575](https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575), [A42447301793815](https://beehiivhelp.zendesk.com/hc/en-us/articles/42447301793815)). Many help articles and screenshots still show the legacy editor. Only an admin can switch the editor, and the switch applies to the whole workspace ([A42007648642711](https://beehiivhelp.zendesk.com/hc/en-us/articles/42007648642711)).
@@ -39,6 +39,6 @@ Source: the 400 articles of the beehiiv help center (Zendesk API, en-us), pulled
 - 400 of 400 articles have a note. 0 are missing.
 - 938 of 938 images were read for the 119 first-publish articles.
 - 0 of 2,041 images were read for the other 281 articles, by Eugene's choice (text only).
-- Raw extracts in the repo: `raw/zendesk-api/` (API JSON) and `raw/articles/<id>/` (Markdown and images).
+- Raw extracts in the repo: `../raw/product/zendesk-api/` (API JSON) and `raw/articles/<id>/` (Markdown and images).
 - Gap: embedded videos (for example "Create Your First Post in Just 5 Minutes") were not watched. Notes only record that they exist.
-- Cost: about 5.95M Sonnet subagent tokens, measured from the Agent tool's reported counts ([TEST-RUN.md](TEST-RUN.md)).
+- Cost: about 5.95M Sonnet subagent tokens, measured from the Agent tool's reported counts ([TEST-RUN.md](../process/product-test-run.md)).

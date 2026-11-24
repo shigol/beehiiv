@@ -5,7 +5,7 @@ Built 2026-11-24 (CP1, synthesis agent) from 85 idea cards: A01-A20 (AI companie
 **This is a sorting aid, not a pick list.** Knowledge phase only (Eugene, 2026-11-24): the transfer tag says which `case/insights.md` cluster an idea touches, nothing more.
 
 ## How to read a row
-- **Stage** and **mechanism** use the taxonomy in [PLAN.md](../PLAN.md) §5.
+- **Stage** and **mechanism** use the taxonomy in [PLAN.md](../../../archive/process/conversion/PLAN.md) §5.
 - **Ev** = evidence grade after the CP1 audit. A = controlled test or disclosed before/after numbers; B = company-stated result with a number and a base; C = practitioner or company claim with a mechanism but no number or no base; D = our inference or a screen with no outcome. A merged row takes the grade of its strongest card.
 - **Transfer** = how directly the idea touches beehiiv's first post (H/M/L), with the [case/insights.md](../../../case/insights.md) cluster numbers it touches: 1 AI help gated on free · 2 gates and trust checks · 3 five-tab journey · 4 breadth pulls away · 5 too few subscribers · 6 mobile signup, desktop publish · 7 tests and what the metric counts · 8 human help · 9 migrators · 10 leadership lens (incl. "Powered by beehiiv" loop) · 11 don't know what to write. "none" = touches no cluster.
 - **Score** = evidence (A4 B3 C2 D1) × transfer (H3 M2 L1), +1 if any source company is AI-native or creator (Eugene's tie-break). Effort is shown, not divided in.

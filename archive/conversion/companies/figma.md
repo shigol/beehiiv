@@ -3,7 +3,7 @@
 Dating rule (Eugene, 2026-11-24): "Current" = source on or after 2026-05-24 or live-checked 2026-11-24. The newest Figma source I read is 2026-02 (Q4 2025 results), so nothing about plans, seats or the free tier is presented as current; it is History with its date. Live pricing page not checked.
 
 ## Business and pricing model
-Design and product-development platform; per-seat subscriptions, annual or monthly; self-serve plus direct sales. S-1/A#2 (filed July 2025, covering through 2025-03-31): Starter (free), Professional, Organization, Enterprise. [raw extract](sources/raw/figma-s1a2-extract.md); full filing fetched via curl because the script's default agent got 403 from sec.gov.
+Design and product-development platform; per-seat subscriptions, annual or monthly; self-serve plus direct sales. S-1/A#2 (filed July 2025, covering through 2025-03-31): Starter (free), Professional, Organization, Enterprise. [raw extract](../../raw/conversion/raw/figma-s1a2-extract.md); full filing fetched via curl because the script's default agent got 403 from sec.gov.
 
 ## History: disclosed numbers (S-1/A#2 unless noted)
 | Number | Date/status |

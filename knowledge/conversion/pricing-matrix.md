@@ -17,8 +17,8 @@ Researched 2026-11-24. Facts from live pricing pages fetched the same day (raw t
 11. **Free allowance as a share of the first paid plan (our arithmetic).** Suno 60%, Opus Clip 40% (60 vs 150), ElevenLabs 33% (10k vs 30k), Lovable 23% (30 vs 130). Runway (125 once), Gamma (400 once) and Async (10 lifetime vs 450 a month; x45) give nothing that renews.
 12. **Only 1 of 22 has no free tier (Ghost); 8 of 22 offer a trial of the paid plan; VEED limits its trial to enterprise teams of 3+.**
 
-**Coverage:** 22 tools. 14 fetched directly with `tools/fetch_raw.py`; 6 needed the built-in browser on Eugene's Mac after a 403 or missing rendered prices (Perplexity, Kit, Canva, Gamma, plus price add-ons for VEED, Async/Podcastle, ChatGPT); Substack's page has no plan prices (revenue share only). Gaps: Gamma USD price, Canva Free-vs-Pro feature table, CapCut Free benefits ("See all benefits" collapsed), Captions free-plan card, VEED free-plan card, Perplexity free limits are "not in page text".
-**Out of the matrix, context only:** Midjourney has had no free trial since March 2023 (compute cost and trial abuse, `sources/raw/midjourney-techradar-free-trial.md`; plans not live-checked). Patreon is a fee on creator earnings, not a free-to-paid product ladder (`sources/raw/patreon-contrary.md`).
+**Coverage:** 22 tools. 14 fetched directly with `archive/tools/fetch_raw.py`; 6 needed the built-in browser on Eugene's Mac after a 403 or missing rendered prices (Perplexity, Kit, Canva, Gamma, plus price add-ons for VEED, Async/Podcastle, ChatGPT); Substack's page has no plan prices (revenue share only). Gaps: Gamma USD price, Canva Free-vs-Pro feature table, CapCut Free benefits ("See all benefits" collapsed), Captions free-plan card, VEED free-plan card, Perplexity free limits are "not in page text".
+**Out of the matrix, context only:** Midjourney has had no free trial since March 2023 (compute cost and trial abuse, `../../archive/raw/conversion/raw/midjourney-techradar-free-trial.md`; plans not live-checked). Patreon is a fee on creator earnings, not a free-to-paid product ladder (`../../archive/raw/conversion/raw/patreon-contrary.md`).
 **Note:** Podcastle now redirects to async.com (product shown as "Async"); Riverside's page carried a "staging environment" banner but is the live URL.
 
 ## 1. The matrix
@@ -81,19 +81,19 @@ Counts come from the page text only; "not in text" is not counted as a yes or no
 
 Dating rule: older than 2026-05-24 is History. Own-site articles are claims.
 
-- **beehiiv:** "The State of Paid Newsletters 2026" (beehiiv blog; fetched 2026-11-24, page undated, says 2025 data): paid subscription revenue on beehiiv $19M in 2025, up 138%; median free-to-paid conversion of a paid newsletter 0.62%, top 10% in finance 20%, sports median 1.93%; says the gap is "largely execution". About creators' funnels, not beehiiv's plans. `sources/raw/beehiiv-blog-state-paid-newsletters-2026.md`. Also a beehiiv guide "how to turn free readers into paying subscribers" (search result, not read). Nothing found on beehiiv converting its own free users.
-- **Substack:** 7 sources already read, see `companies/substack.md` (5-10% claim in going-paid guide, undated; 3% median per RGBI 2026-09-04; History 2019 to 2022).
-- **Kit:** `companies/kit.md`: Nathan Barry on going freemium (2019-12-30, History), ProductLed account (~2020), Sacra interview 2023-06-26 (History); Kit help center free-plan page dated 2026-09-23 (current).
-- **Notion:** `companies/notion.md`: First Round 2024-04-30 (activation signals), Engadget 2025-05 (AI bundled into Business), Carly 2026-06-30 (current, third party).
-- **Descript:** `companies/descript.md`: CEO interview 2025-12-13 and changelog 2025-09-24 (History); help-center legacy-plan Q&A.
-- **Gamma:** `companies/gamma.md`: SaaStr AI 2026 write-ups, a16z podcast 2025-11-11 (founder's list of packaging mistakes).
-- **Canva:** `companies/canva.md`: First Round 2021 and 2025-08-20 (History), TechCrunch 2026-02-18 ($4B revenue, 31M+ paid users).
-- **Lovable:** `companies/lovable.md`: blog 2026-06-13; Elena Verna at Stripe Sessions 2026 (freemium as marketing budget; double-digit conversion claimed).
-- **ChatGPT/OpenAI:** `companies/chatgpt-openai.md`: Go launch and ad plans, January 2026 (History).
-- **ElevenLabs:** RevenueCat Sub Club write-up, 2026-02-04 (before 2026-05-24, so History): ElevenReader moved from tokens and credits to selling listening time, "materially better conversion" (claimed, no numbers). `sources/raw/elevenlabs-revenuecat-subclub-2026.md`.
-- **Suno:** no company writing; Contrary Research (updated 2026-08-13, third party): 100M users and about 2M paid, $300M ARR as of Feb 2026, so about 2% paid share (our arithmetic). `sources/raw/suno-contrary.md`.
-- **Perplexity, ChatGPT conversion rates:** SaaStr (undated 2026) quotes ChatGPT 2 to 5% and Perplexity 2 to 3% (third party). `sources/raw/saastr-freemium-ai-edition.md`.
-- **Riverside, Runway, CapCut, Opus Clip, HeyGen, Captions, VEED, Async, Claude, Ghost (beyond 2017 ChartMogul story):** one search each, nothing from the company on free-to-paid; stopped. Ghost 2017-03-30 (History) is in `companies/light-passes.md`.
+- **beehiiv:** "The State of Paid Newsletters 2026" (beehiiv blog; fetched 2026-11-24, page undated, says 2025 data): paid subscription revenue on beehiiv $19M in 2025, up 138%; median free-to-paid conversion of a paid newsletter 0.62%, top 10% in finance 20%, sports median 1.93%; says the gap is "largely execution". About creators' funnels, not beehiiv's plans. `../../archive/raw/conversion/raw/beehiiv-blog-state-paid-newsletters-2026.md`. Also a beehiiv guide "how to turn free readers into paying subscribers" (search result, not read). Nothing found on beehiiv converting its own free users.
+- **Substack:** 7 sources already read, see `../../archive/conversion/companies/substack.md` (5-10% claim in going-paid guide, undated; 3% median per RGBI 2026-09-04; History 2019 to 2022).
+- **Kit:** `../../archive/conversion/companies/kit.md`: Nathan Barry on going freemium (2019-12-30, History), ProductLed account (~2020), Sacra interview 2023-06-26 (History); Kit help center free-plan page dated 2026-09-23 (current).
+- **Notion:** `../../archive/conversion/companies/notion.md`: First Round 2024-04-30 (activation signals), Engadget 2025-05 (AI bundled into Business), Carly 2026-06-30 (current, third party).
+- **Descript:** `../../archive/conversion/companies/descript.md`: CEO interview 2025-12-13 and changelog 2025-09-24 (History); help-center legacy-plan Q&A.
+- **Gamma:** `../../archive/conversion/companies/gamma.md`: SaaStr AI 2026 write-ups, a16z podcast 2025-11-11 (founder's list of packaging mistakes).
+- **Canva:** `../../archive/conversion/companies/canva.md`: First Round 2021 and 2025-08-20 (History), TechCrunch 2026-02-18 ($4B revenue, 31M+ paid users).
+- **Lovable:** `../../archive/conversion/companies/lovable.md`: blog 2026-06-13; Elena Verna at Stripe Sessions 2026 (freemium as marketing budget; double-digit conversion claimed).
+- **ChatGPT/OpenAI:** `../../archive/conversion/companies/chatgpt-openai.md`: Go launch and ad plans, January 2026 (History).
+- **ElevenLabs:** RevenueCat Sub Club write-up, 2026-02-04 (before 2026-05-24, so History): ElevenReader moved from tokens and credits to selling listening time, "materially better conversion" (claimed, no numbers). `../../archive/raw/conversion/raw/elevenlabs-revenuecat-subclub-2026.md`.
+- **Suno:** no company writing; Contrary Research (updated 2026-08-13, third party): 100M users and about 2M paid, $300M ARR as of Feb 2026, so about 2% paid share (our arithmetic). `../../archive/raw/conversion/raw/suno-contrary.md`.
+- **Perplexity, ChatGPT conversion rates:** SaaStr (undated 2026) quotes ChatGPT 2 to 5% and Perplexity 2 to 3% (third party). `../../archive/raw/conversion/raw/saastr-freemium-ai-edition.md`.
+- **Riverside, Runway, CapCut, Opus Clip, HeyGen, Captions, VEED, Async, Claude, Ghost (beyond 2017 ChartMogul story):** one search each, nothing from the company on free-to-paid; stopped. Ghost 2017-03-30 (History) is in `../../archive/conversion/companies/light-passes.md`.
 
 ## 5. Value ladder per tool (limit per tier, price, step multiplier)
 

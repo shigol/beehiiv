@@ -2,7 +2,7 @@
 
 - Date: 2025-04-09, 48:09. Included because it is the fullest text of Tyler on AI and SaaS defensibility; it predates the May 2025 cutoff.
 - URL: https://tditpodcast.transistor.fm/episodes/ceo-of-beehiiv-shares-his-secrets-on-building-a-startup-ep-18 ; transcript https://rss.beehiiv.com/podcasts/transcriptions/019d2b74-8269-7c96-b987-2e07632c9763.vtt
-- Raw: `raw/two-dads-ep18.vtt.md`, `raw/two-dads-ep18.txt.md`, show page `raw/two-dads-ep18-page.md`. Text status: full transcript (auto-caption), about 57K characters. No speaker labels.
+- Raw: `../../../archive/raw/founder-talks/two-dads-ep18.vtt.md`, `../../../archive/raw/founder-talks/two-dads-ep18.txt.md`, show page `../../../archive/raw/founder-talks/two-dads-ep18-page.md`. Text status: full transcript (auto-caption), about 57K characters. No speaker labels.
 
 ## Summary (mine, not quotes)
 - Moved from "defensive" to "the bigger risk is large users building their own tool with AI" rather than AI-built clones of beehiiv.

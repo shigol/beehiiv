@@ -1,6 +1,6 @@
 # Case funnel: facts and derived math
 
-Source: [Growth_PM_Case_study.pdf](Growth_PM_Case_study.pdf), the beehiiv Growth PM case ("directionally representative of a typical week, not exact"). All percentages below are computed from the case tables. No conclusions here: interpretations go in `insights-inbox/`.
+Source: [Growth_PM_Case_study.pdf](Growth_PM_Case_study.pdf), the beehiiv Growth PM case ("directionally representative of a typical week, not exact"). All percentages below are computed from the case tables. No conclusions here: interpretations go in `../archive/process/insights-inbox/`.
 
 ## The metric
 - North-star for the case: % of new users who publish a first non-test post (a real post sent or published to an audience, not a test email).

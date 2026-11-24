@@ -2,7 +2,7 @@
 
 Updated 2026-11-24 (thread "Deepen beehiiv expertise"): lines tagged [NEW, talks | Reddit | role | panel | metrics] come from `knowledge/founder/talks/`, `knowledge/market/sentiment/reddit.md`, `case/role.md`, `knowledge/panel/`, `knowledge/market/metrics.md`.
 
-Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 of 400 articles; images read for the 119 first-publish articles, 938 of 938), S2 (founder, 51 of 51 issues), S3 (releases, 35 of 35), S4 (CMO and market), and the onboarding walkthrough (4 screens, `knowledge/product/onboarding/`). Funnel math is in [funnel.md](funnel.md).
+Merged 2026-11-24 16:00 Tbilisi from `../archive/process/insights-inbox/` S1 (support center, 400 of 400 articles; images read for the 119 first-publish articles, 938 of 938), S2 (founder, 51 of 51 issues), S3 (releases, 35 of 35), S4 (CMO and market), and the onboarding walkthrough (4 screens, `knowledge/product/onboarding/`). Funnel math is in [funnel.md](funnel.md).
 
 **Anchor: [role.md](role.md)**, beehiiv's public Sr PM Growth posting. It names the three "aha" moments, agent-first onboarding via MCP, and "a scrappier onboarding that converts better beats a beautiful one". Its mapping to the clusters below, and to Tyler's AI stance, is in role.md.
 
@@ -23,7 +23,7 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 o
 | 10 | Leadership lens: how Tyler and Darren will hear it | all | all | H |
 | 11 | "Don't know what to write" (31% of the exit survey, the top reason) | create | no-exp, exploring | M |
 
-Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; too few subscribers 24% → 5; just exploring 19% → 4 and 10; editor or design complex 14% → 3; still setting up website or branding 12% → 4. Critique round 1 is in [critique.md](critique.md), open questions in [open-questions.md](open-questions.md).
+Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; too few subscribers 24% → 5; just exploring 19% → 4 and 10; editor or design complex 14% → 3; still setting up website or branding 12% → 4. Critique round 1 is in [critique.md](../archive/process/critique-insight-bank.md), open questions in [open-questions.md](open-questions.md).
 
 ## 1. Free plan lacks the AI help that correlates with publishing
 - [NEW, talks] Tyler, Aug 2026: "I don’t think AI writing is good at all, and I don’t think that many people enjoy reading it." In-app Copilot reached 10% of users in week one, aimed at "user education, debugging and analysis", not writing (H as his words: `knowledge/founder/talks/the-current-qa-2026-08.md`).
@@ -107,7 +107,7 @@ Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; t
 ## 10. Leadership lens
 - [NEW, role] Their taste line: "a scrappier onboarding that converts better beats a beautiful one that doesn't." Expected pace: "from a data insight to a hypothesis to a working prototype in a day". Values: "Maniacal sense of urgency", "User-obsessed" (H: `case/role.md`).
 - [NEW, talks] Tyler wants "outcome based marketing", not "new shiny feature"; core promise "grow faster and make more money"; "The ad network is going to be the story over the next two years. That’s our big bet." (H as his words).
-- [NEW, panel] Jake is very likely Jake Hurd, cofounder, a product.beehiiv.com release-notes author, leading one of the two email bets for Q1 2027. Shreya and Sisi are not public (`knowledge/panel/SUMMARY.md`).
+- [NEW, panel] Jake is very likely Jake Hurd, cofounder, a product.beehiiv.com release-notes author, leading one of the two email bets for Q1 2027. Shreya and Sisi are not public (`knowledge/panel/README.md`).
 - [NEW, metrics] beehiiv.com/about (read 2026-11-24): 188K+ publications, 509M+ readers, 129 employees; Tyler: 60K+ active users, 15-20K paying (about 25-35% of active); posting: "almost 100% YoY" growth near $50M annualized. Full table with dates and conflicts: `knowledge/market/metrics.md`.
 - **Tyler's words:** friction, "first impression", "the next hundred thousand people who sign up", ship at 90% and fix fast, AI as a 5x multiplier with headcount frozen. He wants numbers public and in dollars (S2, H). See `knowledge/founder/PHRASES.md`.
 - **Publishing is also acquisition:** every post carries "Powered by beehiiv", and the Recommendation Network needs a post in the last 60 days (S1, S2, M). A first post feeds Tyler's growth loop, not only conversion.

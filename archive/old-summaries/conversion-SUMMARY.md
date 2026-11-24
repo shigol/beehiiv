@@ -4,7 +4,7 @@ Version 2, 2026-11-24 18:01 Tbilisi. It replaces v1, which Eugene called "very h
 
 Evidence grades: A = controlled test, B = company-stated number with a base, C = claim without a number or base, D = observed on a live page, no outcome data. "Live" = pricing page read 2026-11-24.
 
-## 1. Where the fence sits, from live pages today (22 tools, [pricing-matrix.md](pricing-matrix.md))
+## 1. Where the fence sits, from live pages today (22 tools, [pricing-matrix.md](../../knowledge/conversion/pricing-matrix.md))
 1. **Kit lets free users sell; beehiiv makes them pay first.** Kit Free: up to 10,000 subscribers, paid newsletters and digital products at 3.5% + 30c, custom domain. beehiiv: paid subscriptions start at Lite ($49 at 1,000 subs, 0% take), free capped at 2,500. Ghost has no free plan and paid subscriptions start at Publisher ($29). Kit raised its free cap from 1,000 to 10,000 in Oct 2024 and its first paid plan from $29 to $39 (+34%) in Sept 2025. (D, live; dates secondary)
 2. **Gamma does not gate export.** Free exports PDF, PPTX, PNG and Google Slides. The fences are the badge, 10 slides per prompt (100 on Plus) and 400 credits that never refresh (200 more per referral, 2,000 max). (D, live)
 3. **Free credits that never come back are a deliberate pattern in AI tools.** Runway 125 once, Gamma 400 once, Async (ex-Podcastle) 10 for life against 450 a month on its first paid plan (45x). Descript switched its free AI credits from monthly to lifetime on 2025-09-24, while opening its AI agent to free users the same day. (D; Descript changelog)
@@ -41,9 +41,9 @@ Evidence grades: A = controlled test, B = company-stated number with a base, C =
 - **Trial vs freemium:** card-required trials convert about 30%, but up to 80% of people leave at the card screen, and per visitor the gap "gets wiped out" (Poyar).
 - **AI placement:** Duolingo moved AI down, Notion moved it up, and both claim revenue gains.
 
-Full list of 11: [critique.md](critique.md) §f.
+Full list of 11: [critique.md](../../knowledge/conversion/critique.md) §f.
 
 ## 5. Evidence quality
 - After the audit only 2 of 92 cards are grade A, and neither is software: a bookseller field test (hardback raised paperback revenue 8.9%) and an iOS games study. **No software company in the pool has a published controlled test.** 21 self-reported claims were graded down.
-- Coverage: about 106 of 134 listed sources read, 22 live pricing pages, 10 of 10 deep companies, 8 of 14 light companies. 92 cards sit in **62 pool rows** ([ideas/POOL.md](ideas/POOL.md)), with 9 patterns in [patterns.md](patterns.md).
-- Gaps: no dated first-hand view of how products help a beginner make their first thing (Eugene chose to skip sign-ups, 2026-11-24). YouTube and podcast transcripts were blocked. Detail: [GAPS.md](GAPS.md).
+- Coverage: about 106 of 134 listed sources read, 22 live pricing pages, 10 of 10 deep companies, 8 of 14 light companies. 92 cards sit in **62 pool rows** ([ideas/POOL.md](../../knowledge/conversion/ideas/POOL.md)), with 9 patterns in [patterns.md](../../knowledge/conversion/patterns.md).
+- Gaps: no dated first-hand view of how products help a beginner make their first thing (Eugene chose to skip sign-ups, 2026-11-24). YouTube and podcast transcripts were blocked. Detail: [GAPS.md](../../knowledge/conversion/GAPS.md).

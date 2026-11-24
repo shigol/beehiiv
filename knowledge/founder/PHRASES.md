@@ -24,7 +24,7 @@ How Tyler talks, so a pitch to him sounds native. Built 2026-11-24 from the 51 B
 | "riches in the niches" | Small focused newsletters make real money | [full-circle](https://mail.bigdeskenergy.com/p/full-circle) |
 | "the dog days became the golden days" | Survival story arc | [2m-mrr](https://mail.bigdeskenergy.com/p/2m-mrr), [untitled](https://mail.bigdeskenergy.com/p/untitled) |
 | "lock in", "#lockIn", "chop wood, carry water", "in the arena" | Work ethic | [sxsw-2026](https://mail.bigdeskenergy.com/p/sxsw-2026), [hacker-house-mexico](https://mail.bigdeskenergy.com/p/hacker-house-mexico), [saaspocalypse](https://mail.bigdeskenergy.com/p/saaspocalypse) |
-| "crushing the backlog" (X, Oct to Nov 2026) | 6-week sprint on core email and editor features, numbered public updates (#88-89 by day 32) | [X snapshot](raw/external/x-profile-logged-out-2026-11-24.md) |
+| "crushing the backlog" (X, Oct to Nov 2026) | 6-week sprint on core email and editor features, numbered public updates (#88-89 by day 32) | [X snapshot](../../archive/raw/founder/external/x-profile-logged-out-2026-11-24.md) |
 | "A+ company by hiring B+ talent", "no room for B players" | Talent density | [unconventional-thinking](https://mail.bigdeskenergy.com/p/unconventional-thinking), [untitled](https://mail.bigdeskenergy.com/p/untitled) |
 | "make stuff people want" | Advice to creators | [Kafka, Channels](https://pod.wave.co/podcast/channels-with-peter-kafka/substack-wants-to-become-a-social-network-beehiiv-wants-to-stay-invisible) |
 
@@ -37,4 +37,4 @@ How Tyler talks, so a pitch to him sounds native. Built 2026-11-24 from the 51 B
 6. Every issue ends with a pitch for beehiiv features or events; the newsletter is a product demo ("I'm building in public using the platform that I'm building" [2026](https://mail.bigdeskenergy.com/p/2026)).
 
 ## Words he does NOT use (observation, not a rule)
-In 51 issues he never discusses activation rate, first posts or time to first value by name. He talks about "paying customers who can't figure out how to use the platform", "first impression", "friction", "onboarding flow" and "the next hundred thousand people who sign up". A case pitched to him should translate funnel jargon into those words. (Measured by reading all 51 notes; a text search of the raw files for "activation" and "first post" is in [SUMMARY.md](SUMMARY.md).)
+In 51 issues he never discusses activation rate, first posts or time to first value by name. He talks about "paying customers who can't figure out how to use the platform", "first impression", "friction", "onboarding flow" and "the next hundred thousand people who sign up". A case pitched to him should translate funnel jargon into those words. (Measured by reading all 51 notes; a text search of the raw files for "activation" and "first post" is in [README.md](README.md).)

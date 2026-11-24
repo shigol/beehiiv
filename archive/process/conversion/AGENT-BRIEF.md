@@ -1,6 +1,6 @@
 # Brief for research agents (conversion stream)
 
-Read `knowledge/conversion/PLAN.md` first (sections 3 to 5: tiers, taxonomy, idea card fields, evidence grades).
+Read `archive/process/conversion/PLAN.md` first (sections 3 to 5: tiers, taxonomy, idea card fields, evidence grades).
 
 ## Rules
 1. Goal: a pool of free-to-paid conversion ideas with the reasoning (why it worked, conditions, when it fails, evidence). Not tactics to copy. Do NOT solve the beehiiv case or recommend experiments.

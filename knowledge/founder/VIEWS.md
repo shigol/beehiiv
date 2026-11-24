@@ -1,6 +1,6 @@
 # Tyler Denk: views by topic
 
-Built 2026-11-24. Facts and his stated positions only; interpretations for the case live in `case/insights-inbox/S2.md`. All quotes verbatim from the linked source.
+Built 2026-11-24. Facts and his stated positions only; interpretations for the case live in `archive/process/insights-inbox/S2.md`. All quotes verbatim from the linked source.
 
 ## 1. Creators
 - Who wins: multi-channel creators. "The most successful creators today are not just newsletter writers, or YouTubers, or podcasters." [forever-summer](https://mail.bigdeskenergy.com/p/forever-summer)
@@ -20,7 +20,7 @@ Built 2026-11-24. Facts and his stated positions only; interpretations for the c
 - Aug 2026: after setting up Resend, Customer.io and Klaviyo for his side project, "Our DNS setup and onboarding were both in need of some TLC"; outcomes listed as "a newly-optimized onboarding flow" and "a delightful DNS experience for users" [proud-padre](https://mail.bigdeskenergy.com/p/proud-padre).
 - Editor: "Our text editor used to be pretty mid." "the editor is one of the most important parts of the app. We hired someone to make it their top priority" [10-lessons-from-30m-arr](https://mail.bigdeskenergy.com/p/10-lessons-from-30m-arr). July 2026 shipped the Visual Editor (WYSIWYG, real-time collaboration): "We've built the best writing experience on the internet." [forever-summer](https://mail.bigdeskenergy.com/p/forever-summer)
 - Templates and starting: the bootcamp Starter Kit promises "set up your beehiiv newsletter in 20 minutes" and a repeatable format so you "never start from a blank page again" (note summary) [invite-2-week-bootcamp](https://mail.bigdeskenergy.com/p/invite-2-week-bootcamp).
-- Oct to Nov 2026: users asked for core email features; he publicly committed to "relentlessly shipping" core email features, "editor improvements", a reimagined website builder and QoL fixes for 6 weeks (X, Oct 19); 40 shipped in ~2 weeks [just-the-tip](https://mail.bigdeskenergy.com/p/just-the-tip); public updates #88-89 by day 32 [X snapshot](raw/external/x-profile-logged-out-2026-11-24.md).
+- Oct to Nov 2026: users asked for core email features; he publicly committed to "relentlessly shipping" core email features, "editor improvements", a reimagined website builder and QoL fixes for 6 weeks (X, Oct 19); 40 shipped in ~2 weeks [just-the-tip](https://mail.bigdeskenergy.com/p/just-the-tip); public updates #88-89 by day 32 [X snapshot](../../archive/raw/founder/external/x-profile-logged-out-2026-11-24.md).
 - He has not, in 12 months of issues, written about first-post rates, activation metrics or time to first send (text search of all 51 raw issues for "activation" finds only events and liquidation preferences).
 
 ## 3. AI and MCP

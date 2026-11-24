@@ -5,7 +5,7 @@ Dating rule (Eugene, 2026-11-24): "Current" = source on or after 2026-05-24 or l
 ## Business and pricing model
 AI presentations, documents, websites. Per-user subscription with monthly AI credits; Free, Plus, Pro, Ultra, Business.
 
-## Current (live-checked 2026-11-24, Gamma Help Center "upgrade" page, shown "Updated this week"; [raw](sources/raw/gamma-help-pricing.md))
+## Current (live-checked 2026-11-24, Gamma Help Center "upgrade" page, shown "Updated this week"; [raw](../../raw/conversion/raw/gamma-help-pricing.md))
 - Free: AI creations, AI agent, basic image models, up to 10 slides per prompt, 50k input tokens. AI credits do not refresh on Free; you earn 200 credits per referred friend, or by upgrading; up to 2,000 credits held at once; no cap on total earned.
 - Plus: 1,500 monthly credits, removes the "Made with Gamma" badge, advanced image models, up to 100 slides/prompt, 100k input tokens. Pro: 4,000 credits, API access, custom domains, viewer analytics, password protection. Ultra: 20,000 credits, newest models. Subscriptions are per user.
 - Levers visible on the page: non-refreshing free credits, referral-earned credits, badge removal, slide cap, analytics and domains as paid-only.

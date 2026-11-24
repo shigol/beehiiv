@@ -1,6 +1,6 @@
 # Source index: companies-creator (agent C)
 
-Raw files live in `knowledge/conversion/sources/raw/`. Dates are publication dates; 'undated' means the page showed none. Current-vs-history rule (Eugene, 2026-11-24): current = on or after 2026-05-24 or checked live 2026-11-24.
+Raw files live in `archive/raw/conversion/raw/`. Dates are publication dates; 'undated' means the page showed none. Current-vs-history rule (Eugene, 2026-11-24): current = on or after 2026-05-24 or checked live 2026-11-24.
 
 | company | tier | source | date | status | raw file |
 |---|---|---|---|---|---|

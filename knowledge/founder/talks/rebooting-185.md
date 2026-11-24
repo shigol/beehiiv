@@ -1,7 +1,7 @@
 # The Rebooting Show, Ep. 185: "Beehiiv's Tyler Denk on email's centrality" (host Brian Morrissey)
 
 - Date: about Oct to Nov 2025 (inferred: Tyler says "A year ago, we acquired a website builder called TypeDream" and "depending on when this launches, we are going to build web analytics", which shipped in the Nov 2025 winter release). Exact date not confirmed. Brian says beehiiv is the show's new headline sponsor and that he is an early investor and a recent switcher to beehiiv.
-- Source: auto-generated transcript (VTT). Raw: `raw/rebooting-185.vtt.md`; joined text: `raw/rebooting-185.txt.md`. No speaker labels; Tyler lines are inferred from context.
+- Source: auto-generated transcript (VTT). Raw: `../../../archive/raw/founder-talks/rebooting-185.vtt.md`; joined text: `../../../archive/raw/founder-talks/rebooting-185.txt.md`. No speaker labels; Tyler lines are inferred from context.
 - URL: https://rss.beehiiv.com/podcasts/transcriptions/019d466f-1a51-7967-8db4-2cab1bcf3d1c.vtt (episode page https://the-rebooting-show.captivate.fm/episode/trb-185-tyler-denk returned 404 when fetched)
 - Text status: full transcript (auto-caption), about 58K characters.
 
