@@ -2,7 +2,7 @@
 
 This is a deep read of the numbers in the [case PDF](../Growth_PM_Case_study.pdf). It is knowledge only. It proposes no experiments or solutions. Written 2026-11-24.
 
-The interactive web version is at https://claude.ai/artifact/L98AG4bfuYifUzmNiyQtZB (private to Eugene unless shared). Its source is [case-numbers.html](case-numbers.html), which holds the case tables and works out every figure from them when the page loads. The math is shown step by step in [CALCULATIONS.md](CALCULATIONS.md). The script is [calc.py](calc.py) and its output is [calc_output.txt](calc_output.txt). The seven charts are in [charts/](charts/), made by [charts.py](charts.py).
+The interactive web version is at https://claude.ai/artifact/CfBnmif1qxiPjYSf3pQosb (private to Eugene unless shared). It uses beehiiv's colors and fonts, described in [design-system.md](design-system.md). Its source is [case-numbers.html](case-numbers.html), which holds the case tables and works out every figure from them when the page loads. The math is shown step by step in [CALCULATIONS.md](CALCULATIONS.md). The script is [calc.py](calc.py) and its output is [calc_output.txt](calc_output.txt). The seven charts are in [charts/](charts/), made by [charts.py](charts.py).
 
 Each finding says where it comes from, in one of four ways. "From the case" means it is read straight from the PDF. "Arithmetic" means simple math on the case numbers. "Model" means it also needs one assumption, which is named. "Other research" means it comes from the rest of this repo, not from the case. Confidence is high for anything read or computed exactly, medium when one assumption is added, and low for models and scenarios.
 
