@@ -1,24 +1,39 @@
 # Releases: 12 months of product.beehiiv.com (2025-12-17 to 2026-11-20)
 
-35 of 35 release posts read, one note each in [notes/](notes/); 264 in-post images described. Grades: H = the release post says it, M = our count or reading.
+We read all 35 release posts and wrote one note for each in [notes/](notes/). We also described the 264 images inside them. Confidence is high when the release post says it. It is medium when it is our own count or reading.
 
-## Non-obvious findings
-1. **Only 1 of 35 releases is mainly about the first run:** the [Week of Oct 19, 2026 roundup](notes/2026-10-23_product-roundup-week-of-october-19-2026.md). It shipped the mobile editor, moved "Send test" next to Schedule because "We noticed people were publishing real posts just to test them", guided domain setup, faster import, and an onboarding guide inside Claude, ChatGPT and Grok ("help me set up my publication"). (H)
-2. **So "first non-test post" was polluted before 2026-10-19:** some real posts were tests. Any before/after comparison must split at that date. (H for the behaviour, M for the implication)
-3. **MCP went from read-only to publishing in 8 months:** v1 read-only, paid, waitlist (03-24) → v2 free for all (04-30) → write access (06-16, later paid only) → one-click connector in Claude and ChatGPT (09-29) → Grok (10-15) → onboarding guide (10-19) → schedule sends (11-06) → publish websites (11-19). MCP or AI is in 18 of 35 releases. (H dates, M count)
-4. **The in-app Agent:** launched as Copilot 07-16, renamed beehiiv Agent 08-20, memory and subagents 09-29, file attachments 11-13. Claimed usage: 6M+ requests (09-29), 8M+ tool calls (10-19). (H, claimed)
-5. **beehiiv's own demo says the blank page is solved.** The Write Access demo has Claude draft a whole newsletter from a one-line topic; the AI-written sample has the heading "The blank page is mostly solved" ([write-access-is-here](https://product.beehiiv.com/p/write-access-is-here)). This contradicts Tyler's "AI writing is not good". (H)
-6. **The Agent already has a pre-send check:** it reviews a draft and shows "Fix before sending" warnings (placeholder URLs, [IMAGE] text) (screenshots). (M)
-7. **"MCP Created" badge (2026-11-20)** marks posts made through AI clients, so first posts can now be cut by creation surface. (H)
-8. **New "first things" compete with the first post:** AI website (Dec 2025), free digital product as a lead magnet (Mar 2026), recommendations that bring subscribers before any send (Jul 2026), Tip Jar (Nov 2026, needs a paid plan and a website). (H, M for "compete")
-9. **AI already drafts from existing content:** digital products from posts (Aug), show notes and newsletter drafts from podcast transcripts (Oct). A brand-new writer has no content to start from. (H)
-10. **Editor timeline:** Visual Editor beta 07-16, stable 08-06 ("the best writing experience on the internet"), mobile editor 10-19, Review-page safety checks 10-19 and 11-13. Natural experiments for first-post rate. (H)
-11. **Recommendations claims:** 15M then nearly 20M subscriptions via recommendations; "recommenders 32x more likely to be recommended back". (H, claimed)
-12. **The April 2026 navigation change** ("Publish, Audience, Monetize, Grow") marks the move from newsletter tool to "the one platform you need to power your entire content business". (H)
-13. Tyler writes every release post himself ("I write each one of these updates myself") and tests features on his own newsletter first (Tip Jar earned $114). (H)
+## Findings that are not obvious
 
-## Open
-How does the case metric count a podcast episode, digital product, community post or website page? Did first-post rates move after 2026-08-06 (editor) or 2026-10-19 (mobile editor, test-send move)?
+1. **Only 1 of 35 releases is mainly about a new user's first steps.** It is the [roundup for the week of Oct 19, 2026](notes/2026-10-23_product-roundup-week-of-october-19-2026.md). It shipped the mobile editor. It moved "Send test" next to Schedule, because "We noticed people were publishing real posts just to test them". It also added guided domain setup, faster imports, and an onboarding guide inside Claude, ChatGPT and Grok ("help me set up my publication"). So in a year of shipping, the first run got one week of attention. _Confidence: high._
+
+2. **Before 2026-10-19, the metric counted some tests as real posts.** People published real posts just to test them. Any before-and-after comparison of the first-post rate must split the data at that date. _Confidence: high for the behaviour, medium for what it means for the metric._
+
+3. **The MCP connection went from read-only to publishing in 8 months.** MCP lets people use beehiiv from an AI assistant such as Claude. The first version was read-only, paid and behind a waitlist (2026-03-24). Version 2 was free for everyone (04-30). Write access came on 06-16 and later became paid only. A one-click connector in Claude and ChatGPT came on 09-29, and Grok on 10-15. The onboarding guide came on 10-19, scheduling sends on 11-06 and publishing websites on 11-19. MCP or AI appears in 18 of the 35 releases. _Confidence: high for the dates, medium for the count._
+
+4. **The in-app Agent grew fast.** It launched as Copilot on 07-16 and was renamed beehiiv Agent on 08-20. It got memory and helper agents on 09-29 and file attachments on 11-13. beehiiv claims more than 6 million requests by 09-29 and more than 8 million tool calls by 10-19. _Confidence: high that beehiiv said it, but the numbers are their claims._
+
+5. **beehiiv's own demo says the blank page is solved.** In the Write Access demo, Claude drafts a whole newsletter from a one-line topic. The AI-written sample even has the heading "The blank page is mostly solved" ([write-access-is-here](https://product.beehiiv.com/p/write-access-is-here)). This clashes with Tyler saying AI writing is not good. Any AI writing idea will meet both views on the panel. _Confidence: high._
+
+6. **The Agent already checks a draft before it is sent.** It reviews the draft and shows "Fix before sending" warnings, for example for placeholder links or leftover [IMAGE] text. We saw this in screenshots. _Confidence: medium._
+
+7. **Since 2026-11-20, an "MCP Created" badge marks posts made through AI assistants.** So first posts can now be split by where they were made. _Confidence: high._
+
+8. **New features keep adding things to do before the first post.** These include an AI website (Dec 2025), a free digital product to collect emails (Mar 2026), recommendations that bring in subscribers before any send (Jul 2026), and Tip Jar (Nov 2026, which needs a paid plan and a website). Each one is another "first thing" for a new user. _Confidence: high for the features, medium that they compete with the post._
+
+9. **AI can already draft from content a writer has.** It makes digital products from posts (Aug), and show notes and newsletter drafts from podcast transcripts (Oct). A brand-new writer has no content to start from, so these features do not help them. _Confidence: high._
+
+10. **The editor changed several times, which gives natural experiments.** The Visual Editor went into beta on 07-16 and became stable on 08-06, called "the best writing experience on the internet". The mobile editor came on 10-19. Safety checks on the Review page came on 10-19 and 11-13. Each date is a point where the first-post rate could be compared before and after. _Confidence: high._
+
+11. **beehiiv's claims about recommendations.** It says 15 million, then nearly 20 million subscriptions came through recommendations. It also says "recommenders 32x more likely to be recommended back". _Confidence: high that beehiiv said it, but these are their claims._
+
+12. **The April 2026 menu change shows a shift in strategy.** The new menu is "Publish, Audience, Monetize, Grow". It marks the move from a newsletter tool to "the one platform you need to power your entire content business". _Confidence: high._
+
+13. **Tyler writes every release post himself.** He says "I write each one of these updates myself". He tests features on his own newsletter first. For example, Tip Jar earned him $114. _Confidence: high._
+
+## Open questions
+
+How does the case metric count a podcast episode, a digital product, a community post or a website page? Did the first-post rate change after 2026-08-06 (the new editor) or after 2026-10-19 (the mobile editor and the Send test move)?
 
 ## Deep files
-[TIMELINE.md](TIMELINE.md) (newest first, tagged), [THEMES.md](THEMES.md), [notes/](notes/). Raw text, image descriptions and previews: [archive/raw/releases/](../../archive/raw/releases/) (image descriptions: [DESCRIPTIONS.md](../../archive/raw/releases/images/DESCRIPTIONS.md)).
+
+[TIMELINE.md](TIMELINE.md) lists releases newest first, with tags. Also see [THEMES.md](THEMES.md) and [notes/](notes/). The raw text, image descriptions and previews are in [archive/raw/releases/](../../archive/raw/releases/). The image descriptions are in [DESCRIPTIONS.md](../../archive/raw/releases/images/DESCRIPTIONS.md).
