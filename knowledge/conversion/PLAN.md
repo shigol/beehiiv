@@ -1,6 +1,6 @@
 # Plan: free-to-paid conversion knowledge base
 
-Status: **approved and running since 2026-11-24 17:35 Tbilisi.** Eugene, 17:32: "Investigate articles, videos, and anything on the topic of converting free to paid from the best companies" and use the Mobbin connector to look at the actual experience. Recommended defaults taken: full plan, company list as below, +1 tie-break kept.
+Status: **first pass complete 2026-11-24 18:30 Tbilisi** (started 17:35). Outputs: SUMMARY.md (v2), ideas/POOL.md (62 rows), pricing-matrix.md, patterns.md, critique.md, GAPS.md, recall-test.md. Eugene, 17:32: "Investigate articles, videos, and anything on the topic of converting free to paid from the best companies" and use the Mobbin connector to look at the actual experience. Recommended defaults taken: full plan, company list as below, +1 tie-break kept.
 Thread: "Plan free-to-paid conversion research". Eugene, 2026-11-24: "I'm not a big fan of just copy-pasting tactics. I just want us to have a pool of ideas... hopefully those that score more are AI-native companies, creator economy companies."
 
 ## 1. Goal and limits

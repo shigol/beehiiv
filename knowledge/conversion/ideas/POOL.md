@@ -1,6 +1,6 @@
 # Idea pool (merged)
 
-Built 2026-11-24 (CP1, synthesis agent) from 85 idea cards: A01-A20 (AI companies), C01-C25 (creator companies), P01-P27 (practitioners, benchmarks, academic), M01-M13 (product screens). Duplicates across prefixes are merged into one row. **85 cards became 55 rows.** No card was deleted; each card now ends with a "CP1" line naming its row.
+Built 2026-11-24 (CP1, synthesis agent) from 85 idea cards: A01-A20 (AI companies), C01-C25 (creator companies), P01-P27 (practitioners, benchmarks, academic), M01-M13 (product screens). Duplicates across prefixes are merged into one row. **85 cards became 55 rows; 7 pricing cards (X01-X07) added after CP1 as I56-I62, 62 rows in all.** No card was deleted; each card now ends with a "CP1" line naming its row.
 
 **This is a sorting aid, not a pick list.** Knowledge phase only (Eugene, 2026-11-24): the transfer tag says which `case/insights.md` cluster an idea touches, nothing more.
 
@@ -84,3 +84,16 @@ Rule: a result with no number, or a number with no base (no denominator, sample 
 - Single-card rows stay single because no other card shares the mechanism.
 - **I10 vs I23:** C16 (followers become free members) stays apart from C17/M12/M13 (cancel becomes a downsize) because the stage differs.
 - Opposite moves on the same lever are **not** merged, so the contradiction stays visible: C04 (AI down to the core tier) vs A13 (AI up to a higher tier); P08 (paywall early) vs P19 (paywall after the magic moment); P21 (friction filters) vs P22 (ungated).
+
+## Added after CP1: pricing matrix cards (2026-11-24)
+From [pricing-matrix.md](../pricing-matrix.md) (22 tools, live pages 2026-11-24). Not merged into rows above because each is a distinct packaging fence. Scored with the same formula.
+
+| Id | Cards | Idea | Stage | Mechanism | Ev | Transfer (clusters) | Effort | Company type | Score |
+|---|---|---|---|---|---|---|---|---|---|
+| I56 | X06 | Monetization free with a fee (Kit 3.5%+30c, Substack 10%) vs gated behind a paid plan (beehiiv Lite $49, Ghost Publisher $29) | upgrade moment | limits and packaging | D | H (5, 1) | M | creator | 4 |
+| I57 | X01 | Watermark or branding removal as the first paid unlock (6 of 8 video tools) | upgrade moment | limits and packaging | D | M (10) | S | AI-native, creator | 3 |
+| I58 | X02 | Free credits granted once, never renewed (Runway 125, Gamma 400, Async 10, Descript AI since 2025-09) | first value → upgrade | show premium value | D | M (1) | S | AI-native | 3 |
+| I59 | X03 | Renewing free allowance sized as a share of the first paid plan (Suno 60%, Opus 40%, ElevenLabs 33%, Lovable 23%) | habit → upgrade | limits and packaging | D | M (1) | S | AI-native | 3 |
+| I60 | X04 | Rights fence: free for personal use, paid for commercial (Suno, ElevenLabs) | upgrade moment | limits and packaging | D | M (5) | S | AI-native | 3 |
+| I61 | X07 | Price in the user's unit, not credits (ElevenReader listening time) | payment | reduce effort | C | L (none) | S | AI-native | 3 |
+| I62 | X05 | Same credits, features priced at the next tier (Lovable Business $50 = Pro's 100 credits) | expansion | limits and packaging | D | L (none) | S | AI-native | 2 |
