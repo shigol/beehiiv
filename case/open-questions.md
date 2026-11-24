@@ -23,3 +23,6 @@ Ordered by how much each answer would change the case. "Who answers" says where 
 16. What lifecycle emails does a new signup receive in the first 14 days? *The +1 inbox, once signup completes.*
 17. Can a post be written and sent on mobile web today? *Mobile walkthrough.*
 18. What never-publishers say in public. Reddit is now covered (32 threads, [sentiment](../knowledge/market/sentiment/README.md)) but self-selected; never-publishers rarely post. *Interviews or the exit survey.*
+
+## Data-team questions from the case-data analysis
+Ten specific asks (segment-level 8.4x, pay-before-publish share, publish rate by signup device, bases of the 1.6x, 1.3x and 3x, exit-survey design, and more) are in [data/README.md](data/README.md#questions-for-the-data-team).

@@ -42,6 +42,17 @@ Three things go with higher publishing, but none of them is proven to cause it. 
 
 beehiiv asked 1,200 people who did not publish why. 31% did not know what to write. 24% had too few subscribers. 19% were just exploring. 14% found the editor or design too complex. 12% were still setting up the website or branding.
 
+### What the case numbers really say ([case/data](case/data/README.md))
+
+These come from arithmetic on the case numbers. The ones marked "model" also assume one shared gap inside each user group.
+- About a third of the 8.4 times gap comes from who signs up. If publishing did nothing, the mix of groups alone would still give publishers 2.2 times the paid rate, because migrators both publish and pay the most. Against people who sent a test but never published, the gap is 5.2 times. Confidence: high.
+- One in three new paying users never published (150 of 447 a week). Migrators are 15% of signups but bring 56% of new paying users (250 of 447). Confidence: high.
+- The median migrator's first send goes to 4,800 subscribers, almost twice the Free plan's limit of 2,500. So part of their "publish, then pay" link is a plan limit. Confidence: medium.
+- People with no experience fall furthest behind at the last step, between a test send and a real publish (51% go on, against 64% of experienced writers). Each week 1,500 people send a test and never publish. Confidence: high.
+- Just starting a post already goes with 2.2 times the average publishing rate, and finishing onboarding with 1.6 times. So the template (1.6 times) and AI (1.3 times) lifts may be smaller than plain survivorship, if they are compared with all signups. Confidence: high for the baselines.
+- One extra no-experience publisher is worth about a third of what the 8.4 times suggests (model). 319 more of them a week means about 800 more paying users and $0.5 million a year, not 2,300. A smaller lift among migrators (108 more a week) brings more revenue, about $1.8 million. Confidence: low.
+- Only 3.4% of people who have not published by day 14 ever do. Moving 5% of signups between groups moves the overall rate by half a point to 1.6 points with no product change. Confidence: high.
+
 ## 3. The 15 sharpest findings
 
 1. **The default path for a first post fails for a writer with no subscribers.** The audience setting defaults to "Email and web", sent to all free subscribers. If the email audience is empty, beehiiv "blocks the post from publishing or scheduling and shows an error". The help docs say to untick email and publish to the web only. This matters because the median new writer has just 12 subscribers at the first send. We have not seen the error message ourselves. _Confidence: high for the rule. Source: [product](knowledge/product/README.md)._

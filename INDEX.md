@@ -11,6 +11,7 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 ## case/ (the assignment)
 - [Growth_PM_Case_study.pdf](case/Growth_PM_Case_study.pdf): the case itself.
 - [funnel.md](case/funnel.md): every number in the case, split by user group, with what-if sums.
+- [data/README.md](case/data/README.md): a deep read of the case numbers. Step-by-step rates, the 8.4 times gap taken apart, sizing, what the data does not say, questions for the data team, and 7 charts. The math is in [data/CALCULATIONS.md](case/data/CALCULATIONS.md).
 - [insights.md](case/insights.md): the insight bank. It has 11 themes, each graded for confidence. This is the core file.
 - [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth. It is quoted and linked to the themes.
 - [open-questions.md](case/open-questions.md): 18 open questions, ranked, with who could answer each one.

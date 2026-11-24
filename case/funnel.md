@@ -1,6 +1,6 @@
 # Case funnel: facts and derived math
 
-Source: [Growth_PM_Case_study.pdf](Growth_PM_Case_study.pdf), the beehiiv Growth PM case ("directionally representative of a typical week, not exact"). All percentages below are computed from the case tables. Interpretations are in [insights.md](insights.md).
+Source: [Growth_PM_Case_study.pdf](Growth_PM_Case_study.pdf), the beehiiv Growth PM case ("directionally representative of a typical week, not exact"). All percentages below are computed from the case tables. Interpretations are in [insights.md](insights.md). **The deep analysis of these numbers (step rates, the 8.4x taken apart, sizing, what the data does not say, charts) is in [data/README.md](data/README.md).**
 
 ## The metric
 - North-star for the case: % of new users who publish a first non-test post (a real post sent or published to an audience, not a test email).
@@ -8,27 +8,27 @@ Source: [Growth_PM_Case_study.pdf](Growth_PM_Case_study.pdf), the beehiiv Growth
 - Test-only users convert at 3.0% (45 of 1,500); never-sent users at 1.6% (105 of 6,600).
 
 ## Funnel by intent (weekly, 10,000 signups)
-| Segment | Signups/wk | Onboarded | Created (of onboarded) | Published (of signups) | Published (of created) | Not published after creating | Paid (of signups) | Paid ARPU | Publishers x ARPU ($/wk proxy) |
-|---|---|---|---|---|---|---|---|---|---|
-| No experience | 5,300 | 64% | 68% | 14.0% | 32% | 1,562 | 2.0% | $49 | 36,260 |
-| Experienced | 1,400 | 70% | 77% | 25.0% | 46% | 408 | 5.5% | $82 | 28,700 |
-| Migrating | 1,500 | 80% | 88% | 46.0% | 66% | 360 | 16.7% | $118 | 81,420 |
-| Business / brand | 500 | 60% | 67% | 14.0% | 35% | 130 | 1.6% | $135 | 9,450 |
-| Just exploring / skipped | 1,300 | 40% | 50% | 3.8% | 19% | 210 | 0.5% | $45 | 2,250 |
+| Segment | Signups/wk | Onboarded | Created (of onboarded) | Published (of signups) | Published (of created) | Not published after creating | Paid (of signups) | Paid ARPU |
+|---|---|---|---|---|---|---|---|---|
+| No experience | 5,300 | 64% | 68% | 14.0% | 32% | 1,562 | 2.0% | $49 |
+| Experienced | 1,400 | 70% | 77% | 25.0% | 46% | 408 | 5.5% | $82 |
+| Migrating | 1,500 | 80% | 88% | 46.0% | 66% | 360 | 16.7% | $118 |
+| Business / brand | 500 | 60% | 67% | 14.0% | 35% | 130 | 1.6% | $135 |
+| Just exploring / skipped | 1,300 | 40% | 50% | 3.8% | 19% | 210 | 0.5% | $45 |
 
 ## Funnel by product
-| Segment | Signups/wk | Onboarded | Created (of onboarded) | Published (of signups) | Published (of created) | Not published after creating | Paid (of signups) | Paid ARPU | Publishers x ARPU ($/wk proxy) |
-|---|---|---|---|---|---|---|---|---|---|
-| Newsletter | 7,800 | 66% | 76% | 21.8% | 44% | 2,200 | 4.9% | $91 | 154,700 |
-| Podcast | 900 | 52% | 62% | 10.6% | 33% | 195 | 3.8% | $112 | 10,640 |
-| Digital products | 1,300 | 58% | 50% | 8.1% | 28% | 275 | 2.5% | $125 | 13,125 |
+| Segment | Signups/wk | Onboarded | Created (of onboarded) | Published (of signups) | Published (of created) | Not published after creating | Paid (of signups) | Paid ARPU |
+|---|---|---|---|---|---|---|---|---|
+| Newsletter | 7,800 | 66% | 76% | 21.8% | 44% | 2,200 | 4.9% | $91 |
+| Podcast | 900 | 52% | 62% | 10.6% | 33% | 195 | 3.8% | $112 |
+| Digital products | 1,300 | 58% | 50% | 8.1% | 28% | 275 | 2.5% | $125 |
 
 ## Equation
 Published % = sum over segments of share x P(onboard) x P(create | onboard) x P(publish | create). The steps aren't strictly sequential: some users publish without a test send, and some pay without publishing.
 
 ## What-if arithmetic (not recommendations)
 | If... | Extra publishers/wk | Overall publish % |
-|---|---|---|
+|---|---|
 | Baseline | 0 | 19.0% |
 | No-experience publish-given-create rises from 32% to the experienced rate (46%) | ~318 | 22.2% |
 | No-experience onboarding rises from 64% to 70%, rest of funnel unchanged | ~69 | 19.7% |
