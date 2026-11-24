@@ -73,3 +73,7 @@ Every number still recomputes against the PDF. Three problems were left, and all
 - Wrong: the note said scenario B stays first on paying users after its correction. It does not. Corrected, B is about 1,110 paying users, behind migrators (1,280) and ahead of no-experience publishing (807).
 - Misleading: the sizing chart still plotted B's uncorrected model, 1,335 paying users, which put B above migrators. The page, calc.py, CALCULATIONS.md, the area README and the static sizing chart now all use the corrected model: 1,110 fully caused, 555 half caused, $1.18M and $0.59M.
 - Minor: one hover card still said test-only users "got within one click of publishing". It now matches the hero card: "They sent a test but did not publish."
+
+## Sixth pass: the reviewer confirms version 6
+
+All three round-3 fixes held, and nothing else depended on B's old numbers. One minor problem was left. The correction compared test-only users with all non-publishers (k = 1.62). But test-only users include more migrators (17% against 10%), so their group mix alone predicts 2.32%, and they pay 1.29 times that. With k = 1.29, B is about 1,230 paying users and $1.31M fully caused, and 615 and $0.65M half caused. That puts B level with E (1,280) within the model's error, so the page no longer says B is behind E. Page, calc.py, CALCULATIONS.md, README and the sizing chart are updated.

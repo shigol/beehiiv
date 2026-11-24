@@ -89,11 +89,12 @@ A. No experience: publish|create 32% -> 46% (Experienced level): +319 publishers
    naive gap (13.8 points)       : + 43.9 paid/wk, + 2,285/yr, +$1.34M ARR/yr (ARPU $49, no churn)
    segment model, fully causal   : + 15.5 paid/wk, +   807/yr, +$0.47M ARR/yr (ARPU $49, no churn)
    segment model, half causal    : +  7.8 paid/wk, +   403/yr, +$0.24M ARR/yr (ARPU $49, no churn)
+   test-only users pay 1.29 times what their group mix predicts
 
 B. 20% of the 1,500 test-only users publish (split like the minimum test-only mix): +300 publishers/wk = +15,600/yr; overall publish rate 19.0% -> 22.0%
    naive gap (12.6 points)       : + 37.9 paid/wk, + 1,971/yr, +$1.67M ARR/yr (ARPU $70, no churn)
-   segment model, fully causal   : + 21.4 paid/wk, + 1,110/yr, +$1.18M ARR/yr (ARPU $88, no churn)
-   segment model, half causal    : + 10.7 paid/wk, +   555/yr, +$0.59M ARR/yr (ARPU $88, no churn)
+   segment model, fully causal   : + 23.6 paid/wk, + 1,230/yr, +$1.31M ARR/yr (ARPU $88, no churn)
+   segment model, half causal    : + 11.8 paid/wk, +   615/yr, +$0.65M ARR/yr (ARPU $88, no churn)
 
 C. No experience onboarding 64% -> 70%: +72 publishers/wk = +3,757/yr; overall publish rate 19.0% -> 19.7%
    naive gap (13.8 points)       : + 10.0 paid/wk, +   518/yr, +$0.30M ARR/yr (ARPU $49, no churn)

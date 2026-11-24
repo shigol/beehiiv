@@ -351,7 +351,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
         <li>The model finds one number r so that, inside every group, publishers pay r times as often as non-publishers and the 297 paying publishers come out exactly. r = <span data-f="rExact"></span>.</li>
         <li>"Where they stop" assumes each case column is part of the one before it. The case does not confirm this, and its 6,600 "never sent anything" cannot check it, because the stages add up to 6,600 either way.</li>
         <li>The 2.2 (if publishing did nothing) and the 4.7 (the model) rest on different assumptions, so they don't multiply to 8.4. Under the model, group mix explains 8.4 divided by 4.7, about 1.8 times. Five broad groups can only show part of who-signs-up effects, so the true share of the gap from selection may be larger.</li>
-        <li>Scenario B moves test-only users, who already pay 3.0%, so its headline uses a gap of 12.6 points, not 13.8. Its model leg assumes they already pay 1.6 times their group's average non-publisher rate, as test-only users do overall (3.0% against 1.85%). So each one gains less than a typical non-publisher would: about 1,110 paying users and $1.18M, not the 1,335 and $1.42M an average non-publisher would give. On the model, that puts B behind E and ahead of A.</li>
+        <li>Scenario B moves test-only users, who already pay 3.0%, so its headline uses a gap of 12.6 points, not 13.8. Their group mix alone predicts they pay 2.3%, so they pay about 1.3 times that. The model leg assumes each one keeps that edge, so each gains less than a typical non-publisher would: about 1,230 paying users and $1.31M, not the 1,335 and $1.42M a typical non-publisher would give. On paying users that puts B level with E, within the model's error, and well ahead of A.</li>
         <li>The case's table rounds the non-publisher rate to 1.9%. The text uses 1.85%. With 1.9% the gap is 8.2.</li>
         <li>Full write-up and script: case/data in the shigol/beehiiv repository.</li>
       </ul>
@@ -425,7 +425,9 @@ const SCEN = [
   { id: 'C', short: 'No experience onboarding, 64% to 70%', label: 'No experience: 70% finish onboarding (now 64%)', add: [[noexp, noexp.signups * 0.70 * (noexp.created / noexp.onb) * (noexp.pub / noexp.created) - noexp.pub]] }
 ].map((sc) => {
   const pubs = d3.sum(sc.add, (a) => a[1]);
-  const adj = sc.base != null ? (R - sc.base / nonRate) / (R - 1) : 1; // B's users already pay above their group's average, so they gain less
+  // B's users already pay 3.0%, about 1.3 times what their group mix predicts, so each gains a(R - k), not a(R - 1)
+  const k = sc.base != null ? sc.base / (d3.sum(sc.add, (a) => a[1] * a[0].marg / (R - 1)) / pubs) : 1;
+  const adj = (R - k) / (R - 1);
   const mp = d3.sum(sc.add, (a) => a[1] * a[0].marg) * 52 * adj;
   const mrev = d3.sum(sc.add, (a) => a[1] * a[0].marg * a[0].arpu) * 52 * 12 * adj;
   const arpuPub = d3.sum(sc.add, (a) => a[1] * a[0].arpu) / pubs; // the headline gives every new publisher the same lift, so weight revenue by publishers
