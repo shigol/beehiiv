@@ -27,5 +27,10 @@ Researched 2026-11-24. Facts only. Raw extracts in raw/ (summarized by the fetch
 ## Why new users don't publish
 - Nothing found in the pages read.
 
+## Update 2 (gap fill, 2026-11-24)
+- Direct fetch of help.kit.com, kit.com/pricing, kit.com/ai and kit.com/signup returned HTTP 403, so the Kit raw files remain WebFetch summaries (labelled so in their headers) and the Getting-started collection and signup form could not be read.
+- Broadcast checklist-like flow already captured above; Kit's own page says "Version history is available only on paid plans" and Creator-plan broadcasts lock while a teammate edits (raw/kit-broadcasts.md).
+- beehiiv's claims about Kit (not Kit's own): Kit takes 0.6% of paid sales; Sponsor Network needs 10,000+ subscribers, weekly sending, exclusivity and a 23.5% cut; migration to beehiiv "about 15 minutes". Source: https://www.beehiiv.com/comparisons/kit
+
 ## Not verified
 - Signup, in-app onboarding, welcome emails, mobile app, whether free-plan accounts need a verified sender/domain before first send, pricing page promo ("Offer ends Dec. 1") is time-bound.

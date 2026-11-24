@@ -28,5 +28,12 @@ Researched 2026-11-24. Facts only. Raw extracts in raw/ (summarized by the fetch
 ## Why new users don't publish
 - Nothing found in the pages read.
 
+## Update 2 (gap fill, 2026-11-24; raw files fetched verbatim)
+- Fees: "Substack's platform fee is 10%"; Stripe 2.9% + $0.30 per transaction plus 0.5% recurring billing fee; "Publishing is free on Substack if your content is free, no matter how many subscribers you have." Source: https://faq.substack.com/p/how-do-paid-subscriptions-on-substack (raw/substack-paid-subs.md; article dated Nov 24, 2022, may be stale)
+- Paid timing: "Some writers turn on paid subscriptions the day they set up their Substack... Others wait until... a thousand subscribers." Every Substack must have a Monthly and Annual plan once paid is on; Stripe setup "about five minutes". Once paid is on, the Publish page offers Everyone / Paid only / Free only / Founding only. Same source.
+- Preview and test: "Preview" button in the editor shows email vs web, desktop vs mobile, free vs paid; "Secret draft link" and "Send test email" sit in the preview screen's "Test" menu. Source: https://on.substack.com/p/product-news-tools-updates (Feb 2022 product post; may be stale)
+- Substack's own claim: "publications that paywall at least some of their content make on average five times as much revenue" as fully free ones. Source: paid-subs URL above.
+- Still unverified: scheduling, mobile app publishing flow, AI help. support.substack.com returned HTTP 403 to direct fetch (including the cost and test-email articles); the cost article title surfaced only via search.
+
 ## Not verified
 - Editor features, test email/preview, schedule option, AI help, mobile publishing flow, in-product onboarding screens, welcome emails, Substack's 10% fee (not on pages read). Searches only surfaced guides, not Substack support articles on these. No account was created.

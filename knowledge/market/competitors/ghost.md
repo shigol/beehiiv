@@ -27,5 +27,11 @@ Researched 2026-11-24. Facts only. Raw extracts in raw/ (summarized by the fetch
 ## Why new users don't publish
 - Nothing found in the pages read.
 
+## Update 2 (gap fill, 2026-11-24; raw files fetched verbatim)
+- Help center "Sending email newsletters": "You're ready to send your first newsletter! Inside your post, click Preview... Web, Mobile, Email, and Social"; test newsletter to yourself; "click Publish to decide who to deliver it to based on member status or specific groups." Email delivery "is handled for you" on Ghost(Pro). Source: https://ghost.org/resources/sending-email-newsletters
+- Help center topic list shows separate articles for Welcome emails, Welcome pages, Free trials, Importing members, Connecting Stripe, Creating paid tiers, Publishing and scheduling. Source: https://ghost.org/help/publishing-content (raw/ghost-help-publishing-content.md; article bodies for these not individually read, apart from this one-line summary: "Previewing, publishing and scheduling content is accessed from the top of the editor... publish a post, deliver as an email newsletter, or both.")
+- So scheduling exists (the Publishing and scheduling article), confirmed by title and summary only.
+- beehiiv's claims about Ghost (not Ghost's own): "Ghost has no free plan; you get a 14-day trial"; at 10K subscribers Ghost $88/mo vs beehiiv $119/mo. Source: https://www.beehiiv.com/comparisons/ghost
+
 ## Not verified
 - Actual signup screens, welcome emails, drafts/scheduling docs (docs.ghost.org/publishing did not cover them), Ghost help-center articles on publishing options, trial length.
