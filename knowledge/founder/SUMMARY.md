@@ -7,14 +7,14 @@ Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start he
 |---|---|---|
 | Big Desk Energy issues, 2025-11-25 to 2026-11-17 | 51 of 51 | 50 in the sitemap + 1 RSS-only promo. Raw text and one note each. 30 fetched via the Mac browser; hashes match the browser copy 30 of 30 |
 | Quotes in issue notes | 372 of 373 verbatim | 1 differs only by a stray space in the source |
-| Quotes in synthesis files | 166 of 166 verbatim | `python3 -I scripts/check_synthesis_quotes.py` |
+| Quotes in synthesis files | 173 of 173 verbatim | `python3 -I scripts/check_synthesis_quotes.py` |
 | Interviews and articles | 5 read | TechCrunch (Nov 2025), Press Gazette (Feb 2026), Sounds Profitable (Apr 2026), Peter Kafka's Channels transcript (Jul 2026), Feed Me (Dec 2024, partly paywalled) |
 | X, most-engaged posts last 90 days | **gap** | Logged-out X shows only the pinned post + 5 recent posts ([snapshot](raw/external/x-profile-logged-out-2026-11-24.md)). Ranking by engagement needs a signed-in X session in the browser pane. Third-party X readers were blocked by the safety classifier |
 | Audio podcasts (Prof G, Mixergy, The Peel, Founders Journal, etc.) | not read | Audio-only or older than 12 months; low value against cost |
 
 ## What matters most about Tyler
 1. **He is a product CEO first.** Runs product himself, answers support tickets, dogfoods via his own 131K-reader newsletter, and treats product velocity as the company's DNA (from late cofounder Andrew Platkin). [BELIEFS §1-2](BELIEFS.md)
-2. **Creator sovereignty is his ideology and his competitive weapon**: owned audience, no take rate ("Ever."), no lock-in, open APIs. Substack (Amazon, social feed, 10% cut) and Patreon are the foils; beehiiv is "the Shopify of the creator economy". [VIEWS §4](VIEWS.md)
+2. **Creator sovereignty is his ideology and his competitive weapon**: owned audience, no take rate (never, he says), no lock-in, open APIs. Substack (Amazon, social feed, 10% cut) and Patreon are the foils; beehiiv is "the Shopify of the creator economy". [VIEWS §4](VIEWS.md)
 3. **AI is a 2026 conversion story** for him personally and the company: MCP first among newsletter platforms (Mar), in-app Agent (Jul), 5x output per employee expectation, headcount frozen. [VIEWS §3](VIEWS.md)
 4. **Breadth vs core tension is live right now**: after a year of adding website, products, podcasts, community and ads, users say beehiiv does too much; since Oct 2026 he has publicly refocused on core email and editor features. [THEMES](THEMES.md)
 5. **Growth is his named weak spot** (Oct 2026): product and engineering are "cracked", growth and marketing are not; old channels have stopped working. [founder-death-spiral](https://mail.bigdeskenergy.com/p/founder-death-spiral)
@@ -24,10 +24,10 @@ Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start he
 ## What matters for first-post activation
 1. Tyler has not written about first-post or activation metrics in 12 months; his nearest words are "first impression", "friction", and customers "who can't figure out how to use the platform". Pitch in those words. ([PHRASES](PHRASES.md))
 2. He already cares about the parts that touch a first post: he hired an editor owner after calling the old editor "pretty mid", shipped the Visual Editor (Jul 2026), reworked onboarding and DNS (Aug 2026), and runs a core-email and editor backlog sprint now (Oct to Nov 2026).
-3. His own early activation play was white-glove (approve, follow, personal note); his AI adoption play was "first a-ha moment".
-4. His beliefs give ready arguments against the exit-survey blockers: small lists earn real money (counter to "too few subscribers"); repeatable formats and "never start from a blank page" (counter to "don't know what to write"); the Agent/MCP is an existing bet for AI drafting.
+3. His own early activation play was white-glove (approve, follow, personal note); his AI adoption play was getting people to their first "a-ha" moment.
+4. His beliefs give ready arguments against the exit-survey blockers: small lists earn real money (counter to the too-few-subscribers exit reason); repeatable formats and "never start from a blank page" (counter to the don't-know-what-to-write reason); the Agent/MCP is an existing bet for AI drafting.
 5. Mobile creation is absent from his writing; the mobile-signup vs desktop-publish gap would be news to this narrative.
-6. Constraints he would apply: ship in days not months, no new headcount, must fit "newsletter is the core" and his moat story (velocity, no take rate, open, AI infrastructure).
+6. Constraints he would apply: ship in days not months, no new headcount, must fit "We're a newsletter platform first and foremost" and his moat story (velocity, no take rate, open, AI infrastructure).
 
 ## Open questions (for the panel or later streams)
 1. What are the two email-focused cofounder bets launching early Q1 2027 (Ben and Jake)? Could they overlap a first-post experiment? ([hacker-house-mexico](https://mail.bigdeskenergy.com/p/hacker-house-mexico))
