@@ -7,7 +7,7 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 o
 ## At a glance
 | # | Cluster | Funnel step | Segments most affected | Strength |
 |---|---|---|---|---|
-| 1 | Free plan lacks the AI help that correlates with publishing | create | no-exp, exploring | H |
+| 1 | Free plan lacks the AI help that correlates with publishing | create | no-exp, exploring | gating H, effect L |
 | 2 | Gates and trust checks before value | signup to publish | all, importers | M |
 | 3 | The first post is a 5-tab journey | create to publish | no-exp | H |
 | 4 | Breadth pulls new users away from the post | onboarding | no-exp, business | M |
@@ -17,6 +17,9 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 o
 | 8 | Human help works, but free users can't reach it | onboarding | no-exp, migrating | M |
 | 9 | Migrators: high intent, long setup | onboarding | migrating | H |
 | 10 | Leadership lens: how Tyler and Darren will hear it | all | all | H |
+| 11 | "Don't know what to write" (31% of the exit survey, the top reason) | create | no-exp, exploring | M |
+
+Exit-survey map (n=1,200 non-publishers): don't know what to write 31% → 11; too few subscribers 24% → 5; just exploring 19% → 4 and 10; editor or design complex 14% → 3; still setting up website or branding 12% → 4. Critique round 1 is in [critique.md](critique.md), open questions in [open-questions.md](open-questions.md).
 
 ## 1. Free plan lacks the AI help that correlates with publishing
 - The case says AI in the first draft gives 1.3x publishing, and MCP-assisted onboarding gives 3x ([funnel.md](funnel.md)).
@@ -84,9 +87,19 @@ Merged 2026-11-24 16:00 Tbilisi from `insights-inbox/` S1 (support center, 400 o
 
 ## 10. Leadership lens
 - **Tyler's words:** friction, "first impression", "the next hundred thousand people who sign up", ship at 90% and fix fast, AI as a 5x multiplier with headcount frozen. He wants numbers public and in dollars (S2, H). See `knowledge/founder/PHRASES.md`.
+- **Publishing is also acquisition:** every post carries "Powered by beehiiv", and the Recommendation Network needs a post in the last 60 days (S1, S2, M). A first post feeds Tyler's growth loop, not only conversion.
 - **Tyler's moats:** product velocity, no take rate, open platform, narrative. Anything that strengthens owned audience or AI infrastructure fits (S2, M).
 - **Darren:** prefers big swings over incremental funnel fixes. Habit is the retention threat, and he wants to know whether users "know what they're signing up for" (S4, M). See `knowledge/cmo/VIEWS.md`.
 - **Timing:** two email-focused cofounder bets launch in early Q1 2027 (S2, M). An Oct to Nov "crush the backlog" sprint is running on core email and the editor (S2, S3, M).
+
+## 11. "Don't know what to write" (31% of the exit survey)
+- It is the largest exit reason, ahead of too few subscribers (24%) ([funnel.md](funnel.md)).
+- Starting from a template correlates with 1.6x publishing (case). Quick-start templates open with one click, and "+ New" offers blank or template first (S1, H).
+- Tyler's own beliefs: "never start from a blank page" and repeatable formats (S2, M). His routine is to draft, polish in Claude, then have Claude build the post in his template (S3, H).
+- beehiiv already generates drafts from existing content: newsletter drafts from podcast transcripts and digital products from posts (S3, M). A new writer has no existing content to start from.
+- Darren: consistency and cadence matter (S4, M), so "what to write" is also "what to write every week".
+- **Tension:** the AI that could help here sits on paid plans (cluster 1), and Darren believes good publishers mostly don't write with LLMs.
+- **Open:** do template users differ from blank-page users before they choose (self-selection again)?
 
 ## Gaps in the evidence
 - The live walkthrough is blocked at SMS phone verification, so the steps after signup are not yet observed first-hand.

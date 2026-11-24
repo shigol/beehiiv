@@ -1,0 +1,26 @@
+# Open questions for the case
+
+Collected 2026-11-24 from insights.md, critique.md and the five knowledge SUMMARY files. Ordered by how much each answer would change the case. "Who answers" says where the answer can come from.
+
+## Ask the panel (definitions and data only they have)
+1. Does a web-only publish count as a "non-test post"? This decides whether a 0-subscriber writer can ever count. *Panel.*
+2. What date range is the case data from? Before or after the Visual Editor (2026-08-03), the mobile editor and the test-send move (2026-10-19)? *Panel.*
+3. Which plan are users on when they publish their first post: the 14-day Pro trial or Free? *Panel data.*
+4. Is the 3x MCP effect (and 1.3x AI, 1.6x template) measured against any control? *Panel.*
+5. Where in the 5 tabs (Compose, Audience, Email, Web, Review) do creators who abandon stop? *Event data.*
+6. What share of signups drop at SMS phone verification, and is that inside the 64% "completed onboarding"? *Event data.*
+7. Are account locks concentrated in the first 14 days? *Trust and safety.*
+8. How does the metric treat podcast episodes, digital products, community posts and website pages? *Panel.*
+9. What are the two email-focused cofounder bets for early Q1 2027, and do they overlap first-post work? *Tyler.*
+10. Is "second post within 30 days" tracked, and does it predict paid better than the first post? *Panel data.*
+
+## We can answer ourselves (needs access or a walk-through)
+11. What does the live onboarding home look like after the Aug 2026 rework? Does it have a "write your first post" step? *Walkthrough, needs a phone number for SMS.*
+12. What does a 0-subscriber user see at Review: an error, a web-only nudge, or nothing? *Walkthrough.*
+13. Which timezone do scheduled posts use (publication default or browser)? *Walkthrough.*
+14. Current plan rules for MCP and the Agent on Free, Lite and Pro, with today's date. *Pricing page.*
+15. What does the beehiiv Agent say to a brand-new account with no posts? *Walkthrough.*
+16. What lifecycle emails does a new signup receive in the first 14 days? *The +1 inbox, once signup completes.*
+17. Can a post be written and sent on mobile web today? *Mobile walkthrough.*
+18. Tyler's most-engaged X posts in the last 90 days. *Eugene signs in to X in the browser pane once.*
+19. What never-publishers say in public. *Reddit, blocked from both the cloud and the Mac browser so far.*
