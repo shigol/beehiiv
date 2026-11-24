@@ -45,7 +45,7 @@ beehiiv asked 1,200 people who did not publish why. 31% did not know what to wri
 ### What the case numbers really say ([case/data](case/data/README.md))
 
 These come from arithmetic on the case numbers. The ones marked "model" also assume one shared gap inside each user group.
-- About a third of the 8.4 times gap comes from who signs up. If publishing did nothing, the mix of groups alone would still give publishers 2.2 times the paid rate, because migrators both publish and pay the most. Against people who sent a test but never published, the gap is 5.2 times. Confidence: high.
+- Who signs up explains part of the 8.4 times gap. If publishing did nothing, the mix of groups alone would still give publishers 2.2 times the paid rate, because migrators both publish and pay the most. Against people who sent a test but never published, the gap is 5.2 times, and part of that is still group mix. Confidence: high.
 - One in three new paying users never published (150 of 447 a week). Migrators are 15% of signups but bring 56% of new paying users (250 of 447). Confidence: high.
 - The median migrator's first send goes to 4,800 subscribers, almost twice the Free plan's limit of 2,500. So part of their "publish, then pay" link is a plan limit. Confidence: medium.
 - People with no experience fall furthest behind at the last step, between a test send and a real publish (51% go on, against 64% of experienced writers). Each week 1,500 people send a test and never publish. Confidence: high.

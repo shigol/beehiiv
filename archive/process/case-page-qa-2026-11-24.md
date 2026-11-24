@@ -34,3 +34,21 @@ This pass read every claim, label and color for meaning, not only the arithmetic
 8. "1,200 people gave one answer each" stated a guess as fact. It now says each person seems to have picked one reason.
 9. "Just exploring said so at signup": that group also includes people who skipped the question. The wording is fixed.
 10. The funnel's loss at the publish step is net, because 250 publishers skipped the test. It is now labelled "net". The 100-square chart now flags that its lower stages assume nested columns, which the case says are not strict.
+
+## Third pass: an independent reviewer (Eugene: "keep going until there are no errors")
+
+A separate reviewer saw only the case PDF and the rendered page. It recomputed every figure and found no arithmetic errors, but 2 wrong statements, 10 misleading ones and 6 minor issues. All are fixed:
+
+- "Giving every new publisher 8.4 times overstates revenue" was false for migrators, where the headline understates it.
+- The step chart's screen-reader label still said every group drops most at the last step.
+- The hero's "36% of the gap" was a log share that was never explained, and it clashed with the 4.7. The hero now states the 2.2 directly. The method note explains why 2.2 and 4.7 don't multiply to 8.4.
+- "The 15.6% is mostly a migrator number" was a model result. It now gives the range without a model (34% to 84%).
+- Revenue is a run rate at year end, not first-year cash, which is roughly half. Relabelled.
+- Scenario B's headline now uses the test-only paid rate (3.0%) as its baseline: 1,971 paying users and $1.67M, not 2,150 and $1.82M.
+- "Fairest comparison" is now "closest comparison". Test-only users lean towards no-experience, so part of the 5.2 is still group mix.
+- The lifts claim no longer assumes what the case compares against. The lifts chart now starts at 1 (no lift), and the baselines are no longer in the "model" color.
+- One color, one meaning: model output in sizing is model-colored, the device chart uses neutral shades, and the hero stages no longer reuse group colors.
+- The 3.4% is marked as our own count (the case says under 5%).
+- The non-sequential columns are flagged on every chart that assumes nesting. The 6,600 "check" was an identity and is now described as one.
+- Smaller fixes: "published first" became "published", phone and computer became mobile and desktop, outside facts are named, legends are in words, and ties in the step table are all marked.
+- Found while fixing: the bar helper drew bars from a non-zero baseline too long (start plus value). That affected the old audience chart on its log scale, before it became a dot chart.

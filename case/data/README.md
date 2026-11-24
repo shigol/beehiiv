@@ -8,12 +8,12 @@ Each finding says where it comes from, in one of four ways. "From the case" mean
 
 ## The 12 sharpest findings
 
-**1. About a third of the 8.4 times gap comes from who signs up, not from publishing.** Suppose publishing did nothing at all, and each person paid at their group's usual rate. Publishers would still pay 2.2 times as often as non-publishers. That is because migrators publish the most and also pay the most. A gap of about 4.7 times inside each group is enough to produce the case's numbers. On a log scale, the mix of groups explains 36% of the 8.4 times.
-Why it matters: any forecast that multiplies new publishers by the full 8.4 times will overstate the revenue.
+**1. Who signs up explains part of the 8.4 times gap.** Suppose publishing did nothing at all, and each person paid at their group's usual rate. Publishers would still pay 2.2 times as often as non-publishers. That is because migrators publish the most and also pay the most. A gap of about 4.7 times inside each group is enough to produce the case's numbers. On a log scale, the mix of groups explains 36% of the 8.4 times. The 2.2 and the 4.7 rest on different assumptions, so they don't multiply to 8.4. Under the model, group mix explains about 1.8 times. Five broad groups can only show part of the selection, so its true share may be larger.
+Why it matters: giving every new publisher the full 8.4 times overstates the gain for most groups. For migrators it understates it.
 Arithmetic for the 2.2 times, model for the 4.7 times. Confidence: high for 2.2, low for 4.7. [Chart 3](charts/3-the-8x-taken-apart.png)
 
-**2. Against the fairest comparison group, the gap is 5.2 times, not 8.4.** People who sent a test email but never published pay at 3.0%. Publishers pay at 15.6%. The 8.4 times compares publishers with everyone else, including 1,300 "just exploring" signups a week. Sending a test alone already goes with nearly twice the paid rate (3.0% against 1.6% for people who never sent anything).
-Why it matters: the people closest to publishing are the right baseline, and the gap against them is a third smaller.
+**2. Against the closest comparison group, the gap is 5.2 times, not 8.4.** People who sent a test email but never published pay at 3.0%. Publishers pay at 15.6%. The 8.4 times compares publishers with everyone else, including 1,300 "just exploring" signups a week. Sending a test alone already goes with nearly twice the paid rate (3.0% against 1.6% for people who never sent anything). Test-only users lean towards the no-experience group, so part of the 5.2 is still group mix.
+Why it matters: the people closest to publishing are a better baseline, and the gap against them is a third smaller.
 Arithmetic. Confidence: high.
 
 **3. One in three new paying users never published.** 150 of the 447 new paying users a week did not publish.
@@ -21,7 +21,7 @@ Why it matters: by design, the case metric cannot explain a third of new revenue
 Arithmetic. Confidence: high.
 
 **4. Migrators are 15% of signups but bring 56% of new paying users.** That is 250 of 447 a week. Between 100 and 250 of the 297 paying publishers must be migrators. If it is 200, which is the model's estimate, then publishers in the other four groups pay at only about 8%, not 15.6%.
-Why it matters: the headline 15.6% is mostly a migrator number. A new writer who publishes should not be expected to pay at that rate.
+Why it matters: the headline 15.6% may be mostly a migrator number, but the case alone can't show it. At the low end of the range (100), publishers in the other groups would pay 16%. A new writer who publishes should not be expected to pay at that rate.
 Arithmetic for the range, model for the 200. Confidence: high for the range, low for 200.
 
 **5. The median migrator's first send goes to 4,800 subscribers. That is almost twice the Free plan's limit of 2,500.** So most migrators have to pay to keep sending once the trial ends.
@@ -112,12 +112,12 @@ What stands out:
 
 ## Sizing, per week and per year
 
-There are three ways to value an extra publisher. The headline way gives every extra publisher the full gap of 13.8 points. The model way uses the gap inside each group, assuming publishing causes all of it. The cautious way takes half of the model. New yearly revenue is extra paying users times the group's average monthly revenue times 12. Nobody is assumed to cancel. The full table is in [CALCULATIONS.md](CALCULATIONS.md#5-sizing).
+There are three ways to value an extra publisher. The headline way gives every extra publisher the full gap of 13.8 points. The model way uses the gap inside each group, assuming publishing causes all of it. The cautious way takes half of the model. Revenue is the extra paying users times the group's average monthly revenue times 12. That is the yearly run rate once the year's users have arrived, not cash earned in the first year, which would be roughly half. Nobody is assumed to cancel. Scenario B moves test-only users, who already pay 3.0%, so its headline uses a gap of 12.6 points instead of 13.8. The full table is in [CALCULATIONS.md](CALCULATIONS.md#5-sizing).
 
-| If... | Extra publishers | Overall rate | Extra paying users a year: headline, model, half | New yearly revenue, model |
+| If... | Extra publishers | Overall rate | Extra paying users a year: headline, model, half | Revenue run rate after a year, model |
 |---|---|---|---|---|
 | A. No-experience publishing rises from 32% to 46% of those who start a post | 319 a week, 16,600 a year | 22.2% | 2,285, 807, 403 | $0.47 million |
-| B. 20% of the 1,500 test-only users publish | 300 a week, 15,600 a year | 22.0% | 2,150, 1,335, 668 | $1.42 million |
+| B. 20% of the 1,500 test-only users publish | 300 a week, 15,600 a year | 22.0% | 1,971, 1,335, 668 | $1.42 million |
 | E. Migrator publishing rises from 66% to 76% of those who start a post | 108 a week, 5,600 a year | 20.1% | 774, 1,280, 640 | $1.81 million |
 | C. No-experience onboarding rises from 64% to 70% | 72 a week, 3,800 a year | 19.7% | 518, 183, 91 | $0.11 million |
 | D. One more point overall, spread like today's non-publishers | 100 a week, 5,200 a year | 20.0% | 717, 355, 177 | $0.35 million |

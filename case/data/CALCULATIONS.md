@@ -38,12 +38,12 @@ Extra paid per extra publisher:
 - Segment model, fully causal: a × (r − 1). No-experience 0.049, experienced 0.105, migrating 0.228, business 0.039, exploring 0.015.
 - Half causal: half of that.
 
-ARR a year = extra paid a week × 52 × segment ARPU × 12. No churn, no expansion. When a scenario adds publishers in several groups, the headline column weights ARPU by the extra publishers, because the headline gives each one the same lift. The model column weights it by the extra paying users in each group. (Fixed 2026-11-24: the model column for B and D had used the publisher weighting, which undercounted migrator revenue.)
+ARR a year = extra paid a week × 52 × segment ARPU × 12. No churn, no expansion. When a scenario adds publishers in several groups, the headline column weights ARPU by the extra publishers, because the headline gives each one the same lift. The model column weights it by the extra paying users in each group. (Fixed 2026-11-24: the model column for B and D had used the publisher weighting, which undercounted migrator revenue.) This is the run rate at year end, not cash earned in the first year, which would be roughly half. Scenario B's headline uses the test-only paid rate (3.0%) as its baseline, a gap of 12.6 points, because those users already sent a test.
 
 | Scenario | How the publishers are found | Publishers/wk | Paid/yr headline | Paid/yr model | Paid/yr half | ARR/yr headline | ARR/yr model |
 |---|---|---|---|---|---|---|---|
 | A | no-exp creators 2,302 × 46% − 740 | +319 | 2,285 | 807 | 403 | $1.34M | $0.47M |
-| B | 300 test-only users, split like the 1,250 floor | +300 | 2,150 | 1,335 | 668 | $1.82M | $1.42M |
+| B | 300 test-only users, split like the 1,250 floor | +300 | 1,971 | 1,335 | 668 | $1.67M | $1.42M |
 | C | 5,300 × 70% × 68.1% × 32.1% − 740 | +72 | 518 | 183 | 91 | $0.30M | $0.11M |
 | D | 100 spread like the 8,100 non-publishers | +100 | 717 | 355 | 177 | $0.55M | $0.35M |
 | E | migrator creators 1,050 × 76% − 690 | +108 | 774 | 1,280 | 640 | $1.10M | $1.81M |

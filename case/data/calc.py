@@ -94,16 +94,16 @@ for ref in ('Experienced','Migrating'):
         x=base[:]; x[i]=rr[i]; newp=s*x[0]*x[1]*x[2]*x[3]
         print(f"  {st:15s} at {ref} level: +{newp-p:4.0f} publishers/wk")
 
-def sz(label,dp_by_seg):
+def sz(label,dp_by_seg,base=150/8100):
     dp=sum(dp_by_seg.values())
-    naive=dp*(297/1900-150/8100)
+    naive=dp*(297/1900-base)  # B moves test-only users, who already pay 3.0%, so it passes base=45/1500
     model=sum(d*a for seg,d in dp_by_seg.items() for a in [MODEL[seg]])
     # The naive gap gives every new publisher the same lift, so its revenue uses ARPU weighted by publishers.
     # The model's extra paying users differ by segment, so its revenue uses ARPU weighted by those paying users.
     arpu_pub=sum(d*I[seg][6] for seg,d in dp_by_seg.items())/dp
     arpu_model=sum(d*MODEL[seg]*I[seg][6] for seg,d in dp_by_seg.items())/model
     print(f"\n{label}: +{dp:.0f} publishers/wk = +{dp*52:,.0f}/yr; overall publish rate 19.0% -> {19+dp/100:.1f}%")
-    for name,paid,arpu in (("naive 8.4x gap (13.8 points)",naive,arpu_pub),("segment model, fully causal",model,arpu_model),("segment model, half causal",model/2,arpu_model)):
+    for name,paid,arpu in ((f"naive gap ({(297/1900-base)*100:.1f} points)",naive,arpu_pub),("segment model, fully causal",model,arpu_model),("segment model, half causal",model/2,arpu_model)):
         print(f"   {name:30s}: +{paid:5.1f} paid/wk, +{paid*52:6,.0f}/yr, +${paid*52*arpu*12/1e6:.2f}M ARR/yr (ARPU ${arpu:.0f}, no churn)")
 # per-segment marginal paid per publisher from the shared-multiplier model (exact r, solved as above)
 lo,hi=1.0,200.0
@@ -114,7 +114,7 @@ r=(lo+hi)/2
 MODEL={k:(v[5]/(v[4]*r+(v[0]-v[4])))*(r-1) for k,v in I.items()}
 print("\n== SIZING")
 sz("A. No experience: publish|create 32% -> 46% (Experienced level)",{'No experience':2302*0.46-740})
-sz("B. 20% of the 1,500 test-only users publish (split like the minimum test-only mix)",{k:300*m/1250 for k,m in {'No experience':712,'Experienced':198,'Migrating':210,'Business':70,'Just exploring':60}.items()})
+sz("B. 20% of the 1,500 test-only users publish (split like the minimum test-only mix)",{k:300*m/1250 for k,m in {'No experience':712,'Experienced':198,'Migrating':210,'Business':70,'Just exploring':60}.items()},base=45/1500)
 sz("C. No experience onboarding 64% -> 70%",{'No experience':5300*0.70*(2302/3380)*(740/2302)-740})
 sz("D. +1 point overall, spread like today's non-publishers",{k:100*(v[0]-v[4])/8100 for k,v in I.items()})
 sz("E. Migrators publish|create 66% -> 76%",{'Migrating':1050*0.76-690})
