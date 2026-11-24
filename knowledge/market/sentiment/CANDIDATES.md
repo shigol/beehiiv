@@ -16,3 +16,16 @@
 | 13 | X: Steven Van on beehiiv replacements | https://x.com/stevenvan_/status/2110829853461168565 | 2026 | switching | Competitor context |
 | 14 | X: StockMarketNerd migration | https://x.com/StockMarketNerd/status/1795596105687961764 | 2024-05 | switching | Migration |
 | 15 | X: Phil Hill Substack->beehiiv | https://x.com/PhilOnEdTech/status/1775897718738878538 | 2024-04 | switching | Migration reasons |
+| 16 | Fingers moved platforms | https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why | 2025-02-25 | switching | Fetched (T4) |
+| 17 | I moved to Beehiiv (Niche Ranger) | https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv | 2024-10-30 | switching | Fetched (T3), Kit to beehiiv |
+| 18 | Best platform for writers (PHR) | https://pleasehustleresponsibly.beehiiv.com/p/substackvsbeehiiv | ~2024 | switching | Fetched (T5) |
+| 19 | Capterra reviews | https://www.capterra.com/p/249823/beehiiv/reviews/ | 2025-26 | onboarding/editor | Fetched (T7) |
+| 20 | Mailcon review roundup | https://mailcon.com/beehiiv-review/ | 2026 | all | Fetched (T8), secondary |
+| 21 | SaaSworthy reviews | https://www.saasworthy.com/product/beehiiv/reviews | rolling | onboarding | Fetched (T9) |
+| 22 | HN Substack or Beehiiv | https://news.ycombinator.com/item?id=34750462 | 2023-02-11 | switching | Fetched (T10) |
+| 23 | HN Ask: best place to start a newsletter | https://news.ycombinator.com/item?id=37464463 | 2023-09-11 | first-post | Fetched, little beehiiv content |
+| 24 | HN: When Freemium Is Limiting | https://news.ycombinator.com/item?id=47379363 | ~2026-03 | onboarding | Link only; read linked post micahblachman.beehiiv.com |
+| 25 | X Colin Krueger | https://x.com/colinmkrueger/status/1989058094526263543 | 2025-11 | switching | Fetched (T11) |
+| 26 | X McGarry | https://x.com/JMatthewMcGarry/status/1844402089683976473 | 2024-10 | switching | Fetched (T12) |
+| 27 | Trustpilot beehiiv | https://trustpilot.com/review/beehiiv.com | rolling | all | 403, unread |
+| 28 | Blog Marketing Academy: beehiiv then back to FluentCRM | https://www.blogmarketingacademy.com/beehiiv-review/ | unk | switching | 403, unread |
