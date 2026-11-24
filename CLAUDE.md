@@ -14,4 +14,16 @@ This repo is Eugene's beehiiv knowledge base for the Growth PM case. It is the s
 3. One fact in one place. When you add a finding, update the area README and, if it is essential, BRIEF.md in the same commit.
 4. Product UX evidence must be from the last 6 months. Never cite `archive/conversion/mobbin/outdated/`.
 5. Raw sources go in `archive/raw/<area>/`, process notes in `archive/process/`. Nothing found or crawled is deleted.
-6. Pull with rebase before every push; push to main.
+6. Pull with rebase before every push, then push to main.
+
+## Plain English (Eugene, 2026-11-24)
+Eugene said the old docs were hard to read: "It's not how people speak." Write the way a smart colleague would explain it out loud.
+1. Use short, full sentences, with one idea in each.
+2. Use everyday words. Spell things out the first time, for example "the MCP connection (using beehiiv through an AI assistant)".
+3. Do not use tildes, semicolons, arrows, slashes as shorthand, "vs", "incl." or cryptic labels and codes. Write "about 20", "against", "a month".
+4. After each finding, say in a plain sentence why it matters.
+5. Keep every number, date, quote and source link. Still no fluff and no obvious points.
+6. Write the grade in words, for example "Confidence: medium."
+
+Bad: "Account locks cluster around the first send (about 20 of ~60 1-star Trustpilot reviews); no exit-survey reason captures them."
+Good: "About 20 of the 60 one-star Trustpilot reviews say beehiiv locked the account around the first send. None of the exit-survey answers cover this, so beehiiv's own data probably misses it."

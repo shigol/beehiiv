@@ -1,40 +1,47 @@
 # beehiiv Growth PM case: start here
 
-Knowledge base for beehiiv's Growth PM case: raise the % of new users who publish a first non-test post (publishers convert to paid at 15.6% vs 1.85%, 8.4x). Built 2026-11-24 from beehiiv's 400 help articles, 35 releases, 51 founder newsletters, 372 founder X posts, talks, CMO interviews, competitors, Reddit, Trustpilot and 22 tools' pricing.
+This is the knowledge base for beehiiv's Growth PM case. The case asks how to raise the share of new users who publish a first real post. It matters because publishers become paying customers at 15.6%, while everyone else converts at 1.85%. That is 8.4 times more.
+
+We built it on 2026-11-24. The sources are beehiiv's 400 help articles, 35 product releases, 51 of the founder's newsletters, 372 of his posts on X, talks, interviews with the CMO, competitors, Reddit, Trustpilot and the pricing of 22 tools.
 
 ## How to read it
-1. **[BRIEF.md](BRIEF.md)**: everything essential in one file (about 10 minutes).
-2. **[case/insights.md](case/insights.md)**: the insight bank, 11 clusters with evidence and tensions.
-3. One README per area when you need depth (map below). [INDEX.md](INDEX.md) lists every file.
 
-| Area | Sharp doc | What is in it |
+1. **[BRIEF.md](BRIEF.md)** has everything essential in one file. It takes about 10 minutes.
+2. **[case/insights.md](case/insights.md)** is the insight bank. It groups the evidence into 11 themes and shows where the evidence conflicts.
+3. Each area has one README for when you need more depth. The map is below, and [INDEX.md](INDEX.md) lists every file.
+
+| Area | Main file | What is in it |
 |---|---|---|
-| The case | [case/funnel.md](case/funnel.md), [case/role.md](case/role.md), [case/open-questions.md](case/open-questions.md) | Case numbers, the public job post, open questions |
-| Product | [knowledge/product](knowledge/product/README.md) | The path to a first post, from all 400 help articles |
-| Tyler (CEO) | [knowledge/founder](knowledge/founder/README.md) | Beliefs, numbers, his words |
-| Darren (CMO) | [knowledge/cmo](knowledge/cmo/README.md) | Views, quotes |
-| Panel | [knowledge/panel](knowledge/panel/README.md) | Jake, Shreya, Sisi |
-| Releases | [knowledge/releases](knowledge/releases/README.md) | 12 months of launches, dated |
-| Market | [knowledge/market](knowledge/market/README.md), [metrics](knowledge/market/metrics.md) | Competitors, ~110 public numbers |
-| Sentiment | [knowledge/market/sentiment](knowledge/market/sentiment/README.md) | Reddit, Trustpilot |
-| Conversion | [knowledge/conversion](knowledge/conversion/README.md) | Free vs paid in 22 tools, 62-row idea pool |
-| Archive | [archive/](archive/) | Raw sources, process notes, old summaries (intact) |
+| The case | [case/funnel.md](case/funnel.md), [case/role.md](case/role.md), [case/open-questions.md](case/open-questions.md) | The case numbers, the public job post and our open questions |
+| Product | [knowledge/product](knowledge/product/README.md) | The steps to a first post, taken from all 400 help articles |
+| Tyler (CEO) | [knowledge/founder](knowledge/founder/README.md) | What he believes, his numbers, his own words |
+| Darren (CMO) | [knowledge/cmo](knowledge/cmo/README.md) | His views and quotes |
+| Panel | [knowledge/panel](knowledge/panel/README.md) | Jake, Shreya and Sisi |
+| Releases | [knowledge/releases](knowledge/releases/README.md) | 12 months of launches, with dates |
+| Market | [knowledge/market](knowledge/market/README.md), [metrics](knowledge/market/metrics.md) | Competitors and about 110 public numbers |
+| Sentiment | [knowledge/market/sentiment](knowledge/market/sentiment/README.md) | What users say on Reddit and Trustpilot |
+| Conversion | [knowledge/conversion](knowledge/conversion/README.md) | What is free and what is paid in 22 tools, plus 62 ideas |
+| Archive | [archive/](archive/) | Raw sources, process notes and old summaries, all kept as they were |
 
-## The sharpest findings (detail and sources in [BRIEF.md](BRIEF.md) §3)
-1. On default settings, a 0-subscriber writer's first post errors at the last step (empty email audience blocks publishing); the from-scratch median audience at first send is 12.
-2. A scheduled email-only post silently reverts to draft if its audience empties before send. The writer thinks they published.
-3. Signup forces SMS phone verification with no skip (measured 2026-11-24). It is not in the case funnel.
-4. The onboarding home lists settings, import, website and design, but no "write your first post".
-5. Until 2026-10-19 people published real posts just to test them (beehiiv's words), so the metric's "non-test" count was polluted before that date.
-6. The job post counts three aha moments, "first post sent, first subscribers imported, website live"; the evidence says the website competes with the first post.
-7. Tyler and Darren both say publicly that AI shouldn't write the post ("I don't think AI writing is good at all"), while beehiiv's own demo says "The blank page is mostly solved" and the top exit reason is "don't know what to write" (31%).
-8. Free users get read-only AI and no support tickets, yet MCP-assisted onboarding correlates with 3x publishing.
-9. "Editor complex" (14%) most likely means the website builder: Reddit builder complaints beat composer complaints 7 to 3, and the post editor is the most praised step.
-10. Account locks cluster around the first send (about 20 of ~60 1-star Trustpilot reviews); no exit-survey reason captures them.
-11. Tyler: "Now people churn 'cause we have, like, too many features." Only 1 of 35 releases in 12 months targets the first run.
-12. beehiiv's own comparison page concedes discovery to Substack; Kit lets free users sell paid newsletters, beehiiv needs $49 Lite.
-13. Readers-first signups convert to paid at 6.4% vs 3.7% (Darren), and every post carries "Powered by beehiiv", so a first post is also acquisition.
-14. ~520K signups a year against 60K+ active users and 15-20K paying; no activation number is public anywhere.
+## The sharpest findings
+
+Details and sources are in section 3 of [BRIEF.md](BRIEF.md).
+
+1. With the default settings, a writer with no subscribers gets an error at the very last step of their first post. An empty email audience blocks publishing. The median writer starting from scratch has just 12 subscribers at the first send.
+2. If an email-only post is scheduled and its audience is empty at send time, it quietly goes back to draft. The writer thinks they published.
+3. Signup requires a code sent by text message to a phone, and you cannot skip it. We hit this on 2026-11-24. The case funnel does not show this step.
+4. The onboarding home lists settings, import, website and design. It does not list "write your first post".
+5. Until 2026-10-19, people published real posts just to test them. That is beehiiv's own description. So before that date the metric counted some tests as real posts.
+6. The job post names three moments of value: "first post sent, first subscribers imported, website live". Our evidence says the website competes with the first post for a new user's attention.
+7. Tyler and Darren both say in public that AI should not write the post. Tyler said "I don't think AI writing is good at all". Yet beehiiv's own demo says "The blank page is mostly solved", and the top reason people give for not publishing is "don't know what to write" (31%).
+8. Free users get AI that can only read, and they cannot open support tickets. Yet people who use the MCP connection during onboarding publish 3 times as often.
+9. The 14% who call the editor too complex probably mean the website builder. On Reddit, complaints about the website builder outnumber complaints about the post editor 7 to 3. The post editor is the most praised step.
+10. About 20 of the 60 one-star Trustpilot reviews say beehiiv locked the account around the first send. None of the exit-survey answers cover this, so beehiiv's own data probably misses it.
+11. Tyler said: "Now people churn 'cause we have, like, too many features." Yet only 1 of 35 releases in 12 months was about a new user's first steps.
+12. beehiiv's own comparison page admits that Substack is better at bringing writers new readers. Kit lets free users sell paid newsletters. On beehiiv you need the $49 Lite plan.
+13. People who were readers before they signed up convert to paid at 6.4%, against 3.7% for others (Darren). Every post carries "Powered by beehiiv", so a first post also brings in new users.
+14. beehiiv gets about 520,000 signups a year but has only 60,000+ active users and 15,000 to 20,000 paying. No activation rate is public anywhere.
 
 ## Rules
-The repo is the source of truth: everything found, crawled or created goes here, raw material in `archive/`. Working rules for Claude: [CLAUDE.md](CLAUDE.md).
+
+The repo is the source of truth. Everything we find, crawl or create goes here, and raw material goes in `archive/`. The working rules for Claude are in [CLAUDE.md](CLAUDE.md).

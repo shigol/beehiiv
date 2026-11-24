@@ -1,39 +1,39 @@
 # INDEX: what is where
 
-One line per file or folder. Start with [BRIEF.md](BRIEF.md); come here to find the deep file.
+One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here when you need to find the file with more detail.
 
 ## Top level
-- [README.md](README.md): start here, map and sharpest findings.
-- [BRIEF.md](BRIEF.md): all essential facts, numbers and quotes in one file. The first stop.
-- [CLAUDE.md](CLAUDE.md): rules for any Claude session working in this repo.
-- [CHANGES.md](CHANGES.md): what moved where in the 2026-11-24 refactor.
+- [README.md](README.md): the start page, with the map and the sharpest findings.
+- [BRIEF.md](BRIEF.md): all the essential facts, numbers and quotes in one file. Read this first.
+- [CLAUDE.md](CLAUDE.md): rules for any Claude session that works in this repo.
+- [CHANGES.md](CHANGES.md): what moved where when we reorganised the repo on 2026-11-24.
 
 ## case/ (the assignment)
 - [Growth_PM_Case_study.pdf](case/Growth_PM_Case_study.pdf): the case itself.
-- [funnel.md](case/funnel.md): every number from the case, by segment, with what-if arithmetic.
-- [insights.md](case/insights.md): the insight bank, 11 clusters, graded. The core.
-- [role.md](case/role.md): beehiiv's public Sr PM Growth posting, quoted and mapped to the clusters.
-- [open-questions.md](case/open-questions.md): 18 open questions, ranked, with who can answer.
+- [funnel.md](case/funnel.md): every number in the case, split by user group, with what-if sums.
+- [insights.md](case/insights.md): the insight bank. It has 11 themes, each graded for confidence. This is the core file.
+- [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth. It is quoted and linked to the themes.
+- [open-questions.md](case/open-questions.md): 18 open questions, ranked, with who could answer each one.
 
-## knowledge/ (one README per area = the sharp doc; the rest is depth)
-- [product/README.md](knowledge/product/README.md): help-center facts on the path to a first post.
-  - [article-notes.md](knowledge/product/article-notes.md): all 400 articles, one row each. [articles/](knowledge/product/articles/): 400 notes. [sections/](knowledge/product/sections/): 57 section notes. [onboarding/](knowledge/product/onboarding/): our live signup walkthrough (4 screens, stopped at SMS).
+## knowledge/ (each area's README is the main file, and the rest is detail)
+- [product/README.md](knowledge/product/README.md): what the help center says about the steps to a first post.
+  - [article-notes.md](knowledge/product/article-notes.md) has one row for each of the 400 articles. [articles/](knowledge/product/articles/) has 400 notes. [sections/](knowledge/product/sections/) has 57 notes, one per help-center section. [onboarding/](knowledge/product/onboarding/) has our live signup walkthrough. It covers 4 screens and stops at the phone code.
 - [founder/README.md](knowledge/founder/README.md): Tyler Denk.
-  - [BELIEFS.md](knowledge/founder/BELIEFS.md), [VIEWS.md](knowledge/founder/VIEWS.md), [PHRASES.md](knowledge/founder/PHRASES.md), [THEMES.md](knowledge/founder/THEMES.md), [FACTS.md](knowledge/founder/FACTS.md) (his numbers and their conflicts).
-  - [issue-index.md](knowledge/founder/issue-index.md) and [issues/](knowledge/founder/issues/): 51 Big Desk Energy issue notes. [x/TOP-POSTS.md](knowledge/founder/x/TOP-POSTS.md) and the 372-post TSV. [talks/](knowledge/founder/talks/): 4 talks in full plus show notes ([talks/SUMMARY.md](knowledge/founder/talks/SUMMARY.md)). [external/](knowledge/founder/external/): 5 press interviews.
-- [cmo/README.md](knowledge/cmo/README.md): Darren Chait. [VIEWS.md](knowledge/cmo/VIEWS.md) (quotes by theme), [PHRASES.md](knowledge/cmo/PHRASES.md), [sources/](knowledge/cmo/sources/) (6 source notes).
-- [panel/README.md](knowledge/panel/README.md): who is on the panel. [jake.md](knowledge/panel/jake.md), [shreya.md](knowledge/panel/shreya.md), [sisi.md](knowledge/panel/sisi.md).
-- [releases/README.md](knowledge/releases/README.md): 35 releases in 12 months. [TIMELINE.md](knowledge/releases/TIMELINE.md), [THEMES.md](knowledge/releases/THEMES.md), [notes/](knowledge/releases/notes/) (one per release).
+  - [BELIEFS.md](knowledge/founder/BELIEFS.md), [VIEWS.md](knowledge/founder/VIEWS.md), [PHRASES.md](knowledge/founder/PHRASES.md) and [THEMES.md](knowledge/founder/THEMES.md). [FACTS.md](knowledge/founder/FACTS.md) has his numbers and where they conflict.
+  - [issue-index.md](knowledge/founder/issue-index.md) and [issues/](knowledge/founder/issues/) have notes on 51 issues of his newsletter, Big Desk Energy. [x/TOP-POSTS.md](knowledge/founder/x/TOP-POSTS.md) has his top posts on X, next to a table of all 372. [talks/](knowledge/founder/talks/) has 4 talks in full plus show notes, summed up in [talks/SUMMARY.md](knowledge/founder/talks/SUMMARY.md). [external/](knowledge/founder/external/) has 5 press interviews.
+- [cmo/README.md](knowledge/cmo/README.md): Darren Chait. [VIEWS.md](knowledge/cmo/VIEWS.md) has his quotes by theme. Also [PHRASES.md](knowledge/cmo/PHRASES.md) and [sources/](knowledge/cmo/sources/), which has 6 source notes.
+- [panel/README.md](knowledge/panel/README.md): who is on the panel. One file each: [jake.md](knowledge/panel/jake.md), [shreya.md](knowledge/panel/shreya.md) and [sisi.md](knowledge/panel/sisi.md).
+- [releases/README.md](knowledge/releases/README.md): 35 releases in 12 months. Also [TIMELINE.md](knowledge/releases/TIMELINE.md), [THEMES.md](knowledge/releases/THEMES.md) and [notes/](knowledge/releases/notes/), which has one note per release.
 - [market/README.md](knowledge/market/README.md): competitors and public numbers.
-  - [metrics.md](knowledge/market/metrics.md): ~110 public numbers with date and source, conflicts, what is not public.
-  - [competitors/COMPARISON.md](knowledge/market/competitors/COMPARISON.md): signup-to-first-post table for 5 platforms; per platform: [substack](knowledge/market/competitors/substack.md), [kit](knowledge/market/competitors/kit.md), [ghost](knowledge/market/competitors/ghost.md), [mailchimp](knowledge/market/competitors/mailchimp.md), [beehiiv comparison pages](knowledge/market/competitors/beehiiv-comparisons.md).
-- [market/sentiment/README.md](knowledge/market/sentiment/README.md): what users say. [reddit.md](knowledge/market/sentiment/reddit.md) (32 threads, quoted), [trustpilot.md](knowledge/market/sentiment/trustpilot.md), [threads.md](knowledge/market/sentiment/threads.md), [THEMES.md](knowledge/market/sentiment/THEMES.md) (early 12-source pass).
-- [conversion/README.md](knowledge/conversion/README.md): free-to-paid conversion across 22 tools.
-  - [pricing-matrix.md](knowledge/conversion/pricing-matrix.md): free vs paid, ladders, fences. [ideas/POOL.md](knowledge/conversion/ideas/POOL.md): 62 rows from 92 cards ([ideas/](knowledge/conversion/ideas/)). [patterns.md](knowledge/conversion/patterns.md): 9 patterns. [critique.md](knowledge/conversion/critique.md): audit and contradictions. [GAPS.md](knowledge/conversion/GAPS.md).
+  - [metrics.md](knowledge/market/metrics.md): about 110 public numbers, each with a date and source. It also lists where numbers conflict and what is not public.
+  - [competitors/COMPARISON.md](knowledge/market/competitors/COMPARISON.md) compares the path from signup to first post on 5 platforms. One file each: [substack](knowledge/market/competitors/substack.md), [kit](knowledge/market/competitors/kit.md), [ghost](knowledge/market/competitors/ghost.md), [mailchimp](knowledge/market/competitors/mailchimp.md), and [beehiiv's own comparison pages](knowledge/market/competitors/beehiiv-comparisons.md).
+- [market/sentiment/README.md](knowledge/market/sentiment/README.md): what users say. [reddit.md](knowledge/market/sentiment/reddit.md) quotes 32 threads. Also [trustpilot.md](knowledge/market/sentiment/trustpilot.md) and [threads.md](knowledge/market/sentiment/threads.md). [THEMES.md](knowledge/market/sentiment/THEMES.md) is an early pass over 12 sources.
+- [conversion/README.md](knowledge/conversion/README.md): how 22 tools turn free users into paying ones.
+  - [pricing-matrix.md](knowledge/conversion/pricing-matrix.md) shows what each tool gives free and what it charges for. [ideas/POOL.md](knowledge/conversion/ideas/POOL.md) has 62 ideas drawn from 92 evidence cards, which live in [ideas/](knowledge/conversion/ideas/). [patterns.md](knowledge/conversion/patterns.md) has 9 patterns. [critique.md](knowledge/conversion/critique.md) checks the evidence and lists contradictions. [GAPS.md](knowledge/conversion/GAPS.md) lists what is missing.
 
-## archive/ (kept intact, out of the way)
-- [archive/raw/](archive/raw/): verbatim source text and images by area: product (400 articles + 2,979 images, 278 MB), releases (texts, image descriptions, previews), founder (51 issues, external), founder-talks (transcripts), cmo (transcripts), market-metrics, competitors, sentiment (Reddit threads, Trustpilot pages), panel, conversion (~160 sources + source indexes).
-- [archive/conversion/](archive/conversion/): company deep-dives and Mobbin captures (`mobbin/outdated/` is older than 6 months: never cite).
-- [archive/old-summaries/](archive/old-summaries/): each area's SUMMARY.md before the refactor (with coverage and cost notes).
-- [archive/process/](archive/process/): plan and stream briefs, per-stream insight inboxes (S1-S4), the insight-bank critique, recall tests, candidate lists, test-run costs.
-- [archive/tools/](archive/tools/): fetch and Reddit scripts, quote checkers.
+## archive/ (kept as it was, out of the way)
+- [archive/raw/](archive/raw/): the original source text and images, by area. Product has 400 articles and 2,979 images (278 MB). There are also releases, founder newsletters and interviews, founder talk transcripts, CMO transcripts, market numbers, competitors, sentiment (Reddit threads and Trustpilot pages), panel, and conversion (about 160 sources with their indexes).
+- [archive/conversion/](archive/conversion/): deep dives on companies and screens saved from Mobbin. The screens in `mobbin/outdated/` are older than 6 months. Never cite them.
+- [archive/old-summaries/](archive/old-summaries/): each area's summary from before the reorganisation, with notes on coverage and cost.
+- [archive/process/](archive/process/): the plan, the briefs for each research stream, each stream's insight inbox, the critique of the insight bank, recall tests, candidate lists and the costs of test runs.
+- [archive/tools/](archive/tools/): scripts for fetching pages and Reddit threads, and scripts that check quotes.
