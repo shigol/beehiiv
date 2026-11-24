@@ -52,3 +52,16 @@ A separate reviewer saw only the case PDF and the rendered page. It recomputed e
 - The non-sequential columns are flagged on every chart that assumes nesting. The 6,600 "check" was an identity and is now described as one.
 - Smaller fixes: "published first" became "published", phone and computer became mobile and desktop, outside facts are named, legends are in words, and ties in the step table are all marked.
 - Found while fixing: the bar helper drew bars from a non-zero baseline too long (start plus value). That affected the old audience chart on its log scale, before it became a dot chart.
+
+## Fourth pass: the independent reviewer checks the fixes
+
+Of the 18 findings, 13 were fixed. Three were fixed only in part. The color fix was done badly: model output and case-derived numbers ended up in the same lavender grey. The reviewer also found 2 new misleading points and 5 new minor ones, but nothing numerically wrong. All are now fixed:
+
+- Colors: solid dark is case data, a dark outline is our own arithmetic on case data, and pale is model output. The same rule holds on every chart.
+- The bias in scenario B's model is now sized at about 20%. With test-only users paying 1.62 times their group's average, B is about 1,110 paying users and $1.18M. It stays first on paying users.
+- Device chart: the case gives only the mobile share of signups and the desktop share of first posts. The other part of each bar is now labelled "everything else".
+- The gap hover card no longer says the 2.2 is "this part of the 8.4".
+- The sizing legend notes that B uses the gap against test-only users.
+- The funnel note was rewritten as one consistent statement: all shares are ratios and all drops are net.
+- Paying users are counted per weekly cohort over 90 days, so some of them pay after the year ends. The page now says so.
+- The hero hover card and the "starting from scratch" label were fixed. The case's "starting from scratch" is read as the no-experience group, and the page says so.
