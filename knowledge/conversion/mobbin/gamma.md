@@ -2,6 +2,11 @@
 
 Read 2026-11-24 via the Mobbin connector (search "Gamma upgrade to paid", 3 flows). Images are Mobbin's low-res previews in `img/gamma/` (Mobbin image URLs expire after 30 days). Facts only; interpretation in `ideas/`.
 
+**Freshness:** captured around December 2025 (a billing screen says "Renews on January 5th, 2026"), so about 11 months old. Checked against the live pricing page on 2026-11-24 in the browser (`sources/raw/gamma-pricing-live.md`):
+- Still live: Free, Plus, Pro ("Most popular"), Ultra; same taglines; Individual vs Business tabs (was Individual vs Team); monthly/annual toggle; 10 custom domains on Pro, 100 on Ultra.
+- Changed: per-prompt limits are now 10 slides (Free) and 100 (Plus), not 20/60/75 cards; "No credit card required" now shown; Ultra now covers video models.
+- Can't verify: prices ($10/$25/$100), monthly credit amounts and the 28% annual saving are not in the page text. The in-app credit meter, onboarding and cancel flow can't be checked without an account.
+
 | Flow | Mobbin link | Screens |
 |---|---|---|
 | Onboarding | https://mobbin.com/flows/8e0065e3-76f8-476d-8da5-c8a4017a7093 | 16 |
