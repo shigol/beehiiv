@@ -351,7 +351,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
         <li>The model finds one number r so that, inside every group, publishers pay r times as often as non-publishers and the 297 paying publishers come out exactly. r = <span data-f="rExact"></span>.</li>
         <li>"Where they stop" assumes each case column is part of the one before it. The case does not confirm this, and its 6,600 "never sent anything" cannot check it, because the stages add up to 6,600 either way.</li>
         <li>The 2.2 (if publishing did nothing) and the 4.7 (the model) rest on different assumptions, so they don't multiply to 8.4. Under the model, group mix explains 8.4 divided by 4.7, about 1.8 times. Five broad groups can only show part of who-signs-up effects, so the true share of the gap from selection may be larger.</li>
-        <li>Scenario B moves test-only users, who already pay 3.0%, so its headline uses a gap of 12.6 points, not 13.8. Its model leg still gives them their group's average non-publisher rate, so it runs about 20% high. If test-only users pay 1.6 times their group's average, as they do overall, B falls to about 1,110 paying users and $1.18M on the model. It stays the top scenario on paying users.</li>
+        <li>Scenario B moves test-only users, who already pay 3.0%, so its headline uses a gap of 12.6 points, not 13.8. Its model leg assumes they already pay 1.6 times their group's average non-publisher rate, as test-only users do overall (3.0% against 1.85%). So each one gains less than a typical non-publisher would: about 1,110 paying users and $1.18M, not the 1,335 and $1.42M an average non-publisher would give. On the model, that puts B behind E and ahead of A.</li>
         <li>The case's table rounds the non-publisher rate to 1.9%. The text uses 1.85%. With 1.9% the gap is 8.2.</li>
         <li>Full write-up and script: case/data in the shigol/beehiiv repository.</li>
       </ul>
@@ -425,8 +425,9 @@ const SCEN = [
   { id: 'C', short: 'No experience onboarding, 64% to 70%', label: 'No experience: 70% finish onboarding (now 64%)', add: [[noexp, noexp.signups * 0.70 * (noexp.created / noexp.onb) * (noexp.pub / noexp.created) - noexp.pub]] }
 ].map((sc) => {
   const pubs = d3.sum(sc.add, (a) => a[1]);
-  const mp = d3.sum(sc.add, (a) => a[1] * a[0].marg) * 52;
-  const mrev = d3.sum(sc.add, (a) => a[1] * a[0].marg * a[0].arpu) * 52 * 12;
+  const adj = sc.base != null ? (R - sc.base / nonRate) / (R - 1) : 1; // B's users already pay above their group's average, so they gain less
+  const mp = d3.sum(sc.add, (a) => a[1] * a[0].marg) * 52 * adj;
+  const mrev = d3.sum(sc.add, (a) => a[1] * a[0].marg * a[0].arpu) * 52 * 12 * adj;
   const arpuPub = d3.sum(sc.add, (a) => a[1] * a[0].arpu) / pubs; // the headline gives every new publisher the same lift, so weight revenue by publishers
   const hp = pubs * (sc.base != null ? pubRate - sc.base : headlineGap) * 52; // test-only users already pay 3%, so B starts from that
   return { ...sc, pubs, paid: { model: mp, half: mp / 2, head: hp }, rev: { model: mrev, half: mrev / 2, head: hp * arpuPub * 12 } };
@@ -515,7 +516,7 @@ const draws = {
   gap(el) {
     const rows = [
       { label: 'All non-publishers (case headline)', v: F.ratioAll, c: 'var(--case)', tip: [`Publishers pay: ${P1(pubRate)}`, `Non-publishers pay: ${d3.format('.2%')(nonRate)}`, ['The case rounds the second number to 1.9%, which gives 8.2.']] },
-      { label: 'Sent a test, never published', v: F.ratioTest, c: 'var(--case)', tip: [`Publishers pay: ${P1(pubRate)}`, `Test-only users pay: ${P1(testRate)}`, ['They got within one click of publishing, so they are the closest comparison in the case. They lean towards people with no experience, so part of the 5.2 is still group mix.']] },
+      { label: 'Sent a test, never published', v: F.ratioTest, c: 'var(--case)', tip: [`Publishers pay: ${P1(pubRate)}`, `Test-only users pay: ${P1(testRate)}`, ['They sent a test but did not publish, so they are the closest comparison in the case. They lean towards people with no experience, so part of the 5.2 is still group mix.']] },
       { label: 'Same gap inside every group', v: R, c: 'var(--model)', tip: ['From a model, not the case. One multiplier, shared by every group, reproduces the case totals.'] },
       { label: 'If publishing did nothing', v: F.mixRatio, c: 'var(--model)', tip: ['Everyone pays at their group\'s rate.', ['What group mix alone would give. It and the 4.7 rest on different assumptions, so they do not multiply to 8.4.']] }
     ].map((r) => ({ ...r, valText: d3.format('.1f')(r.v) }));

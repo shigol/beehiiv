@@ -102,6 +102,9 @@ def sz(label,dp_by_seg,base=150/8100):
     # The model's extra paying users differ by segment, so its revenue uses ARPU weighted by those paying users.
     arpu_pub=sum(d*I[seg][6] for seg,d in dp_by_seg.items())/dp
     arpu_model=sum(d*MODEL[seg]*I[seg][6] for seg,d in dp_by_seg.items())/model
+    # B's users already pay 3.0%, which is 1.62 times the average non-publisher rate (150/8100).
+    # Assume they sit that far above their own group's non-publisher rate, so each gains a*(r-1.62), not a*(r-1).
+    if base!=150/8100: model*=(r-base/(150/8100))/(r-1)
     print(f"\n{label}: +{dp:.0f} publishers/wk = +{dp*52:,.0f}/yr; overall publish rate 19.0% -> {19+dp/100:.1f}%")
     for name,paid,arpu in ((f"naive gap ({(297/1900-base)*100:.1f} points)",naive,arpu_pub),("segment model, fully causal",model,arpu_model),("segment model, half causal",model/2,arpu_model)):
         print(f"   {name:30s}: +{paid:5.1f} paid/wk, +{paid*52:6,.0f}/yr, +${paid*52*arpu*12/1e6:.2f}M ARR/yr (ARPU ${arpu:.0f}, no churn)")
