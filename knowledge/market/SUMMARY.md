@@ -20,12 +20,20 @@ Stream S4, compiled 2026-11-24. Facts with sources live in `competitors/` and `s
 - Migrators who got human help (a call or an engineer) report publishing within the hour. Source: `sentiment/threads.md` (T3, T4)
 - Substack and Ghost both ship importers for beehiiv content, so switching costs run both ways. Source: `competitors/substack.md`, `competitors/ghost.md`
 
+### Trustpilot and Kit, read in the browser (added 2026-11-24)
+- Trustpilot: 418 reviews, 3.9 stars (65% 5-star, 24% 1-star). Beginners often praise how easy it is to start ("Brand new to all of it--beehiiv has made the learning curve enjoyable"). Source: `sentiment/trustpilot.md`, https://www.trustpilot.com/review/www.beehiiv.com
+- **Account locks before or right after the first send are a recurring 1-star theme.** New accounts are restricted and asked for ID, LinkedIn or X profiles, or a business explanation, sometimes with "zero subscribers imported, zero emails sent", and one review says "they lock account after publishing first post". Source: https://www.trustpilot.com/review/www.beehiiv.com?stars=1
+- **Mobile writing.** "Beehiiv's mobile (iPad and phone) capabilities are so poor..." beehiiv replied that "our editor does currently prioritize a desktop experience." Source: https://www.trustpilot.com/review/www.beehiiv.com?stars=1
+- **Free and trial users report no support channel and hit paywalls** after building templates or a website ("cannot publish them without upgrading to Pro ... I decided to forego launching my newsletter"). Source: https://www.trustpilot.com/review/www.beehiiv.com?stars=2
+- **List upload friction at the start.** Users report CSV upload errors and having to upload a few contacts at a time. Source: `sentiment/trustpilot.md`
+- **Kit makes a mailing address and a verified From address a hard gate before the first send.** Source: `competitors/kit.md` (Browser gap-fill section)
+
 ## Coverage (N of M)
-- Competitors: 14 of 16 planned items. Missing: Kit signup fields and Kit's Getting-started collection (help.kit.com and kit.com/signup return 403).
+- Competitors: 15 of 16 planned items. Kit Getting started was read in the browser. Kit signup fields are still missing because of a bot check.
 - Raw extracts: 39 competitor pages. Five are model summaries, not verbatim, because direct fetch returned 403 (substack-import-posts, kit-first-newsletter, kit-broadcasts, kit-pricing, kit-ai). Their headers say so.
-- Sentiment: 12 of the 20 to 30 targeted sources read, with 28 candidates listed. Two Product Hunt threads are marked UNVERIFIED, since they are summaries with no verbatim quotes.
-- **Reddit: 0.** Reddit returns a block page and 403 from the cloud, so it needs a browser on Eugene's Mac.
-- **Other blocked sources:** Product Hunt, G2, Trustpilot, TrustRadius and support.substack.com return 403 to direct fetch.
+- Sentiment: 14 sources (the 12 threads and blogs, plus Trustpilot and Capterra), against a target of 20 to 30. Trustpilot was read across 8 of 10 targeted pages (about 110 reviews read, about 60 quoted), and Capterra in full (16 reviews). Trustpilot's 5-star pages are under-sampled. Two Product Hunt threads are marked UNVERIFIED, since they are summaries with no verbatim quotes.
+- **Reddit: 0.** Reddit is blocked both from the cloud (403) and in the built-in browser on Eugene's Mac (the browser refuses reddit.com).
+- **Other blocked sources:** Product Hunt and G2 run a bot check, even in the Mac browser. Kit's signup page (app.kit.com) does the same. support.substack.com and TrustRadius return 403 to direct fetch.
 - **Not observed:** first-hand signup and onboarding screens for any platform, and competitors' welcome emails.
 
 ## Open questions
