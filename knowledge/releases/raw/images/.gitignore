@@ -1,0 +1,4 @@
+# originals are large (708 MB); re-download with fetch_images.py
+*/*
+!*.json
+!*.py
