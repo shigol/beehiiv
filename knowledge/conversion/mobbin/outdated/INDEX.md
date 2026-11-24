@@ -51,3 +51,16 @@ Rule (Eugene, 2026-11-24 17:39 Tbilisi): looking at onboarding that is not from 
 | Ghost | Publishing a post | https://mobbin.com/flows/e157643a-1be7-42a2-b91f-2e84ea4e503e | Captured about 2022 (chart "9 Apr, 2022") |
 | Ghost | Ghost Pro | https://mobbin.com/flows/6c492b71-7828-41f7-87b8-8192d9ba0a7f | Captured about 2022 |
 | Ghost | Onboarding | https://mobbin.com/flows/c9c236ef-fc02-45fe-a50a-76ee7e2e32ad | Captured about 2022 |
+
+## Value probe 2026-11-24 (screens, 6 calls). Screens captured before 2026-05-24 or undated; no images kept.
+| App | Screen | Why excluded |
+|---|---|---|
+| Manus | Add more credits modal | Dated Mar 2026 ("renew Mar 9, 2026") |
+| Rox | Billing and usage, 1,535/1,000 actions | Dated Feb-Mar 2026 |
+| Lovable | Cloud and AI balance | Dated Jan 2026 |
+| Midjourney | Buy more Fast Hours | Dated Jan 2025 |
+| Gamma | Cancel offer 30% off 3 months; credits modals | "Credits refresh on Jan 5, 2026"; credits modals undated |
+| Kajabi, Zoom, Clay, Frame.io, Surfshark, Uber Eats, Rocket Money | Cancel or trial screens | Dated 2024-2025 |
+| Emergent, Open, ElevenLabs, Duolingo, Codecademy | Credits, cancel and trial reminder screens | Dates visible without a year, or only a 2025 purchase date; undated |
+| Google AI Studio, PlayAI, Matter, Gemini, Fireflies, Synthesia, Krea, Superlist, mymind, Hootsuite, Linktree, Heidi, Canva (trial-ending), Slite, Docusign, beehiiv, Spellbook, Grok, Savee, Figma, Jitter, Circle, Bonsai, Uxcel, Elicit, Higgsfield, Mixpanel, MasterClass, Typeform, Juicebox, Maze, Fabric, Databricks, Lemni, Navattic, Perplexity (other) and others | Limit, locked-feature, cancel and trial screens | No date visible; undated = excluded |
+| Empty-state/template search (Amplitude, ClickUp, Zendesk, Hume, Figma, Mixpanel, Obvious, HubSpot, Hotjar, Searchable, Miro, Canva, TheyDo, Confluence, folk) | First-project template screens | All undated; also no paid moment (none carry an upgrade ask except an "Upgrade" link in headers) |

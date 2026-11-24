@@ -11,3 +11,7 @@
 | M07 | Free viewers and invitees; the paid unit is the creator or editor | upgrade moment | Network effects | D | H | S | Figma, Calendly |
 | M08 | Lower fees as the creator upgrade | upgrade moment | Limits and packaging | D | H | M | Linktree, Substack |
 | M09 | Cheap tier that may carry ads | upgrade moment | Limits and packaging | D | L | S | ChatGPT |
+| M10 | Free bonus credits with an expiry date, paired with an Upgrade button | upgrade moment | Timing and triggers | D | L | S | Perplexity |
+| M11 | Per-product usage meters; limit-hit banner names the next tier | upgrade moment | Limits and packaging | D | M | S | Sprig, VEED |
+| M12 | Cancel flow offers a cheaper paid plan that keeps live things live | retention | Remove risk | D | M | S | Base44 |
+| M13 | Cancelling a trial first shows what changes on the Free plan | upgrade moment | Remove risk | D | M | S | Buffer |
