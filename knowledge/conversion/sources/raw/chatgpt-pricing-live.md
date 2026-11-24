@@ -471,3 +471,10 @@ Usage Policy
 Other policies
 OpenAI © 2015– 2026 Your privacy choices
 English United States
+
+---
+## Addendum: prices, built-in browser on Eugene's Mac, 2026-11-24, get_page_text of chatgpt.com/pricing (cloud fetch above lacks prices)
+Free $0/mo: unlimited text chats with GPT-6 (abuse guardrails); limited uploads, image creation, voice, deep research, memory, Codex, ChatGPT Work.
+Go $7/mo: more messages with tools, uploads, images, voice; longer memory; "This plan may include ads."
+Plus $20/mo: advanced reasoning GPT-6.2; projects, scheduled tasks, custom GPTs; expanded Codex.
+Pro from $118/mo: 3 usage tiers; unlimited image creation; up to $590 monthly API credits.
