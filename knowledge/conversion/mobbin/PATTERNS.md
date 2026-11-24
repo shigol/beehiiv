@@ -1,6 +1,6 @@
 # Cross-app patterns from Mobbin and live pricing pages
 
-**Freshness:** Eugene's rule: only Mobbin flows captured on or after 2026-05-24 count. Of 19 apps searched in 16 Mobbin calls, only **2** had a qualifying flow (Canva, Sep 2026; Descript, Jun 2026). The other 17 apps' flows are older or undated and are only listed in `outdated/INDEX.md` (44 flow rows). For those apps, patterns below come from live public pricing pages read on 2026-11-24 (`sources/raw/*-pricing-live.md`), not from screens. Counts are therefore small and describe page copy, not user experience.
+**Freshness:** Eugene's rule: only Mobbin flows captured on or after 2026-05-24 count. Of 17 apps seen in 16 Mobbin calls (Suno and ElevenLabs came back as extras), only **2** had a qualifying flow (Canva, Sep 2026; Descript, Jun 2026). The other 15 apps' flows are older or undated and are only listed in `outdated/INDEX.md` (44 flow rows). For those apps, patterns below come from live public pricing pages read on 2026-11-24 (`sources/raw/*-pricing-live.md`), not from screens. Counts are therefore small and describe page copy, not user experience.
 
 | Free-to-paid moment | Apps (count) | Source type | Card |
 |---|---|---|---|
