@@ -98,9 +98,12 @@ def sz(label,dp_by_seg):
     dp=sum(dp_by_seg.values())
     naive=dp*(297/1900-150/8100)
     model=sum(d*a for seg,d in dp_by_seg.items() for a in [MODEL[seg]])
-    arpu=sum(d*I[seg][6] for seg,d in dp_by_seg.items())/dp
+    # The naive gap gives every new publisher the same lift, so its revenue uses ARPU weighted by publishers.
+    # The model's extra paying users differ by segment, so its revenue uses ARPU weighted by those paying users.
+    arpu_pub=sum(d*I[seg][6] for seg,d in dp_by_seg.items())/dp
+    arpu_model=sum(d*MODEL[seg]*I[seg][6] for seg,d in dp_by_seg.items())/model
     print(f"\n{label}: +{dp:.0f} publishers/wk = +{dp*52:,.0f}/yr; overall publish rate 19.0% -> {19+dp/100:.1f}%")
-    for name,paid in (("naive 8.4x gap (13.8 points)",naive),("segment model, fully causal",model),("segment model, half causal",model/2)):
+    for name,paid,arpu in (("naive 8.4x gap (13.8 points)",naive,arpu_pub),("segment model, fully causal",model,arpu_model),("segment model, half causal",model/2,arpu_model)):
         print(f"   {name:30s}: +{paid:5.1f} paid/wk, +{paid*52:6,.0f}/yr, +${paid*52*arpu*12/1e6:.2f}M ARR/yr (ARPU ${arpu:.0f}, no churn)")
 # per-segment marginal paid per publisher from the shared-multiplier model (exact r, solved as above)
 lo,hi=1.0,200.0

@@ -92,8 +92,8 @@ A. No experience: publish|create 32% -> 46% (Experienced level): +319 publishers
 
 B. 20% of the 1,500 test-only users publish (split like the minimum test-only mix): +300 publishers/wk = +15,600/yr; overall publish rate 19.0% -> 22.0%
    naive 8.4x gap (13.8 points)  : + 41.3 paid/wk, + 2,150/yr, +$1.82M ARR/yr (ARPU $70, no churn)
-   segment model, fully causal   : + 25.7 paid/wk, + 1,335/yr, +$1.13M ARR/yr (ARPU $70, no churn)
-   segment model, half causal    : + 12.8 paid/wk, +   668/yr, +$0.56M ARR/yr (ARPU $70, no churn)
+   segment model, fully causal   : + 25.7 paid/wk, + 1,335/yr, +$1.42M ARR/yr (ARPU $88, no churn)
+   segment model, half causal    : + 12.8 paid/wk, +   668/yr, +$0.71M ARR/yr (ARPU $88, no churn)
 
 C. No experience onboarding 64% -> 70%: +72 publishers/wk = +3,757/yr; overall publish rate 19.0% -> 19.7%
    naive 8.4x gap (13.8 points)  : + 10.0 paid/wk, +   518/yr, +$0.30M ARR/yr (ARPU $49, no churn)
@@ -102,8 +102,8 @@ C. No experience onboarding 64% -> 70%: +72 publishers/wk = +3,757/yr; overall p
 
 D. +1 point overall, spread like today's non-publishers: +100 publishers/wk = +5,200/yr; overall publish rate 19.0% -> 20.0%
    naive 8.4x gap (13.8 points)  : + 13.8 paid/wk, +   717/yr, +$0.55M ARR/yr (ARPU $64, no churn)
-   segment model, fully causal   : +  6.8 paid/wk, +   355/yr, +$0.27M ARR/yr (ARPU $64, no churn)
-   segment model, half causal    : +  3.4 paid/wk, +   177/yr, +$0.14M ARR/yr (ARPU $64, no churn)
+   segment model, fully causal   : +  6.8 paid/wk, +   355/yr, +$0.35M ARR/yr (ARPU $81, no churn)
+   segment model, half causal    : +  3.4 paid/wk, +   177/yr, +$0.17M ARR/yr (ARPU $81, no churn)
 
 E. Migrators publish|create 66% -> 76%: +108 publishers/wk = +5,616/yr; overall publish rate 19.0% -> 20.1%
    naive 8.4x gap (13.8 points)  : + 14.9 paid/wk, +   774/yr, +$1.10M ARR/yr (ARPU $118, no churn)

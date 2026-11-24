@@ -117,10 +117,10 @@ There are three ways to value an extra publisher. The headline way gives every e
 | If... | Extra publishers | Overall rate | Extra paying users a year: headline, model, half | New yearly revenue, model |
 |---|---|---|---|---|
 | A. No-experience publishing rises from 32% to 46% of those who start a post | 319 a week, 16,600 a year | 22.2% | 2,285, 807, 403 | $0.47 million |
-| B. 20% of the 1,500 test-only users publish | 300 a week, 15,600 a year | 22.0% | 2,150, 1,335, 668 | $1.13 million |
+| B. 20% of the 1,500 test-only users publish | 300 a week, 15,600 a year | 22.0% | 2,150, 1,335, 668 | $1.42 million |
 | E. Migrator publishing rises from 66% to 76% of those who start a post | 108 a week, 5,600 a year | 20.1% | 774, 1,280, 640 | $1.81 million |
 | C. No-experience onboarding rises from 64% to 70% | 72 a week, 3,800 a year | 19.7% | 518, 183, 91 | $0.11 million |
-| D. One more point overall, spread like today's non-publishers | 100 a week, 5,200 a year | 20.0% | 717, 355, 177 | $0.27 million |
+| D. One more point overall, spread like today's non-publishers | 100 a week, 5,200 a year | 20.0% | 717, 355, 177 | $0.35 million |
 
 The exact numbers matter less than this: **the order flips**. Counted in publishers, A beats E three to one. Counted in paying users and revenue under the model, E beats A. The metric the case asks us to move and the revenue it stands for can disagree. Model, confidence low.
 

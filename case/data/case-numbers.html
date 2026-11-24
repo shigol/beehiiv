@@ -262,7 +262,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
         <h3>Each step as a share of the step before it</h3>
         <div class="legend" id="lg-steps"></div>
         <div class="chart" id="c-steps"></div>
-        <p class="why">Every group loses the most ground at the last step. If people with no experience matched experienced writers at that step alone, about 187 more of them would publish each week. No other single step adds as many.</p>
+        <p class="why">Every group except people just exploring loses the most ground at the last step. If people with no experience matched experienced writers at that step alone, about 187 more of them would publish each week. No other single step adds as many.</p>
       </div>
       <div class="card">
         <h3>Signups a week, by where they stop</h3>
@@ -281,7 +281,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
   <section id="signals">
     <div class="sec-head">
       <h2>The side signals need a baseline before they mean much</h2>
-      <p>Just starting a post already goes with <b data-f="creatorLift"></b> the average publishing rate, and finishing onboarding with <b data-f="onboardLift"></b>. That is more than the case's template lift (1.6) and AI lift (1.3). So those lifts mean little until we know what they are compared with.</p>
+      <p>Just starting a post already goes with <b data-f="creatorLift"></b> the average publishing rate, and finishing onboarding with <b data-f="onboardLift"></b>. Starting a post alone beats the case's template lift (1.6) and AI lift (1.3), and finishing onboarding matches the template lift. So those lifts mean little until we know what they are compared with.</p>
     </div>
     <div class="row two">
       <div class="card">
@@ -425,9 +425,9 @@ const SCEN = [
   const pubs = d3.sum(sc.add, (a) => a[1]);
   const mp = d3.sum(sc.add, (a) => a[1] * a[0].marg) * 52;
   const mrev = d3.sum(sc.add, (a) => a[1] * a[0].marg * a[0].arpu) * 52 * 12;
-  const arpu = mrev / mp / 12;
+  const arpuPub = d3.sum(sc.add, (a) => a[1] * a[0].arpu) / pubs; // the headline gives every new publisher the same lift, so weight revenue by publishers
   const hp = pubs * headlineGap * 52;
-  return { ...sc, pubs, paid: { model: mp, half: mp / 2, head: hp }, rev: { model: mrev, half: mrev / 2, head: hp * arpu * 12 } };
+  return { ...sc, pubs, paid: { model: mp, half: mp / 2, head: hp }, rev: { model: mrev, half: mrev / 2, head: hp * arpuPub * 12 } };
 });
 
 // ---------- helpers ----------
