@@ -22,6 +22,14 @@ All figures are Tyler's own claims (stated, not independently measured), with th
 | Funding | $2.6M seed (Jul 2021), $1.6M seed ext (2022), $12.5M Series A (Lightspeed, 2023, closed in 6 days), $33M Series B (2024), $12M strategic (Dec 2025); last round $225M post | various | [4-years](https://mail.bigdeskenergy.com/p/4-years), [welcome-to-london](https://mail.bigdeskenergy.com/p/welcome-to-london), [monthly-investor-updates-2026](https://mail.bigdeskenergy.com/p/monthly-investor-updates-2026), [my-new-yacht](https://mail.bigdeskenergy.com/p/my-new-yacht), [dark-side-of-startups](https://mail.bigdeskenergy.com/p/dark-side-of-startups) |
 | Big Desk Energy | 131,540 recipients (Jan 2026); goal 200K; "six figures in revenue" | 2026 | [2026](https://mail.bigdeskenergy.com/p/2026), [sxsw-2026](https://mail.bigdeskenergy.com/p/sxsw-2026) |
 
+## From X (pulled 2026-11-24, see [x/TOP-POSTS.md](x/TOP-POSTS.md))
+| Metric | Value | When | Source |
+|---|---|---|---|
+| Agent/MCP adoption | 26% of paying customers use the Agent or MCP | 2026-08-18 | [X](https://x.com/denk_tweets/status/2089788298965205154) |
+| ARR growth 2025 | ~80%, $13M to $23M | 2025-12-17 | [X](https://x.com/denk_tweets/status/2001397680048574595) |
+| MRR path | $0 to $1M: 36 months; $1M to $2M: 16; $2M to $3M: 9; adding $100K MRR every ~2.5 weeks | 2026-11-03 | [X](https://x.com/denk_tweets/status/2117649391729414175) |
+| MCP calls | 10M+, 1M+ in the last week | 2026-10-28 | [X](https://x.com/denk_tweets/status/2115258711124107709) |
+
 ## Conflicts and loose ends found
 1. Nov 2025 revenue: ">$2.5M subscription, >$3M incl. ads, closer to $4M" [black-friday-2025](https://mail.bigdeskenergy.com/p/black-friday-2025) vs "$3.5M" [my-new-yacht](https://mail.bigdeskenergy.com/p/my-new-yacht). Probably different scopes.
 2. Q1 2026 ARR added: "over $4M" [my-new-yacht](https://mail.bigdeskenergy.com/p/my-new-yacht) vs "nearly $4.5M" [we-almost-sold](https://mail.bigdeskenergy.com/p/we-almost-sold).
@@ -30,3 +38,5 @@ All figures are Tyler's own claims (stated, not independently measured), with th
 5. Seed investors who passed: "more than 40" [2m-mrr](https://mail.bigdeskenergy.com/p/2m-mrr) vs "over 50" [monthly-investor-updates-2026](https://mail.bigdeskenergy.com/p/monthly-investor-updates-2026).
 6. CMO check: Darren was hired as CMO in Feb 2026 [zone-of-genius](https://mail.bigdeskenergy.com/p/zone-of-genius). In Oct 2026 Tyler's agent sourced candidates "for the new role" using "every conversation I've had with our CMO about the position" [science-nonfiction](https://mail.bigdeskenergy.com/p/science-nonfiction), so Darren is still CMO and the hire is a new role they discussed (the note summary's "CMO role" wording was wrong).
 7. Hackathon length: 28 hours and 42 teams [2026-company-offsite](https://mail.bigdeskenergy.com/p/2026-company-offsite) vs 36 hours and 40+ teams [tokenmaxxing](https://mail.bigdeskenergy.com/p/tokenmaxxing).
+8. Delivery rate: 99.3% on X ([Oct 14](https://x.com/denk_tweets/status/2110371582153748942)) vs 99.1% in the newsletter [built-different](https://mail.bigdeskenergy.com/p/built-different).
+9. 2025: "$13M to $23M" ARR on X (Dec 17) vs "$27M" 2025 revenue in [hacker-house-mexico](https://mail.bigdeskenergy.com/p/hacker-house-mexico) and "$20M ARR" before the Q2 2025 reset in [we-almost-sold](https://mail.bigdeskenergy.com/p/we-almost-sold). ARR vs revenue and ads-in or ads-out scopes differ.

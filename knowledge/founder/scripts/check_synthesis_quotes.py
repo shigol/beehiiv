@@ -2,8 +2,8 @@
 Run from knowledge/founder: python3 -I scripts/check_synthesis_quotes.py"""
 import re,glob
 norm=lambda s: re.sub(r'\s+',' ',re.sub(r'\s+([,.!?])',r'\1',s.replace('’',"'").replace('‘',"'").replace('“','"').replace('”','"').replace('—','-').replace('–','-'))).strip().lower()
-corpus=norm(' '.join(open(f).read() for f in glob.glob('raw/*.md')+glob.glob('raw/external/*.md')))
-for fn in ['BELIEFS.md','VIEWS.md','PHRASES.md','THEMES.md','SUMMARY.md','../../case/insights-inbox/S2.md']:
+corpus=norm(' '.join(open(f).read() for f in glob.glob('raw/*.md')+glob.glob('raw/external/*.md')+glob.glob('x/*.tsv')))
+for fn in ['x/TOP-POSTS.md','BELIEFS.md','VIEWS.md','PHRASES.md','THEMES.md','SUMMARY.md','../../case/insights-inbox/S2.md']:
     try: lines=open(fn)
     except FileNotFoundError: continue
     qs=[]

@@ -1,21 +1,21 @@
 # Founder (Tyler Denk): summary
 
-Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start here, then [BELIEFS](BELIEFS.md), [VIEWS](VIEWS.md), [PHRASES](PHRASES.md), [THEMES](THEMES.md), [FACTS](FACTS.md), [INDEX](INDEX.md) (every issue with links to note and raw text). Interpretations for the case: [case/insights-inbox/S2.md](../../case/insights-inbox/S2.md) (30 lines).
+Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start here, then [BELIEFS](BELIEFS.md), [VIEWS](VIEWS.md), [PHRASES](PHRASES.md), [THEMES](THEMES.md), [FACTS](FACTS.md), [INDEX](INDEX.md) (every issue with links to note and raw text). Interpretations for the case: [case/insights-inbox/S2.md](../../case/insights-inbox/S2.md) (37 lines).
 
 ## Coverage
 | Source | Covered | Notes |
 |---|---|---|
 | Big Desk Energy issues, 2025-11-25 to 2026-11-17 | 51 of 51 | 50 in the sitemap + 1 RSS-only promo. Raw text and one note each. 30 fetched via the Mac browser; hashes match the browser copy 30 of 30 |
 | Quotes in issue notes | 372 of 373 verbatim | 1 differs only by a stray space in the source |
-| Quotes in synthesis files | 173 of 173 verbatim | `python3 -I scripts/check_synthesis_quotes.py` |
+| Quotes in synthesis files | 206 of 206 verbatim (incl. X) | `python3 -I scripts/check_synthesis_quotes.py` |
 | Interviews and articles | 5 read | TechCrunch (Nov 2025), Press Gazette (Feb 2026), Sounds Profitable (Apr 2026), Peter Kafka's Channels transcript (Jul 2026), Feed Me (Dec 2024, partly paywalled) |
-| X, most-engaged posts last 90 days | **gap** | Logged-out X shows only the pinned post + 5 recent posts ([snapshot](raw/external/x-profile-logged-out-2026-11-24.md)). Ranking by engagement needs a signed-in X session in the browser pane. Third-party X readers were blocked by the safety classifier |
+| X posts, 2025-11-24 to 2026-11-24 | 372 posts with 40+ likes (replies excluded) | Pulled signed in, read-only, 2026-11-24 ~17:30. Ranked lists and case-relevant posts: [x/TOP-POSTS.md](x/TOP-POSTS.md); full data: [x/posts-2025-11-24_to_2026-11-24.tsv](x/posts-2025-11-24_to_2026-11-24.tsv). Texts are cut at "Show more" |
 | Audio podcasts (Prof G, Mixergy, The Peel, Founders Journal, etc.) | not read | Audio-only or older than 12 months; low value against cost |
 
 ## What matters most about Tyler
 1. **He is a product CEO first.** Runs product himself, answers support tickets, dogfoods via his own 131K-reader newsletter, and treats product velocity as the company's DNA (from late cofounder Andrew Platkin). [BELIEFS §1-2](BELIEFS.md)
 2. **Creator sovereignty is his ideology and his competitive weapon**: owned audience, no take rate (never, he says), no lock-in, open APIs. Substack (Amazon, social feed, 10% cut) and Patreon are the foils; beehiiv is "the Shopify of the creator economy". [VIEWS §4](VIEWS.md)
-3. **AI is a 2026 conversion story** for him personally and the company: MCP first among newsletter platforms (Mar), in-app Agent (Jul), 5x output per employee expectation, headcount frozen. [VIEWS §3](VIEWS.md)
+3. **AI is a 2026 conversion story** (on X: "26% of our paying customers now use the @beehiiv Agent or the beehiiv MCP", and AI is meant "to run your business so you can spend more time creating") for him personally and the company: MCP first among newsletter platforms (Mar), in-app Agent (Jul), 5x output per employee expectation, headcount frozen. [VIEWS §3](VIEWS.md)
 4. **Breadth vs core tension is live right now**: after a year of adding website, products, podcasts, community and ads, users say beehiiv does too much; since Oct 2026 he has publicly refocused on core email and editor features. [THEMES](THEMES.md)
 5. **Growth is his named weak spot** (Oct 2026): product and engineering are "cracked", growth and marketing are not; old channels have stopped working. [founder-death-spiral](https://mail.bigdeskenergy.com/p/founder-death-spiral)
 6. **He runs on numbers and transparency**: ~$50M annualized revenue, $3M MRR, 60K+ active users, 130 staff, unprofitable with 3+ years runway, 2027 target near $100M run rate. [FACTS](FACTS.md)
@@ -35,7 +35,7 @@ Stream S2, built 2026-11-24 (Tbilisi). Knowledge only, no case answers. Start he
 3. Does the beehiiv Agent already draft posts for new users, and is it on free plans?
 4. Which of the 89+ "crushing the backlog" updates touch the editor and first send? Needs X signed in or the product changelog (S3).
 5. FACTS conflicts to keep straight (Nov 2025 revenue, Q1 ARR added, 2027 target drift): [FACTS](FACTS.md#conflicts-and-loose-ends-found).
-6. Gap: his most-engaged X posts of the last 90 days. Fix: Eugene signs in to X in the Claude browser pane once, then the posts can be pulled and ranked.
+6. X closed the gap (Nov 24). New and important: Tyler says AI is for running the business, not replacing creation ("we aren't building AI to replace human creation"), and 26% of paying customers use the Agent or MCP (Aug 2026). See [x/TOP-POSTS.md](x/TOP-POSTS.md).
 
 ## Cost (measured from subagent usage reports, 2026-11-24)
 Sonnet subagents: 3 issue notes 70K tokens; 9 + 9 notes 109K + 102K; 3 batches of 10 (fetch from browser + note) 152K + 153K + 150K; 5 interviews 106K. Total about 842K Sonnet tokens for 56 notes (about 15K per item). Top-model work (synthesis, checks) is not itemized here.
