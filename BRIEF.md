@@ -1,6 +1,6 @@
 # BRIEF: everything essential in one file
 
-Start here for any question. Answer from this file when you can. Open the linked deep file only when you need more detail or the exact quote. Last updated 2026-11-24.
+Start here for any question. Answer from this file when you can. Open the linked deep file only when you need more detail or the exact quote. Last updated 2026-11-25.
 
 Each finding ends with how sure we are and where it comes from. High means a beehiiv help doc, a person's own words, or something we measured ourselves. Medium means several sources agree. Low means one source, or a source where people chose to speak up. The conversion section uses letters instead. A is a controlled test. B is a stated number with a clear base. C is a claim without a number. D is something we saw on a live page.
 
@@ -117,6 +117,7 @@ These come from arithmetic on the case numbers. The ones marked "model" also ass
 - His bets: "The ad network is going to be the story over the next two years." Ben Hargett and Jake Hurd each lead a big email project that launches early in Q1 2027.
 - What he sees as beehiiv's defences: speed of shipping, taking 0% of creators' revenue, which he says will "never" change, no lock-in, open APIs, owned audiences (he compares beehiiv to Shopify and Substack to Amazon) and AI infrastructure. Every new account gets a referral program turned on by default.
 - He likes proof that small lists can earn: "$1m ARR agency in 10 months off a list of 920 subscribers", and a farming newsletter with 2,500 subscribers making $15K a month.
+- His rule for what to build, January 2026: first "preventing churn", then "unblock growth", then "maximal hype", built "working backwards from the tweet". He approved early signups by hand because otherwise "we'd be overrun with spam". Source: [mfm note](knowledge/founder/talks/mfm-2026-01-29.md).
 - What he has done on onboarding: he approved every early signup by hand. He called 20 people who moved from Mailchimp (February 2026). He could not find the subscribe-form setting for 20 minutes (June 2026). He announced a "newly-optimized onboarding flow" (August 2026). From 2026-10-19 he ran a 6-week push to clear old bugs and shipped 40 fixes in about 2 weeks. He never writes about creating posts on a phone.
 
 ## 7. Darren Chait ([knowledge/cmo](knowledge/cmo/README.md))
@@ -131,7 +132,8 @@ These come from arithmetic on the case numbers. The ones marked "model" also ass
 ## 8. The rest of the panel ([knowledge/panel](knowledge/panel/README.md))
 
 - Jake Hurd is a cofounder. He was engineer number 4 at Morning Brew and is one of 5 authors on product.beehiiv.com. He leads an email project that has not been announced yet and launches early in Q1 2027. Expect questions on whether ideas can be built and on email infrastructure.
-- We could not identify Shreya or Sisi. The only lead is a "Shreya Srikanth" on the blog's author list, with no bio. It is worth asking the recruiter.
+- Shreya is very likely Shreya Srikanth, "Product @beehiiv", with an NYU degree in Business and Technology Management and a past role as venture partner at Contrary. Expect questions on sizing and trade-offs. Confidence: medium. Source: [shreya.md](knowledge/panel/shreya.md).
+- Sisi is very likely Sierra "Sisi" Ching, beehiiv's "Senior Product Designer + Design Lead". She was once its only product designer. Her own principles are "Co-Creating Solutions", "Documenting Systems" and "Always Asking Why", and she built a design system before. Expect "how did you check this with real users?" and "how does it fit the design system?". Confidence: medium to high. Source: [sisi.md](knowledge/panel/sisi.md).
 
 ## 9. The role ([case/role.md](case/role.md))
 
@@ -165,7 +167,23 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 8. RevenueCat found that trials of 17 days or more converted at 42.5%, against 25.5% for shorter ones. Yet nearly half of apps use trials of 4 days or less. Stronger apps may simply choose longer trials. Apps that require payment before any use converted at 10.7% by day 35, against 2.1% for apps with a free tier. _Grade B._
 9. Canva has about 31 million paying users out of 265 million monthly users, about 11.7%. At Figma, 70% of new Organization and Enterprise customers already had someone on a Professional plan. _Grade B._
 
-## 13. Biggest open questions ([case/open-questions.md](case/open-questions.md))
+## 13. How to judge the metric and the tests ([knowledge/methods](knowledge/methods/README.md))
+
+- **No single test can show that publishing makes people pay.** A 10% lift in publishing is easy to see: about 1.4 weeks of signups, then 14 days of waiting. But even if the full 8.4 times gap were causal, that lift adds only about 26 paying users a week. Seeing that takes about 20 weeks of all signups plus 13 weeks of waiting. If the real effect is a third of the gap, it takes years. Only a long holdout across many changes can answer it. Confidence: high for the math. Source: [SIZING.md](knowledge/methods/SIZING.md).
+- **Judge a change only on the people it reaches.** A 10% lift among migrators shows in 2.5 weeks among migrators, but needs about 10 weeks if judged against all signups. Confidence: high.
+- **Framer used nearly the same metric and warned against reading it literally.** Its former head of growth, James Pastan: "Zero edits before publishing isn't activation. Publish, never come back, nobody visits the site… did we actually activate you?" Confidence: high that he said it (May 2026).
+- **A real 2026 test where the step went up and money did not.** Everlove cut onboarding from 28 to 19 steps for 24,000 users. Completion rose 8.6 points, trial starts among paywall viewers fell 18%, and net conversion was flat. Confidence: high.
+- **Side effects to guard:** first posts pulled earlier instead of added, web-only posts to nobody, account reviews and blocks, spam complaints, the same person landing in both arms on phone and computer, and moves between trial and Free.
+
+## 14. Real first posts since May 2026 ([first-posts](knowledge/market/sentiment/first-posts.md))
+
+- Of 15 newsletters from Reddit that started after 2026-05-25 and are old enough to judge, only 4 still posted in the last 30 days. 2 stopped after one post and 2 after two. The survivors post a named format every week, such as ILM Live's "The Weekend Roll-Up". Confidence: low, a small self-selected sample.
+- Some new publications put up many web posts on day one, then stopped. Each counts as a "publisher". Confidence: medium.
+- New users still report being blocked at the first publish. One paid $98 on day one and was banned when making the website live (2026-10-22). Users also say HTML snippets were removed from the Free plan around early October 2026, without notice. Confidence: low to medium.
+
+The case against each likely idea, with evidence, is in [case/counter-arguments.md](case/counter-arguments.md).
+
+## 15. Biggest open questions ([case/open-questions.md](case/open-questions.md))
 
 1. How many first-post attempts hit the empty-list error, or quietly go back to draft?
 2. What dates does the case data cover? In particular, is it from before or after the new editor (2026-08-03), the mobile editor and the Send test move (2026-10-19)?
@@ -176,6 +194,6 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 7. Do account locks happen mostly in the first 14 days?
 8. How does the metric count podcast episodes, digital products, community posts and website pages?
 
-## 14. What we have not seen
+## 16. What we have not seen
 
-We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2, and we do not know who Shreya and Sisi are.
+We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2. We have not read Tyler's YouTube talks, because YouTube blocks the cloud machine.

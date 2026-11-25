@@ -21,6 +21,7 @@ We built it on 2026-11-24. The sources are beehiiv's 400 help articles, 35 produ
 | Market | [knowledge/market](knowledge/market/README.md), [metrics](knowledge/market/metrics.md) | Competitors and about 110 public numbers |
 | Sentiment | [knowledge/market/sentiment](knowledge/market/sentiment/README.md) | What users say on Reddit and Trustpilot |
 | Conversion | [knowledge/conversion](knowledge/conversion/README.md) | What is free and what is paid in 22 tools, plus 62 ideas |
+| Methods | [knowledge/methods](knowledge/methods/README.md), [case/counter-arguments.md](case/counter-arguments.md) | How to judge an activation metric, how big tests must be, and the case against each likely idea |
 | Archive | [archive/](archive/) | Raw sources, process notes and old summaries, all kept as they were |
 
 ## The sharpest findings

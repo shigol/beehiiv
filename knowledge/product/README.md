@@ -34,11 +34,15 @@ Confidence is high when a beehiiv doc says it or we measured it. It is medium wh
 
 14. **Smaller facts.** Until 2026-08-06, posts created through the API were published right away by default. Now they are saved as drafts ([help article](https://beehiivhelp.zendesk.com/hc/en-us/articles/36759164012439)). Contributors cannot publish. Subscribe flows cannot be built on a phone, and no help doc covers writing a post on a phone ([help article](https://beehiivhelp.zendesk.com/hc/en-us/articles/43660927400343)).
 
+15. **The help center we saved is still current.** On 2026-11-25 we checked the update date of all 400 articles. 51 articles about posting, sending, onboarding, verification or templates changed after 2026-05-25. The newest change to the main guide, "How to create and publish a post", was on 2026-10-28, before our copy was saved. Two newer articles matter most: "Understanding account reviews and blocks", created 2026-09-25, and "Smart Warming", updated 2026-10-23. The first lists the automatic reasons a workspace gets paused, including "Geolocation" and "Trust and safety signals". The second says a new custom domain takes 6 to 8 weeks to reach full sending volume. ([article list with dates](../../archive/raw/product/zendesk-api/articles-2026-11-25.json), [reviews and blocks](articles/43764493955991-understanding-account-reviews-and-blocks.md), [Smart Warming](articles/14976017431319-smart-warming-and-how-it-applies-to-you.md)). _Confidence: high._ Why it matters: anything we say about the steps to a first post rests on docs from this autumn, so the "last 6 months" rule holds. It also means automatic blocks are a stated part of the product, not a bug.
+
 ## Contradictions and unknowns
+
 
 - Two docs disagree on which timezone a scheduled post uses. One says the publication's default ([help article](https://beehiivhelp.zendesk.com/hc/en-us/articles/13092095196567)). The other says the browser's timezone ([help article](https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207)). Only the live app can settle it.
 - We have not seen the empty-audience error text. We do not know whether the owner counts as a subscriber. We have not seen the onboarding home since the August 2026 rework, or writing on a phone. All of these need a live walkthrough past the phone code.
-- We did not watch the embedded videos, such as "Create Your First Post in Just 5 Minutes".
+- We did not watch the embedded videos, such as "Create Your First Post in Just 5 Minutes". YouTube blocks the cloud machine, so they need the browser on Eugene's Mac.
+- What new users say about these steps since May 2026 is in [first-posts.md](../market/sentiment/first-posts.md).
 
 ## Deep files
 

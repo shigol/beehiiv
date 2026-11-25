@@ -1,6 +1,7 @@
 # Sentiment: what users say in public
 
 Our sources:
+- New on 2026-11-25: [first-posts.md](first-posts.md). Every r/beehiiv and r/Newsletters post from 2026-05-25 to 2026-11-25, and 42 linked newsletters checked against their own sitemaps. It covers who kept posting after the first post, and new reports of blocks and plan changes.
 - Reddit: 32 threads and 421 comments, from May 2025 to October 2026. We read them through public archives and checked the quotes against the raw text. See [reddit.md](reddit.md). The small thread numbers at the end of some findings (like R12) point to that list.
 - Trustpilot: about 110 of 418 reviews, read on 2026-11-24. See [trustpilot.md](trustpilot.md).
 - 12 blogs and threads in [threads.md](threads.md), summarised in [THEMES.md](THEMES.md).

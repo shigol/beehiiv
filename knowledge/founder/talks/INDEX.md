@@ -23,3 +23,21 @@ Text status: full transcript (auto-caption) / written Q&A full / show notes only
 
 Also seen, not read: Amazon Music "Media Empires" episode (blocked), Podwise pages (403), Peel with Turner Novak and Going Deep 532 (older than window).
 Transcripts have no speaker labels (VTT auto-caption); Tyler vs host lines are inferred.
+
+## Added 2026-11-25
+| Date | Show | Host | URL | Length | Text status | Note |
+|---|---|---|---|---|---|---|
+| 2026-01-29 | My First Million | Shaan Puri | https://www.mfmpod.com/how-i-went-from-0-to-1m-in-12-months/ | n/a | full transcript, auto-caption | [note](mfm-2026-01-29.md) |
+| undated (2023 or 2024) | The Prof G Pod | Scott Galloway | https://podcasts.happyscribe.com/the-prof-g-pod-with-scott-galloway/reaching-1m-in-arr-rising-above-the-competition-and-knowing-your-purpose-ft | n/a | full transcript saved, not yet read, older than the window | [raw](../../../archive/raw/founder-talks/profg-transcript.md) |
+
+YouTube talks found but still unread, because YouTube and the public Invidious mirrors block the cloud machine (tested 2026-11-25), and Eugene's Mac was offline. They can be read through the browser on Eugene's Mac when it is online:
+- [Newsletter Growth, Automations, and Monetization Explained by beehiiv CEO](https://www.youtube.com/watch?v=MKN7VopfXKY)
+- [Ep. 142: Tyler Denk, Powering the Newsletter and Solopreneur Movement](https://www.youtube.com/watch?v=uextFguNUoI)
+- [How to build a 1 million+ creator business with Beehiiv CEO Tyler Denk](https://www.youtube.com/watch?v=kCb_8CSTe38)
+- [Beehiiv's CEO Grew a 100K Newsletter. Here's what he wants you to know.](https://www.youtube.com/watch?v=uSmu0c5jyfU)
+- [I Built a $225M Business in 3 Years (From Home)](https://www.youtube.com/watch?v=IfMfAoREp_E)
+- [What It Takes to Build a Tech Platform in 2026](https://www.youtube.com/watch?v=7dmoMcQ-HXE)
+- [Tyler Denk - CEO - beehiiv](https://www.youtube.com/watch?v=5ljWX1n4Mzg)
+- beehiiv's own launch videos, which may feature Jake Hurd: [Introducing: Webinars, Podcast MCP, Metered Paywalls, and Paid Trials](https://www.youtube.com/watch?v=jPq9UcQTBCE), [Podcasts on beehiiv, Office Hours Ep. 1](https://www.youtube.com/watch?v=ENN1SJFffgY)
+
+We found no talk or interview by Jake Hurd himself.

@@ -1,7 +1,17 @@
-# Shreya — NOT confirmed
+# Shreya: very likely Shreya Srikanth
 
-- **Confidence in identification: L.** Nothing public ties a "Shreya" to beehiiv Product.
-- **Only candidate:** "Shreya Srikanth" appears in the beehiiv blog authors index (https://www.beehiiv.com/blog/authors, raw/authors.md). Her author page (raw/shreya-author.md) shows only site chrome, with no bio, role or posts. It does not prove she is Product, or that she is the panelist. Searches ("Shreya beehiiv product manager", "Shreya Srikanth beehiiv ...") returned only generic job listings, no profile.
-- **Not found:** Career history, shipped features, talks, writing, vocabulary. LinkedIn is blocked, and snippets did not surface her. Releases and founder notes do not name her.
-- **Related context:** Job listings for "Senior Product Manager, Growth" (https://4dayweek.io/job/senior-product-manager-growth-at-beehiiv-d6b33fcc) and "Product Manager, Ad Network" exist, so Product has growth-facing PMs. Their JD language would show what the team values.
-- **Presenting to her:** Ask the recruiter for her full name and role. Prepare for a PM audience: metric definition, trade-offs, sequencing, experiment design.
+Updated 2026-11-25. Confidence that this is the panelist: medium. Her public profile says she works in product at beehiiv, and she is on beehiiv's blog author list. Only the recruiter can confirm she is on the panel.
+
+## Who she is
+- A public profile summary gives her title as "Product @beehiiv", based in New York. It lists a Bachelor's in Business and Technology Management at New York University. It also lists a role as Venture Partner at Contrary, an early-stage venture fund, and internships at WeWork, Nasdaq, NYU Tandon Future Labs and Pepper. Source: [Mesh profile](https://me.sh/profile/shreya-srikanth) ([raw](../../archive/raw/panel/shreya-srikanth-mesh.md)).
+- The same page suggests questions such as "How did Shreya Srikanth transition from intern to Product Manager at beehiiv?". That hints she started as an intern, but the page does not state it.
+- Her LinkedIn page lists beehiiv, but LinkedIn blocked a full read ([search result](https://www.linkedin.com/in/shreya-srikanth/)).
+- She appears on beehiiv's blog author list, with no posts or bio ([raw](../../archive/raw/panel/shreya-author.md)).
+- The same profile page shows people also viewed Darwin Binesh ("product @ beehiiv") and Noah Pryor (beehiiv's CTO).
+
+## What we could not find
+- Which features she owns, any talk or writing, and her start date. No release note names her.
+
+## What this means for the panel
+- Her background is business and venture, not design or engineering. Expect questions on sizing, trade-offs and how the metric links to money. The sizing in [methods](../methods/README.md) is the best prep.
+- If she grew from intern to PM inside beehiiv, she knows the current roadmap well. Ask what is already being tested before proposing.
