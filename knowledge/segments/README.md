@@ -151,6 +151,17 @@ What a first post means in each box:
 - **Company, content as the business.** The first post on beehiiv is usually the first send to a list that already exists. The median migrator's first send goes to 4,800 subscribers ([case data](../../case/data/README.md)). Most of these accounts come in through sales, outside the 10,000 weekly signups. Why it matters: for them a first post is a step in a move from another platform, not a sign of a new habit. Confidence: medium.
 - **Company, content for engagement.** The post is a marketing channel. The case's business group publishes at 14% and pays at only 1.6%, but at $135 a month, the highest of any group, and it has the fewest paying users for each publisher ([case data](../../case/data/README.md)). Why it matters: for this box, publishing tells you the least about whether they will pay. Confidence: medium.
 
+## What the four boxes really split (2026-11-27)
+
+Treat the examples as types, not as beehiiv customers: Lenny's (a person whose newsletter is the business), Shreyas Doshi (a person whose writing sells advice and courses), TIME (a company that sells content) and Brex (a company that uses content to sell software).
+
+1. **The columns decide how beehiiv can earn from a customer.** Only the "content is the business" column can use the Ad Network, Boosts and paid subscriptions, where beehiiv takes a cut. The lever column pays plan fees, and the Marketing Teams page leads with cutting email costs by "50 to 75%". Why it matters: the left column carries beehiiv's second engine, the ad marketplace, and the right column does not. Confidence: medium.
+2. **The rows decide how a customer buys.** Of beehiiv's four segment pages, only the creator page lets you sign up. The three company pages only offer "Talk to sales". Why it matters: the top row is the self-serve funnel the case measures, and the bottom row mostly arrives through sales and is outside the 10,000 weekly signups. Confidence: high.
+3. **So the grid is beehiiv's business in one picture.** The top left is self-serve with every way to earn, about half of plan revenue. The bottom left is sales-led with the highest value, about $930 an account a month. The bottom right is sales-led and pays fees only. The top right is self-serve, pays fees only, and has no page of its own in beehiiv's menus. Confidence: medium.
+4. **A first post means something different in each box.** In the top left it is the product. In the bottom left it is usually a step in moving an existing list. In the two lever boxes it is a marketing channel, and success is leads or sales, not posting. Why it matters: the case metric fits the top left best. Confidence: medium.
+5. **The grid hides the strongest predictor: whether the customer already has an audience.** Both no-experience writers (53% of signups, 14% publish) and migrators (15% of signups, 46% publish) sit in the top left. beehiiv's own demo form splits leads at 10,000 and 100,000 subscribers. Why it matters: the top-left box is two very different groups. Confidence: high.
+6. **The rows are not fully yes or no.** A person's newsletter can become a company, as Milk Road and Morning Brew did. A cleaner test is whether the brand is a person's name or a company's. Confidence: medium.
+
 ## What is still unknown
 
 - How many paying accounts beehiiv has in each plan, and how many are on Enterprise. Nothing public says.
