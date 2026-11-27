@@ -162,3 +162,7 @@ What the table shows:
 ## Bottom line
 
 beehiiv's real edge is money and growth tools for writers who already have an audience: no cut of paid revenue, the ad network, paid recommendations and AI that runs the business. Almost none of it works on Free. For a writer starting from zero, every rival is cheaper or gives more: Substack is free at any size, Kit's free plan reaches 10,000 subscribers and can sell, and Ghost is cheaper at 10,000 and 100,000. From June to November 2026, Substack and Kit copied many of the features on beehiiv's comparison pages, so some of those rows are now out of date.
+
+## Bottom line
+
+beehiiv's own comparison table makes it the most expensive of the four at 10,000 subscribers, at $119 a month. Kit and Substack are free at that size, and Ghost is $105. Its real edge is money and growth tools for writers who already have readers: no cut of subscriptions, an ad network that pays out more than $1 million a month, and AI that runs the business. On the Free plan, AI can only read and a writer can earn only from one digital product. So most of these reasons arrive after the first post. From June to November 2026, Substack, Kit and Ghost each shipped features that close part of that gap, and seven rows on the comparison pages are now out of date.
