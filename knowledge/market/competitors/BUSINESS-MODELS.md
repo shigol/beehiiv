@@ -72,6 +72,8 @@ What this shows:
 
 So the clearer picture is this. Substack has more writers and far more reader money, concentrated in a few very large earners. beehiiv has fewer writers, and most of them pay beehiiv for tools and sending, not to sell subscriptions. That is why a cut suits Substack and a flat fee suits beehiiv. The largest reader-paid newsletters on beehiiv, such as Status and Garbage Day, mostly arrived from Substack.
 
+**Is it "top creators on Substack, mid-tier on beehiiv"?** Eugene suggested this on 2026-11-27. It holds for one kind of creator only. Among writers paid by readers, the very top is on Substack, and some of its biggest leave for their own systems, like The Ankler. Among big newsletters paid by ads, and among businesses, the top is on beehiiv. Tyler says most beehiiv sends come from enterprise publishers mailing 300,000 people a day ([media](../media/README.md)), and software companies are the largest group of beehiiv's biggest business accounts ([segments](../../segments/README.md)). beehiiv takes reader-paid writers from the middle, once Substack's 10% costs more than its network brings. The revenue map puts that point at about $950 a month of paid revenue for a list of about 3,000 ([revenue map](../../revenue/README.md)). Confidence: medium.
+
 ## 5. Challenging this
 
 **"beehiiv takes no cut" is not fully true.** beehiiv keeps 20% to 25% of programmatic newsletter ads and 20% of Boosts ([revenue map](../../revenue/README.md)). So beehiiv has a take rate. It is on money from advertisers, not from readers. A rival would say beehiiv simply chose the cut that its users notice less. Our rule in section 1 explains why beehiiv can defend it. It does not make "never take a cent" accurate.
