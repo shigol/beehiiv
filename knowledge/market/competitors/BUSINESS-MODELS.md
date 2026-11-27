@@ -145,6 +145,8 @@ Eugene's draft map (2026-11-27, [image](../../../archive/process/positioning-map
 
 12. **Product positioning version (Eugene, 2026-11-27).** Eugene clarified that the map classifies products for positioning, so the rows are what each product is built around, not how content travels. Rows: written posts (Substack against beehiiv, Kit, Ghost), audio (Spotify and Audible against Riverside), video (YouTube and TikTok against Riverside), chat (WhatsApp and Telegram against ManyChat, a weak fit). The line it gives: beehiiv is infrastructure, not a destination, built around the written newsletter and moving into audio and video. The map does not separate beehiiv from Kit and Ghost; the ad marketplace has to do that. Confidence: medium.
 
+13. **Chat-first infrastructure (2026-11-27).** Closest fit: WhatsApp sending tools such as Wati and SleekFlow, which let a business broadcast newsletter-style messages from its own number ([Wati](https://www.wati.io/en/blog/whatsapp-newsletter/), [SleekFlow](https://sleekflow.io/blog/whatsapp-newsletter)). They serve businesses more than creators. Branded community apps with chat, such as Circle and Mighty Networks, are the neighbours of beehiiv's Community (2026-07-17). Confidence: medium, from the vendors' own pages.
+
 Why it matters: a sharper line might be "Substack is a network of readers that you publish into. beehiiv is a network of publishers and advertisers that you build on, while the readers stay yours." This is a suggestion for discussion, not a finding.
 
 ## 5. Challenging this
