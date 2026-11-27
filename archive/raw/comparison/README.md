@@ -18,3 +18,6 @@ Saved 2026-11-27 for [knowledge/market/competitors/DIFFERENTIATION.md](../../../
 - ghost-vs-beehiiv.md: Ghost's page on beehiiv.
 - ghost-pricing.md: Ghost pricing.
 - ghost-changelog.md: Ghost changelog, July to November 2026.
+
+## consolidation/
+Pages for [CONSOLIDATION.md](../../../knowledge/market/competitors/CONSOLIDATION.md): SMTPedia on the Mailchimp sale, TechCrunch on Vimeo layoffs, PetaPixel on the Bending Spoons IPO filing, ContentGrip and Influencer Strategists on creator-economy deals, Sacra and Simon Owens on Substack, and the Creator Economy news list.

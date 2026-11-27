@@ -2,6 +2,8 @@
 
 Written 2026-11-27. We read beehiiv's comparison page (the one with the four "Full Comparison" buttons), each of beehiiv's three full comparison pages, each rival's own comparison page about beehiiv, all four pricing pages, and every rival's product launches from June to November 2026. Raw copies of every page are in [archive/raw/comparison/](../../../archive/raw/comparison/README.md). beehiiv's own launches are in [releases/](../../releases/README.md).
 
+For which strengths last as the industry consolidates, see [CONSOLIDATION.md](CONSOLIDATION.md).
+
 This file is analysis only. It does not propose experiments. Its last section says where each strength shows up today for a brand-new user, so we can later decide whether to bring it forward.
 
 The older [COMPARISON.md](COMPARISON.md) compares the steps from signup to first post. This file compares why someone chooses one platform over another.
