@@ -76,6 +76,30 @@ So the clearer picture is this. Substack has more writers and far more reader mo
 
 **Is it "top creators on Substack, mid-tier on beehiiv"?** Eugene suggested this on 2026-11-27. It holds for one kind of creator only. Among writers paid by readers, the very top is on Substack, and some of its biggest leave for their own systems, like The Ankler. Among big newsletters paid by ads, and among businesses, the top is on beehiiv. Tyler says most beehiiv sends come from enterprise publishers mailing 300,000 people a day ([media](../media/README.md)), and software companies are the largest group of beehiiv's biggest business accounts ([segments](../../segments/README.md)). beehiiv takes reader-paid writers from the middle, once Substack's 10% costs more than its network brings. The revenue map puts that point at about $950 a month of paid revenue for a list of about 3,000 ([revenue map](../../revenue/README.md)). Confidence: medium.
 
+## 4c. The ideal customer of each, side by side
+
+Asked by Eugene on 2026-11-27. Built only from the findings above and in [DIFFERENTIATION.md](DIFFERENTIATION.md) and [CONSOLIDATION.md](CONSOLIDATION.md). "Ideal" means the customer each model earns most from and keeps longest. Confidence: medium overall, because it is our synthesis.
+
+| Question | beehiiv's ideal customer | Substack's ideal customer |
+|---|---|---|
+| Who they are | A newsletter run as a business: an ad-funded media brand, a company or a team. Or a writer paid by readers with an established audience, often after leaving Substack | A writer or podcaster whose readers pay them directly, from first post to star |
+| How they earn | Ads and sponsors, paid subscriptions with 0% to beehiiv, or no reader money at all for brands that use email for marketing | Paid subscriptions first. Sponsorships only since 2026 |
+| List size | Large. The fee rises with list size, and most sends come from senders mailing 300,000 people a day | Any size. A small list paying $10 a month is fine for Substack |
+| Where their readers come from | Their own channels, plus beehiiv's referral program, recommendations and paid growth | Partly from Substack itself. More than half of new subscribers come from inside the platform |
+| What they pay the platform | A monthly fee by list size, plus 20% to 25% of programmatic ads that beehiiv brings | 10% of what readers pay them. Nothing if they earn nothing |
+| What they want most | Control: their own design, automations, segments, an API, owned sending and ad income | Readers and community: the app, Notes, chat, live video and a free start |
+| Point where the model suits them best | Once paid revenue passes about $950 a month on a list of about 3,000, or once they have a large free list to sell ads on | Before they earn much, and at the very top, where the network still pays for itself |
+| Examples | Morning Brew, TIME, Status, Garbage Day, CourtWatch, software companies (35% of beehiiv's 799 largest business accounts) | The top 10 writers, who make more than $100 million a year together. More than 50 writers above $1 million |
+| How many | 60,000+ active users, 15,000 to 20,000 paying | More than 100,000 publishers earning money, more than 5 million paid subscriptions |
+| Money readers pay them | About $19 million a year in total | About $450 million a year in total (2025 estimate) |
+| Why they choose it | 0% on subscriptions, ad income, tools, branding, owned sending | Free, readers come to you, everything in one app |
+| Why they might leave | The fee rises with the list. Ghost is cheaper at scale. Kit is stronger for selling products | The 10% grows with success. Missing tools. The very top builds its own system |
+| What the platform is doing to keep them (June to November 2026) | Programmatic ads, podcast ads, Tip Jar, owned sending (Hex), AI that runs the business | Sponsorships, perks, discounts, design tools, segment emails |
+| A bad fit for the platform | A beginner with 12 subscribers who wants to charge from day one. They pay $49 a month for Lite before earning, or stay on Free with no way to earn | A brand or free newsletter. It pays Substack nothing and gets no ad tools |
+| Fit with the case's user groups | Migrators (15% of signups, 70% of new revenue). Experienced writers. Businesses | Beginners with no experience. Writers who want readers before money |
+
+Why it matters: the two ideal customers barely overlap. They meet in one place, the reader-paid writer in the middle, who has outgrown Substack's network. That writer is beehiiv's migrator, and that is the customer Substack's 2026 launches try to keep. The case's biggest group, beginners with no experience, fits Substack's ideal better than beehiiv's.
+
 ## 5. Challenging this
 
 **"beehiiv takes no cut" is not fully true.** beehiiv keeps 20% to 25% of programmatic newsletter ads and 20% of Boosts ([revenue map](../../revenue/README.md)). So beehiiv has a take rate. It is on money from advertisers, not from readers. A rival would say beehiiv simply chose the cut that its users notice less. Our rule in section 1 explains why beehiiv can defend it. It does not make "never take a cent" accurate.
