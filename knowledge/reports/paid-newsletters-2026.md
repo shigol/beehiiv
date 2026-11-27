@@ -19,7 +19,7 @@ Confidence in the figures as beehiiv's own numbers: high. Confidence that they d
 |---|---|---|
 | Creators' paid subscription revenue on beehiiv | $8M in 2024, $19M in 2025 (up 138%), $35M projected for 2026 (up 84%) | [report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026), [chart data](../../archive/raw/reports/paid-newsletters-2026/chart-data.md#image-2-and-5-paid-subscription-revenue-on-beehiiv) |
 | Share of money-earning users who earn from paid subscriptions | 15% in Q1 2024, 30% in Q1 2026 | [chart data](../../archive/raw/reports/paid-newsletters-2026/chart-data.md#image-12-share-of-revenue-earning-users-who-earn-through-paid-subscriptions) |
-| Subscriptions as a share of all creator revenue on beehiiv | from about 30% to about 85% (start date not given; Press Gazette says start of 2024 to Q1 2026) | [report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026) |
+| Subscriptions as a share of "total creator revenue on the platform" | from about 30% to about 85% (no dates or base given; Press Gazette says start of 2024 to Q1 2026). This cannot include Ad Network payouts; see the section on the 85% below | [report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026) |
 | Monthly billing as a share of subscription revenue | about 70% in early 2025; yearly overtook monthly by mid-2025 | [chart data](../../archive/raw/reports/paid-newsletters-2026/chart-data.md#image-11-subscription-revenue-early-2025) |
 | Days from creating a newsletter to setting up a paid tier | 45 (median) | [report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026) |
 | Median price | $10 a month, $100 a year, unchanged since early 2024 | [chart data](../../archive/raw/reports/paid-newsletters-2026/chart-data.md#image-13-median-price-by-billing-interval-and-list-size) |
@@ -46,11 +46,25 @@ At 0.62% conversion and $10 a month, a 1,000-subscriber list earns about $62 a m
 
 Why it matters: 24% of people who leave in the case's exit survey say they have too few subscribers ([BRIEF](../../BRIEF.md)). For them, paid subscriptions are not a near-term reason to stay, whatever the report's "there's no minimum" says. Confidence: medium. The medians come from writers who already sell, so a beginner's real numbers are probably lower.
 
-### 3. The money is concentrated in few writers, and they are not beginners
+### 3. The money from readers sits with few writers, and they are not beginners
 
-Only 30% of the users who earn anything on beehiiv earn from subscriptions, yet subscriptions are about 85% of what creators earn ([report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026)). The other 70% of earners share about 15% of the money, from ads, Boosts and digital products. One case story shows the scale at the top: Extra Points has 69,000 subscribers and 2,000 paying, for more than $200,000 a year ([report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026)).
+Only 30% of the users who earn anything on beehiiv earn from subscriptions (Q1 2026), up from 15% in Q1 2024 ([chart data](../../archive/raw/reports/paid-newsletters-2026/chart-data.md#image-12-share-of-revenue-earning-users-who-earn-through-paid-subscriptions)). Yet subscriptions brought creators $19 million in 2025. One case story shows the scale at the top: Extra Points has 69,000 subscribers and 2,000 paying, for more than $200,000 a year ([report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026)).
 
-Why it matters: the headline growth ($19 million, up 138%) comes from a small group of established writers. It says little about whether a new no-experience user will ever earn. Confidence: medium, because the report does not show how revenue is spread across writers.
+Why it matters: the headline growth ($19 million, up 138%) comes from a minority of established writers. It says little about whether a new no-experience user will ever earn. Confidence: medium, because the report does not show how revenue is spread across writers.
+
+### The "85% of creator revenue" figure does not mean what it seems
+
+The report says subscription revenue "climbed from roughly 30% to approximately 85% of total creator revenue on the platform". It gives no dates and no definition. Press Gazette dated it from the start of 2024 to Q1 2026 ([copy](../../archive/raw/media/pressgazette-253934.md)). Checked against beehiiv's other public numbers, it cannot be a share of everything creators earn, because ad money is too big:
+
+| Period | Subscriptions | Ad Network and Boosts paid to creators | Subscriptions' share | Source |
+|---|---|---|---|---|
+| 2024, full year | $8.68M | $3.73M Ad Network plus $2.09M Boosts | about 60% | [2025 report figures](../market/metrics.md) |
+| All time to September 2026 | $40M | $20M+ Ad Network alone | at most about 67% | [Tyler, Big Desk Energy](../founder/issues/2026-09-15-full-circle.md) |
+| 2026, forecast | $35M | more than $12M Ad Network alone ("more than $1M every month", October) | at most about 74% | [report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026), [Tyler](../founder/issues/2026-10-27-hacker-house-mexico.md) |
+
+So subscriptions are about 60% to 75% of what creators earn once ad payouts are counted, not 85%. The 30% starting point also clashes with the full-year 2024 figure of about 60%. The most likely reading is that the 85% uses a narrower base. One example would be only the money readers pay creators directly, such as subscriptions, digital products and tips, with the Ad Network and Boosts left out. Another would be a small group of publications. The report does not say which.
+
+Why it matters: do not quote "85% of creator earnings". The safe statements are that subscriptions are the largest and fastest-growing way creators earn, and that ad payouts are still a large second stream. Confidence: high that 85% cannot include ad payouts. Low on which base beehiiv actually used.
 
 ### 4. The niche decides earnings more than list size, and many beginners pick weak niches
 
@@ -73,7 +87,7 @@ Why it matters: welcome emails and automations are paid features ([BRIEF](../../
 ## Where it agrees or disagrees with our other files
 
 - **Revenue map.** It confirms $19 million in 2025 and the $35 million forecast that [revenue](../revenue/README.md) and [business models](../market/competitors/BUSINESS-MODELS.md) already use. Confidence: high.
-- **A tension with Tyler's ad numbers.** If subscriptions were about 85% of creator revenue in Q1 2026, and subscriptions ran at roughly $7 million to $9 million a quarter, then ads, Boosts and products together paid creators only about $0.4 million to $0.5 million a month. Tyler says the Ad Network alone now pays creators "more than $1 million a month" (2026-10-27, [revenue](../revenue/README.md)). Both can be true only if ad payouts roughly doubled between Q1 and October. Confidence: low, because the quarterly subscription figure is our estimate.
+- **The 85% figure clashes with Tyler's ad numbers.** It only works if ad payouts are left out of the base. See the section on the 85% above.
 - **Media file.** Our [media page](../market/media/README.md) quotes Press Gazette's "average creator" and "more than 2,500 newsletters". The report itself says "median", "typical" and "thousands". Use the report's wording.
 - **Segments.** The report backs the [segments](../segments/README.md) view that people who bring an audience earn first, and that beginners earn little early on.
 - **Case 8.4 times gap.** Nothing here measures beehiiv plan conversion, so it neither supports nor weakens the case's 15.6% against 1.85% ([case data](../../case/data/README.md)).
@@ -91,4 +105,4 @@ Why it matters: welcome emails and automations are paid features ([BRIEF](../../
 
 ## Bottom line
 
-beehiiv's paid-newsletter report uses only beehiiv's own data from "thousands" of writers who already sell subscriptions, which makes it strong on prices but blind to beginners. The median writer turns on paid 45 days after starting, about a month after the 14-day window in which 85% of first posts happen. At the medians of 0.62% conversion and $10 a month, a 1,000-subscriber list earns about $62 a month, close to the $49 cost of the cheapest plan that can sell. Subscriptions are about 85% of creator earnings but only 30% of earning users have them, and creators earned $19 million from them in 2025.
+beehiiv's paid-newsletter report uses only beehiiv's own data from "thousands" of writers who already sell subscriptions, which makes it strong on prices but blind to beginners. The median writer turns on paid 45 days after starting, about a month after the 14-day window in which 85% of first posts happen. At the medians of 0.62% conversion and $10 a month, a 1,000-subscriber list earns about $62 a month, close to the $49 cost of the cheapest plan that can sell. Creators earned $19 million from subscriptions in 2025, but only 30% of earning users have them. The report's claim that subscriptions are about 85% of creator revenue cannot include ad payouts: counting them, subscriptions are about 60% to 75%.
