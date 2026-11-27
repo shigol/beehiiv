@@ -139,6 +139,8 @@ Eugene's draft map (2026-11-27, [image](../../../archive/process/positioning-map
 
 9. **Everyone is infrastructure (Eugene, 2026-11-27).** Substack also gives writers tools: an editor, sending, payments, a custom domain and list export. Amazon also sells infrastructure to other businesses. So "destination against infrastructure" is not a clean cut. The clean cut is whether a destination sits on top of the tools: does the reader get an account with the platform? On Substack, yes. On beehiiv, Kit, Ghost and Mailchimp, no, the reader only gives an email to the creator. Sharpened again the same day to a pure yes or no: can a reader follow many creators with one account on the platform? A login to one beehiiv or Ghost publication belongs to that publication only, so it counts as no ([drawn map](positioning-map.html)). Confidence: high for Substack and beehiiv.
 
+10. **Eugene's final map (2026-11-27).** Columns: destination and infrastructure. Rows: text first, and video or audio first. Substack is a text destination. YouTube, TikTok and Spotify are video and audio destinations. beehiiv is text infrastructure, and Riverside is video and audio infrastructure. Dotted arrows show beehiiv expanding toward the destination column and down into video and audio ([image](../../../archive/process/positioning-map-eugene-final-2026-11-27.png), [drawn map](positioning-map.html)).
+
 Why it matters: a sharper line might be "Substack is a network of readers that you publish into. beehiiv is a network of publishers and advertisers that you build on, while the readers stay yours." This is a suggestion for discussion, not a finding.
 
 ## 5. Challenging this
