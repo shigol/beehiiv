@@ -196,13 +196,16 @@ The case against each likely idea, with evidence, is in [case/counter-arguments.
 
 ## 15. How beehiiv makes money ([knowledge/revenue](knowledge/revenue/README.md))
 
-- About 70% of the $50 million run rate is plan fees and about 30% is the Ad Network and Boosts. Plan fees are $3 million a month, so $36 million a year. Tyler said in June that ads and Boosts add "~$15M in revenue". Confidence: high for the inputs, medium for the split.
-- The ad part is very likely counted before creators are paid. beehiiv keeps about 20% to 25% of Ad Network money and 20% of Boosts, so it keeps only $3 million to $4 million of that $15 million. Counted that way, revenue is about $40 million and plan fees are about 90% of it. This is our inference. Confidence: medium.
-- Creators earned $19 million from paid subscriptions on beehiiv in 2025, less than beehiiv's own $27 million. Substack's 10% would have brought beehiiv only about $1.9 million, so the 0% pledge is cheap. Confidence: high.
-- A Free user can earn money only through one digital product. Paid subscriptions, the Ad Network, paid recommendations and programmatic ads all start at Lite. Confidence: high.
-- The average paying customer pays about $150 to $200 a month, which buys Pro at about 10,000 subscribers. So plan revenue comes mostly from big lists and Enterprise. Confidence: medium.
-- Smaller streams: programmatic podcast ads (beehiiv keeps 40% to 50%, since late October 2026), podcast download overage ($1.25 per 1,000 extra downloads, since 2026-11-13), and a $10 fee on each direct sponsorship deal. Each is under 1% of revenue. There are no paid seats or AI add-ons. Confidence: high for the fees, low for the size.
-- Partners earn up to 60% of a referred customer's fees for a year. A creators page says beehiiv takes "no platform cut on ... ad network earnings", which its own ad terms contradict. Confidence: high.
+Every number there links to its live source, and a script rechecks them ([SOURCES-CHECK.md](knowledge/revenue/SOURCES-CHECK.md)).
+
+- About 70% of the $50 million run rate is plan fees and about 30% is the Ad Network and Boosts. Plan fees are $3 million a month, so $36 million a year. Tyler said in June that ads and Boosts add "~$15M". Confidence: high for the inputs, medium for the split.
+- The ad part is very likely counted before creators are paid. beehiiv keeps about 20% to 25% of ads and 20% of Boosts, so it keeps only $3 million to $4 million. Counted that way, revenue is about $40 million and plan fees are about 90% of it. For direct sponsorships beehiiv says it is the "Merchant of Record". Confidence: medium.
+- Tyler's monthly revenue numbers are cash billed. November 2024 jumped 70% in one month from yearly plans sold at Black Friday. Confidence: medium.
+- Plan prices rise with list size in 11 steps, and auto-upgrade charges the next step when a list passes its limit. So growing lists pay more without a decision. Confidence: high.
+- A rough sum from the case numbers suggests about a third of plan revenue is lost each year before that growth. Confidence: low.
+- Yearly plans are the stickiest revenue. Ad Network money is the least sticky: brands buy 6-week campaigns with a $20,000 minimum. Paid subscriptions sit in the creator's own Stripe, which makes leaving beehiiv easy. Confidence: medium.
+- Creators earned $19 million from paid subscriptions in 2025, less than beehiiv's own $27 million. Substack's 10% would have brought beehiiv only about $1.9 million. Confidence: high.
+- A Free user can earn only through one digital product. The average paying customer pays $150 to $200 a month, far above new payers in the case ($49 to $118). Confidence: medium to high.
 
 ## 16. Biggest open questions ([case/open-questions.md](case/open-questions.md))
 
