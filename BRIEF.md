@@ -215,7 +215,14 @@ Every number there links to its live source, and a script rechecks them ([SOURCE
 - Creators earned $19 million from paid subscriptions in 2025, less than beehiiv's own $27 million. Substack's 10% would have brought beehiiv only about $1.9 million. Confidence: high.
 - A Free user can earn only through one digital product. The average paying customer pays $150 to $200 a month, far above new payers in the case ($49 to $118). Confidence: medium to high.
 
-## 16. Biggest open questions ([case/open-questions.md](case/open-questions.md))
+## 16. Customer segments ([knowledge/segments](knowledge/segments/README.md))
+
+- beehiiv's menus and footer name four groups: Creators & Publishers, Newsletter Businesses (75,000 subscribers and up), Media Companies and Marketing Teams. Only the creators page has a sign-up button. The other three only offer "Talk to sales". So the case's 10,000 signups a week are mostly the first group. Confidence: high. Source: [home page](https://www.beehiiv.com/).
+- In beehiiv's own data on its 799 largest business accounts, software companies are 35% and media about 17% ([beehiiv for Enterprise 2026](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). Yet 9 of the 14 logos on the home page are media brands. Of the 11 case studies from the last 6 months, 4 are companies (3 in finance technology) and none is a newsroom. Why it matters: marketing is moving toward brands. Confidence: high for the counts.
+- Our estimate (low confidence for exact shares): creators under 75,000 subscribers are about 87% of paying accounts and about 60% of plan revenue, split about evenly between those under and over 10,000. Newsletter businesses, large brands and media together are about 7% of accounts and about 35% of plan revenue. Small self-serve brands are about 6% of accounts and 4% of revenue.
+- In the case, migrators are 15% of signups but 56% of new paying users and 70% of new monthly revenue. A new self-serve payer brings about $95 a month, about half the average customer's $170. Confidence: high for the case arithmetic.
+
+## 17. Biggest open questions ([case/open-questions.md](case/open-questions.md))
 
 1. How many first-post attempts hit the empty-list error, or quietly go back to draft?
 2. What dates does the case data cover? In particular, is it from before or after the new editor (2026-08-03), the mobile editor and the Send test move (2026-10-19)?
@@ -226,6 +233,6 @@ Every number there links to its live source, and a script rechecks them ([SOURCE
 7. Do account locks happen mostly in the first 14 days?
 8. How does the metric count podcast episodes, digital products, community posts and website pages?
 
-## 17. What we have not seen
+## 18. What we have not seen
 
 We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2. We have not read Tyler's YouTube talks, because YouTube blocks the cloud machine.

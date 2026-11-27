@@ -1,0 +1,106 @@
+# beehiiv's customer segments: who they are, how many, and who pays
+
+Last updated 2026-11-27. This reads beehiiv's own marketing site to see which customer groups it targets. Then it estimates how many accounts each group has and how much of the plan revenue each brings. Then it tests the estimates from six points of view and revises them. It does not solve the case.
+
+Raw pages are in [archive/raw/segments/](../../archive/raw/segments/README.md). The sizing math is in [model.py](model.py), which anyone can rerun. The revenue side builds on [the revenue map](../revenue/README.md), which this file does not change.
+
+## What beehiiv's own site says its segments are
+
+1. **The menus and the footer name exactly four customer groups.** Both the "Solutions" menu and the footer list "Creators & Publishers", "Newsletter Businesses", "Media Companies" and "Marketing Teams". The menu defines Newsletter Businesses as "Established audiences (75k+ subscribers)" and Media Companies as "Editorial brands and newsrooms with a content portfolio". Beside them sit three groups that are not customers of the plans: advertisers ("Advertise with us"), affiliate partners ("Earn up to 60% commission") and creators who want sponsorships ("Become a creator partner"). Why it matters: beehiiv cuts its market by size and type of organisation, not by topic or by what the user wants to do. The case cuts signups by intent, so the two do not line up one to one. Confidence: high. Source: [beehiiv.com home page](https://www.beehiiv.com/), saved in [home-menus-footer-logos.md](../../archive/raw/segments/pages/home-menus-footer-logos.md).
+
+2. **Only one of the four segment pages lets you sign up. The other three only offer "Talk to sales".** The Creators & Publishers link goes to [/newsletter-platform](https://www.beehiiv.com/newsletter-platform), which has 3 sign-up buttons and no sales button. [Newsletter Business](https://www.beehiiv.com/newsletter-business), [Media Companies](https://www.beehiiv.com/media-companies) and [Marketing Teams](https://www.beehiiv.com/marketing-teams) have 3, 3 and 4 "Talk to sales" buttons and no sign-up button. Why it matters: three of the four groups beehiiv names do not enter through the self-serve signup flow at all. The case's 10,000 signups a week are mostly the first group. Confidence: high. Source: the four pages, saved in [archive/raw/revenue/pages/](../../archive/raw/revenue/pages/).
+
+3. **beehiiv's own demo form sorts leads by list size at 10,000 and 100,000 subscribers.** Under 10,000 subscribers goes to self-serve signup. 10,000 to 99,999 gets "Book a newsletter strategy session". 100,000 and up goes to the enterprise team. Why it matters: these are beehiiv's real internal lines between segments, and we use them below. Confidence: high. Source: the [pricing page](https://www.beehiiv.com/pricing) script, saved in [price-ladder-2026-11-27.md](../../archive/raw/revenue/price-ladder-2026-11-27.md).
+
+4. **The logo wall shows mostly media brands: 9 of the 14 logos.** The logos are TIME, Newsweek, Boston Globe Media, TechCrunch, VICE, The Texas Tribune, Status, The Rebooting and Publish Press. Three are independent newsletters (Exec Sum, Arnold's Pump Club, Miss Excel). Two are companies (Ramp, Pinterest). Why it matters: the shop window shows newsrooms, but beehiiv's own data (finding 6) says software companies are a much bigger share of its largest accounts. The logos sell trust, not the customer mix. Confidence: high for the count. Source: [home page](https://www.beehiiv.com/) script, saved in [home-menus-footer-logos.md](../../archive/raw/segments/pages/home-menus-footer-logos.md).
+
+5. **The newest case studies are about companies, podcasts and people leaving Substack. None is about a newsroom.** beehiiv lists 78 case studies. 57 carry a 2025 date, most of them 2025-04-07, which looks like a bulk move to a new site. 11 were published in the last 6 months, from 2026-05-29 to 2026-11-04. Four are companies using a newsletter for marketing: [Ramp](https://www.beehiiv.com/case-studies/ramp) (2026-11-04), [Experts Exchange](https://www.beehiiv.com/case-studies/experts-exchange), [Fiscal.ai](https://www.beehiiv.com/case-studies/fiscal-ai) and [Brex](https://www.beehiiv.com/case-studies/brex). Three of those four are finance technology firms. Three lead with a podcast ([For the Long Run](https://www.beehiiv.com/case-studies/for-the-long-run), [No Cap](https://www.beehiiv.com/case-studies/no-cap), [The Chief of Staff](https://www.beehiiv.com/case-studies/the-chief-of-staff)). Three left Substack ([The Small Bow](https://www.beehiiv.com/case-studies/the-small-bow), [AI Central](https://www.beehiiv.com/case-studies/ai-central), No Cap). The last newsroom stories are older: [Community Impact](https://www.beehiiv.com/case-studies/community-impact) (2026-03-18), [The Center Square](https://www.beehiiv.com/case-studies/the-center-square) (2026-02-18) and [The Texas Tribune](https://www.beehiiv.com/case-studies/the-texas-tribune) (2026-04-16). Why it matters: what marketing writes about now shows where beehiiv is pushing, and it is pushing toward brands and toward bundling podcasts and community. Confidence: high for the dates, medium for reading intent from them. Source: all 78 pages, saved in [archive/raw/segments/case-studies/](../../archive/raw/segments/case-studies/), with a date index in [case-studies-index.json](../../archive/raw/segments/case-studies-index.json).
+
+6. **In beehiiv's own data on its 799 largest business accounts, software companies are the biggest group, at 35%. Media is about 17%.** The report [beehiiv for Enterprise 2026](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026) (dated 2026-10-25, data from September 2026) studied "4,755 custom domain publications across 799 of the largest business organizations on beehiiv, including 56 publications with more than 1 million subscribers". Its industry split: computer software 34.82%, professional training and coaching 10.32%, publishing 7.69%, entertainment 5.47%, capital markets 4.45%, consumer services 3.64%, broadcast media 3.44%, education management 2.83%, other 27.3%. This group's audience grew from 15 million in 2024 to 45 million in 2026. Why it matters: the biggest sales-led group is companies doing marketing, not newsrooms, even though the logos and the media pages suggest the opposite. Confidence: high, it is beehiiv's own data. The shares count organisations, not revenue. Source: [report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026), saved in [blog-beehiiv-for-enterprise-2026.md](../../archive/raw/segments/pages/blog-beehiiv-for-enterprise-2026.md).
+
+7. **Among independent newsletters, business, technology and AI are the biggest topics.** An outside study of 6,251 beehiiv newsletters, published 2026-11-10 by Featured, found business on 27.0%, technology on 16.8% and AI on 14.6%. Marketing, community, news and finance sit near 10% each. 16.1% offer paid subscriptions and 7.4% also run a podcast. Of the 470 that show a subscriber count, the median is 17,000, and 86 show 100,000 or more. Why it matters: even the creator segment leans to business topics, which is why beehiiv can sell the same tools to creators and to companies. Confidence: medium. The database favours active newsletters that want press, so it overstates big and busy ones. Source: [Featured study](https://www.helpareporter.com/news-releases/the-state-of-beehiiv-for-pr-what-6251-beehiiv-newsletters-tell-pr), saved in [featured-state-of-beehiiv-for-pr-2026-11-10.md](../../archive/raw/segments/pages/featured-state-of-beehiiv-for-pr-2026-11-10.md).
+
+8. **The older "I am a" and "beehiiv for" pages are still live but no longer in the menus.** The sitemap still has 8 persona pages (writer, independent journalist, influencer, founder, publisher, startup, small business, newsroom) and 10 topic pages (fashion and beauty, journalism, podcasters, pop culture, crypto, sports, business, food, content creators, fitness). All load, but no menu links to them. Why it matters: beehiiv moved from persona and topic segments to four segments by organisation size. Confidence: high. Source: [sitemap](https://www.beehiiv.com/sitemap.xml), saved in [sitemap-urls-2026-11-27.txt](../../archive/raw/revenue/sitemap-urls-2026-11-27.txt).
+
+## beehiiv's own counts do not agree with each other
+
+These are the numbers the estimates must fit. They are all beehiiv's own, and they measure different things.
+
+| What is counted | Number | Source |
+|---|---|---|
+| Publications ever created | 188,000+ | [about page](https://www.beehiiv.com/about) |
+| "Publishers, creators, and brands" | 135,000+ | [beehiiv for business](https://www.beehiiv.com/beehiiv-for/business) |
+| "Businesses" | 130,000 | [case studies page](https://www.beehiiv.com/case-studies) |
+| Active users | 60,000+ (November 2026) | [Big Desk Energy, chapter 5](https://mail.bigdeskenergy.com/p/chapter-5) |
+| "Customers" behind the 4.9 rating | 28,479 | [home page](https://www.beehiiv.com/) |
+| Paying customers | 15,000 to 20,000 (July 2026) | [Tyler on Channels with Peter Kafka](https://pod.wave.co/podcast/channels-with-peter-kafka/substack-wants-to-become-a-social-network-beehiiv-wants-to-stay-invisible) |
+| Plan revenue a month | $3 million (November 2026) | [Big Desk Energy, chapter 5](https://mail.bigdeskenergy.com/p/chapter-5) |
+| Largest business accounts studied | 799 organisations, 4,755 publications | [beehiiv for Enterprise 2026](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026) |
+
+Why it matters: "135,000 customers" on a page is publications, not payers. Only about 1 in 10 publications belongs to a paying account. Confidence: high.
+
+## Who is signing up now: the case data by segment
+
+The case gives the self-serve flow. It covers the 10,000 signups a week, so it leaves out most of the sales-led segments. The arithmetic is in [model.py](model.py).
+
+| Group in the case | Share of signups | Share of new paying users | Share of new monthly revenue |
+|---|---|---|---|
+| Migrating | 15% | 56% | 70% |
+| Experienced | 14% | 17% | 15% |
+| No experience | 53% | 24% | 12% |
+| Business or brand | 5% | 2% | 2.5% |
+| Just exploring | 13% | 1.5% | 0.7% |
+
+The case gives a paid revenue per user of $49 to $135 a month. The average new paying user brings about $95 a month. The average across all paying customers is about $170 a month ($3 million spread over about 17,500). Why it matters: the gap between $95 and $170 is the sales-led segments plus lists that grow and move up the price ladder. A new self-serve customer is worth about half an average customer on day one. Confidence: high for the case arithmetic, medium for the $170, because the customer count is a range. Sources: [case PDF](../../case/Growth_PM_Case_study.pdf), [chapter 5](https://mail.bigdeskenergy.com/p/chapter-5), [Kafka](https://pod.wave.co/podcast/channels-with-peter-kafka/substack-wants-to-become-a-social-network-beehiiv-wants-to-stay-invisible).
+
+The "business or brand" group in the case is the small self-serve tail of the Marketing Teams segment. It is 5% of signups and 2.5% of new monthly revenue. The large brands come in through sales, so the case does not show them.
+
+## Estimate: size and revenue of each segment
+
+We split beehiiv's four segments into six, along beehiiv's own lines at 10,000 and 75,000 subscribers. Everything in the "accounts" and "average a month" columns is our assumption, chosen to fit the public totals above. The table shows the revised middle case after the challenges below.
+
+| Segment (beehiiv's name) | Paying accounts | Average a month | Plan revenue a year | Share of plan revenue | Range |
+|---|---|---|---|---|---|
+| Creators under 10,000 subscribers (Creators & Publishers) | about 11,000 (62%) | $90 | $11.9M | 32% | $7.6M to $16.4M |
+| Creators with 10,000 to 75,000 (Creators & Publishers) | about 4,500 (25%) | $200 | $10.8M | 29% | $6.1M to $17.3M |
+| Newsletter businesses, 75,000 and up | about 550 (3%) | $800 | $5.3M | 14% | $2.9M to $9.2M |
+| Brands, large and sales-led (Marketing Teams) | about 370 (2%) | $900 | $4.0M | 11% | $2.2M to $8.1M |
+| Media companies | about 250 (1.4%) | $1,200 | $3.6M | 10% | $1.4M to $14.4M |
+| Brands, small and self-serve (Marketing Teams) | about 1,000 (6%) | $135 | $1.6M | 4% | $0.8M to $2.5M |
+| Total | about 17,700 | about $175 | $37.2M | | public: 15,000 to 20,000 payers, $36M |
+
+How each row was built:
+- **Creators under 10,000.** This is nearly all of the 188,000 publications and nearly all free users. Lite costs $49 to $119 a month and Pro $95 to $199 in this band on yearly billing, and about 20% more on monthly ([pricing](https://www.beehiiv.com/pricing), [price ladder](../../archive/raw/revenue/price-ladder-2026-11-27.md)). The case's new paying users bring $49 (no experience) and $82 (experienced). We assume $90, because the trial puts many on Pro and many pay monthly.
+- **Creators with 10,000 to 75,000.** On the price ladder, 25,000 subscribers costs $169 on Lite and $299 on Pro a year. We assume about 4,500 accounts from a common pattern for list sizes, where each tenfold rise in size cuts the count by about 8 to 12 times. We start that pattern from the 56 publications with more than a million subscribers ([enterprise report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)).
+- **Newsletter businesses.** The same pattern gives about 600 to 800 publications above 100,000 subscribers, and about 800 to 1,100 above 75,000. We give about 60% of them to independents, which leaves about 550 accounts. Pro costs $499 at 75,000 and $869 at 250,000 a month on yearly billing. Above that the price is custom.
+- **Media companies.** beehiiv says it serves "hundreds of leading publishers" ([media page](https://www.beehiiv.com/media-companies)). Publishing, broadcast media and entertainment are 16.6% of the 799 largest accounts, about 130 organisations. Adding a share of "other" gives about 200. We use 250. They run many newsletters each: TIME moved 13 newsletters with more than 2 million subscribers ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)).
+- **Large brands.** Software, capital markets, consumer services and education management are 45.7% of the 799, about 365 organisations. We use 370. Brex says its newsletter costs about $2,500 a month in all, platform and content together ([Brex case study](https://www.beehiiv.com/case-studies/brex)).
+- **Small brands.** The case has 500 business signups a week, of whom 1.6% pay, at $135. That is about 420 new paying brands a year. If they stay 2 to 3 years, that gives about 1,000.
+
+## The order, biggest to smallest
+
+**By number of publications.** Creators under 10,000 make up well over 95% of the 188,000 publications. Then creators with 10,000 to 75,000 (a few thousand). Then the sales-led groups, which hold 4,755 publications between them, about 2.5% of the total ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). Confidence: medium.
+
+**By paying accounts.** Small creators (62%), then mid-sized creators (25%), then small brands (6%), then newsletter businesses (3%), large brands (2%) and media companies (1.4%). Confidence: medium for the order, low for the exact shares.
+
+**By plan revenue.** Two tiers, not a strict order. Individual creators under 75,000 bring about 60%, split roughly evenly between small and mid-sized. The three sales-led groups (newsletter businesses, large brands, media) bring about 35%, from about 1,200 accounts, which is 7% of payers. Small brands bring about 4%. Inside each tier the ranges overlap too much to rank. Confidence: low for the shares, medium for the two tiers.
+
+## Six points of view on these estimates
+
+**A skeptical investor.** "Your counts of big lists come from a pattern you chose." That is fair, so we checked it. In the Featured study, 86 newsletters show 100,000 or more and 6 show a million or more ([Featured](https://www.helpareporter.com/news-releases/the-state-of-beehiiv-for-pr-what-6251-beehiiv-newsletters-tell-pr)). That is about 14 times as many per tenfold step, a bit above the 8 to 12 we used. So our count above 100,000 may be a little low, and newsletter businesses may be a little bigger than shown. The investor's real worry is concentration: about 7% of accounts bring about 35% of plan revenue. Revision: none to the numbers. We added the concentration point. Confidence: medium.
+
+**A CFO.** "Your sales-led groups add up to about $14 million. The revenue map puts Enterprise at $5 million to $10 million." Not every sales-led account is on Enterprise, since Pro goes up to 250,000 subscribers. Even so, the first pass was high. Revision: we cut the media average from $1,500 to $1,200 a month. We raised small creators from $85 to $90, because many pay monthly, which costs about 20% more. Confidence: low for both averages. Source: [revenue map](../revenue/README.md).
+
+**Tyler.** "Migrators are the money." The case agrees: migrators are 15% of signups but 70% of new monthly revenue from self-serve. In our table, migrators are spread across every creator row, so the table hides them. He would also add ads. The pricing page shows average ad earnings of $39 a month at 2,500 subscribers and $400 at 100,000 ([price ladder](../../archive/raw/revenue/price-ladder-2026-11-27.md)). So ad money ($10 million to $13 million gross, from the [revenue map](../revenue/README.md)) leans even harder to newsletter businesses and media than plan fees do. Revision: no change to plan revenue. Counting ads would move newsletter businesses and media up. Confidence: medium.
+
+**Darren, the CMO.** "Where are we spending?" Three of the four segment pages only sell through sales. The Marketing Teams page is the longest, at about 1,100 words. 4 of the 11 newest case studies are brands, and 0 are newsrooms. So marketing is aiming at brands, which bring about 15% of plan revenue today. Revision: none. This is about direction, not size. Confidence: medium.
+
+**A competitor at Substack or Kit.** "Your biggest segment by count is the one we fight for." Substack wins small writers with its reader network, which beehiiv's own comparison page admits. Kit's free plan sells paid newsletters up to 10,000 subscribers. So the small-creator segment is the most contested, and the one where beehiiv earns the least per account ($90). Revision: none. Confidence: medium. Source: [market](../market/README.md).
+
+**A data analyst.** Four weak spots. First, the 799-account industry shares count organisations, not money. A media group like TIME is worth more than a software firm with one newsletter. Second, we split "other" (27.3%) evenly by hand. Third, the paying count is from July, and the revenue is from November. Fourth, the case figures are "directionally representative", not exact. Revision: we report revenue as two tiers rather than six ranks, and we widened the media range to $1.4 million to $14.4 million. Confidence: the ranges, not the middle numbers, are the real result.
+
+## What is still unknown
+
+- How many paying accounts beehiiv has in each plan, and how many are on Enterprise. Nothing public says.
+- How beehiiv itself labels accounts. The case uses intent at signup. The site uses organisation type. We do not know which one its data team uses.
+- How many signups come through sales. The case covers self-serve only.
