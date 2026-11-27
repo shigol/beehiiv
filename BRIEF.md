@@ -255,13 +255,18 @@ We have not seen any screen after the phone code step, because it needs a phone 
 
 ## 19. beehiiv's own 2026 reports ([knowledge/reports](knowledge/reports/README.md))
 
-Both reports use only beehiiv's platform data and describe writers who are already set up. Neither has any figure on new users or first posts.
+All three reports use only beehiiv's platform data and describe writers or companies that are already set up. None has any figure on new users or first posts.
 
 - Paid newsletters ([report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026), 2026-06-22, "thousands" of paid publications). Here "paid" means readers paying writers, not writers paying beehiiv.
   - The median writer sets up a paid tier 45 days after starting. That is about a month after the 14-day window in which 85% of first posts happen and the free Pro trial ends. Confidence: high.
   - The median newsletter converts 0.62% of its readers and charges $10 a month or $100 a year. So 1,000 subscribers earn about $62 a month, against $49 for Lite, the cheapest plan that can sell. A writer at the medians breaks even at about 790 subscribers. Confidence: medium.
   - Creators earned $19 million from subscriptions in 2025, and beehiiv forecasts $35 million for 2026. Only 30% of earning users sell subscriptions (Q1 2026). The report also says subscriptions are about 85% of creator revenue, but that cannot include ad payouts. Counting the Ad Network and Boosts, subscriptions were about 60% in 2024 and can be at most about 74% in 2026. Confidence: high for the figures, high that the 85% uses a narrower base.
   - AI newsletters are a common paid niche (301 publications) with weak economics: 0.31% median conversion and 13.33% monthly churn. Confidence: high.
+- Enterprise ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026), 2026-09-23, 799 largest business accounts, 4,755 publications).
+  - Even these accounts take a median of 104 days to earn their first dollar through beehiiv. Their median 36 days to 1,000 subscribers includes uploaded lists. Confidence: high.
+  - Median open rates are lowest in a publication's first six months (39.96%, against 44.52% at 6 to 24 months), but small lists open well (42.5% under 1,000). Confidence: high.
+  - Bought subscribers fell from about 3.5% of sign-ups in late 2024 to about 0.5% in 2026. Confidence: medium.
+  - The group earned $23 million through beehiiv's tools in 24 months, at most about a third of what all creators earned. Some totals do not fit together, such as 165,490 paid subscriptions against that revenue. Confidence: low to medium.
 - AI in content ([report](https://www.beehiiv.com/blog/the-state-of-ai-in-content-report), 2026-11-10, 38,416 organizations).
   - MCP calls rose from 135,111 in April to 3.7 million in October 2026, more than 10 million in total. Most calls are post settings, subscribers, automations and segments. After Claude, the top apps are Cursor and Codex, both coding tools. Confidence: high for the counts.
   - 24,233 organizations used the MCP, 23,208 the built-in AI features and 14,740 the Agent. That is more MCP users than beehiiv's 15,000 to 20,000 paying customers, so most must be free or trial accounts. Confidence: medium.
@@ -270,4 +275,4 @@ Both reports use only beehiiv's platform data and describe writers who are alrea
 
 ## Bottom line
 
-beehiiv gets 10,000 signups a week and 19% publish a first real post. Publishers pay at 15.6%, but part of that 8.4 times gap is simply who signs up: migrators publish and pay the most, and they bring 56% of new paying users. The biggest pool of lost writers is the 1,562 people a week with no experience who start a post and never publish it. The product rules hit exactly them: an empty email list blocks the default first post, and they have a median of 12 subscribers. AI help that writes is paid, and Tyler is publicly against AI writing, so any AI idea has to work inside that tension. beehiiv's own reports show writers turn on paid subscriptions only after a median of 45 days, and that 24,233 organizations used the MCP, mostly for setup and subscriber work rather than writing.
+beehiiv gets 10,000 signups a week and 19% publish a first real post. Publishers pay at 15.6%, but part of that 8.4 times gap is simply who signs up: migrators publish and pay the most, and they bring 56% of new paying users. The biggest pool of lost writers is the 1,562 people a week with no experience who start a post and never publish it. The product rules hit exactly them: an empty email list blocks the default first post, and they have a median of 12 subscribers. AI help that writes is paid, and Tyler is publicly against AI writing, so any AI idea has to work inside that tension. beehiiv's own reports show writers turn on paid subscriptions only after a median of 45 days, even its largest accounts earn their first dollar after a median of 104 days, and that 24,233 organizations used the MCP, mostly for setup and subscriber work rather than writing.
