@@ -70,13 +70,63 @@ beehiiv expects about $50 million in 2026 and aims for $90 million in 2027. In F
 
 Tyler's stance on lock-in also matters here: "Of course, I'd prefer beehiiv users never leave. But it's important to note that they can." ([founder beliefs](../../founder/BELIEFS.md)). After Tyler's political post in May, the writer Lex Roman advised creators to "stay as portable and independent as possible" ([media](../media/README.md)). Consolidation makes creators more afraid of being trapped. A platform that says "you can leave" is easier to trust than one owned by a cost-cutting buyer. Confidence: low, because it is our reading.
 
-## 5. What this means for a new user
+## 5. Why would a consolidating beehiiv need beginners?
 
-This is analysis for the case. It suggests no fix.
-- All four lasting strengths need an audience. Ads need a paid plan and readers. Owned sending pays off with volume. The recommendation network needs something to swap. The money and independence story means nothing to someone with 12 subscribers.
-- At the beginner end, the lasting edges belong to rivals. Substack has a network that brings readers. Kit's free plan goes to 10,000 subscribers and can sell subscriptions.
-- So beehiiv's moat is at the top of the market. Tyler said he would rather win one big sender than "3,000 smaller publishers" ([media](../media/README.md)). Migrators are 15% of signups but bring 56% of new paying users ([case data](../../../case/data/README.md)).
-- That raises a question for the case, which we should answer rather than assume. Why does a consolidating beehiiv need beginners at all? The public evidence gives three reasons. Each first post carries "Powered by beehiiv", and signups who arrived as readers convert to paid at 6.4% against 3.7% ([CMO notes](../../cmo/README.md)). Beginners who grow become future ad inventory. And Tyler says "every founder, creator, and media operator should have a newsletter". None of these has a public number on how much beginners are worth.
+Expanded on 2026-11-27 at Eugene's request. "Beginners" here means the case's no-experience group: 5,300 signups a week, 53% of all signups ([case funnel](../../../case/funnel.md)). This section weighs the reasons. It does not propose anything.
+
+### 5.1 The lasting strengths do not reach them
+
+All four hard-to-copy strengths in section 4 need an audience. Ads need a paid plan and readers. Owned sending pays off with volume. The recommendation network needs something to swap. The money and independence story means nothing to someone whose first send goes to 12 people. At the beginner end, the lasting edges belong to rivals: Substack's network that brings readers, and Kit's free plan up to 10,000 subscribers that can already sell subscriptions.
+
+### 5.2 Beginners bring little money today
+
+We worked this out from the case table, where "Paid ARPU" is monthly revenue for each paying user.
+
+| Group | Signups a week | New paying users a week | New monthly revenue a week | Share of new monthly revenue |
+|---|---|---|---|---|
+| No experience | 5,300 | 106 | $5,200 | 12% |
+| Experienced | 1,400 | 77 | $6,300 | 15% |
+| Migrating | 1,500 | 250 | $29,500 | 70% |
+| Business | 500 | 8 | $1,100 | 3% |
+| Just exploring | 1,300 | 7 | $300 | 1% |
+
+So beginners are over half of signups, about a quarter of new paying users, and about an eighth of new revenue. Our earlier model says that 319 more beginner publishers a week is worth about $0.5 million a year, about 1% of revenue ([case data](../../../case/data/README.md)). Confidence: high for the arithmetic. It covers first payments only. Nothing in the case shows how beginners' revenue grows later.
+
+Why it matters: on today's money alone, a CEO who prefers "one big sender" over "3,000 smaller publishers" has little reason to care about beginners.
+
+### 5.3 The reasons that hold up, strongest first
+
+**1. Beginners are a hedge against beehiiv's main revenue engine slowing down.** 70% of new revenue comes from migrators. About one in seven new beehiiv writers comes from Substack ([Media Confidential, January 2026](https://mediaconfidential.blogspot.com/2026/01/substack-challenger-beehiiv-expects.html)), which is close to the migrators' 15% share of signups. That suggests most migrators are Substack graduates. Writers leave Substack once its 10% cut and missing tools hurt more than its network helps. Substack's launches from June to November 2026 aim at exactly those reasons to leave: sponsorships, podcast ads, website design, segment emails and paywall options ([DIFFERENTIATION.md](DIFFERENTIATION.md)). If they work, fewer writers outgrow Substack, and fewer arrive at beehiiv. A beginner who starts on beehiiv never has to be won in a switching fight against a network. Confidence: medium for the logic. Low for "most migrators come from Substack", which rests on one secondary figure.
+
+**2. The Free plan's limit turns successful beginners into payers.** Free stops at 2,500 subscribers and cannot sell subscriptions or run ads ([revenue map](../../revenue/README.md)). So every beginner who grows has to upgrade. The average paying customer pays about $150 to $200 a month, three to four times the beginner's first-payment average of $49. Beginners are a bet on a few growing into those accounts. Nothing public says how many do. Confidence: high for the plan rules. The size of the bet is unknown.
+
+**3. beehiiv itself acts as if beginners matter.** The public job post for this role covers "signup, onboarding, activation, upsells, and trial-to-paid conversion", says the surface "hasn't had a single owner before", and names "first post sent" as a first "aha" moment ([role](../../../case/role.md)). Tyler says "every founder, creator, and media operator should have a newsletter" ([founder beliefs](../../founder/BELIEFS.md)). Darren treats a free plan as a long nurture, not a dead end ([CMO notes](../../cmo/README.md)). Confidence: high that they say it.
+
+**4. Every post advertises beehiiv, but the loop is weak.** Each post carries "Powered by beehiiv". Signups who were readers first convert to paid at 6.4%, against 3.7% for others. Yet Darren also says beehiiv "is not naturally a viral loop", and "Only a small percentage of subscribers are going to become great creators tomorrow" ([CMO notes](../../cmo/README.md)). A post to 12 people is seen by almost no one. Confidence: medium. The loop is real at scale and weak for a beginner.
+
+**5. Future ad inventory.** The ad network has no minimum audience, and programmatic ads can fill small lists. But Tyler's stated priority is big senders ([media](../media/README.md)). A beginner only becomes inventory after growing, which is the same bet as reason 2. Confidence: low as a separate reason.
+
+### 5.4 The signals that point the other way
+
+beehiiv's recent actions make beginners less welcome, not more:
+- The October 2026 price rise hit small writers hardest, and The Verge covered it ([media](../media/README.md)).
+- Users say HTML snippets were removed from the Free plan around early October 2026, without notice ([first posts](../sentiment/first-posts.md)).
+- Owning its sending (Hex) means beehiiv carries every new sender's reputation. An anonymous open letter already asks inbox providers to treat beehiiv as high-risk because new accounts can send at once. About 20 of 60 one-star Trustpilot reviews say the account was locked around the first send ([media](../media/README.md), [sentiment](../sentiment/README.md)).
+- Only 1 of 35 releases in 12 months was mainly about a new user's first steps ([releases](../../releases/THEMES.md)).
+
+So there are two signals that conflict. beehiiv is hiring someone to own activation. At the same time, its pricing, Free plan and sending checks have moved away from beginners. Confidence: high for each fact, medium for reading them together.
+
+### 5.5 Points of view
+
+- **Tyler.** Beginners are not about this year's revenue. They keep beehiiv from depending on Substack's graduates. He would also point out that the long tail runs on "the same tools as Time".
+- **A CFO.** Beginners are 53% of signups and 12% of new revenue, and they carry support and abuse costs. Fund them only if beginners who publish go on to pay more over time. That has not been shown.
+- **Darren.** The free plan is a nurture channel and readers convert better, so beginners are a marketing asset. His own words say the loop is weak, though.
+- **Substack's product team.** Our network is strongest for beginners. If beehiiv gives up this end, we keep the writers who would later have left.
+- **A skeptic.** The case's 8.4 times gap is mostly migrators (case data finding 1). Raising beginner publishing could lift the metric without moving revenue, which would make it a vanity win.
+
+### 5.6 What would settle it
+
+One number would answer the question: **what share of beehiiv's paying customers at $150 a month or more started on beehiiv with no list?** If it is high, beginners are where future revenue comes from, and the case metric matters a lot. If it is near zero, beehiiv's revenue really comes from switchers, and first-post work is mostly a hedge. This is not public. It is a question for the panel or the data team, added to [open-questions.md](../../../case/open-questions.md).
 
 ## 6. Testing this from several points of view
 

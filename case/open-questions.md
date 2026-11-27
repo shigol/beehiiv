@@ -14,6 +14,8 @@ Ordered by how much each answer would change the case. "Who answers" says where 
 9. What are the two email-focused cofounder bets for early Q1 2027, and do they overlap first-post work? *Tyler.*
 10. Is "second post within 30 days" tracked, and does it predict paid better than the first post? *Panel data.*
 
+10b. What share of paying customers at $150 a month or more started on beehiiv with no list, and how long did they take to get there? This decides whether beginners are future revenue or a hedge ([consolidation](../knowledge/market/competitors/CONSOLIDATION.md)). *Data team.*
+
 ## We can answer ourselves (needs access or a walk-through)
 11. What does the live onboarding home look like after the Aug 2026 rework? Does it have a "write your first post" step? *Walkthrough, needs a phone number for SMS.*
 12. What does the empty-audience error at Review say, and does it point to web-only? Does the account owner count as a subscriber? *Walkthrough.*
