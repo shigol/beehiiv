@@ -156,6 +156,14 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 - Trustpilot has 418 reviews with an average of 3.9 stars. 65% are five stars and 24% are one star.
 - Public scale on beehiiv.com/about (read 2026-11-24): 188,000+ publications, more than 509 million readers, more than 99 billion emails and more than $75 million earned by creators. beehiiv was valued at $225M at its Series B. In beehiiv's 2026 report, the median paid newsletter turns 0.62% of its readers into paying ones.
 
+### beehiiv against Kit, Substack and Ghost ([differentiation](knowledge/market/competitors/DIFFERENTIATION.md))
+
+- By beehiiv's own comparison table, beehiiv is the most expensive of the four at 10,000 subscribers: $119 a month, against Kit free, Substack free and Ghost $105. Ghost is also cheaper at 100,000 ($329 against $399). beehiiv's pitch is "keep your revenue and earn from ads", which pays off only once a writer earns. Confidence: high.
+- beehiiv's biggest investments of the last six months are earning money, AI, the recommendation network and the all-in-one bundle. On Free, a new writer gets the network and the bundle, AI that can only read, and no way to earn except one digital product. So the reasons to choose beehiiv mostly arrive after the first post. Confidence: high for the plan limits.
+- Rivals moved onto beehiiv's ground from June to November 2026. Substack added sponsorships, podcast ads, design tools, metered paywalls and segment emails. Kit added its own AI connection (June), subscriber data and AI-built automations (2026-11-19). Ghost added automations and custom fields. Several rows on beehiiv's comparison pages are now out of date, for example "Paid subscriptions are your only option" on Substack. Confidence: high.
+- Substack took the opposite side on AI. It added a tool that lets readers check whether a post was written with AI. Confidence: high.
+- Ghost is a risk later in a writer's life, not at the first post. It has no free plan, and its page says publishers move from beehiiv to Ghost "when their business matures". Confidence: medium.
+
 ### What the media said, June to November 2026 ([media](knowledge/market/media/README.md))
 
 - The October price rise is the one story where tech press turned critical. At 10,000 subscribers, Lite went from $109 to $139 a month (The Verge). Writers who had left Substack for beehiiv were the named critics. Matt Brown said beehiiv is still "a steal" only for writers who sell subscriptions.

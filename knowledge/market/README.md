@@ -6,6 +6,8 @@ Confidence is high when it comes from a company's own page. It is medium when se
 
 ## Competitors: findings that are not obvious
 
+The full comparison of why creators pick beehiiv over Kit, Substack and Ghost, and what each rival shipped from June to November 2026, is in [competitors/DIFFERENTIATION.md](competitors/DIFFERENTIATION.md).
+
 1. **beehiiv's own comparison page admits Substack is better at bringing in readers.** It says: "Substack works if you have not started monetizing and want its built-in network to send you readers." ([beehiiv.com/comparisons/substack](https://www.beehiiv.com/comparisons/substack)). Reddit agrees. In 5 of 32 threads, writers with no budget are told to go to Substack. This matters because a new writer with 12 subscribers is exactly the person who needs readers. _Confidence: high._
 
 2. **beehiiv never sells how fast you can publish.** All four comparison pages open with "the dynamic and modern alternative to X, focused on newsletter growth and monetization", and lead on fees (0% against Substack's 10%). The only promise about a first post is "send your first newsletter within minutes" ([competitors/beehiiv-comparisons.md](competitors/beehiiv-comparisons.md)). _Confidence: high._
