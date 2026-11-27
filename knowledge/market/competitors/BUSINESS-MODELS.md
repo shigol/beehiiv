@@ -100,6 +100,21 @@ How the numbers fit together:
 
 Why it matters: the two ideal customers barely overlap. They meet at the writer paid by readers who has outgrown Substack's network. That writer is beehiiv's migrator, and that is the customer Substack's 2026 launches try to keep. The case's biggest group, beginners with no experience (53% of signups), looks more like Substack's ideal customer than beehiiv's.
 
+## 4d. Testing Eugene's positioning map: "build your audience" against "bring your audience"
+
+Eugene's draft map (2026-11-27, [image](../../../archive/process/positioning-map-eugene-2026-11-27.png)) puts Substack under "build your audience" and beehiiv under "bring your audience", with newsletter-first and video-first as the rows. This is our check of it.
+
+**What holds.** The split matches the evidence. Substack says more than half of its new subscribers come from inside its platform. beehiiv's customers mostly arrive with their own audience: migrators bring 70% of new revenue, and the median migrator's first send goes to 4,800 people. The draft's arrow from beehiiv into "build" is the case itself: 53% of signups are beginners with 12 subscribers at the first send. Confidence: high.
+
+**What is missing.**
+1. **"Bring your audience" does not set beehiiv apart from Kit, Ghost or Mailchimp.** All of them also serve people who bring their own list. The map separates beehiiv from Substack, but leaves it in a crowded box. Confidence: high.
+2. **beehiiv also helps build audiences, just in a different way.** Its recommendation network claims nearly 20 million subscriptions, and its referral program and paid recommendations exist to grow lists. The difference is not whether the platform helps you grow. It is who the network connects. Confidence: medium, because the 20 million is beehiiv's own claim.
+3. **Both are networks, on different sides.** Substack runs a network of readers: an app, Notes and a feed, where the reader is Substack's user. beehiiv runs a network of publishers and advertisers: recommendations between newsletters, an ad marketplace with 13,000+ earning publications, and paid growth. The reader stays the publisher's, on the publisher's domain, with beehiiv "mostly invisible" in Tyler's words. This is what Kit, Ghost and Mailchimp do not have at beehiiv's scale. Confidence: medium.
+4. **The root is who owns the reader.** On Substack the reader belongs partly to Substack, which is why Substack can send readers to you and take 10%. On beehiiv the reader belongs to you, which is why beehiiv cannot send readers and charges a flat fee instead. "Build against bring" is a result of this, not the cause. Confidence: medium.
+5. **The video row needs checking.** Substack is also moving into video: live video, a recording studio (March 2026) and automatic publishing to YouTube. So its arrow points down too. Riverside is a recording tool. It does not host an audience or pay creators, so it may not be beehiiv's real neighbour in video. Confidence: medium.
+
+Why it matters: a sharper line might be "Substack is a network of readers that you publish into. beehiiv is a network of publishers and advertisers that you build on, while the readers stay yours." This is a suggestion for discussion, not a finding.
+
 ## 5. Challenging this
 
 **"beehiiv takes no cut" is not fully true.** beehiiv keeps 20% to 25% of programmatic newsletter ads and 20% of Boosts ([revenue map](../../revenue/README.md)). So beehiiv has a take rate. It is on money from advertisers, not from readers. A rival would say beehiiv simply chose the cut that its users notice less. Our rule in section 1 explains why beehiiv can defend it. It does not make "never take a cent" accurate.
