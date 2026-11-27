@@ -15,3 +15,7 @@
   - Treat him as the technical cofounder who knows email and ESP mechanics. Feasibility, deliverability and how a growth idea interacts with sending infrastructure will matter.
   - He is leading an unannounced email-focused bet. Avoid proposals that collide with it, and ask what is in flight.
   - Show cost-to-build awareness.
+
+## Bottom line
+
+Jake is very likely Jacob Hurd, a cofounder and engineer since the Morning Brew days, though no source puts him on the panel. He has no public writing or talks, so we know nothing about how he speaks. He leads one of two unannounced email projects for early Q1 2027. Expect him to test whether an idea can be built and how it touches email sending.

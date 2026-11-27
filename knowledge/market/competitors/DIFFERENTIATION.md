@@ -158,3 +158,7 @@ What the table shows:
 - beehiiv's podcast download caps on its own pricing page. We have them only from Substack.
 - How many beehiiv writers leave for each rival.
 - Kit's comparison FAQ answers, which load only when clicked.
+
+## Bottom line
+
+beehiiv's real edge is money and growth tools for writers who already have an audience: no cut of paid revenue, the ad network, paid recommendations and AI that runs the business. Almost none of it works on Free. For a writer starting from zero, every rival is cheaper or gives more: Substack is free at any size, Kit's free plan reaches 10,000 subscribers and can sell, and Ghost is cheaper at 10,000 and 100,000. From June to November 2026, Substack and Kit copied many of the features on beehiiv's comparison pages, so some of those rows are now out of date.

@@ -11,10 +11,11 @@ This repo is Eugene's beehiiv knowledge base for the Growth PM case. It is the s
 ## Writing
 1. Lead with specific, non-obvious findings: numbers, dates, quotes, sources. No truisms a seasoned growth PM already knows.
 2. Every claim has a grade (H/M/L, or A-D for conversion) and a source link.
-3. One fact in one place. When you add a finding, update the area README and, if it is essential, BRIEF.md in the same commit.
-4. Product UX evidence must be from the last 6 months. Never cite `archive/conversion/mobbin/outdated/`.
-5. Raw sources go in `archive/raw/<area>/`, process notes in `archive/process/`. Nothing found or crawled is deleted.
-6. Pull with rebase before every push, then push to main.
+3. Every knowledge page ends with a "## Bottom line" section: two to five plain sentences with the page's key takeaway and its most important numbers. No new claims, no recommendations and no truisms. This covers area READMEs, analysis files in `knowledge/` and `case/`, and BRIEF.md. Per-source notes (one founder issue, release, idea card or help article), indexes and script output do not need one. When a page changes, update its bottom line in the same commit.
+4. One fact in one place. When you add a finding, update the area README and, if it is essential, BRIEF.md in the same commit.
+5. Product UX evidence must be from the last 6 months. Never cite `archive/conversion/mobbin/outdated/`.
+6. Raw sources go in `archive/raw/<area>/`, process notes in `archive/process/`. Nothing found or crawled is deleted.
+7. Pull with rebase before every push, then push to main.
 
 ## Plain English (Eugene, 2026-11-24)
 Eugene said the old docs were hard to read: "It's not how people speak." Write the way a smart colleague would explain it out loud.

@@ -42,3 +42,7 @@
 ## What is nearly absent
 - New-user activation, first posts, templates for beginners, mobile. The closest: [founder-mode-pt-2](https://mail.bigdeskenergy.com/p/founder-mode-pt-2) (users can't find settings), [vulnerable](https://mail.bigdeskenergy.com/p/vulnerable) (first impression), [proud-padre](https://mail.bigdeskenergy.com/p/proud-padre) (onboarding flow and DNS rework), [10-lessons-from-30m-arr](https://mail.bigdeskenergy.com/p/10-lessons-from-30m-arr) (editor owner hired).
 - Mobile writing or a mobile app for creators is never discussed. A text search of the 51 raw issues (2026-11-24) for "mobile", "iOS app", "iPhone app" and "Android" finds 3 hits, all reader-side: Apple Pay checkouts ([viva-digital-products](https://mail.bigdeskenergy.com/p/viva-digital-products)), a mobile-optimized link in bio ([summer-release-event-2026](https://mail.bigdeskenergy.com/p/summer-release-event-2026)), and Patreon's iPhone app fee ([some-quips](https://mail.bigdeskenergy.com/p/some-quips)).
+
+## Bottom line
+
+Over 51 issues Tyler wrote most about leadership (35), marketing and brand (32), and AI and product speed (28 each). Onboarding and activation came up in only 5 issues, and mobile writing never. His year runs from a 2025 growth reset to AI, then to a broad creator platform, and finally back to the newsletter core, with growth named as the next battle.

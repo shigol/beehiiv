@@ -46,3 +46,7 @@ The light theme uses #f8f7fc for the page, white cards, #0d0b28 for text and #4e
 - Buttons and toggles: dark navy fill when selected, like beehiiv's app buttons. They shrink slightly when pressed.
 - Hover cards: navy box with a color square and title, then two columns of label and value, then a short grey note. They fade and scale in over 140 milliseconds and switch instantly between neighbours.
 - Charts: hovering a row tints it and fades the other rows, so the reader sees which bar the hover card belongs to.
+
+## Bottom line
+
+Our case pages use beehiiv's own colors and fonts, taken from the live site's CSS on 24 November 2026. Pink always means publishing, yellow means paying, and each of the five user groups keeps one color on every chart. Case data is blue and model results are pale grey, so a reader can tell fact from estimate at a glance.

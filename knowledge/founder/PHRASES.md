@@ -38,3 +38,7 @@ How Tyler talks, so a pitch to him sounds native. Built 2026-11-24 from the 51 B
 
 ## Words he does NOT use (observation, not a rule)
 In 51 issues he never discusses activation rate, first posts or time to first value by name. He talks about "paying customers who can't figure out how to use the platform", "first impression", "friction", "onboarding flow" and "the next hundred thousand people who sign up". A case pitched to him should translate funnel jargon into those words. (Measured by reading all 51 notes; a text search of the raw files for "activation" and "first post" is in [README.md](README.md).)
+
+## Bottom line
+
+Tyler talks in stories, numbers and his own coined phrases, such as "product velocity", "owned audience" and "the Shopify of the creator economy". He never says "activation rate" or "first post". To land with him, translate funnel words into his: "first impression", "friction", and customers "who can't figure out how to use the platform".

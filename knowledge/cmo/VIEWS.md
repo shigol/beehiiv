@@ -45,3 +45,7 @@ Sources: DG=https://demand-genius.com/podcast/darren-chait-newsletter-growth-pla
 - Conversion to paid "3.7% across a whole lot of cohorts, it's 6.4% for those that are readers first ... up to 12%" (correlation) (DD)
 - "We got a lot better at attribution and building out the tracking there and, you know, mapping email addresses" (DD)
 - Calendly tracks usage retention and revenue retention (GDR/NDR) separately (paraphrase of article, not a quote) (GT)
+
+## Bottom line
+
+Darren's quotes keep coming back to three ideas. Growth needs big swings plus "fifth-grade math". Retention comes from habit and a regular schedule. AI should help with structure and subject lines, "but it's not writing all the words." His one hard number is that readers who become writers pay at 6.4%, against 3.7% overall, and that is a correlation.

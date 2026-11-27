@@ -44,3 +44,7 @@ The full comparison of why creators pick beehiiv over Kit, Substack and Ghost, a
 
 - [competitors/COMPARISON.md](competitors/COMPARISON.md) compares the path from signup to first post on beehiiv, Substack, Kit, Ghost and Mailchimp. One file each: [substack](competitors/substack.md), [kit](competitors/kit.md), [ghost](competitors/ghost.md), [mailchimp](competitors/mailchimp.md), and [beehiiv's comparison pages](competitors/beehiiv-comparisons.md).
 - The raw pages are in [archive/raw/competitors/](../../archive/raw/competitors/) and [archive/raw/market-metrics/](../../archive/raw/market-metrics/).
+
+## Bottom line
+
+beehiiv's own comparison page admits Substack is better at sending new writers readers, and Kit lets free users sell paid newsletters up to 10,000 subscribers. Both matter most to the new writer with 12 subscribers, and beehiiv's pitch, 0% fees, only pays off once a writer earns. No competitor says in public why its users don't publish. beehiiv's own public numbers suggest most of its 520,000 yearly signups never become active, and no activation rate is public anywhere.

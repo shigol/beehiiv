@@ -37,3 +37,7 @@ How does the case metric count a podcast episode, a digital product, a community
 ## Deep files
 
 [TIMELINE.md](TIMELINE.md) lists releases newest first, with tags. Also see [THEMES.md](THEMES.md) and [notes/](notes/). The raw text, image descriptions and previews are in [archive/raw/releases/](../../archive/raw/releases/). The image descriptions are in [DESCRIPTIONS.md](../../archive/raw/releases/images/DESCRIPTIONS.md).
+
+## Bottom line
+
+In a year of 35 releases, only one, the week of 2026-10-19, was mainly about a new user's first steps. That release also admitted that people "were publishing real posts just to test them", so the first-post metric before that date counts some tests. AI got far more attention: MCP or AI appears in 18 of the 35 releases, and the MCP connection went from read-only to publishing in 8 months. The editor changes on 2026-08-06 and 2026-10-19 are natural points to compare the first-post rate before and after.

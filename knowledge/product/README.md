@@ -50,3 +50,7 @@ Confidence is high when a beehiiv doc says it or we measured it. It is medium wh
 - [articles/](articles/) has one note per article. [sections/](sections/) has one note per help section.
 - [onboarding/](onboarding/) has our live signup walkthrough and screenshots.
 - The raw API dumps and article text with images are in [archive/raw/product/](../../archive/raw/product/).
+
+## Bottom line
+
+The help center shows that beehiiv's default path for a first post fails the very users the case cares about. A writer with no subscribers gets an error at the last step, and a scheduled post whose list empties goes back to draft "without notification". Nothing on the first screens points to writing, the main button says "Schedule", and a post takes five tabs. On Free, AI can only read, and free users outside the trial cannot open a support ticket. All of this comes from docs edited this autumn, but we have not seen these screens live past the phone code.

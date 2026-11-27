@@ -72,3 +72,7 @@ Built 2026-11-24 from 51 Big Desk Energy issues (2025-11-25 to 2026-11-17) and 5
 - "As a new entrant in the market, you want to do whatever you can to reduce friction and get people in the door." [startup-revenue-playbook](https://mail.bigdeskenergy.com/p/startup-revenue-playbook)
 - "I'd rather make a mediocre first impression today and fix it fast, so the next hundred thousand people who sign up to beehiiv get to experience the better version." [vulnerable](https://mail.bigdeskenergy.com/p/vulnerable)
 - "I want Beehiiv to be the most delightful product that anyone uses on a day-to-day basis" [TechCrunch](https://techcrunch.com/2025/11/23/beehiivs-ceo-isnt-worried-about-newsletter-saturation)
+
+## Bottom line
+
+Tyler's beliefs come back to speed, staying close to users and creators owning their audience with no take rate. He sees beehiiv as invisible infrastructure, "the Shopify of the creator economy", with AI clients as "the new dashboard". He also names the tension that matters for a first post: "the complaint is that we do too much."

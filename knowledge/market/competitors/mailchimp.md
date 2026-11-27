@@ -25,3 +25,7 @@ Researched 2026-11-24. Raw files fetched verbatim in raw/mailchimp-*.md. Newslet
 
 ## Not verified
 - Signup fields, welcome emails, test-send steps, free-plan send limit from Mailchimp's own page.
+
+## Bottom line
+
+Mailchimp is free only up to 250 contacts, against beehiiv's 2,500. Its first-email flow is the only one we found with a visible checklist, a checkmark for each of 5 required fields. Its own help tells users with no contacts to build a signup form first, which is the same empty-list problem beehiiv has.

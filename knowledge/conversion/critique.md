@@ -118,3 +118,7 @@ Kept as B after review, but weak: P08 (Rootd 5x is one app), P11 (Blinkist +23% 
 - Merges kept opposite moves apart (C04 vs A13, P08 vs P19, P21 vs P22) so the contradictions above stay visible in the pool.
 - Transfer tags were reassigned against `case/insights.md` (it is at the repo root under `case/`); several cards had said "not mapped". Where an idea touches no cluster the tag is L with "none". Changed from the agents' own tags: P03 H→M, P15 M→L, P13 M→L, C16 H→M, C14 H→M, A02 H→M, C17/M12/M13 M→L, P22 M→H (cluster 2, the SMS gate), P09 M→H (clusters 1 and 7, trial vs time to first post).
 - Pool scores reward transfer, so a strong idea far from the first post (P15, grade A) sorts low. That is by design (PLAN §5), not a judgement on the idea.
+
+## Bottom line
+
+Every top idea in the pool has a real counter-case. Kit lost $45,000 of monthly revenue moving to a free plan, and Midjourney closed free trials over cost and abuse. beehiiv already has partial versions of several top ideas, such as AI help that is read-only on Free. The 11 contradictions stay open: for example, Duolingo moved AI down a plan and Notion moved it up, and both say revenue rose.

@@ -47,3 +47,7 @@ Published % = sum over segments of share x P(onboard) x P(create | onboard) x P(
 - All the multipliers (8.4x, 1.6x, 1.3x, 3x) are correlations. Self-selection is likely (migrators publish and pay by default).
 - The exit survey covers non-publishers who answered (n=1,200), not all 8,100.
 - Weekly figures are "directionally representative", not exact.
+
+## Bottom line
+
+Of 10,000 weekly signups, 1,900 publish, and they pay at 15.6% against 1.85% for everyone else. The no-experience group is more than half of signups, and 1,562 of them a week start a post but never publish. Getting those creators to publish at the experienced writers' rate adds about 318 publishers a week, about 4.6 times more than a 6-point lift in onboarding (69). Every multiplier in the case, from the 8.4 times to the 3 times for AI assistants, is a correlation.

@@ -242,3 +242,7 @@ Every number there links to its live source, and a script rechecks them ([SOURCE
 ## 18. What we have not seen
 
 We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2. We have not read Tyler's YouTube talks, because YouTube blocks the cloud machine.
+
+## Bottom line
+
+beehiiv gets 10,000 signups a week and 19% publish a first real post. Publishers pay at 15.6%, but part of that 8.4 times gap is simply who signs up: migrators publish and pay the most, and they bring 56% of new paying users. The biggest pool of lost writers is the 1,562 people a week with no experience who start a post and never publish it. The product rules hit exactly them: an empty email list blocks the default first post, and they have a median of 12 subscribers. AI help that writes is paid, and Tyler is publicly against AI writing, so any AI idea has to work inside that tension.

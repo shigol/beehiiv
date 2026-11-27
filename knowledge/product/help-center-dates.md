@@ -37,3 +37,7 @@ Why it matters: it lines up in time with the one-star Trustpilot reviews and Red
 ## How we counted
 
 We sorted each article created since 2026-05-27 by its help-center section and title. Community covers the Community sections and any title with "community". Podcast covers podcast sections and titles. Website covers both website builders. Posts covers the Writing and Publishing, Design and Formatting, and Adding Content to Posts sections. Everything else, such as integrations, recommendations and payments, is "other" (49 articles).
+
+## Bottom line
+
+The help articles behind our key product findings were last edited in October 2026 and have not changed since, so they describe today's product. beehiiv wrote two troubleshooting pages for posts that fail to go out, in June and August 2026, which hints that failed first sends were common. Only 7 of the 132 help articles created in the last six months are about writing or publishing a post. A simpler website builder also arrived quietly on 2026-09-21, so the "editor too complex" answers may have shifted partway through the case data.

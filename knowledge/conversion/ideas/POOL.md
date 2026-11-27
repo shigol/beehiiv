@@ -97,3 +97,7 @@ From [pricing-matrix.md](../pricing-matrix.md) (22 tools, live pages 2026-11-24)
 | I60 | X04 | Rights fence: free for personal use, paid for commercial (Suno, ElevenLabs) | upgrade moment | limits and packaging | D | M (5) | S | AI-native | 3 |
 | I61 | X07 | Price in the user's unit, not credits (ElevenReader listening time) | payment | reduce effort | C | L (none) | S | AI-native | 3 |
 | I62 | X05 | Same credits, features priced at the next tier (Lovable Business $50 = Pro's 100 credits) | expansion | limits and packaging | D | L (none) | S | AI-native | 2 |
+
+## Bottom line
+
+The 85 idea cards from other companies merge into 62 distinct ideas, ranked by how strong the evidence is and how directly each touches beehiiv's first post. The top-scored ideas are AI that makes the first result, a high free limit that charges for breadth, and letting people try before signing up. After our audit only 2 cards have controlled tests, and neither is a software company, so the ranking sorts ideas, it does not prove them.

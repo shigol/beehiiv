@@ -61,3 +61,7 @@ These are specific to beehiiv. Each comes with its source.
 5. **Phone and computer.** 57% sign up on a phone, but 84% of first posts come from a computer. If the test assigns people by device or browser, the same person can land in both arms. Assign by account. Source: [case funnel](../../case/funnel.md).
 6. **Change in who signs up.** If marketing changes during a test, both arms see the same new mix, so the test stays fair. But comparing this month with last month does not. The job post asks for exactly this skill. Source: [role](../../case/role.md).
 7. **Trial against Free.** The 14-day Pro trial overlaps the 14 days when first posts happen. A change that moves people between trial and Free changes what tools they have, including AI. Watch trial starts per arm. Source: [BRIEF](../../BRIEF.md) finding 9.
+
+## Bottom line
+
+"First post" is still a guess at an activation metric, because the case shows only that publishers pay more, not that pushing people to publish makes them pay. The closest real example is Framer, whose former growth head warned that a publish nobody reads "isn't activation". A 2026 controlled test at Everlove shows the risk: onboarding completion rose 8.6 points and net conversion stayed flat. So any first-post test needs guards for money, empty web-only posts, account blocks and deliverability.

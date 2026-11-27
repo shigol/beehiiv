@@ -139,3 +139,7 @@ Onboarding / editor / first-send quotes:
 - Dec 9, 2024 | 2.0 | "Beehiiv has serious deliverability issues. We had to move off the platform ... we were better off with ConvertKit (now Kit)"
 - Jul 14, 2025 | 5.0 | "Having a human reach out to me to help works wonders."
 Switch-in sources named: Mailchimp x4, Kit x2, WordPress, Podia. Switch-out: 1 (to Kit).
+
+## Bottom line
+
+Trustpilot has 418 reviews averaging 3.9 stars, split into two camps: 65% five stars and 24% one star. Beginners often praise how easy the start is, and about 12 reviews credit the Jumpstart webinars. The most common one-star complaint is an account lock right after paying or after the first post, about 20 of the roughly 60 we read. beehiiv itself replied that its editor "does currently prioritize a desktop experience".

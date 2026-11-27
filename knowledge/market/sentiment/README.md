@@ -35,3 +35,7 @@ All of these are people who chose to speak up. People with a problem, or people 
 ## Not covered
 
 We could not get into Product Hunt or G2, because their bot checks blocked us even in the browser on Eugene's Mac. We read too few of the five-star Trustpilot pages. The raw material is in [archive/raw/sentiment/](../../../archive/raw/sentiment/), including 471 ranked Reddit candidates. The scripts are in [archive/tools/reddit/](../../../archive/tools/reddit/).
+
+## Bottom line
+
+What users say in public points away from the post editor and toward three other problems. The website builder draws most complaints, 7 Reddit threads against 3 for the editor, so the 14% who call the "editor complex" probably mean the website. About 20 of the roughly 60 one-star Trustpilot reviews say beehiiv locked the account around the first send, which no exit-survey answer covers. And many new writers treat the website and branding as something to finish before writing. Everyone here chose to speak up, so confidence is low to medium.

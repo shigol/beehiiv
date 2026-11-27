@@ -26,3 +26,7 @@ Ordered by how much each answer would change the case. "Who answers" says where 
 
 ## Data-team questions from the case-data analysis
 Ten specific asks (segment-level 8.4x, pay-before-publish share, publish rate by signup device, bases of the 1.6x, 1.3x and 3x, exit-survey design, and more) are in [data/README.md](data/README.md#questions-for-the-data-team).
+
+## Bottom line
+
+The answers that would change the case most sit with the panel, not in public sources. The top three are how many first posts fail on an empty list or quietly go back to draft, which dates the case data covers, and whether first publishers are on the Pro trial or Free. We also still need to know whether the 3 times effect of AI assistants was measured against a control group.

@@ -85,3 +85,7 @@ URL: https://x.com/JMatthewMcGarry/status/1844402089683976473 | raw/x-mcgarry.md
 ## UNVERIFIED (Product Hunt, direct fetch 403; earlier WebFetch summaries only, no verbatim quotes)
 - https://www.producthunt.com/p/beehiiv/substack-or-beehiiv (~2025): one user leaving beehiiv cites frequent bugs, no multi-image upload or gallery, slow Boost refunds; another says Substack Notes better for early growth. OP called Substack "feature lite".
 - https://www.producthunt.com/p/general/substack-vs-beehiiv-and-why (~2024-25): user moved ConvertKit to Substack, open rate ~80% to ~60%.
+
+## Bottom line
+
+The one deep first-hand teardown of beehiiv's onboarding praises the editor but finds the early steps wrong for a brand-new newsletter: "Who's going to subscribe to an empty newsletter?" Other blogs praise easy setup and customization, and complain that growth tools are tied to payment. Several sources are sponsored or affiliate, so treat these as hints.

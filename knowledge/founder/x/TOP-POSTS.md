@@ -127,3 +127,7 @@ Keyword match on the visible text: onboard, first post/newsletter/send, blank pa
 | 2026-11-02 | 48 | 14 | 5,502 | [AI agents are super dope but also sadly the single greatest existential threat to the internet the dead internet theory is becoming more and more real every day: > people are using grok bot to summari](https://x.com/denk_tweets/status/2117291926278090910) |
 | 2026-11-11 | 138 | 33 | 7,363 | [dear founders, the problems never stop: > more competition > needing to raise more money > big customers churning > employees leaving > firing people you care about > getting ghosted by candidates you](https://x.com/denk_tweets/status/2120642718284083330) |
 | 2026-11-12 | 91 | 105 | 7,479 | [shoutout to my favorite AI agent that helped me make half a million $$ from my newsletter this year 🙏 it finds new potential sponsors for my newsletter and has basically become my SDR how it works: > ](https://x.com/denk_tweets/status/2120933523779735743) |
+
+## Bottom line
+
+Tyler's biggest posts on X are contrarian one-liners and open numbers about beehiiv, not product. On AI his line is consistent: "we aren't building AI to replace human creation, we're building AI to run your business". He already tells a story of setup without the interface, where Claude and the MCP connection built a newsletter and website for a colleague.

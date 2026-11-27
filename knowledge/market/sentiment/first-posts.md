@@ -65,3 +65,7 @@ Why it matters: the MCP connection goes with 3 times as much publishing in the c
 | paytons-newsletter-a96c24 | 2026-11-19 | 4 | Too new |
 
 Three more newsletters linked in the window had no web posts at all (thesgoperator, deadpanhumour and theaifrontierinsights). The last one said "Here's my first issue" on Reddit on 2026-08-28 while at 0 subscribers.
+
+## Bottom line
+
+Of 15 Reddit-linked newsletters that started after 2026-05-25 and are old enough to judge, only 4 were still posting in the last 30 days, and 4 stopped after one or two posts. The ones that lasted post a named format every week. New users also still report being blocked at the first publish, including one banned on day one after paying $98. The sample is small and self-selected, so confidence is low.

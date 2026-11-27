@@ -124,3 +124,7 @@ Confidence: medium for the order of the rows, low for the exact shares.
 - Churn and net revenue retention. beehiiv has never published them ([metrics](../market/metrics.md)).
 - Ad Network and Boosts spend for 2025 and 2026 on their own.
 - Whether beehiiv earns anything from Stripe on payments it does not hold.
+
+## Bottom line
+
+Plan fees are most of beehiiv's money: about $36 million of the $50 million run rate, and probably about 90% of revenue if ads are counted after creators are paid. Prices rise automatically with list size, so growing lists pay more without anyone deciding. A Free user can earn only through one digital product, so every way of earning that a first post might lead to sits behind the $49 Lite plan. A rough sum also suggests beehiiv loses about a third of its plan revenue each year, so keeping payers may be worth as much as finding new ones (confidence: low).

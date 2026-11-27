@@ -41,3 +41,7 @@ YouTube talks found but still unread, because YouTube and the public Invidious m
 - beehiiv's own launch videos, which may feature Jake Hurd: [Introducing: Webinars, Podcast MCP, Metered Paywalls, and Paid Trials](https://www.youtube.com/watch?v=jPq9UcQTBCE), [Podcasts on beehiiv, Office Hours Ep. 1](https://www.youtube.com/watch?v=ENN1SJFffgY)
 
 We found no talk or interview by Jake Hurd himself.
+
+## Bottom line
+
+We found 20 or so talks and podcasts, but only 5 have full text we could read. Seven YouTube talks are still unread because YouTube blocks the cloud machine. They need the browser on Eugene's Mac.

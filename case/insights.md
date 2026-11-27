@@ -144,3 +144,7 @@ Related files: the funnel numbers are in [funnel.md](funnel.md). The job post an
 - Our live walkthrough stopped at the text-message check. So every screen after signup comes from the help docs. We have not seen any of them ourselves.
 - Product Hunt and G2 block automated reading. We read 281 help articles that are not about the first post as text only, without their screenshots.
 - Two help articles disagree on which time zone a scheduled post uses (13092095196567 and 41483954973207).
+
+## Bottom line
+
+The evidence groups into 11 reasons new users don't publish, and none of them is chosen yet. The best supported are product rules: the empty-list error on the default first post, a scheduled post quietly going back to draft, and a five-tab path to publish. The biggest tension is AI. People who connect an AI assistant publish 3 times as often, but AI writing is paid and Tyler is against it. Every screen after the phone code step comes from help docs, because our walkthrough stopped there.

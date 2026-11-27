@@ -37,3 +37,7 @@ Researched 2026-11-24. Facts only. Raw extracts in raw/ (summarized by the fetch
 
 ## Not verified
 - Editor features, test email/preview, schedule option, AI help, mobile publishing flow, in-product onboarding screens, welcome emails, Substack's 10% fee (not on pages read). Searches only surfaced guides, not Substack support articles on these. No account was created.
+
+## Bottom line
+
+Substack is free to publish at any list size and takes 10% only when a writer earns. Its first post is one page that sends to the web, email and app at once, and it prompts you to share right after you publish. Its official checklist still asks you to connect Stripe before the launch post, while its advice says to post for free first.

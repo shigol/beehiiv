@@ -40,3 +40,7 @@ All figures are Tyler's own claims (stated, not independently measured), with th
 7. Hackathon length: 28 hours and 42 teams [2026-company-offsite](https://mail.bigdeskenergy.com/p/2026-company-offsite) vs 36 hours and 40+ teams [tokenmaxxing](https://mail.bigdeskenergy.com/p/tokenmaxxing).
 8. Delivery rate: 99.3% on X ([Oct 14](https://x.com/denk_tweets/status/2110371582153748942)) vs 99.1% in the newsletter [built-different](https://mail.bigdeskenergy.com/p/built-different).
 9. 2025: "$13M to $23M" ARR on X (Dec 17) vs "$27M" 2025 revenue in [hacker-house-mexico](https://mail.bigdeskenergy.com/p/hacker-house-mexico) and "$20M ARR" before the Q2 2025 reset in [we-almost-sold](https://mail.bigdeskenergy.com/p/we-almost-sold). ARR vs revenue and ads-in or ads-out scopes differ.
+
+## Bottom line
+
+By Tyler's own numbers, beehiiv grew from $376K in 2022 to about $50M a year in 2026, with $3M of monthly recurring revenue in November 2026. It has 60,000+ active users, 15,000 to 20,000 paying customers and about 130 staff, with hiring frozen since March 2026. Several of his numbers conflict, mostly because he mixes yearly run rate with revenue, and counts ads in some figures but not others.

@@ -75,3 +75,7 @@ Mobile signups = 5,700. First posts sent from mobile = 16% × 1,900 = 304. If mo
 ## 10. Exit survey
 
 31 + 24 + 19 + 14 + 12 = 100, so it looks like one answer each from a fixed list. 1,200 is 15% of one week's 8,100 non-publishers. If respondents are typical, a week has about 2,500 "don't know what to write", 1,900 "too few subscribers", 1,500 "just exploring", 1,100 "editor or design complex", 1,000 "website or branding". "Just exploring" at signup among non-publishers is 1,250 / 8,100 = 15.4%, against 19% in the survey.
+
+## Bottom line
+
+All case tables add up to their stated totals, and the $95 average revenue matches when weighted by paying users. The derived numbers hold: 250 publishers never sent a test, and the last step from test to publish holds 39% of the gap between new and experienced writers. Depending on how often phone signups publish, at least 169 to 779 people a week switch from phone to computer before their first post.

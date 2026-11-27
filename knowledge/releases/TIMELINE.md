@@ -43,3 +43,7 @@ Tag counts across 35 releases (measured from the notes): MCP 18, AI 16, EDITOR 1
 | 2026-01-13 | [Find Your Publications, Faster](notes/2026-01-13_find-your-publications-faster.md) | Search, A-Z sorting and workspace grouping in the publication dropdown | Multi-publication operators. |  |
 | 2026-01-13 | [Bulk Select Your Site Blocks](notes/2026-01-13_bulk-select-your-site-blocks.md) | Select all website blocks of the same type and edit together | Website builder speed. |  |
 | 2025-12-17 | [Automations v3](notes/2025-12-17_automations-v3.md) | Automations v3: Workflow Builder, journey and performance dashboards, new triggers | Growth creates complexity, so automations are how creators stay in control as they scale. | AI EDITOR |
+
+## Bottom line
+
+Across the 35 releases, MCP is tagged 18 times, AI 16 and the editor 15, while first-run work is tagged once. The dates that matter most for the case are the new editor (stable 2026-08-06), the mobile editor and Send test move (2026-10-19), and the "MCP Created" badge (2026-11-20). Each one splits the case data into a before and an after.

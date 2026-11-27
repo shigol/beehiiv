@@ -16,3 +16,7 @@
 - "applied AI" - https://www.growthtalent.org/insights/darren-chait-on-why-calendly-s-viral-growth-still-requires-growth-f
 - "agree on what success looks like" - https://www.growthtalent.org/insights/darren-chait-on-why-calendly-s-viral-growth-still-requires-growth-f
 - "army of slightly more junior employees" (AI) - https://demand-genius.com/podcast/darren-chait-newsletter-growth-playbook
+
+## Bottom line
+
+Darren's own framings are portfolio language ("think like a portfolio manager", "big swings"), platform language ("platform decision", "Shopify versus Amazon") and habit language ("life support", "nurture you forever"). Using his words, rather than ours, will make an idea land faster with him.

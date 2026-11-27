@@ -28,7 +28,6 @@ Measured from [ideas/POOL.md](ideas/POOL.md) (85 cards, 55 rows):
 | 7 | **Failures and counter-cases from communities.** Reddit was blocked for this stream (a later public-archive route exists in the repo, `knowledge/market/sentiment/reddit.md`, used for beehiiv only); Indie Hackers bodies were paywalled. | Survivorship bias: most sources are success stories. | **Some new counter-conditions, few new ideas.** | Optional: one pass on the public Reddit archive for "freemium regret", "removed free plan", "reverse trial" threads, using the route already working in the repo. |
 | 8 | **Two different conversions are mixed in the pool.** Substack, Patreon and some Kit cards (C12, C14, C15, C13, C16) are about a creator's readers paying the creator, not a creator paying the platform. | A reader paywall and beehiiv's own free-to-paid are different funnels. | No new ideas; a labelling fix. | Keep in the pool, but read their transfer as about the creator's monetisation, not beehiiv's plan upgrade. Flagged here rather than re-scored. |
 
-## Bottom line for the coordinator
-- Do **not** run Tier B as planned: saturation is reached for pricing, packaging, trials and paywalls.
-- The one fill likely to add new ideas is **gap 1, a dated first-creation walkthrough** of about 5 products (Gamma, Canva, Substack, Kit, plus Beacons or CapCut). Rough size: 5 products, text notes and screenshots, similar to one company pass.
-- Gap 2 needs Eugene's word on the transcript mirror; everything else can be skipped without losing ideas.
+## Bottom line
+
+Pricing, packaging, trials and paywalls are saturated: 30 of the 85 idea cards repeat an idea another card already had, and the Mobbin screens added no new ideas at all. The one thin topic is how products help a beginner make their first thing, which is the closest match to beehiiv's first post, and only 3 cards touch it. The fill most likely to add new ideas is a dated walkthrough of the first screens of about 5 products, such as Gamma, Canva, Substack and Kit. Eugene chose not to sign up for other tools on 2026-11-24, so that gap stays open.

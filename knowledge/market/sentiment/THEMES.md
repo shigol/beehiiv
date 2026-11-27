@@ -33,3 +33,7 @@ Counts are distinct sources among T1-T12 in threads.md. Small, non-random sample
 
 ## Caveats
 Sponsored or affiliate: T2, T3, T5. Reviews skew to active customers; people who never published rarely write, so there is no direct voice from never-published users.
+
+## Bottom line
+
+In 12 blogs and review threads, the post editor and easy setup get the most praise. The pains are about what surrounds the post: a checklist that asks a brand-new newsletter for its "first subscriber", a busy interface, and growth tools "tied to PAYMENT". The sample is small and several sources are sponsored, so it only hints at patterns.

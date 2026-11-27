@@ -75,3 +75,7 @@ Built 2026-11-24. Big Desk Energy (BDE) is Tyler's weekly newsletter, sent Tuesd
 | 2024-12-19 | [Guest Lecture: Tyler Denk (Feed Me)](https://www.readfeedme.com/p/guest-lecture-tyler-denk) | [note](external/readfeedme-guest-lecture.md) · [raw](../../archive/raw/founder/external/readfeedme-guest-lecture.md) |
 | 2026-04-02 | [CEO Tyler Denk on Why beehiiv is Serious About Podcasting](https://soundsprofitable.com/insights/an-interview-with-beehiiv-ceo-tyler-denk/) | [note](external/soundsprofitable-interview.md) · [raw](../../archive/raw/founder/external/soundsprofitable-interview.md) |
 | 2025-11-23 | [Beehiiv's CEO isn't worried about newsletter saturation](https://techcrunch.com/2025/11/23/beehiivs-ceo-isnt-worried-about-newsletter-saturation) | [note](external/techcrunch-2025-11-23.md) · [raw](../../archive/raw/founder/external/techcrunch-2025-11-23.md) |
+
+## Bottom line
+
+We have all 51 Big Desk Energy issues from 2025-11-25 to 2026-11-17, and 372 of 373 quotes in our notes match the raw text word for word. Only a handful of issues touch a new user's first steps, so most of what Tyler says about onboarding is indirect.

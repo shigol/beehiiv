@@ -97,3 +97,7 @@ The Verge's October article on the price rise, the Puck podcast "The Beehiiv Bul
 ## Sources outside the window
 
 Some saved pages are older and are kept only for context. These are Variety and TechCrunch on podcasts (April), the Adweek and Digiday pieces on the Winter Release (November 2025), Digiday on writers who left Substack (2025), CJR on "peak newsletter" (2025), Press Gazette's platform comparison (2025), the TechIntelPro interview (March), Buttondown's post on sending its own email (early 2026), and the Reuters, eMarketer and PPC Land pieces from January. The full list is in [archive/raw/media/INDEX.md](../../../archive/raw/media/INDEX.md).
+
+## Bottom line
+
+Most coverage from June to November 2026 repeats beehiiv's own launch story. The one critical mainstream story was the October price rise, when Lite at 10,000 subscribers went from $109 to $139 a month, and the named critics were small writers who don't sell subscriptions. Substack's comparison page attacks beehiiv at the starting line: it "charges a monthly fee before you can sell a single subscription". No article in the window covers beehiiv's onboarding or new users failing to publish.

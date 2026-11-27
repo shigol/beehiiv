@@ -33,3 +33,7 @@ Take a test that adds 190 publishers a week, a 10% lift. How many more paying us
 - A 4-week test of all signups can only catch a drop in paid conversion bigger than about 13% relative. Smaller harms stay hidden. So paid conversion works as a tripwire for big damage, not as proof of a gain.
 - One surface can host about 9 tests a year in a row if each must see a 5% lift (about 55,000 signups plus a 2-week wait each). At a 10% lift it is about 37.
 - These numbers ignore the split between trial and Free, holdouts, ramp-up days and weekly cycles. Real tests should run in whole weeks.
+
+## Bottom line
+
+Publishing is easy to test at beehiiv: a 10% lift shows up in about 1.4 weeks of all signups, plus 14 days of waiting. Payment is not. Even if the full 8.4 times gap were causal, a 10% publishing lift adds only about 26 paying users a week, and seeing that takes about 20 weeks. If the real effect is a third of the gap, it takes 178 weeks. So paid conversion can only work as an alarm for big damage, not as proof of a gain.

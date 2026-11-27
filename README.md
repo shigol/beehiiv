@@ -46,3 +46,7 @@ Details and sources are in section 3 of [BRIEF.md](BRIEF.md).
 ## Rules
 
 The repo is the source of truth. Everything we find, crawl or create goes here, and raw material goes in `archive/`. The working rules for Claude are in [CLAUDE.md](CLAUDE.md).
+
+## Bottom line
+
+This repo holds everything we know about beehiiv's first-post problem, and BRIEF.md has the essentials in one file. The sharpest single finding is that the default first post fails for a writer with no subscribers, and the typical new writer has 12. The second is that much of the 8.4 times link between publishing and paying comes from who signs up, not from publishing itself.

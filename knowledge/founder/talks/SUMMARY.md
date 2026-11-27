@@ -38,3 +38,7 @@ Read: 3 full transcripts or texts in the window (Creator Spotlight Ep. 85, Reboo
 
 ## Gaps
 No YouTube captions (blocked). No transcripts for GrowLetter, Small Team Big Scale, Just Get Started, Scalable, Business of Creators, DaaS; these could carry the AI-champions, referral and onboarding detail. Dates for Ep. 85 and Rebooting 185 are inferred.
+
+## Bottom line
+
+The talks add three things the newsletter does not. Tyler says churn now comes from "too many features", and his fix is "the right features at the right time in their customer journey". He states plainly, "I don't think AI writing is good at all", and positions Copilot for education and analysis, which 10% of users tried in its first week. No talk mentions first posts, the free plan or mobile.

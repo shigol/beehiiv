@@ -43,3 +43,7 @@ He names five. The first is how fast beehiiv ships. The second is the 0% take on
 - [BELIEFS.md](BELIEFS.md) and [VIEWS.md](VIEWS.md) have his positions by topic, with quotes. [PHRASES.md](PHRASES.md) has the words he uses. Also [THEMES.md](THEMES.md). [FACTS.md](FACTS.md) has his numbers and where they conflict.
 - [issue-index.md](issue-index.md) and [issues/](issues/) have one note per newsletter issue. [x/TOP-POSTS.md](x/TOP-POSTS.md) sits next to the full X data in a table file. [talks/](talks/) has the talk notes and [external/](external/) the press interviews.
 - The raw text is in [archive/raw/founder/](../../archive/raw/founder/) and [archive/raw/founder-talks/](../../archive/raw/founder-talks/).
+
+## Bottom line
+
+Tyler is a product CEO who ships at 90% and is publicly against AI writing the post: "I don't think AI writing is good at all." He wants AI to set things up and teach, which is how 26% of paying customers already use it. He names the problem himself as "too many features", yet he never says "activation" or "first post" in 51 issues, so a pitch should use his words, such as "first impression" and "friction". He calls growth beehiiv's weak spot, which is why this role exists.

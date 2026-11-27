@@ -25,3 +25,7 @@ A second limit: a sitemap gives the date a post was last changed, not the date i
 - How many new signups never publish. The sample only holds publications that the crawl found.
 - Whether a first post was emailed or only put on the web. A public page does not say.
 - What the first post says, beyond its address. That would need the browser on Eugene's Mac, page by page.
+
+## Bottom line
+
+In 259 publications whose first live post came between June and October 2026, about 1 in 4 put 3 or more posts live on day one, most likely imports that were never emailed. Others started with a welcome note or a placeholder post. So some "first posts" in the metric are not a real first send to readers. The sample leans heavily toward publications that kept going (71% posted in the last 30 days), so it cannot measure drop-off.

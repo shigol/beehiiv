@@ -26,3 +26,7 @@ As of 2026-11-25. Confidence is high when it comes from beehiiv's own pages, med
 Both names were found on 2026-11-25 through public profile pages, not through beehiiv itself. It is still worth confirming with the recruiter that these are the right people. LinkedIn blocks full profiles, so we do not have their start dates or full work history.
 
 The raw material is in [archive/raw/panel/](../../archive/raw/panel/).
+
+## Bottom line
+
+The panel is very likely Tyler, Darren, the cofounder Jake Hurd, the product manager Shreya Srikanth and the design lead Sisi Ching. Jake is leading one of two unannounced email projects that launch early in Q1 2027, so it is worth asking what is already in progress. The names of Shreya and Sisi come from public profiles, not from beehiiv, so the recruiter should confirm them.

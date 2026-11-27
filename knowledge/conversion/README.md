@@ -81,3 +81,7 @@ The full list of 11 is in [critique.md](critique.md), section f.
 - [ideas/POOL.md](ideas/POOL.md) has 62 rows of ideas from 92 evidence cards. Each card is its own file in [ideas/](ideas/).
 - [patterns.md](patterns.md) has 9 patterns across companies. [critique.md](critique.md) has our audit and the 11 contradictions. [GAPS.md](GAPS.md) lists what is missing.
 - In the archive: company deep dives are in [archive/conversion/companies/](../../archive/conversion/companies/). Screens saved from Mobbin are in [archive/conversion/mobbin/](../../archive/conversion/mobbin/). Its `outdated/` folder is older than 6 months, so never cite it. About 160 raw sources and their indexes are in [archive/raw/conversion/](../../archive/raw/conversion/). The plan and recall test are in [archive/process/conversion/](../../archive/process/conversion/).
+
+## Bottom line
+
+Across 22 tools, beehiiv draws its free line unusually early. Kit's free plan sells paid newsletters up to 10,000 subscribers, and 6 of 8 video tools let you remove their branding on the first paid plan, while beehiiv needs Pro at $95. The best evidence on what works is thin: only 2 of 92 pieces of evidence are controlled tests, and neither is from a software company. The strongest real example is Gamma, which went from 5,000 to 50,000 signups a day after 12 people spent 3 months on "the first 30 seconds", though that measured signups, not payments.

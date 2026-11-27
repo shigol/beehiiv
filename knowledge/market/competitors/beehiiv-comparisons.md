@@ -28,3 +28,7 @@ Fetched verbatim 2026-11-24 (raw/beehiiv-vs-*.md, beehiiv-comparisons-index.md).
 - Updated Oct 28, 2026. "beehiiv.new" for a blank draft or Template post. Five tabs: Compose, Audience, Email, Web, Review (Next button or jump). Review: "schedule or publish immediately". Preview shows email/web, desktop/mobile, tiers; test email and draft link available. "Starting August 3, 2026, all newly created beehiiv workspaces launch directly into the Visual Editor." Article carries a "Watch & Learn: Create Your First Post in Just 5 Minutes" video.
 - Test emails: Free plan up to 4 test emails to yourself; paid unlimited, up to 10 recipients. Source: https://www.beehiiv.com/support/article/4413249011607-previewing-and-sending-test-emails-of-your-post
 - The zendesk URL given by coordinator returned 403; same article read at the www.beehiiv.com/support URL.
+
+## Bottom line
+
+beehiiv's comparison pages sell fees, features and how fast you can migrate, from 10 minutes off Mailchimp to about 42 off Substack. None leads with how fast a new writer can publish. The one real concession is on the Substack page: Substack "works if you have not started monetizing and want its built-in network to send you readers."

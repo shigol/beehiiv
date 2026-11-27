@@ -305,3 +305,7 @@ Summary: A publisher tries the new Community feature and cannot see how members 
 - "As far as dynamic updates of something like \"Latest Posts\" with an auto-updating feed-- VERY cool idea. Not something that is native right now but let me think on this." (u/buzzbuzzitsconor, beehiiv staff)
 - "The text editor for comments needs serious work and fast." (u/hauteimpact, publisher)
 - "the website builder is something like Geocities tied to ChatGPT" (u/deez-legumes, user)
+
+## Bottom line
+
+In 32 Reddit threads, the most common worries are growing an audience (10), the website as a gate before writing (7) and account locks with weak support (7). Plan limits or trial clocks hit before the first post in 6 threads. Only 2 threads say "I don't know what to write", even though it is the top survey reason at 31%, because people with no topic rarely post platform questions. None mention writing on a phone.

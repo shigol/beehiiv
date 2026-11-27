@@ -24,3 +24,7 @@ Compiled 2026-11-24 from the per-platform files in this folder (sources and raw 
 - Kit: https://help.kit.com/en/articles/5379931 ; https://help.kit.com/en/articles/2934648 ; https://kit.com/pricing ; https://kit.com/ai
 - Ghost: https://ghost.org/resources/how-to-publish-your-first-post/ ; https://ghost.org/resources/sending-email-newsletters ; https://ghost.org/pricing/ ; https://ghost.org/help/importing-to-ghost.md
 - Mailchimp: https://mailchimp.com/help/create-a-regular-email-campaign/ ; https://mailchimp.com/pricing/
+
+## Bottom line
+
+Every rival puts something before the first post. Substack asks for Stripe, Kit requires a mailing address, and Ghost has no free plan. Mailchimp is the only one that shows progress, with a checkmark for each of 5 required fields, while beehiiv has 5 tabs with no progress view. None of the five platforms says publicly why new users don't publish, and we did not see any of their signup screens first hand.

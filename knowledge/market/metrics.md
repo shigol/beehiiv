@@ -182,3 +182,7 @@ Public cross-checks that bear on the case: free tier cap 2,500 subs; Lite $49 an
 
 ## 11. Tyler's own rows carried from FACTS.md
 Not repeated in full; see `/home/user/beehiiv/knowledge/founder/FACTS.md`. Key ones are included in sections 1, 2, 3, 5 and 6 with their links (all self-reported). Tyler's 2025 revenue of $27M and 2026 target of $50M, ARR $35M (Oct 2026), MRR $3M, and 60K+ active users are the figures used as the latest anchor.
+
+## Bottom line
+
+beehiiv's public numbers describe scale, not activation: 188,000+ publications, 60,000+ active users, 15,000 to 20,000 paying customers and about $50 million a year in revenue. Many of them conflict, because active users, publications and paying customers measure different things, and revenue sometimes includes ads and sometimes not. No public source gives a first-post rate, a free and paid mix, churn or the cost to acquire a customer. Every activation number we have comes from the case.

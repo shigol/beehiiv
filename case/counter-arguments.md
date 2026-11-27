@@ -76,3 +76,7 @@ Written 2026-11-25 so that Claude can argue against Eugene with evidence. This i
 **The hard version of this question:** even a real 10% lift in publishing adds only about 26 paying users a week if the full 8.4 times gap is causal. Seeing that in a test takes about 20 weeks of all signups plus 13 weeks of waiting. If the true effect is a third of that, it takes years. So no single test can answer it. Confidence: high for the math. Source: [methods](../knowledge/methods/SIZING.md).
 
 **What would settle it:** a long-running holdout across all first-post changes, read after a quarter or two.
+
+## Bottom line
+
+Every likely idea has a strong case against it. The template lift (1.6 times) and the AI lift (1.3 times) both sit below the 2.2 times that just starting a post already brings, so they may be survivorship. AI drafting also clashes with Tyler's public words and needs a plan change on Free. Behind every idea is the hardest question: a 10% lift in publishing adds only about 26 paying users a week, which no single test can detect.

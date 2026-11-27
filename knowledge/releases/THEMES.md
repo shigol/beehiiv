@@ -38,3 +38,7 @@ Built from the 35 notes in `notes/`. Counts are measured from those notes; inter
 - Only 1 of 35 releases touches the first-run path directly: 2026-10-19 (mobile editor, test-send next to Schedule because "people were publishing real posts just to test them", guided domain setup, faster import, AI onboarding guide).
 - Most features are aimed at creators who already send: automations, segments, paid tiers, ads, deliverability. Our reading, medium confidence.
 - "Onboarding" in these posts usually means the creator's readers (signup flows, community onboarding fields), not the creator.
+
+## Bottom line
+
+beehiiv spent the year turning a newsletter tool into "one platform" for podcasts, community, webinars and paid products, with AI as the layer that runs it all. Most new features are for creators who already send and already earn, and most need a paid plan. The new creator's first post is nearly absent: 1 of 35 releases touched it.

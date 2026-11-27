@@ -35,3 +35,7 @@ Researched 2026-11-24. Facts only. Raw extracts in raw/ (summarized by the fetch
 
 ## Not verified
 - Actual signup screens, welcome emails, drafts/scheduling docs (docs.ghost.org/publishing did not cover them), Ghost help-center articles on publishing options, trial length.
+
+## Bottom line
+
+Ghost has no free plan: it starts at $18 a month, and paid subscriptions need the $29 plan plus Stripe. Its first-post path is short, with write, preview, a test to yourself, then publish and choose who receives it. It also imports beehiiv content directly, so leaving beehiiv for Ghost is easy.

@@ -104,3 +104,7 @@ How each row was built:
 - How many paying accounts beehiiv has in each plan, and how many are on Enterprise. Nothing public says.
 - How beehiiv itself labels accounts. The case uses intent at signup. The site uses organisation type. We do not know which one its data team uses.
 - How many signups come through sales. The case covers self-serve only.
+
+## Bottom line
+
+beehiiv's site names four customer groups, but only creators and publishers can sign up on their own, so the case's 10,000 weekly signups are mostly that one group. The marketing shows newsrooms, yet software companies are 35% of beehiiv's 799 largest business accounts, and the newest case studies are about brands and podcasts. By our rough estimate, creators under 75,000 subscribers are about 87% of paying accounts but only about 60% of plan revenue. A new self-serve payer in the case brings about $95 a month, about half the average customer.

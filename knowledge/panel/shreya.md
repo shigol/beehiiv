@@ -15,3 +15,7 @@ Updated 2026-11-25. Confidence that this is the panelist: medium. Her public pro
 ## What this means for the panel
 - Her background is business and venture, not design or engineering. Expect questions on sizing, trade-offs and how the metric links to money. The sizing in [methods](../methods/README.md) is the best prep.
 - If she grew from intern to PM inside beehiiv, she knows the current roadmap well. Ask what is already being tested before proposing.
+
+## Bottom line
+
+Shreya is very likely Shreya Srikanth, who works in product at beehiiv and has a business and venture background, not design or engineering. A profile page hints she rose from intern to product manager there, which would mean she knows the roadmap well. Expect questions on sizing, trade-offs and how the metric links to money.

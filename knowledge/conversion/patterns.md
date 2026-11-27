@@ -49,3 +49,7 @@ Written 2026-11-24 (CP1, synthesis agent) from the 55 rows in [ideas/POOL.md](id
 
 ## Not a pattern (one company, or only screens)
 Human help routed by intent (C11, P23) and signup surveys (C07) each rest on one or two companies; they are in the pool but not generalised here. The goal-gradient effect (P25) has no subscription evidence.
+
+## Bottom line
+
+The 9 patterns share one condition. A generous free plan, a trial or a free line works when it lets users reach the moment of value first and charges for what they need afterwards, as their work grows. It fails when the gate blocks that first moment, or when free use costs real money to serve. Most support is company claims, not tests, so these are conditions people report, not proven rules.

@@ -54,3 +54,7 @@ Built 2026-11-24. Facts and his stated positions only; interpretations for the c
 - Annual plans for cash and lower churn; BFCM promos [black-friday-2025](https://mail.bigdeskenergy.com/p/black-friday-2025).
 - Monetization primitives for users: Ad Network (keeps 5-20% of pre-sold ads [Press Gazette](https://pressgazette.co.uk/newsletters/beehiiv-ceo-tyler-denk-interview-substack-newsletters-platform/)), paid subscriptions, digital products (0% fee, GMV doubling each quarter), podcasts and podcast ads, Tip Jar, Boosts [just-the-tip](https://mail.bigdeskenergy.com/p/just-the-tip), [hacker-house-mexico](https://mail.bigdeskenergy.com/p/hacker-house-mexico).
 - Unopinionated on how creators earn: ads are "the tried and true way" (vs Substack's paid-first) [Kafka, Channels](https://pod.wave.co/podcast/channels-with-peter-kafka/substack-wants-to-become-a-social-network-beehiiv-wants-to-stay-invisible).
+
+## Bottom line
+
+Tyler has said little about onboarding, and what he has said is personal and anecdotal: approving signups by hand, calling 20 Mailchimp migrants, and failing to find a setting for 20 minutes. He is clear that small lists can earn, citing a $1 million agency built on 920 subscribers. He wants AI to run creators' admin, not write for them. In October 2026 he admitted the old growth channels stopped working and that beehiiv is not taking "enough big swings".

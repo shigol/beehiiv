@@ -103,3 +103,7 @@ As the industry consolidates, features and price no longer set beehiiv apart. Wh
 - A current valuation for beehiiv, or recent audited revenue for Substack or Kit.
 - Whether beehiiv has bought or tried to buy another company.
 - The ad network's fill rate or prices over time, which would show whether the marketplace is getting stronger.
+
+## Bottom line
+
+Features stopped setting platforms apart in 2026: rivals copied beehiiv's AI connection within about three months. Mailchimp sold for only about 2.9 times its shrinking revenue, which shows that an email tool that stops growing sells cheaply. beehiiv's hard-to-copy strengths are a flat fee plus an ad marketplace, its own email sending and independence with cash. All of them need an audience, so a new writer with 12 subscribers feels none of them, and that beginner is exactly the group the case is about.

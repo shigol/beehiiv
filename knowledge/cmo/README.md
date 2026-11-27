@@ -40,3 +40,7 @@ We have not watched the Demand Genius video or listened to the Breakout Growth a
 
 - [VIEWS.md](VIEWS.md) has all his quotes by theme. [PHRASES.md](PHRASES.md) has the words he uses. [sources/](sources/) has one note per source.
 - The raw transcripts, including the 209 KB Demand Day transcript, are in [archive/raw/cmo/](../../archive/raw/cmo/).
+
+## Bottom line
+
+Darren will push back on two things: AI writing the post, and small funnel fixes. He says good publishers are "not usually producing complete newsletter content with LLMs", and that a small checkout change "will not be enough" to double a business. He sees a first post as the start of a habit ("148 Tuesdays"), not a one-off. He also starts any role by defining "what activation means", and beehiiv has never published its definition.

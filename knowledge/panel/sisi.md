@@ -20,3 +20,7 @@ Updated 2026-11-25. Confidence that this is the panelist: medium to high. The na
 
 ## Ruled out
 - Sisi Song (Substack, "ex-Bessemer, ex-Alibaba") has no link to beehiiv ([raw](../../archive/raw/panel/sisisong-substack.md)).
+
+## Bottom line
+
+Sisi is very likely Sierra Ching, beehiiv's design lead, who was once its only product designer. Her stated principles are involving people early, documenting systems and "always asking why", and she built a design system from scratch before. Expect her to ask how an idea was checked with real users and how it fits beehiiv's existing components.
