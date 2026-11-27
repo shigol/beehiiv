@@ -166,7 +166,7 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 
 ### What still sets beehiiv apart as the industry consolidates ([consolidation](knowledge/market/competitors/CONSOLIDATION.md))
 
-- Features stopped setting platforms apart in 2026. Rivals copied beehiiv's AI connection within about three months. Mailchimp sold for about 2.9 times its revenue, and its revenue is falling. Substack was valued at about 24 times. The market pays for owning readers, not tools. Confidence: medium.
+- Features stopped setting platforms apart in 2026. Rivals copied beehiiv's AI connection within about three months. Mailchimp sold for about 2.9 times its revenue, and its revenue is falling. That multiple cannot be compared with Substack's or beehiiv's funding rounds, because the deal type, year, revenue measure and growth all differ. Confidence: high.
 - Four things are hard to copy. A flat fee plus an ad marketplace, which Substack cannot copy without giving up its 10% cut. The largest self-serve newsletter ad marketplace. Its own email sending (Hex, 2026-11-11). And money plus fast growth while rivals are sold or slowing down. Confidence: medium.
 - All four need an audience. At the beginner end, Substack's network and Kit's free plan have the stronger lasting edges. Confidence: medium.
 
