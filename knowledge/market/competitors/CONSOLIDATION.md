@@ -156,8 +156,4 @@ As the industry consolidates, features and price no longer set beehiiv apart. Wh
 
 ## Bottom line
 
-Features stopped setting platforms apart in 2026: rivals copied beehiiv's AI connection within about three months. Mailchimp sold for only about 2.9 times its shrinking revenue, which shows that an email tool that stops growing sells cheaply. beehiiv's hard-to-copy strengths are a flat fee plus an ad marketplace, its own email sending and independence with cash. All of them need an audience, so a new writer with 12 subscribers feels none of them, and that beginner is exactly the group the case is about.
-
-## Bottom line
-
 Rivals copied beehiiv's AI connection within about three months, so features no longer set it apart. What is hard to copy is a flat fee plus an ad marketplace, owned email sending since 2026-11-11, and cash and fast growth while Mailchimp is sold at about 2.9 times its revenue. All of these need an audience. Beginners are 53% of signups but about 12% of new monthly revenue, and migrators bring 70%. Their strongest value to beehiiv is as a hedge in case fewer writers leave Substack. The number that would settle how much beginners matter is not public.
