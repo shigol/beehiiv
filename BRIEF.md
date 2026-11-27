@@ -155,6 +155,14 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 - Trustpilot has 418 reviews with an average of 3.9 stars. 65% are five stars and 24% are one star.
 - Public scale on beehiiv.com/about (read 2026-11-24): 188,000+ publications, more than 509 million readers, more than 99 billion emails and more than $75 million earned by creators. beehiiv was valued at $225M at its Series B. In beehiiv's 2026 report, the median paid newsletter turns 0.62% of its readers into paying ones.
 
+### What the media said, June to November 2026 ([media](knowledge/market/media/README.md))
+
+- The October price rise is the one story where tech press turned critical. At 10,000 subscribers, Lite went from $109 to $139 a month (The Verge). Writers who had left Substack for beehiiv were the named critics. Matt Brown said beehiiv is still "a steal" only for writers who sell subscriptions.
+- Substack's comparison page (updated 2026-10-21) attacks beehiiv at the start: it "charges a monthly fee before you can sell a single subscription", and "more than half of new subscribers on Substack come from within the platform itself".
+- Tyler in August: "I don't think AI writing is good at all, and I don't think that many people enjoy reading it." 10% of users tried Copilot in its first week. His big bet: "The ad network is going to be the story over the next two years."
+- beehiiv's own report (Press Gazette, 2026-06-22): the average creator turns on a paid tier 45 days after starting. Its journalist program screens for publishing habit, not topic, said chief customer officer Preeya Goenka.
+- On 2026-11-17 Tyler admitted beehiiv "was not loud enough about its newsletter features this year" and committed to clearing the newsletter backlog.
+
 ## 12. How other products turn free users into paying ones ([knowledge/conversion](knowledge/conversion/README.md))
 
 1. Kit lets free users sell paid newsletters up to 10,000 subscribers, for a 3.5% plus 30 cents fee. beehiiv only allows paid subscriptions from Lite ($49) and only removes its branding on Pro ($95). Among 8 video tools, 6 make removing the watermark the first thing you pay for. _Grade D._

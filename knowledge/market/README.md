@@ -1,6 +1,6 @@
 # Market: competitors, public numbers and what users say
 
-This area has three parts. This page covers competitors. [metrics.md](metrics.md) has about 110 public numbers, with dates and conflicts. [sentiment/](sentiment/README.md) covers Reddit, Trustpilot and reviews.
+This area has four parts. This page covers competitors. [metrics.md](metrics.md) has about 110 public numbers, with dates and conflicts. [sentiment/](sentiment/README.md) covers Reddit, Trustpilot and reviews. [media/](media/README.md) covers press coverage and rivals' comparison pages from June to November 2026.
 
 Confidence is high when it comes from a company's own page. It is medium when several sources agree. It is low when there is only one source, or when people chose to speak up.
 
