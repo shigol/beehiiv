@@ -99,12 +99,43 @@ How each row was built:
 
 **A data analyst.** Four weak spots. First, the 799-account industry shares count organisations, not money. A media group like TIME is worth more than a software firm with one newsletter. Second, we split "other" (27.3%) evenly by hand. Third, the paying count is from July, and the revenue is from November. Fourth, the case figures are "directionally representative", not exact. Revision: we report revenue as two tiers rather than six ranks, and we widened the media range to $1.4 million to $14.4 million. Confidence: the ranges, not the middle numbers, are the real result.
 
+## A second way beehiiv splits customers: is the content the product?
+
+Eugene noticed that beehiiv also splits customers by the role content plays, the way Riverside does. The line is in beehiiv's own [Enterprise 2026 report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026), right after it describes its 799 largest accounts: "This sample includes both content-led businesses and businesses that use content to educate, nurture, and drive adoption of other offerings, from software and professional services to consumer goods." The same report then sorts those accounts into three groups: "Non-Media Companies: Connecting Content to the Customer Journey", "Media Brands: Operating Publishing Portfolios at Scale" and "Large Independent Newsletters: Turning One Publication Into a Company". Saved in [blog-beehiiv-for-enterprise-2026.md](../../archive/raw/segments/pages/blog-beehiiv-for-enterprise-2026.md). Confidence: high.
+
+So there are two kinds of customer:
+- **Content is the product.** The newsletter, podcast or community is what the customer sells, through subscriptions, ads, sponsors or digital products. In the menus this is Creators & Publishers, Newsletter Businesses and Media Companies.
+- **Content sells something else.** A company runs a newsletter to win, teach or keep customers for its software, services or goods. Brex, Ramp and Fiscal.ai are examples. In the menus this is Marketing Teams. Coaches and consultants who use a newsletter to sell their services sit here too, even though they sign up like creators.
+
+How the two kinds map onto our estimate:
+
+| | Content is the product | Content sells something else |
+|---|---|---|
+| Menu segments | Creators & Publishers, Newsletter Businesses, Media Companies | Marketing Teams |
+| Our rows | creators under 10,000 and 10,000 to 75,000, newsletter businesses, media | large brands, small brands |
+| Share of paying accounts | about 92% | about 8% |
+| Share of plan revenue | about 85% | about 15% |
+| Share of the 799 largest accounts, by industry | publishing, entertainment and broadcast media: 16.6% | software, capital markets, consumer services, education management: 45.7%. With training and coaching: 56% |
+
+The remaining 27.3% of the largest accounts are "other", so we cannot place them. Sources: [report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026), [model.py](model.py).
+
+What this shows:
+
+1. **Among the largest accounts, most use content to sell something else. Across all payers, most sell the content itself.** At least 56% of the 799 largest accounts are companies or service firms, and at most about 44% are content-led. But across all payers, the content-led kind is about 92% of accounts and 85% of plan revenue. Why it matters: the second kind is small in number but heavy at the top, and it is where the sales team and the newest case studies point. Confidence: high for the 799 shares, low for the overall shares.
+
+2. **The line between the two runs through the creator segment too.** Professional training and coaching is 10.3% of the 799 largest accounts. On the creator side, the Featured study tags 27.0% of beehiiv newsletters "business" and 10.5% "marketing" ([Featured](https://www.helpareporter.com/news-releases/the-state-of-beehiiv-for-pr-what-6251-beehiiv-newsletters-tell-pr)). Some of those writers sell consulting or coaching rather than the newsletter. If about 1 in 6 creator accounts works this way, the "content sells something else" share of plan revenue rises from about 15% to about 25%. That 1 in 6 is our guess. Confidence: low.
+
+3. **The two kinds want different things from a first post.** For a content-led creator, the post is the product. For a company, the post is a channel, and the case's own numbers show the gap. The "business or brand" group pays the most ($135 a month) but only 1.6% pay, and it has the fewest paying users for each publisher of any group ([case data](../../case/data/README.md)). Why it matters: the case metric, a first published post, fits the content-led kind much better than the other. This is a reading of the data, not a recommendation. Confidence: medium.
+
+4. **The two kinds earn beehiiv money in different ways.** Content-led customers can earn through the Ad Network, Boosts and paid subscriptions, where beehiiv takes a cut of ads and Boosts. Companies mostly pay plan fees. The Marketing Teams page does pitch the Ad Network as "a revenue line on its own" ([marketing teams page](https://www.beehiiv.com/marketing-teams)), but its main promise is cutting email costs by "50 to 75%". Why it matters: counting ad money, the content-led share is even higher than 85%. Confidence: medium.
+
 ## What is still unknown
 
 - How many paying accounts beehiiv has in each plan, and how many are on Enterprise. Nothing public says.
-- How beehiiv itself labels accounts. The case uses intent at signup. The site uses organisation type. We do not know which one its data team uses.
+- How beehiiv itself labels accounts. The case uses intent at signup. The site uses organisation type. The Enterprise report uses the role of content. We do not know which one its data team uses.
+- How many creators use their newsletter to sell services rather than the newsletter itself.
 - How many signups come through sales. The case covers self-serve only.
 
 ## Bottom line
 
-beehiiv's site names four customer groups, but only creators and publishers can sign up on their own, so the case's 10,000 weekly signups are mostly that one group. The marketing shows newsrooms, yet software companies are 35% of beehiiv's 799 largest business accounts, and the newest case studies are about brands and podcasts. By our rough estimate, creators under 75,000 subscribers are about 87% of paying accounts but only about 60% of plan revenue. A new self-serve payer in the case brings about $95 a month, about half the average customer.
+beehiiv's site names four customer groups, but only creators and publishers can sign up on their own, so the case's 10,000 weekly signups are mostly that one group. beehiiv also splits customers a second way: businesses where the content is the product, and businesses that use content to sell software, services or goods. The marketing shows newsrooms, yet software companies are 35% of beehiiv's 799 largest business accounts, and the newest case studies are about brands and podcasts. By our rough estimate, businesses where the content is the product are about 92% of paying accounts and 85% of plan revenue, but most of the largest accounts use content to sell something else. Creators under 75,000 subscribers are about 87% of paying accounts but only about 60% of plan revenue. A new self-serve payer in the case brings about $95 a month, about half the average customer.
