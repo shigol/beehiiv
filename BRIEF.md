@@ -132,6 +132,7 @@ These come from arithmetic on the case numbers. The ones marked "model" also ass
 
 ## 8. The rest of the panel ([knowledge/panel](knowledge/panel/README.md))
 
+- Jake is not certain. beehiiv also has a Head of Product called Jake MccGwire, quoted in the AI report of 2026-11-10 ([AI report](knowledge/reports/ai-in-content-2026.md)). Because the case puts Jake in Product, he is a strong second candidate. Confidence: medium.
 - Jake Hurd is a cofounder. He was engineer number 4 at Morning Brew and is one of 5 authors on product.beehiiv.com. He leads an email project that has not been announced yet and launches early in Q1 2027. Expect questions on whether ideas can be built and on email infrastructure.
 - Shreya is very likely Shreya Srikanth, "Product @beehiiv", with an NYU degree in Business and Technology Management and a past role as venture partner at Contrary. Expect questions on sizing and trade-offs. Confidence: medium. Source: [shreya.md](knowledge/panel/shreya.md).
 - Sisi is very likely Sierra "Sisi" Ching, beehiiv's "Senior Product Designer + Design Lead". She was once its only product designer. Her own principles are "Co-Creating Solutions", "Documenting Systems" and "Always Asking Why", and she built a design system before. Expect "how did you check this with real users?" and "how does it fit the design system?". Confidence: medium to high. Source: [sisi.md](knowledge/panel/sisi.md).
@@ -182,7 +183,7 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 - The October price rise is the one story where tech press turned critical. At 10,000 subscribers, Lite went from $109 to $139 a month (The Verge). Writers who had left Substack for beehiiv were the named critics. Matt Brown said beehiiv is still "a steal" only for writers who sell subscriptions.
 - Substack's comparison page (updated 2026-10-21) attacks beehiiv at the start: it "charges a monthly fee before you can sell a single subscription", and "more than half of new subscribers on Substack come from within the platform itself".
 - Tyler in August: "I don't think AI writing is good at all, and I don't think that many people enjoy reading it." 10% of users tried Copilot in its first week. His big bet: "The ad network is going to be the story over the next two years."
-- beehiiv's own report (Press Gazette, 2026-06-22): the average creator turns on a paid tier 45 days after starting. Its journalist program screens for publishing habit, not topic, said chief customer officer Preeya Goenka.
+- beehiiv's own report (2026-06-22): the median creator turns on a paid tier 45 days after starting (details in section 19). Its journalist program screens for publishing habit, not topic, said chief customer officer Preeya Goenka.
 - On 2026-11-17 Tyler admitted beehiiv "was not loud enough about its newsletter features this year" and committed to clearing the newsletter backlog.
 
 ## 12. How other products turn free users into paying ones ([knowledge/conversion](knowledge/conversion/README.md))
@@ -252,6 +253,21 @@ Every number there links to its live source, and a script rechecks them ([SOURCE
 
 We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2. We have not read Tyler's YouTube talks, because YouTube blocks the cloud machine.
 
+## 19. beehiiv's own 2026 reports ([knowledge/reports](knowledge/reports/README.md))
+
+Both reports use only beehiiv's platform data and describe writers who are already set up. Neither has any figure on new users or first posts.
+
+- Paid newsletters ([report](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026), 2026-06-22, "thousands" of paid publications). Here "paid" means readers paying writers, not writers paying beehiiv.
+  - The median writer sets up a paid tier 45 days after starting. That is about a month after the 14-day window in which 85% of first posts happen and the free Pro trial ends. Confidence: high.
+  - The median newsletter converts 0.62% of its readers and charges $10 a month or $100 a year. So 1,000 subscribers earn about $62 a month, against $49 for Lite, the cheapest plan that can sell. A writer at the medians breaks even at about 790 subscribers. Confidence: medium.
+  - Subscriptions are about 85% of what creators earn on beehiiv, but only 30% of earning users have them (Q1 2026). Creators earned $19 million from them in 2025 and beehiiv forecasts $35 million for 2026. Confidence: high for the figures.
+  - AI newsletters are a common paid niche (301 publications) with weak economics: 0.31% median conversion and 13.33% monthly churn. Confidence: high.
+- AI in content ([report](https://www.beehiiv.com/blog/the-state-of-ai-in-content-report), 2026-11-10, 38,416 organizations).
+  - MCP calls rose from 135,111 in April to 3.7 million in October 2026, more than 10 million in total. Most calls are post settings, subscribers, automations and segments. After Claude, the top apps are Cursor and Codex, both coding tools. Confidence: high for the counts.
+  - 24,233 organizations used the MCP, 23,208 the built-in AI features and 14,740 the Agent. That is more MCP users than beehiiv's 15,000 to 20,000 paying customers, so most must be free or trial accounts. Confidence: medium.
+  - beehiiv says writing is only a small part of AI use but gives no number for it. Tyler's quote in the report points AI at "acquisition agents" that find new readers. Confidence: high.
+  - AI bots made about 448 million requests in 30 days and sent about 58,000 visits, about 0.2% of referrals. Confidence: medium.
+
 ## Bottom line
 
-beehiiv gets 10,000 signups a week and 19% publish a first real post. Publishers pay at 15.6%, but part of that 8.4 times gap is simply who signs up: migrators publish and pay the most, and they bring 56% of new paying users. The biggest pool of lost writers is the 1,562 people a week with no experience who start a post and never publish it. The product rules hit exactly them: an empty email list blocks the default first post, and they have a median of 12 subscribers. AI help that writes is paid, and Tyler is publicly against AI writing, so any AI idea has to work inside that tension.
+beehiiv gets 10,000 signups a week and 19% publish a first real post. Publishers pay at 15.6%, but part of that 8.4 times gap is simply who signs up: migrators publish and pay the most, and they bring 56% of new paying users. The biggest pool of lost writers is the 1,562 people a week with no experience who start a post and never publish it. The product rules hit exactly them: an empty email list blocks the default first post, and they have a median of 12 subscribers. AI help that writes is paid, and Tyler is publicly against AI writing, so any AI idea has to work inside that tension. beehiiv's own reports show writers turn on paid subscriptions only after a median of 45 days, and that 24,233 organizations used the MCP, mostly for setup and subscriber work rather than writing.
