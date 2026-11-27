@@ -32,7 +32,7 @@ Confidence is high when it comes from a company's own page. It is medium when se
 
 3. **The median paid newsletter turns 0.62% of its readers into paying ones.** That is from beehiiv's own 2026 report. The top 10% in finance reach about 20%. Substack claims 5% to 10%. _Confidence: high._
 
-4. **Tyler's revenue figures leave out ads.** In June 2026 he said "$30M ARR excl. Ad Network and Boosts". A year earlier, the research firm Sacra put revenue at $30M with ads included. Sacra said ads and Boosts were about 33% of revenue in June 2025. In November 2026 revenue was running at about $50M a year, "almost 100% YoY". _Confidence: high for the quotes, medium for the comparison._
+4. **Tyler's revenue figures leave out ads.** In June 2026 he said "$30M ARR excl. Ad Network and Boosts". A year earlier, the research firm Sacra put revenue at $30M with ads included. Sacra said ads and Boosts were about 33% of revenue in June 2025. In November 2026 revenue was running at about $50M a year, "almost 100% YoY". _Confidence: high for the quotes, medium for the comparison._ The full split, and why the ad part is probably counted before creators are paid, is in [revenue](../revenue/README.md).
 
 5. **Prices have moved.** In 2023 the plans were free, $42 and $84. In February 2026 they were reported as $43 and $96. Now Lite is $49 and Pro is $95, billed yearly. _Confidence: high._
 

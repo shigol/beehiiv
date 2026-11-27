@@ -192,7 +192,17 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 
 The case against each likely idea, with evidence, is in [case/counter-arguments.md](case/counter-arguments.md).
 
-## 15. Biggest open questions ([case/open-questions.md](case/open-questions.md))
+## 15. How beehiiv makes money ([knowledge/revenue](knowledge/revenue/README.md))
+
+- About 70% of the $50 million run rate is plan fees and about 30% is the Ad Network and Boosts. Plan fees are $3 million a month, so $36 million a year. Tyler said in June that ads and Boosts add "~$15M in revenue". Confidence: high for the inputs, medium for the split.
+- The ad part is very likely counted before creators are paid. beehiiv keeps about 20% to 25% of Ad Network money and 20% of Boosts, so it keeps only $3 million to $4 million of that $15 million. Counted that way, revenue is about $40 million and plan fees are about 90% of it. This is our inference. Confidence: medium.
+- Creators earned $19 million from paid subscriptions on beehiiv in 2025, less than beehiiv's own $27 million. Substack's 10% would have brought beehiiv only about $1.9 million, so the 0% pledge is cheap. Confidence: high.
+- A Free user can earn money only through one digital product. Paid subscriptions, the Ad Network, paid recommendations and programmatic ads all start at Lite. Confidence: high.
+- The average paying customer pays about $150 to $200 a month, which buys Pro at about 10,000 subscribers. So plan revenue comes mostly from big lists and Enterprise. Confidence: medium.
+- Smaller streams: programmatic podcast ads (beehiiv keeps 40% to 50%, since late October 2026), podcast download overage ($1.25 per 1,000 extra downloads, since 2026-11-13), and a $10 fee on each direct sponsorship deal. Each is under 1% of revenue. There are no paid seats or AI add-ons. Confidence: high for the fees, low for the size.
+- Partners earn up to 60% of a referred customer's fees for a year. A creators page says beehiiv takes "no platform cut on ... ad network earnings", which its own ad terms contradict. Confidence: high.
+
+## 16. Biggest open questions ([case/open-questions.md](case/open-questions.md))
 
 1. How many first-post attempts hit the empty-list error, or quietly go back to draft?
 2. What dates does the case data cover? In particular, is it from before or after the new editor (2026-08-03), the mobile editor and the Send test move (2026-10-19)?
@@ -203,6 +213,6 @@ The case against each likely idea, with evidence, is in [case/counter-arguments.
 7. Do account locks happen mostly in the first 14 days?
 8. How does the metric count podcast episodes, digital products, community posts and website pages?
 
-## 16. What we have not seen
+## 17. What we have not seen
 
 We have not seen any screen after the phone code step, because it needs a phone number. We have not seen the live onboarding home after the August 2026 rework, writing on a phone, or the emails beehiiv sends new users. We have not seen the first screens competitors show new users, because Eugene chose not to sign up for other tools. We have not covered Product Hunt or G2. We have not read Tyler's YouTube talks, because YouTube blocks the cloud machine.
