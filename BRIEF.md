@@ -1,6 +1,6 @@
 # BRIEF: everything essential in one file
 
-Start here for any question. Answer from this file when you can. Open the linked deep file only when you need more detail or the exact quote. Last updated 2026-11-25.
+Start here for any question. Answer from this file when you can. Open the linked deep file only when you need more detail or the exact quote. Last updated 2026-11-27. On that day we checked the help center again: none of the articles behind our product findings has changed since 2026-11-24.
 
 Each finding ends with how sure we are and where it comes from. High means a beehiiv help doc, a person's own words, or something we measured ourselves. Medium means several sources agree. Low means one source, or a source where people chose to speak up. The conversion section uses letters instead. A is a controlled test. B is a stated number with a clear base. C is a claim without a number. D is something we saw on a live page.
 
@@ -10,7 +10,7 @@ This is a Growth PM case for beehiiv ([PDF](case/Growth_PM_Case_study.pdf)). The
 
 The deliverable has four parts. First, a point of view on the metric. Second, three experiments, from a safe bet to a big swing. Third, how to prioritise them. Fourth, one experiment designed end to end, with a prototype, a test design, a first-version scope and an AI workflow.
 
-The panel is Tyler Denk (CEO), Darren Chait (CMO), Jake (very likely Jake Hurd, a cofounder), Shreya (Product) and Sisi (Design). We have not identified Shreya or Sisi. Right now we are only building knowledge. We have not chosen an answer.
+The panel is Tyler Denk (CEO), Darren Chait (CMO), Jake (very likely Jake Hurd, a cofounder), Shreya (Product) and Sisi (Design). Section 8 says who Shreya and Sisi very likely are. Right now we are only building knowledge. We have not chosen an answer.
 
 ## 2. The case numbers ([case/funnel.md](case/funnel.md))
 
@@ -104,7 +104,8 @@ These come from arithmetic on the case numbers. The ones marked "model" also ass
 - Current plans: Free up to 2,500 subscribers and one seat. Lite costs $49 a month (paid yearly) and goes up to 100,000 subscribers. Pro costs $95 and is marked "Most Popular". Enterprise is priced on request. beehiiv takes 0% of subscription revenue, and Stripe charges 2.9% plus 30 cents. Earlier prices were $42 and $84 (2023), then $43 and $96 (February 2026). You can only remove beehiiv branding on Pro.
 - On Free you can send 4 test emails, only to yourself. Automations, including welcome emails, are paid. In the editor's "/" menu, paid items such as AI Writer, AI Image, polls and RSS sit right next to the free ones.
 - Nothing rewarding shows up until after you post. The website says "No posts synced", the dashboard is empty, and "Last post performance" needs 3 posts.
-- Two editors and two website builders exist side by side. The old ones are for publications created before 2025-07-15. "Publish" can mean a post, a website, or a web-only import.
+- Two editors and three website builders exist side by side. The old builder is for publications created before 2025-07-15. A new, simpler "Website Builder" arrived on 2026-09-21 with a short template, colors and fonts wizard, and the drag-and-drop one is now called "Advanced Website Builder". No release post announced the new one's launch, so the "editor too complex" answers may have changed partway through the case data. Confidence: high for the dates. Source: [help-center dates](knowledge/product/help-center-dates.md).
+- Only 7 of the 132 help articles created from 2026-05-27 to 2026-11-27 are about writing or publishing a post. 29 are about Community, 25 about podcasts and 19 about the website. Two of the 7 are new troubleshooting pages for posts that fail to publish or schedule (2026-06-25 and 2026-08-13). Why it matters: it is a second count, separate from the release posts, showing that new-user posting got little attention. Confidence: high. Source: [help-center dates](knowledge/product/help-center-dates.md). "Publish" can mean a post, a website, or a web-only import.
 - Two help articles disagree about which time zone a scheduled post uses ([one](https://beehiivhelp.zendesk.com/hc/en-us/articles/13092095196567) says the publication's, [the other](https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207) says the browser's).
 
 ## 6. Tyler Denk ([knowledge/founder](knowledge/founder/README.md))
