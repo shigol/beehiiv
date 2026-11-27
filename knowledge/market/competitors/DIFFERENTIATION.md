@@ -47,17 +47,9 @@ What this shows:
 - **Podcasts.** beehiiv caps podcast downloads at 5,000 a month on Free, 15,000 on Lite and 50,000 on Pro, according to Substack. Substack hosts free with no cap and has IAB-certified download numbers. Confidence: medium, because these are Substack's statements about beehiiv. We did not check the caps on beehiiv's pricing page.
 - **Live video, chat and direct messages.** beehiiv's Community has no live video.
 
-### Why Substack keeps its 10% cut instead of a flat fee like beehiiv's
+### Why Substack keeps its 10% cut
 
-Eugene asked this on 2026-11-27. Substack has not explained it in public, so this is our reading of public facts.
-
-- **The cut is almost all of Substack's income.** Sacra estimates Substack's revenue at about $45 million a year in July 2025, on about $450 million paid to writers. That is the 10% cut. ([Sacra](https://sacra.com/research/substack), [copy](../../../archive/raw/comparison/consolidation/sacra-substack.md)) A flat fee would mean rebuilding the business from zero. Confidence: medium, because the revenue is an outside estimate.
-- **Most Substack writers would never pay a fee.** Publishing is free if your content is free, "no matter how many subscribers you have" ([Substack FAQ](https://faq.substack.com/p/how-do-paid-subscriptions-on-substack)). A monthly fee would push out the free writers who fill the app and Notes with reading. Those readers are what Substack sells: it says "more than half" of new subscribers come from inside its platform. Confidence: medium.
-- **Free to start is Substack's main attack on beehiiv.** The first line of its beehiiv page is that beehiiv "charges a monthly fee before you can sell a single subscription" ([Substack page](https://substack.com/substack-vs-beehiiv)). A flat fee would throw that line away. Confidence: high that the page says it.
-- **The cut pays for something the writer can see.** Sacra estimates that recommendations and the in-app feed bring about 25% of paid conversions. A cut that grows with the writer's income matches a network that helps produce that income. A flat fee would charge small writers before the network has done anything for them. Confidence: low for the 25%, which is an outside estimate.
-- **The cost is losing the biggest earners, and Substack answers that without touching the fee.** The Ankler, at about $10 million a year, paid about $1 million a year in fees before it left in April 2026 ([media](../media/README.md)). Top earners are about 10% of the money writers make on Substack (Sacra). Since June 2026 Substack has added sponsorships, perks, discounts and design tools. These give big writers more income and reasons to stay, while the cut stays the same ([Substack release feed](https://releasebot.io/updates/substack)). Confidence: medium.
-
-Why it matters: Substack is not stuck with the 10% by habit. The cut is what funds its free tier, its network and its pitch against beehiiv. The same cut is what pushes its most successful writers toward beehiiv. So Substack's 2026 launches try to make staying worth 10%, not to cut the fee.
+The full answer, including why beehiiv keeps its flat fee and why neither switches, is in [BUSINESS-MODELS.md](BUSINESS-MODELS.md).
 
 ### What Substack shipped from June to November 2026
 Most of it moves onto beehiiv's ground ([Substack release feed](https://releasebot.io/updates/substack), [copy](../../../archive/raw/comparison/substack-releasebot.md)):
@@ -173,4 +165,4 @@ What the table shows:
 
 ## Bottom line
 
-beehiiv's own comparison table makes it the most expensive of the four at 10,000 subscribers, at $119 a month. Kit and Substack are free at that size, and Ghost is $105. Its real edge is money and growth tools for writers who already have readers: no cut of subscriptions, an ad network that pays out more than $1 million a month, and AI that runs the business. On the Free plan, AI can only read and a writer can earn only from one digital product. So most of these reasons arrive after the first post. From June to November 2026, Substack, Kit and Ghost each shipped features that close part of that gap, and seven rows on the comparison pages are now out of date. Substack keeps its 10% cut because that cut is its income and pays for its free tier and reader network. It tries to keep big writers with new ways to earn, not with a lower fee.
+beehiiv's own comparison table makes it the most expensive of the four at 10,000 subscribers, at $119 a month. Kit and Substack are free at that size, and Ghost is $105. Its real edge is money and growth tools for writers who already have readers: no cut of subscriptions, an ad network that pays out more than $1 million a month, and AI that runs the business. On the Free plan, AI can only read and a writer can earn only from one digital product. So most of these reasons arrive after the first post. From June to November 2026, Substack, Kit and Ghost each shipped features that close part of that gap, and seven rows on the comparison pages are now out of date.

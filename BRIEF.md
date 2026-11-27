@@ -171,6 +171,12 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 - All four need an audience. At the beginner end, Substack's network and Kit's free plan have the stronger lasting edges. Confidence: medium.
 - Beginners (no experience) are 53% of signups but about 12% of new monthly revenue, and migrators bring 70%. The strongest reason beehiiv needs beginners is as a hedge: most migrators seem to be Substack graduates, and Substack's 2026 launches aim at stopping writers from leaving. Meanwhile beehiiv's price rise, Free-plan cuts and stricter sending point away from beginners. The deciding number is not public: the share of big paying customers who started on beehiiv with no list. Confidence: medium.
 
+### Why beehiiv charges a flat fee and Substack takes 10% ([business models](knowledge/market/competitors/BUSINESS-MODELS.md))
+
+- Each company takes a share of the money it brings in. Substack takes 10% of reader payments because it supplies readers. beehiiv takes 20% to 25% of ads because it supplies advertisers, and charges by list size for its tools. Confidence: medium.
+- Neither switches because the costs are uneven. A 10% cut on beehiiv's $19 million of subscription revenue would bring about $2 million, about 4% of its revenue, and break the promise behind its migration pitch. For Substack, the cut is nearly all of its roughly $45 million, and its top 10 writers alone make more than $100 million a year. Confidence: medium.
+- Each company's main pitch attacks the other's model, so pricing is now their clearest difference while features converge. Confidence: high.
+
 ### What the media said, June to November 2026 ([media](knowledge/market/media/README.md))
 
 - The October price rise is the one story where tech press turned critical. At 10,000 subscribers, Lite went from $109 to $139 a month (The Verge). Writers who had left Substack for beehiiv were the named critics. Matt Brown said beehiiv is still "a steal" only for writers who sell subscriptions.

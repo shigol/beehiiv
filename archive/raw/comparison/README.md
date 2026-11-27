@@ -21,3 +21,6 @@ Saved 2026-11-27 for [knowledge/market/competitors/DIFFERENTIATION.md](../../../
 
 ## consolidation/
 Pages for [CONSOLIDATION.md](../../../knowledge/market/competitors/CONSOLIDATION.md): SMTPedia on the Mailchimp sale, TechCrunch on Vimeo layoffs, PetaPixel on the Bending Spoons IPO filing, ContentGrip and Influencer Strategists on creator-economy deals, Sacra and Simon Owens on Substack, and the Creator Economy news list.
+
+## business-models/
+Pages for [BUSINESS-MODELS.md](../../../knowledge/market/competitors/BUSINESS-MODELS.md): Substack's fee FAQ, Substack's sponsorship post of 2026-06-15, Nieman Lab and Simon Owens on Substack sponsorships, TechCrunch on Patreon's fee change, and Tyler's "creator-first" issue of 2026-05-26.
