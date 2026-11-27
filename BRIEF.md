@@ -190,6 +190,8 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 - Some new publications put up many web posts on day one, then stopped. Each counts as a "publisher". Confidence: medium.
 - New users still report being blocked at the first publish. One paid $98 on day one and was banned when making the website live (2026-10-22). Users also say HTML snippets were removed from the Free plan around early October 2026, without notice. Confidence: low to medium.
 
+- A second, larger sample comes from a public web crawl, not from Reddit: 259 beehiiv publications whose first live post came between June and October 2026 ([crawl-sample](knowledge/market/sentiment/crawl-sample.md)). It leans towards publications that kept going, so it cannot measure drop-off. 24% put 3 or more posts live on their first day, with a median of 10, most likely imports that were never emailed. 9% started with a "welcome" or launch post. 7 first posts were placeholders such as "new-post" plus a random code, and 4 of those went live in the 4 days after the 2026-10-19 release. Of the 37 that had only one or two posts, just 7 posted in the last 30 days. Why it matters: some "first posts" in the metric are imports, placeholders or welcome notes. Confidence: medium for the imports, low for the rest.
+
 The case against each likely idea, with evidence, is in [case/counter-arguments.md](case/counter-arguments.md).
 
 ## 15. How beehiiv makes money ([knowledge/revenue](knowledge/revenue/README.md))
