@@ -174,7 +174,7 @@ Other dates: Copilot launched on 2026-07-16 and was renamed Agent on 2026-08-20.
 ### Why beehiiv charges a flat fee and Substack takes 10% ([business models](knowledge/market/competitors/BUSINESS-MODELS.md))
 
 - Each company takes a share of the money it brings in. Substack takes 10% of reader payments because it supplies readers. beehiiv takes 20% to 25% of ads because it supplies advertisers, and charges by list size for its tools. Confidence: medium.
-- Neither switches because the costs are uneven. A 10% cut on beehiiv's $19 million of subscription revenue would bring about $2 million, about 4% of its revenue, and break the promise behind its migration pitch. For Substack, the cut is nearly all of its roughly $45 million, and its top 10 writers alone make more than $100 million a year. Confidence: medium.
+- Neither switches because the costs are uneven. A 10% cut on what readers pay beehiiv writers would bring about $1.9 million on 2025 figures, or about $3.5 million on beehiiv's 2026 forecast, about 7% of its revenue either way, and break the promise behind its migration pitch. For Substack, the cut is nearly all of its roughly $45 million, and its top 10 writers alone make more than $100 million a year. Confidence: medium.
 - Each company's main pitch attacks the other's model, so pricing is now their clearest difference while features converge. Confidence: high.
 
 ### What the media said, June to November 2026 ([media](knowledge/market/media/README.md))
