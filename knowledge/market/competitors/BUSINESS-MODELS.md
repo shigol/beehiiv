@@ -24,6 +24,8 @@ Why it matters: a cut is easy to defend when the platform brought the money. It 
 
 ## 2. Why Substack takes 10%
 
+**How Substack makes demand, step by step (2026-11-27).** It does not create readers from nothing. A writer joins and brings their fans, and each fan gets a Substack account and often the app. The fans then read inside Substack, where the home feed and Notes (short posts that people like and restack) show them other writers. Every new subscription also suggests the writers that writer recommends, one tap away because the reader is signed in. So each writer's fans become readers for the others. beehiiv has the sign-up recommendations too, but its readers never come back to beehiiv after sign-up, because they read in their inbox. Substack gets a daily chance to show other writers, and beehiiv gets one chance at sign-up. Confidence: medium. The mechanics are public, but the share each one drives is not.
+
 **It brings readers, so a share of reader money is defensible.** Substack says "more than half of new subscribers on Substack come from within the platform itself" ([Substack page](https://substack.com/substack-vs-beehiiv)). Sacra estimates that recommendations and the feed bring about 25% of paid conversions ([Sacra](https://sacra.com/research/substack), [copy](../../../archive/raw/comparison/consolidation/sacra-substack.md)). Confidence: medium. Both figures are claims or estimates.
 
 **Free writers are the supply for its reading app.** Publishing free content is free "no matter how many subscribers you have". Free posts fill the app and Notes, and that is what keeps readers coming back. A monthly fee would charge the people who supply the content before they earn anything. Confidence: medium.
