@@ -1,0 +1,162 @@
+<title>Where the Network Is</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a 3 by 2 market map drawn as one SVG, with a statement above and the reading notes below. */
+:root{
+  --bg:#f6f7f4; --panel:#ffffff; --ink:#1c2321; --muted:#5d6763; --line:#d5dbd6;
+  --reader:#c2562e; --reader-soft:#f6e3da;
+  --pub:#1f6f5c; --pub-soft:#d9ece5;
+  --tool:#6b6f8a; --tool-soft:#e6e7ef;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#151a19; --panel:#1d2422; --ink:#e7ece9; --muted:#9aa5a0; --line:#34403c;
+  --reader:#ec8a62; --reader-soft:#3a2720; --pub:#5cc3a6; --pub-soft:#1c3530;
+  --tool:#a6aac6; --tool-soft:#2a2c3a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#151a19; --panel:#1d2422; --ink:#e7ece9; --muted:#9aa5a0; --line:#34403c;
+  --reader:#ec8a62; --reader-soft:#3a2720; --pub:#5cc3a6; --pub-soft:#1c3530;
+  --tool:#a6aac6; --tool-soft:#2a2c3a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding-block:40px 56px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));
+  display:grid;gap:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,4.6vw,46px);line-height:1.08;margin:6px 0 0;text-wrap:balance}
+.thesis{font-size:19px;max-width:62ch;margin:12px 0 0}
+.thesis b{font-weight:600}
+.r{color:var(--reader)} .p{color:var(--pub)}
+.map{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow-x:auto}
+.map svg{display:block;width:100%;min-width:860px;height:auto}
+svg text{font-family:var(--body);fill:var(--ink)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.note{min-width:0}
+.note h2{font-family:var(--display);font-weight:500;font-size:19px;margin:0 0 6px}
+.note p{margin:0;color:var(--ink)}
+.note .src{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
+a{color:var(--pub)}
+.foot{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Positioning map · draft for Eugene · 27 November 2026</div>
+    <h1>The real split is where the network sits</h1>
+    <p class="thesis"><b class="r">Substack</b> is a network of readers you publish into. <b class="p">beehiiv</b> is a network of publishers and advertisers you build on, and the readers stay yours. "Build your audience" against "bring your audience" is a result of this, not the cause.</p>
+  </header>
+
+  <div class="map" role="img" aria-label="Map with three columns: network of readers, network of publishers and advertisers, and no network. Two rows: newsletter first and video first. Substack and YouTube sit under readers. beehiiv sits alone under publishers and advertisers. Kit, Ghost, Mailchimp and Riverside sit under no network.">
+  <svg viewBox="0 0 1100 640" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--reader)"/></marker>
+      <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--pub)"/></marker>
+    </defs>
+
+    <!-- column heads -->
+    <text x="560" y="30" text-anchor="middle" font-size="13" fill="var(--muted)" style="fill:var(--muted);font-family:var(--mono);letter-spacing:.08em">WHERE THE NETWORK IS (WHO OWNS THE READER)</text>
+    <g font-size="17" font-weight="600">
+      <text x="300" y="66" text-anchor="middle" style="fill:var(--reader)">Network of readers</text>
+      <text x="300" y="86" text-anchor="middle" font-size="13" font-weight="400" style="fill:var(--muted)">The platform owns the reader</text>
+      <text x="620" y="66" text-anchor="middle" style="fill:var(--pub)">Network of publishers and advertisers</text>
+      <text x="620" y="86" text-anchor="middle" font-size="13" font-weight="400" style="fill:var(--muted)">The writer owns the reader, the platform owns the deals</text>
+      <text x="940" y="66" text-anchor="middle" style="fill:var(--tool)">No network, tool only</text>
+      <text x="940" y="86" text-anchor="middle" font-size="13" font-weight="400" style="fill:var(--muted)">The writer owns everything, brings everything</text>
+    </g>
+
+    <!-- row heads -->
+    <g font-size="16" font-weight="600">
+      <text x="24" y="210">Newsletter</text><text x="24" y="230">first</text>
+      <text x="24" y="470">Video</text><text x="24" y="490">first</text>
+    </g>
+
+    <!-- cells -->
+    <rect x="150" y="104" width="300" height="250" rx="10" fill="var(--reader-soft)"/>
+    <rect x="470" y="104" width="300" height="250" rx="10" fill="var(--pub-soft)"/>
+    <rect x="790" y="104" width="300" height="250" rx="10" fill="var(--tool-soft)"/>
+    <rect x="150" y="370" width="300" height="250" rx="10" fill="var(--reader-soft)" opacity=".6"/>
+    <rect x="470" y="370" width="300" height="250" rx="10" fill="var(--pub-soft)" opacity=".6"/>
+    <rect x="790" y="370" width="300" height="250" rx="10" fill="var(--tool-soft)" opacity=".6"/>
+
+    <!-- Substack -->
+    <rect x="200" y="140" width="200" height="56" rx="28" fill="var(--reader)"/>
+    <text x="300" y="175" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--panel);font-family:var(--display)">Substack</text>
+    <text x="300" y="222" text-anchor="middle" font-size="14">Takes 10% of what readers pay.</text>
+    <text x="300" y="241" text-anchor="middle" font-size="14">The app and Notes bring the readers.</text>
+
+    <!-- Substack into video -->
+    <path d="M300 256 L300 420" stroke="var(--reader)" stroke-width="2.5" stroke-dasharray="6 6" fill="none" marker-end="url(#ar)"/>
+    <rect x="308" y="296" width="138" height="50" rx="6" fill="var(--panel)"/>
+    <text x="314" y="315" font-size="12" style="fill:var(--reader)">Moving into video:</text>
+    <text x="314" y="333" font-size="12">studio since March 2026</text>
+
+    <!-- YouTube -->
+    <rect x="200" y="440" width="200" height="56" rx="28" fill="none" stroke="var(--reader)" stroke-width="2"/>
+    <text x="300" y="475" text-anchor="middle" font-size="19" font-weight="700" style="fill:var(--reader);font-family:var(--display)">YouTube</text>
+    <text x="300" y="522" text-anchor="middle" font-size="14">Shares ad money with creators.</text>
+    <text x="300" y="541" text-anchor="middle" font-size="14">The algorithm brings the viewers.</text>
+    <text x="300" y="574" text-anchor="middle" font-size="13" style="fill:var(--muted)">Substack now auto-posts to YouTube</text>
+
+    <!-- beehiiv -->
+    <rect x="520" y="140" width="200" height="56" rx="28" fill="var(--pub)"/>
+    <text x="620" y="175" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--panel);font-family:var(--display)">beehiiv</text>
+    <text x="620" y="222" text-anchor="middle" font-size="14">Flat monthly fee for the tool.</text>
+    <text x="620" y="241" text-anchor="middle" font-size="14">Takes 20 to 25% of ads it brings</text>
+    <text x="620" y="260" text-anchor="middle" font-size="14">and 20% of Boosts.</text>
+    <text x="620" y="288" text-anchor="middle" font-size="13" style="fill:var(--muted)">13,000+ publications in the ad</text>
+    <text x="620" y="305" text-anchor="middle" font-size="13" style="fill:var(--muted)">marketplace, $1M+ paid out a month</text>
+
+    <!-- beehiiv into video -->
+    <path d="M620 318 L620 432" stroke="var(--pub)" stroke-width="2.5" stroke-dasharray="6 6" fill="none" marker-end="url(#ap)"/>
+    <rect x="520" y="440" width="200" height="56" rx="28" fill="none" stroke="var(--pub)" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="620" y="474" text-anchor="middle" font-size="16" font-weight="600" style="fill:var(--pub)">Open box</text>
+    <text x="620" y="522" text-anchor="middle" font-size="14">Nobody owns an advertiser network</text>
+    <text x="620" y="541" text-anchor="middle" font-size="14">for video creators who keep their fans.</text>
+    <text x="620" y="574" text-anchor="middle" font-size="13" style="fill:var(--muted)">beehiiv: podcasts, and video in</text>
+    <text x="620" y="591" text-anchor="middle" font-size="13" style="fill:var(--muted)">community since 6 November 2026</text>
+
+    <!-- Kit, leaning toward the middle -->
+    <rect x="808" y="132" width="120" height="46" rx="23" fill="var(--panel)" stroke="var(--tool)" stroke-width="2"/>
+    <text x="868" y="161" text-anchor="middle" font-size="17" font-weight="700" style="fill:var(--tool);font-family:var(--display)">Kit</text>
+    <path d="M806 155 L780 155" stroke="var(--tool)" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+    <text x="868" y="198" text-anchor="middle" font-size="12" style="fill:var(--muted)">small sponsor network,</text>
+    <text x="868" y="213" text-anchor="middle" font-size="12" style="fill:var(--muted)">takes 23.5%</text>
+
+    <rect x="952" y="132" width="120" height="46" rx="23" fill="var(--panel)" stroke="var(--tool)" stroke-width="2"/>
+    <text x="1012" y="161" text-anchor="middle" font-size="17" font-weight="700" style="fill:var(--tool);font-family:var(--display)">Ghost</text>
+    <text x="1012" y="198" text-anchor="middle" font-size="12" style="fill:var(--muted)">0% cut, open source</text>
+
+    <rect x="866" y="238" width="148" height="46" rx="23" fill="var(--panel)" stroke="var(--tool)" stroke-width="2"/>
+    <text x="940" y="267" text-anchor="middle" font-size="17" font-weight="700" style="fill:var(--tool);font-family:var(--display)">Mailchimp</text>
+    <text x="940" y="304" text-anchor="middle" font-size="12" style="fill:var(--muted)">sold to Bending Spoons, $3.68B</text>
+
+    <!-- Riverside -->
+    <rect x="866" y="440" width="148" height="56" rx="28" fill="var(--panel)" stroke="var(--tool)" stroke-width="2"/>
+    <text x="940" y="474" text-anchor="middle" font-size="17" font-weight="700" style="fill:var(--tool);font-family:var(--display)">Riverside</text>
+    <text x="940" y="522" text-anchor="middle" font-size="14">A recording tool.</text>
+    <text x="940" y="541" text-anchor="middle" font-size="14">Probably not beehiiv's real neighbour.</text>
+  </svg>
+  </div>
+
+  <section class="notes">
+    <div class="note">
+      <h2>Why the columns, not the rows, matter</h2>
+      <p>Each column has its own way of making money. Substack and YouTube bring the audience, so they take a share of it. beehiiv brings the advertisers, so it takes a share of ads and charges a flat fee for the tool. Tools bring nothing, so they charge only a fee. Confidence: high.</p>
+      <span class="src">Source: <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/market/competitors/BUSINESS-MODELS.md">BUSINESS-MODELS.md</a></span>
+    </div>
+    <div class="note">
+      <h2>beehiiv gets a box of its own</h2>
+      <p>On the old map, beehiiv shared "bring your audience" with Kit and Ghost. That hides its one hard-to-copy asset, the ad marketplace. Kit has a sponsor network too, but it is much smaller, so Kit sits on the edge. Confidence: medium.</p>
+      <span class="src">Source: <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/market/competitors/CONSOLIDATION.md">CONSOLIDATION.md</a></span>
+    </div>
+    <div class="note">
+      <h2>The video row is where both are heading</h2>
+      <p>Substack is pushing down into video with a recording studio and posting to YouTube. beehiiv is adding podcasts and video in community. The box for video creators who own their fans and want advertisers is still empty. Confidence: medium, because both moves are recent.</p>
+      <span class="src">Source: <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/market/competitors/DIFFERENTIATION.md">DIFFERENTIATION.md</a></span>
+    </div>
+  </section>
+
+  <p class="foot">This is analysis for the case, not a recommendation. Numbers and dates come from the linked repo pages, each of which links to its public source.</p>
+</div>
