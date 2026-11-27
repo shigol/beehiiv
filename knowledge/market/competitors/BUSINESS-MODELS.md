@@ -54,6 +54,24 @@ Why it matters: a cut is easy to defend when the platform brought the money. It 
 
 **Each model is the other's best attack.** Substack's page leads with beehiiv's fee before the first sale. beehiiv's page leads with Substack's 10% "forever". Their features are converging fast, but their pricing is not. Pricing is now the clearest difference between them. Confidence: high that the pages say it.
 
+## 4b. Who has more newsletters, and who earns more from readers
+
+Eugene asked on 2026-11-27 whether beehiiv has many more newsletters while Substack has fewer that earn much more. The public numbers say no on the first part and yes on the second.
+
+| | beehiiv | Substack |
+|---|---|---|
+| Newsletters | 188,000+ publications ever created, many inactive ([about page](https://www.beehiiv.com/about)). 60,000+ active users ([Tyler, 2026-11-17](https://mail.bigdeskenergy.com/p/chapter-5)) | Total not public. More than 100,000 publishers make money ([Substack, 2026-06-15](https://on.substack.com/p/a-business-model-that-works-for-creators)) |
+| Who pays the platform | 15,000 to 20,000 paying customers ([Kafka podcast, July 2026](https://pod.wave.co/podcast/channels-with-peter-kafka/substack-wants-to-become-a-social-network-beehiiv-wants-to-stay-invisible)) | Every writer with paid subscribers, through the 10% |
+| Money readers pay writers | About $19 million in a year ([Press Gazette, June 2026](../../../archive/raw/media/pressgazette-253934.md)) | About $450 million in 2025, an estimate ([Sacra](https://sacra.com/research/substack)). Paid subscriptions passed 5 million in March 2025 |
+| Top earners | Not public | Top 10 make more than $100 million a year. More than 50 make over $1 million |
+
+What this shows:
+- **Substack is not the smaller one.** Its publishers who make money, more than 100,000, already outnumber beehiiv's 60,000 active users. Confidence: medium, because the two counts measure different things.
+- **Readers pay Substack writers roughly 20 to 25 times what they pay beehiiv writers.** About $450 million against about $19 million. Confidence: low to medium, because Substack's figure is an outside estimate and the years differ slightly.
+- **beehiiv's customers mostly do not sell subscriptions.** Only about 30% of beehiiv users who earn anything earn from paid subscriptions. Many are brands, software companies and ad-supported newsletters. They pay beehiiv by list size, not by what readers pay them.
+
+So the clearer picture is this. Substack has more writers and far more reader money, concentrated in a few very large earners. beehiiv has fewer writers, and most of them pay beehiiv for tools and sending, not to sell subscriptions. That is why a cut suits Substack and a flat fee suits beehiiv. The largest reader-paid newsletters on beehiiv, such as Status and Garbage Day, mostly arrived from Substack.
+
 ## 5. Challenging this
 
 **"beehiiv takes no cut" is not fully true.** beehiiv keeps 20% to 25% of programmatic newsletter ads and 20% of Boosts ([revenue map](../../revenue/README.md)). So beehiiv has a take rate. It is on money from advertisers, not from readers. A rival would say beehiiv simply chose the cut that its users notice less. Our rule in section 1 explains why beehiiv can defend it. It does not make "never take a cent" accurate.
@@ -75,4 +93,4 @@ Why it matters: a cut is easy to defend when the platform brought the money. It 
 
 ## Bottom line
 
-Each company takes a share of the money it brings in and charges a fee for the rest. Substack takes 10% of reader payments because it supplies readers, and its top 10 writers alone make more than $100 million a year. beehiiv takes 20% to 25% of ads because it supplies advertisers, and charges by list size because many of its customers never charge readers. Neither switches because the costs are uneven. A 10% cut would earn beehiiv only about $2 million and break the promise behind 70% of its new revenue. Dropping the cut would remove nearly all of Substack's income.
+Each company takes a share of the money it brings in and charges a fee for the rest. Substack takes 10% of reader payments because it supplies readers, and its top 10 writers alone make more than $100 million a year. beehiiv takes 20% to 25% of ads because it supplies advertisers, and charges by list size because many of its customers never charge readers. Neither switches because the costs are uneven. A 10% cut would earn beehiiv only about $2 million and break the promise behind 70% of its new revenue. Dropping the cut would remove nearly all of Substack's income. Substack is not the smaller platform. Its publishers who make money outnumber beehiiv's 60,000 active users, and readers pay its writers roughly 20 to 25 times what they pay beehiiv writers.
