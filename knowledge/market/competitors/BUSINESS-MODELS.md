@@ -26,6 +26,17 @@ Why it matters: a cut is easy to defend when the platform brought the money. It 
 
 **How Substack makes demand, step by step (2026-11-27).** It does not create readers from nothing. A writer joins and brings their fans, and each fan gets a Substack account and often the app. The fans then read inside Substack, where the home feed and Notes (short posts that people like and restack) show them other writers. Every new subscription also suggests the writers that writer recommends, one tap away because the reader is signed in. So each writer's fans become readers for the others. beehiiv has the sign-up recommendations too, but its readers never come back to beehiiv after sign-up, because they read in their inbox. Substack gets a daily chance to show other writers, and beehiiv gets one chance at sign-up. Confidence: medium. The mechanics are public, but the share each one drives is not.
 
+**Each step of Substack's demand engine, checked against beehiiv (2026-11-27).**
+
+| Step | Substack | beehiiv today | Could beehiiv do it? |
+|---|---|---|---|
+| 1. The reader gets an account with the platform | Yes. One login and app across all writers | No. A subscriber's profile and login are "for that publication" ([beehiiv help](https://www.beehiiv.com/support/article/23235404312727)) | Technically yes, as Shopify built Shop for shoppers. It would break "mostly invisible" and "creators own their audience" |
+| 2. The reader comes back to a feed | Yes. Home feed and Notes show other writers | Yes, but walled per creator. Community (2026-07-17) has a feed, DMs and a branded app added from the home screen, "No app store" ([release](https://product.beehiiv.com/p/community)). App installers engage 2.5 times more (2026-09-17). Video in community since 2026-11-06 | Opening the feed to other creators would need step 1 first |
+| 3. Each subscription suggests more writers | Yes | Yes. The Recommendation Network (relaunched 2026-07-09) shows up to four slots after sign-up. Paid Recommendations marketplace since 2026-09-29. Nearly 20 million subscriptions claimed | Already doing it |
+| 4. Readers are reused across writers | Yes, every day in the app | Only once, at the sign-up moment. Its other route sends readers from outside: AI-ready websites for search and AI engines (2026-08-20) | Only with steps 1 and 2 |
+
+Why it matters: beehiiv has built steps 2 and 3, but keeps each inside one creator's walls, so readers never pool. The step it has not taken is the shared reader account, and that is the step its promise rules out. Steps 2 and 3 also need readers to start with. A community needs members, and a writer with 12 subscribers has little to offer in a swap. Confidence: high for the features, medium for the reading.
+
 **It brings readers, so a share of reader money is defensible.** Substack says "more than half of new subscribers on Substack come from within the platform itself" ([Substack page](https://substack.com/substack-vs-beehiiv)). Sacra estimates that recommendations and the feed bring about 25% of paid conversions ([Sacra](https://sacra.com/research/substack), [copy](../../../archive/raw/comparison/consolidation/sacra-substack.md)). Confidence: medium. Both figures are claims or estimates.
 
 **Free writers are the supply for its reading app.** Publishing free content is free "no matter how many subscribers you have". Free posts fill the app and Notes, and that is what keeps readers coming back. A monthly fee would charge the people who supply the content before they earn anything. Confidence: medium.
