@@ -147,6 +147,8 @@ Eugene's draft map (2026-11-27, [image](../../../archive/process/positioning-map
 
 13. **Chat-first infrastructure (2026-11-27).** Closest fit: WhatsApp sending tools such as Wati and SleekFlow, which let a business broadcast newsletter-style messages from its own number ([Wati](https://www.wati.io/en/blog/whatsapp-newsletter/), [SleekFlow](https://sleekflow.io/blog/whatsapp-newsletter)). They serve businesses more than creators. Branded community apps with chat, such as Circle and Mighty Networks, are the neighbours of beehiiv's Community (2026-07-17). Confidence: medium, from the vendors' own pages.
 
+14. **Audio and video infrastructure examples (2026-11-27).** Two layers. Making content: ElevenLabs, Descript and Riverside for audio; HeyGen, Synthesia, Captions, Opus Clip and Runway for video. Publishing and earning, the layer beehiiv is in: podcast hosts such as Transistor and Buzzsprout, and branded video subscription apps such as Uscreen and Vimeo. Names are from 2026 creator-tool roundups ([Opus Clip](https://www.opus.pro/blog/ai-video-tools-replacing-editing-team-2026), [Landbase](https://www.landbase.com/blog/voice-video-creative-ai-startups-2026)); pricing and status not checked. Confidence: medium.
+
 Why it matters: a sharper line might be "Substack is a network of readers that you publish into. beehiiv is a network of publishers and advertisers that you build on, while the readers stay yours." This is a suggestion for discussion, not a finding.
 
 ## 5. Challenging this
