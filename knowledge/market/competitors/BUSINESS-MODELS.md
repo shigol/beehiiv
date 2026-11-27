@@ -106,7 +106,7 @@ Why it matters: the two ideal customers barely overlap. They meet at the writer 
 
 **beehiiv's fee also grows with success.** It rises with list size. Lite at 10,000 subscribers went from $109 to $139 a month in October 2026 ([media](../media/README.md)). Matt Brown called beehiiv "a steal" only for writers who charge readers. A writer with a large free list pays more and more and earns nothing from readers. So both models tax growth. Substack taxes growth in revenue, and beehiiv taxes growth in audience.
 
-**beehiiv's writers may earn mostly from subscriptions, not ads.** beehiiv's own report says subscriptions grew from about 30% of creator revenue at the start of 2024 to about 85% in early 2026. Yet the ad network pays out more than $1 million a month, which is more than $12 million a year, against $19 million from subscriptions. Those two figures do not fit together, so they probably measure different groups or periods. If subscriptions really are 85%, then beehiiv's 0% matters more to its own writers than we assumed, and an ad cut is a smaller part of their money. Confidence: low until the two figures can be reconciled.
+**beehiiv's writers earn mostly from subscriptions, but ads are a large second stream.** beehiiv's own report says subscriptions grew from about 30% to about 85% of creator revenue. Checked on 2026-11-27, that 85% cannot include ad payouts. In 2024 creators earned $8.68 million from subscriptions against $5.82 million from the Ad Network and Boosts, so subscriptions were about 60%. In 2026 the forecast is $35 million from subscriptions against more than $12 million from the Ad Network alone, so subscriptions are at most about 74%. The 85% probably counts only money readers pay creators directly. So beehiiv's 0% covers about two thirds to three quarters of what its writers earn, and its 20% to 25% ad cut touches the rest. Confidence: high for the ranges, low on what base the report used ([full check](../../reports/paid-newsletters-2026.md#the-85-of-creator-revenue-figure-does-not-mean-what-it-seems)).
 
 **Substack might change after all.** Owens says Substack hinted at an ad product to earn from the many readers who never pay ([Simon Owens](https://simonowens.substack.com/p/is-substacks-subscription-growth)). Substack has not said what cut it will take from sponsorships ([Simon Owens on sponsorships](https://simonowens.substack.com/p/my-thoughts-on-substacks-sponsorships), [copy](../../../archive/raw/comparison/business-models/simonowens-substack-sponsorships.md)). If sponsorship income grows large, Substack could one day lower the 10% to win back big writers. Nothing announced points there yet.
 
@@ -117,7 +117,7 @@ Why it matters: the two ideal customers barely overlap. They meet at the writer 
 - What cut Substack takes from its new sponsorships.
 - Substack's real revenue in 2026, and how much of it comes from the top writers.
 - Whether Substack offers private deals on its 10% to very large writers.
-- A reconciliation of beehiiv's 85% subscription share with its ad payouts.
+- What base beehiiv used for its "85% of creator revenue" figure. It cannot include ad payouts (see section 5).
 
 ## Bottom line
 

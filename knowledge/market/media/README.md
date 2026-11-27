@@ -60,7 +60,7 @@ Why it matters: beehiiv makes money from ads, not from a cut of subscriptions. A
 
 Press Gazette covered beehiiv's State of Paid Newsletters report on 2026-06-22. It looked at more than 2,500 newsletters. The average creator sets up a paid tier 45 days after starting. Median price is $10 a month or $100 a year, and it is the same for lists under 1,000 and over 100,000. Subscriptions went from about 30% of creator revenue at the start of 2024 to about 85% in the first quarter of 2026. Subscription revenue on the platform grew from $8 million to $19 million in a year. AI newsletters lose 13.33% of paying readers a month, the leakiest category. ([Press Gazette](../../../archive/raw/media/pressgazette-253934.md))
 
-Note: the report itself says "median" and "thousands of paid publications", not "average" and "more than 2,500". Our full read of the report is in [knowledge/reports](../../reports/paid-newsletters-2026.md).
+Note: the report itself says "median" and "thousands of paid publications", not "average" and "more than 2,500". Its 30% to 85% subscription share cannot include ad payouts; counting them, subscriptions are about 60% to 75% of creator earnings. Our full read of the report is in [knowledge/reports](../../reports/paid-newsletters-2026.md).
 
 Why it matters: 45 days is well past the 14 days in which the case says 85% of first posts happen. So the paid tier arrives long after the first-post moment. Confidence: high for the figures, which are beehiiv's own.
 
