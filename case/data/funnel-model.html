@@ -1,0 +1,159 @@
+<div id="beehiiv-case-model">
+<style>
+#beehiiv-case-model {color:var(--foreground, #222);font:inherit}
+#beehiiv-case-model .actions,#beehiiv-case-model .metrics {display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+#beehiiv-case-model .metrics > div {min-width:140px;flex:1}
+#beehiiv-case-model strong {display:block}
+#beehiiv-case-model .scroll {overflow-x:auto}
+#beehiiv-case-model table {border-collapse:collapse;width:100%}
+#beehiiv-case-model td,#beehiiv-case-model th {text-align:left;padding:6px;border-bottom:1px solid var(--border,#ccc)}
+#beehiiv-case-model input {width:5.4em}
+#beehiiv-case-model .bar-row {display:grid;grid-template-columns:minmax(7rem,1fr) 2fr 4em;align-items:center;gap:8px;margin:5px 0}
+#beehiiv-case-model meter {width:100%}
+#beehiiv-case-model details {margin:12px 0}
+</style>
+<div class="actions">
+<label>Breakdown <select class="form-select" data-cut><option value="intent">Signup intent</option><option value="product">Product they want to create</option></select></label>
+<button class="btn" type="button" data-reset>Reset this breakdown</button>
+</div>
+<div class="metrics" data-metrics aria-live="polite"></div>
+<p data-error role="alert"></p>
+<p data-chart-title><b>Genuine first publications per 100 signups</b></p>
+<div data-chart role="group" aria-label="Publication rate by segment"></div>
+<div class="scroll" tabindex="0" aria-label="Editable cohort inputs">
+<table>
+<caption>Edit counts and paid monthly ARPU for one breakdown at a time.</caption>
+<thead><tr><th scope="col">Segment</th><th scope="col">Signups</th><th scope="col">Onboarded</th><th scope="col">Created</th><th scope="col">Tested</th><th scope="col">Published</th><th scope="col">Paid</th><th scope="col">Paid ARPU (USD)</th></tr></thead>
+<tbody data-rows></tbody>
+</table>
+</div>
+<p>Each breakdown starts from the same illustrative week. Edits affect only the active breakdown. Stages can overlap. Paid and revenue change when you edit paid counts or ARPU.</p>
+<details><summary>Baseline overlaps, supporting signals and definitions</summary>
+<p>PDF pages 2–3. Paid conversion is measured within 90 days of signup. The brief leaves the individual observation windows for the other columns unspecified. A genuine first post is a real email send or publication to an audience. A podcast post is an episode. Confirm eligibility for web-only posts, imported archives and digital-product events before instrumenting.</p>
+<p>First-post status and paid: published 297 / 1,900 (15.63%); test only 45 / 1,500 (3%); never sent 105 / 6,600 (1.59%); combined non-publishers 150 / 8,100 (1.85%). The combined row overlaps the two previous rows. The 8.44× association does not establish ordering or causality.</p>
+<p>The reported 3,150 testers minus 1,500 test-only users implies 1,650 both tested and published, and 250 published without testing, assuming aligned populations and windows. Event order and the intent-by-product breakdown are unavailable.</p>
+<p>85% of first posts occur within 14 days, and the brief reports a below-5% later publication chance after day 14. Median days to post and median subscribers at first send respectively: migrators 3 / 4,800, experienced 6 / 250, business 7 / 60, starting from scratch 9 / 12. Median first post to paid is 19 days. Mobile is 57% of signups, desktop is 84% of first posts. Device switching is unobserved.</p>
+<p>Reported publishing associations: templates 1.6×, first-draft AI 1.3×, MCP-assisted onboarding 3×. Exposure denominators and controls are unavailable. Exit survey of 1,200 non-publishers: unsure what to write 31%, too few subscribers 24%, exploring 19%, editor/design complexity 14%, website/branding setup 12%.</p>
+<p>Product context: separate draft, test, schedule, actual eligible email send, and live web publication. The documented empty email-audience block is a possible cause to test. Its frequency is unknown. The observed dashboard already offers writing and test-send actions on an existing account with a trial and prior publication.</p>
+<p><a href="https://github.com/shigol/beehiiv/blob/main/case/data/README.md">Case data</a> · <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/audit/case-audit.md">Evidence audit</a> · <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/README.md">Product research</a> · <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/onboarding/live-account-observation-20261130.md">Account observation</a></p>
+</details>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("beehiiv-case-model");
+  const labels = ["Signups", "Onboarding completions", "Post creators", "Test senders", "Genuine first publishers", "Paid conversions", "Paid monthly ARPU"];
+  const baseline = {
+    intent: [
+      ["First-time newsletter creator", 5300, 3380, 2302, 1452, 740, 106, 49],
+      ["Experienced, starting from scratch", 1400, 980, 758, 548, 350, 77, 82],
+      ["Migrating from another platform", 1500, 1200, 1050, 900, 690, 250, 118],
+      ["Business / brand", 500, 300, 200, 140, 70, 8, 135],
+      ["Exploring / skipped", 1300, 520, 260, 110, 50, 6, 45]
+    ],
+    product: [
+      ["Newsletter", 7800, 5150, 3900, 2750, 1700, 380, 91],
+      ["Podcast", 900, 470, 290, 170, 95, 34, 112],
+      ["Digital products", 1300, 760, 380, 230, 105, 33, 125]
+    ]
+  };
+  const edited = structuredClone(baseline);
+  const cut = root.querySelector("[data-cut]");
+  const table = root.querySelector("[data-rows]");
+  const chart = root.querySelector("[data-chart]");
+  const metrics = root.querySelector("[data-metrics]");
+  const error = root.querySelector("[data-error]");
+  const number = new Intl.NumberFormat("en-US");
+  const dollars = new Intl.NumberFormat("en-US", {style:"currency", currency:"USD", maximumFractionDigits:2});
+  const percent = (n, d) => d ? (100 * n / d).toFixed(2) + "%" : "—";
+  const summarize = rows => rows.reduce((totals, row) => {
+    for (let index = 1; index <= 6; index++) totals[index - 1] += row[index];
+    totals[6] += row[6] * row[7];
+    return totals;
+  }, [0, 0, 0, 0, 0, 0, 0]);
+
+  function display() {
+    metrics.replaceChildren();
+    chart.replaceChildren();
+    const rows = edited[cut.value];
+    const invalid = rows.find(row => row.slice(1).some((value, index) =>
+      !Number.isFinite(value) || value < 0 ||
+      (index < 6 && (!Number.isSafeInteger(value) || value > row[1]))
+    ));
+    error.textContent = invalid ? invalid[0] + ": enter nonnegative whole counts at or below signups, and nonnegative ARPU." : "";
+    if (invalid) return;
+
+    const [signups, onboarded, created, tested, published, paid, revenue] = summarize(rows);
+    const [, , , , basePublished, basePaid, baseRevenue] = summarize(baseline[cut.value]);
+    const signed = (value, format) => (value > 0 ? "+" : "") + format(value);
+    const change = (value, format) => signed(value, format) + " from baseline";
+    const entries = [
+      ["New signups", number.format(signups)],
+      ["Onboarded", percent(onboarded, signups)],
+      ["Created a post", percent(created, signups)],
+      ["Sent a test", percent(tested, signups)],
+      ["Genuine first publication", percent(published, signups), change(published - basePublished, number.format)],
+      ["Paid conversion", percent(paid, signups), change(paid - basePaid, number.format)],
+      ["Weighted paid ARPU", paid ? dollars.format(revenue / paid) : "—"],
+      ["Implied monthly revenue for this cohort", dollars.format(revenue), change(revenue - baseRevenue, dollars.format)]
+    ];
+    for (const [label, value, detail] of entries) {
+      const tile = document.createElement("div");
+      const heading = document.createElement("strong");
+      heading.textContent = value;
+      tile.append(label, heading);
+      if (detail) tile.append(detail);
+      metrics.append(tile);
+    }
+    for (const [name, population, , , , publishers] of rows) {
+      const row = document.createElement("div");
+      row.className = "bar-row";
+      const label = document.createElement("span");
+      label.textContent = name;
+      const meter = document.createElement("meter");
+      meter.max = 100;
+      meter.value = population ? 100 * publishers / population : 0;
+      meter.setAttribute("aria-hidden", "true");
+      const value = document.createElement("span");
+      value.textContent = percent(publishers, population);
+      row.append(label, meter, value);
+      chart.append(row);
+    }
+  }
+
+  function showInputs() {
+    table.replaceChildren();
+    for (const row of edited[cut.value]) {
+      const tr = document.createElement("tr");
+      const name = document.createElement("th");
+      name.scope = "row";
+      name.textContent = row[0];
+      tr.append(name);
+      labels.forEach((label, index) => {
+        const cell = document.createElement("td");
+        const input = document.createElement("input");
+        input.className = "form-control";
+        input.type = "number";
+        input.min = "0";
+        input.step = index === 6 ? "0.01" : "1";
+        input.value = Number.isFinite(row[index + 1]) ? row[index + 1] : "";
+        input.setAttribute("aria-label", row[0] + " " + label);
+        input.addEventListener("input", () => {
+          row[index + 1] = input.valueAsNumber;
+          display();
+        });
+        cell.append(input);
+        tr.append(cell);
+      });
+      table.append(tr);
+    }
+    display();
+  }
+
+  cut.addEventListener("change", showInputs);
+  root.querySelector("[data-reset]").addEventListener("click", () => {
+    edited[cut.value] = structuredClone(baseline[cut.value]);
+    showInputs();
+  });
+  showInputs();
+})();
+</script>
