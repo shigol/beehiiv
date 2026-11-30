@@ -1,0 +1,64 @@
+{
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/16w2SN5NKFO0Qe5SIjg0rFngeXoBWOd5EgpN0CVOn8OM/edit",
+  "testedOn": "2026-11-30",
+  "cases": [
+    {
+      "range": "D16:E16",
+      "actual": [
+        2597,
+        44955
+      ]
+    },
+    {
+      "range": "D15:E15",
+      "actual": [
+        "Enter paid share",
+        "Enter paid share"
+      ]
+    },
+    {
+      "range": "D15:E15",
+      "actual": [
+        1568,
+        43926
+      ]
+    },
+    {
+      "range": "B30:C30",
+      "actual": [
+        320,
+        32
+      ]
+    },
+    {
+      "range": "D15:E15",
+      "actual": [
+        0,
+        42358
+      ]
+    },
+    {
+      "range": "D16:E16",
+      "actual": [
+        910,
+        43423
+      ]
+    },
+    {
+      "range": "D16:E16",
+      "actual": [
+        2597,
+        44955
+      ]
+    }
+  ],
+  "finalExample": {
+    "group": "No experience",
+    "paidTarget": 0.03,
+    "monthlyIncrease": 2597,
+    "newMonthlyRevenue": 44955
+  },
+  "formulaMatches": 34,
+  "visualQA": "Verified at 100% in native Google Sheets: all five columns, all five milestones, and the example's revenue result fit the visible sheet. Removed nine frozen rows and frozen first column from the two source tables.",
+  "sourceWorkbookDefault": "All creators, blank targets; Google working copy deliberately left on No experience with 3% paid target."
+}

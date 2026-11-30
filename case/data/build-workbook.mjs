@@ -59,7 +59,9 @@ function buildMain(s,title,data){
  text(s,'A49','The original total ARPU is rounded to $95. Here the total is weighted by paid accounts, so segment revenue adds up.');
  chart(s,`A9:A${end}`,`J9:J${end}`,'G19','L31','Estimated monthly revenue ($)',C.purple,'$#,##0');
  chart(s,`A29:A${29+n}`,`B29:B${29+n}`,'G33','L45','Did not complete onboarding (people)',C.pink);
- s.freezePanes.freezeRows(9);s.freezePanes.freezeColumns(1);
+ // Several separate tables share each sheet. Freezing nine introductory rows
+ // consumes the viewport; freezing column A clips overflowing headings in Sheets.
+ // Leave these short sections unfrozen so each scrolls normally.
  return {end,t};
 }
 const cr=buildMain(creators,'Case study by creator',segmentData);const pr=buildMain(products,'Case study by first product',productData);
@@ -116,44 +118,47 @@ text(signals,'A63','The case asks for a maximum of 3–4 hours of preparation. I
 text(signals,'A64','Panel named in the case: Tyler (CEO), Darren (CMO), Jake and Shreya (Product), Sisi (Design).');
 text(signals,'A66','Original file: https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf');
 
-base(scenario,'What if conversion improves?',55);scenario.tabColor=C.navy;
-text(scenario,'A4','Edit yellow cells. A change of 1 percentage point turns 2% into 3%. Revenue is estimated per month for this signup cohort.');
-val(scenario,'A5','Percentage to change');val(scenario,'C5','Paid conversion');input(scenario,'C5');scenario.getRange('C5').dataValidation={rule:{type:'list',values:['Paid conversion','Published','Sent a test','Created a post','Onboarded']}};
-val(scenario,'A6','Assumed effect on paying');val(scenario,'C6',1);input(scenario,'C6');percent(scenario,'C6');
-text(scenario,'D6','100%: 10% more activity means 10% more paying accounts. 0%: no change in paying accounts.');
-text(scenario,'A7','This assumption applies only to onboarding, creating, testing or publishing. The case does not tell us their effect on revenue.');
-text(scenario,'A8','Paying accounts are creators who bought a beehiiv plan. Revenue here is money beehiiv receives from those creators.');
-function scenarios(name,source,first,n,header){
- val(scenario,`A${header-1}`,name);scenario.getRange(`A${header-1}`).format.font.bold=true;
- heading(scenario,header,['Segment','Signups','Current rate','Change in percentage points','New rate','Current paid','Expected paid','New monthly revenue','Revenue increase ($)','Revenue increase (%)']);
- for(let i=0;i<n;i++){const r=header+1+i,src=first+i;
- formula(scenario,`A${r}`,`='${source.name}'!A${src}`);formula(scenario,`B${r}`,`='${source.name}'!C${src}`);
- formula(scenario,`C${r}`,`=IF(B${r}=0,"n.a.",IF($C$5="Paid conversion",'${source.name}'!H${src},IF($C$5="Published",'${source.name}'!G${src},IF($C$5="Sent a test",'${source.name}'!F${src},IF($C$5="Created a post",'${source.name}'!E${src},'${source.name}'!D${src}))))/B${r})`);
- val(scenario,`D${r}`,0);formula(scenario,`E${r}`,`=IF(ISNUMBER(C${r}),IF(ISNUMBER(D${r}),C${r}+D${r}/100,"Missing change"),"n.a.")`);
- formula(scenario,`F${r}`,`='${source.name}'!H${src}`);
- formula(scenario,`G${r}`,`=IF(ISNUMBER(E${r}),IF(OR(E${r}<0,E${r}>1),"Rate outside 0-100%",IF($C$5="Paid conversion",B${r}*E${r},IF(AND(ISNUMBER($C$6),$C$6>=0,$C$6<=1),IF(C${r}=0,IF(D${r}=0,F${r},"No baseline rate"),MIN(B${r},MAX(0,F${r}*(1+(E${r}/C${r}-1)*$C$6)))),"Check assumption"))),"Check rate")`);
- formula(scenario,`H${r}`,`=IF(ISNUMBER('${source.name}'!I${src}),IF('${source.name}'!I${src}<0,"Check revenue input",IF(ISNUMBER(G${r}),ROUND(G${r}*'${source.name}'!I${src},2),"Check rate")),"Missing revenue input")`);formula(scenario,`I${r}`,`=IF(ISNUMBER(H${r}),ROUND(H${r}-'${source.name}'!J${src},2),"Check inputs")`);formula(scenario,`J${r}`,`=IF(ISNUMBER(I${r}),IF('${source.name}'!J${src}=0,"n.a.",I${r}/'${source.name}'!J${src}),"Check inputs")`);
- }
- const end=header+n,t=end+1;val(scenario,`A${t}`,'Total');for(const c of ['B','F','G','H','I'])formula(scenario,`${c}${t}`,`=IF(COUNT(${c}${header+1}:${c}${end})<${n},"Check inputs",SUM(${c}${header+1}:${c}${end}))`);
- formula(scenario,`J${t}`,`=IF(ISNUMBER(I${t}),IF(H${t}-I${t}=0,"n.a.",I${t}/(H${t}-I${t})),"Check inputs")`);
- input(scenario,`D${header+1}:D${end}`);scenario.getRange(`D${header+1}:D${end}`).setNumberFormat('0.0" pp"');scenario.getRange(`B${header+1}:B${t}`).setNumberFormat('#,##0');scenario.getRange(`F${header+1}:G${t}`).setNumberFormat('#,##0.0');percent(scenario,`C${header+1}:C${end}`);percent(scenario,`E${header+1}:E${end}`);percent(scenario,`J${header+1}:J${t}`);money(scenario,`H${header+1}:I${t}`);total(scenario,t,'J');scenario.getRange(`I${header+1}:I${end}`).conditionalFormats.add('cellIs',{operator:'greaterThan',formula:0,format:{fill:C.green}});scenario.getRange(`I${header+1}:I${end}`).conditionalFormats.add('cellIs',{operator:'lessThan',formula:0,format:{fill:C.red}});
+base(scenario,'Change a percentage. See the revenue impact.',32);scenario.tabColor=C.navy;
+const simulatorGroups=[['All creators',creators,15],...segmentData.map((d,i)=>[d[0],creators,10+i]),...productData.map((d,i)=>[d[0],products,10+i])];
+const simulatorMerges=['A2:E2','A4:B4','C4:E4','A6:D6','A7:B7','D7:E7','A9:E9','A10:E10','A18:E18','A19:E19','A21:E21','A24:D24','A32:E32'];
+const simulatorWidths=[150,85,100,130,130];
+const simulatorHeights={1:8,2:36,3:8,4:36,5:8,6:32,7:40,8:8,9:30,10:30,11:44,12:34,13:34,14:34,15:34,16:36,18:50,19:48,21:40,23:42,24:36,26:44,27:36,28:36,29:36,30:36,31:36,32:48};
+for(const range of simulatorMerges)scenario.mergeCells(range);
+scenario.getRange('A1:E32').format.wrapText=true;
+simulatorWidths.forEach((width,i)=>scenario.getRangeByIndexes(0,i,32,1).format.columnWidthPx=width);
+for(const [row,height] of Object.entries(simulatorHeights))scenario.getRange(`A${row}:E${row}`).format.rowHeightPx=height;
+val(scenario,'A4','Choose a group');val(scenario,'C4','All creators');input(scenario,'C4:E4');scenario.getRange('C4').dataValidation={rule:{type:'list',values:simulatorGroups.map(g=>g[0])}};
+const selectedSource=(col)=>simulatorGroups.reduceRight((rest,[label,sheet,row])=>`IF($C$4="${label}",IF(ISNUMBER('${sheet.name}'!${col}${row}),'${sheet.name}'!${col}${row},"Missing source"),${rest})`,'"Choose a group"');
+val(scenario,'A6','Current beehiiv revenue per month: all signups');formula(scenario,'E6',`=IF(OR($C$4="Newsletter",$C$4="Podcast",$C$4="Digital products"),'By product'!J13,'By creator'!J15)`);
+scenario.getRange('E6').setNumberFormat('$#,##0.00');scenario.getRange('E6').format.font={bold:true,size:14,color:C.purple};
+val(scenario,'A7','Of extra people, share who pay (your estimate)');val(scenario,'C7',null);input(scenario,'C7');percent(scenario,'C7');text(scenario,'D7','Needed only for the first four rows.');
+text(scenario,'A9','Enter a target in yellow, such as 3%. Leave it empty to keep the current rate.');
+text(scenario,'A10','Each row is a separate scenario. Do not add the results together.');
+heading(scenario,11,['Improve this','Current %','Your target %','Monthly revenue change','New total monthly revenue']);scenario.getRange('A11:E11').format.rowHeightPx=44;
+val(scenario,'A23','Group signups');formula(scenario,'B23',`=${selectedSource('C')}`);val(scenario,'D23','Paying accounts');formula(scenario,'E23',`=${selectedSource('H')}`);
+val(scenario,'A24','Monthly revenue per paying account');formula(scenario,'E24',`=${selectedSource('I')}`);scenario.getRange('B23').setNumberFormat('#,##0');scenario.getRange('E23').setNumberFormat('#,##0');scenario.getRange('E24').setNumberFormat('$#,##0.00');
+heading(scenario,26,['How the change works','Extra people','Extra paying accounts']);scenario.getRange('A26:C26').format.rowHeightPx=44;
+const milestones=[['Completed onboarding','D'],['Created a post','E'],['Sent a test','F'],['Published a real post','G'],['Paid beehiiv','H']];
+for(let i=0;i<milestones.length;i++){
+ const r=12+i,detail=27+i,[label,col]=milestones[i],source=selectedSource(col);
+ val(scenario,`A${r}`,label);formula(scenario,`A${detail}`,`=A${r}`);
+ formula(scenario,`B${r}`,`=IF(ISNUMBER($B$23),IF($B$23>0,IF(ISNUMBER(${source}),(${source})/$B$23,"Missing source"),"No signups"),"Missing source")`);
+ val(scenario,`C${r}`,null);
+ formula(scenario,`B${detail}`,`=IF(ISNUMBER(B${r}),IF(ISBLANK(C${r}),0,IF(ISNUMBER(C${r}),IF(AND(C${r}>=0,C${r}<=1),ROUND($B$23*(C${r}-B${r}),10),"Use 0% to 100%"),"Enter a percentage")),"Missing source")`);
+ if(i<4)formula(scenario,`C${detail}`,`=IF(ISNUMBER(B${detail}),IF(B${detail}=0,0,IF(AND(ISNUMBER($C$7),$C$7>=0,$C$7<=1),IF(ISNUMBER($E$23),IF(OR($E$23+B${detail}*$C$7<0,$E$23+B${detail}*$C$7>$B$23),"Check paid total",ROUND(B${detail}*$C$7,10)),"Missing source"),"Enter paid share")),B${detail})`);
+ else formula(scenario,`C${detail}`,`=B${detail}`);
+ formula(scenario,`D${r}`,`=IF(ISNUMBER(C${detail}),IF(ISNUMBER($E$24),IF($E$24>=0,ROUND(C${detail}*$E$24,2),"Check revenue"),"Missing source"),C${detail})`);
+ formula(scenario,`E${r}`,`=IF(ISNUMBER(D${r}),IF(ISNUMBER($E$6),ROUND($E$6+D${r},2),"Missing source"),D${r})`);
 }
-scenarios('By creator',creators,10,5,10);scenarios('By first product',products,10,3,21);
-text(scenario,'A28','The two tables model the same signup cohort in different ways. Never add their revenue totals together.');
-text(scenario,'A29','Expected paid accounts may be fractional. This is a scenario estimate, not a forecast of actual customers.');
-val(scenario,'A32','Paid conversion by publishing status');scenario.getRange('A32').format.font.bold=true;
-text(scenario,'A33','The case gives no revenue per paying account for these groups. Enter your estimate in yellow to see the revenue effect.');
-heading(scenario,35,['Publishing status','People','Current paid rate','Change in percentage points','New paid rate','Expected paid','Revenue per paying account / month (assumed)','New monthly revenue','Revenue increase ($)']);
-for(let i=0;i<3;i++){const r=36+i,src=10+i;formula(scenario,`A${r}`,`='Publishing and paid'!A${src}`);formula(scenario,`B${r}`,`='Publishing and paid'!B${src}`);formula(scenario,`C${r}`,`='Publishing and paid'!D${src}`);val(scenario,`D${r}`,0);formula(scenario,`E${r}`,`=IF(COUNT(C${r}:D${r})=2,C${r}+D${r}/100,"Enter change")`);formula(scenario,`F${r}`,`=IF(ISNUMBER(E${r}),IF(OR(E${r}<0,E${r}>1),"Check rate",B${r}*E${r}),"Check rate")`);val(scenario,`G${r}`,null);formula(scenario,`H${r}`,`=IF(ISNUMBER(G${r}),IF(G${r}<0,"Check estimate",IF(ISNUMBER(F${r}),ROUND(F${r}*G${r},2),"Check rate")),"Enter estimate")`);formula(scenario,`I${r}`,`=IF(ISNUMBER(H${r}),ROUND(H${r}-'Publishing and paid'!C${src}*G${r},2),"Check inputs")`);}
-input(scenario,'D36:D38');input(scenario,'G36:G38');scenario.getRange('D36:D38').setNumberFormat('0.0" pp"');percent(scenario,'C36:C38');percent(scenario,'E36:E38');scenario.getRange('F36:F38').setNumberFormat('#,##0.0');money(scenario,'G36:I38');
-for(let r=36;r<=38;r++)formula(scenario,`I${r}`,`=IF(ISNUMBER(H${r}),ROUND(H${r}-'Publishing and paid'!C${r-26}*G${r},2),H${r})`);
-for(const [r,first,count,label] of [[39,37,2,'Did not publish\nSubtotal: the two rows above'],[40,36,3,'Total: all three groups']]){val(scenario,`A${r}`,label);for(const col of ['B','F','H','I'])formula(scenario,`${col}${r}`,`=IF(COUNT(${col}${first}: ${col}38)=${count},SUM(${col}${first}:${col}38),"Check inputs")`);formula(scenario,`C${r}`,`='Publishing and paid'!D${r-26}`);formula(scenario,`E${r}`,`=IF(ISNUMBER(F${r}),IF(B${r}=0,"n.a.",F${r}/B${r}),"Check inputs")`);}
-scenario.getRange('A39:I39').format.fill='#F3F3F6';scenario.getRange('A39:I39').format.rowHeight=43;scenario.getRange('A39').format.wrapText=true;total(scenario,40,'I');percent(scenario,'C39:C40');percent(scenario,'E39:E40');scenario.getRange('B36:B40').setNumberFormat('#,##0');scenario.getRange('F39:F40').setNumberFormat('#,##0.0');money(scenario,'H39:I40');
-for(const [r,first,n] of [[39,37,2],[40,36,3]])for(const col of ['H','I'])formula(scenario,`${col}${r}`,`=IF(COUNT(G${first}:G38)<${n},"Add estimates",IF(COUNT(${col}${first}:${col}38)=${n},SUM(${col}${first}:${col}38),"Check inputs"))`);
-text(scenario,'A41','The subtotal combines test only and never sent. Revenue totals need an estimate for every included group. Zero means no revenue.');
-scenario.getRange('G36:G38').dataValidation={rule:{type:'decimal',operator:'greaterThanOrEqual',formula1:0}};
-scenario.getRange('C6').dataValidation={rule:{type:'decimal',operator:'between',formula1:0,formula2:1}};
-scenario.getRange('A1:A55').format.columnWidth=30;scenario.getRange('C1:C55').format.columnWidth=20;scenario.getRange('D1:D55').format.columnWidth=18;scenario.getRange('G1:I55').format.columnWidth=18;scenario.getRange('A10:J10').format.rowHeight=54;scenario.getRange('A21:J21').format.rowHeight=54;scenario.getRange('A35:I35').format.rowHeight=68;
+input(scenario,'C12:C16');percent(scenario,'B12:C16');scenario.getRange('B12:C16').setNumberFormat('0.00%');scenario.getRange('B27:C31').setNumberFormat('#,##0.00');scenario.getRange('D12:E16').setNumberFormat('$#,##0.00');
+for(const range of ['C12:C16','C7'])scenario.getRange(range).dataValidation={rule:{type:'decimal',operator:'between',formula1:0,formula2:1}};
+scenario.getRange('D12:D16').conditionalFormats.add('cellIs',{operator:'greaterThan',formula:0,format:{fill:C.green}});
+scenario.getRange('D12:D16').conditionalFormats.add('cellIs',{operator:'lessThan',formula:0,format:{fill:C.red}});
+scenario.getRange('A16:E16').format.borders={top:{style:'thin',color:C.purple}};scenario.getRange('A16').format.font.bold=true;
+text(scenario,'A18','For earlier steps, estimate the share of extra people who would start paying because of the change. The case does not give this percentage.');
+text(scenario,'A19','Paid beehiiv needs no assumption: extra paying accounts × monthly revenue per account = revenue change.');
+text(scenario,'A21','Rates use all group signups. Displayed rates are rounded; calculations use counts. People can skip testing or pay before publishing.');
+text(scenario,'A32','Clear targets to reset. Targets stay when you change groups. Each scenario changes this group only; revenue totals cover all signups.');
 
 // Restore-after-edit checks prove that dependent formulas recalculate.
 wb.recalculate();
@@ -161,42 +166,40 @@ const get=(s,c)=>s.getRange(c).values[0][0];
 assert.equal(get(creators,'J15'),42358);assert.equal(get(products,'J13'),42513);assert.equal(get(paid,'B14'),10000);assert.equal(get(paid,'C14'),447);
 assert.ok(Math.abs(get(paid,'D18')-8.441052631578948)<1e-10);
 assert.equal(get(creators,'B35'),3620);assert.ok(Math.abs(get(paid,'C24')-1500/3150)<1e-10);
-val(scenario,'D11',1);assert.equal(get(scenario,'I11'),2597);assert.equal(get(scenario,'H16'),44955);val(scenario,'D11',0);
-val(scenario,'C5','Published');val(scenario,'D11',1);assert.ok(Math.abs(get(scenario,'I11')-5194*53/740)<0.005);val(scenario,'C6',0);assert.equal(get(scenario,'I11'),0);val(scenario,'C6',1);val(scenario,'D11',0);val(scenario,'C5','Paid conversion');
 val(creators,'H10',107);assert.equal(get(creators,'J15'),42407);val(creators,'H10',106);
 val(creators,'I10',0);assert.equal(get(creators,'J10'),0);val(creators,'I10',null);assert.equal(get(creators,'J15'),'Missing input');val(creators,'I10',49);
 val(signals,'B37',1000);assert.equal(get(signals,'C40'),310);val(signals,'B37',1200);
-// Verify every segment's one-percentage-point change, across every selectable milestone.
+assert.equal(get(paid,'B13'),8100);assert.equal(get(paid,'C13'),150);assert.ok(Math.abs(get(paid,'D13')-150/8100)<1e-12);
+val(paid,'B11',1600);assert.equal(get(paid,'B13'),8200);assert.equal(get(paid,'B14'),10100);val(paid,'B11',1500);
+val(paid,'C11',46);assert.equal(get(paid,'C13'),151);assert.equal(get(paid,'C14'),448);val(paid,'C11',null);assert.equal(get(paid,'C14'),'Missing input');val(paid,'C11',45);
 let scenarioChecks=0;
-for(const [source,data,first] of [[creators,segmentData,11],[products,productData,22]]){
- for(let i=0;i<data.length;i++){
-  const r=first+i,d=data[i];
-  for(const [milestone,index] of [['Paid conversion',6],['Published',5],['Sent a test',4],['Created a post',3],['Onboarded',2]]){
-   val(scenario,'C5',milestone);val(scenario,`D${r}`,1);
-   const expected=milestone==='Paid conversion'?d[1]*0.01*d[7]:d[6]*d[7]*d[1]*0.01/d[index];
-   assert.ok(Math.abs(get(scenario,`I${r}`)-expected)<0.0051,`${source.name} ${d[0]} ${milestone}`);scenarioChecks++;
-   if(milestone!=='Paid conversion'){val(scenario,'C6',0);assert.equal(get(scenario,`I${r}`),0);scenarioChecks++;val(scenario,'C6',1);}
-   val(scenario,`D${r}`,0);
-  }
+assert.equal(get(scenario,'E6'),42358);assert.equal(get(scenario,'B23'),10000);assert.equal(get(scenario,'E23'),447);
+for(let r=12;r<=16;r++){assert.equal(get(scenario,`D${r}`),0);assert.equal(get(scenario,`E${r}`),42358);scenarioChecks++;}
+val(scenario,'C4','No experience');val(scenario,'C16',0.03);assert.equal(get(scenario,'C31'),53);assert.equal(get(scenario,'D16'),2597);assert.equal(get(scenario,'E16'),44955);scenarioChecks+=3;val(scenario,'C16',null);
+val(scenario,'C15',0.20);assert.equal(get(scenario,'C30'),'Enter paid share');val(scenario,'C7',0.10);assert.equal(get(scenario,'C30'),32);assert.equal(get(scenario,'D15'),1568);scenarioChecks+=3;
+val(scenario,'C7',0);assert.equal(get(scenario,'D15'),0);val(scenario,'C7',1.1);assert.equal(get(scenario,'C30'),'Enter paid share');val(scenario,'C15',1.1);assert.equal(get(scenario,'B30'),'Use 0% to 100%');val(scenario,'C15','bad');assert.equal(get(scenario,'B30'),'Enter a percentage');scenarioChecks+=4;val(scenario,'C15',null);val(scenario,'C7',null);
+const allData=['All creators',10000,6380,4570,3150,1900,447,42358/447];
+for(const d of [allData,...segmentData,...productData]){
+ val(scenario,'C4',d[0]);assert.equal(get(scenario,'B23'),d[1]);assert.equal(get(scenario,'E23'),d[6]);
+ const cohortRevenue=productData.some(p=>p[0]===d[0])?42513:42358;assert.equal(get(scenario,'E6'),cohortRevenue);
+ for(let i=0;i<5;i++){
+  const r=12+i,detail=27+i,rate=d[i+2]/d[1];assert.ok(Math.abs(get(scenario,`B${r}`)-rate)<1e-12);
+  val(scenario,`C${r}`,rate+0.01);val(scenario,'C7',0.10);
+  const extraPaid=d[1]*0.01*(i<4?0.1:1),delta=Math.round(extraPaid*d[7]*100)/100;
+  assert.ok(Math.abs(get(scenario,`C${detail}`)-extraPaid)<1e-8);assert.ok(Math.abs(get(scenario,`D${r}`)-delta)<0.005);assert.ok(Math.abs(get(scenario,`E${r}`)-(cohortRevenue+delta))<0.005);scenarioChecks+=4;
+  val(scenario,`C${r}`,null);val(scenario,'C7',null);
  }
 }
-val(scenario,'C5','Paid conversion');
-val(scenario,'D11',-1);assert.equal(get(scenario,'I11'),-2597);val(scenario,'D11',100);assert.equal(get(scenario,'G11'),'Rate outside 0-100%');val(scenario,'D11',null);assert.equal(get(scenario,'E11'),'Missing change');val(scenario,'D11',0);
-val(creators,'I10',null);assert.equal(get(scenario,'H11'),'Missing revenue input');assert.equal(get(scenario,'H16'),'Check inputs');val(creators,'I10',0);assert.equal(get(scenario,'H11'),0);val(creators,'I10',49);
-val(scenario,'C5','Published');val(scenario,'C6',null);assert.equal(get(scenario,'G11'),'Check assumption');val(scenario,'C6',1.1);assert.equal(get(scenario,'G11'),'Check assumption');val(scenario,'C5','Paid conversion');assert.equal(get(scenario,'H11'),5194);val(scenario,'C6',1);
-assert.equal(get(paid,'B13'),8100);assert.equal(get(paid,'C13'),150);assert.ok(Math.abs(get(paid,'D13')-150/8100)<1e-12);
-val(paid,'B11',1600);assert.equal(get(paid,'B13'),8200);assert.equal(get(paid,'B14'),10100);assert.equal(get(scenario,'B39'),8200);assert.equal(get(scenario,'B40'),10100);val(paid,'B11',1500);
-val(paid,'C11',46);assert.equal(get(paid,'C13'),151);assert.equal(get(paid,'C14'),448);assert.ok(Math.abs(get(scenario,'F39')-151)<1e-10);val(paid,'C11',null);assert.equal(get(paid,'C14'),'Missing input');val(paid,'C11',45);
-for(let r=36;r<=38;r++){val(scenario,`D${r}`,1);val(scenario,`G${r}`,100);assert.ok(Math.abs(get(scenario,`I${r}`)-get(scenario,`B${r}`))<1e-8);val(scenario,`D${r}`,0);}
-assert.equal(get(scenario,'H39'),15000);assert.equal(get(scenario,'H40'),44700);assert.equal(get(scenario,'I40'),0);
-val(scenario,'D37',1);assert.equal(get(scenario,'F39'),165);assert.equal(get(scenario,'I39'),1500);assert.equal(get(scenario,'I40'),1500);val(scenario,'D37',null);assert.equal(get(scenario,'E37'),'Enter change');assert.equal(get(scenario,'H40'),'Check inputs');val(scenario,'D37',0);
-val(scenario,'G37',0);assert.equal(get(scenario,'H37'),0);val(scenario,'G37',-1);assert.equal(get(scenario,'H37'),'Check estimate');
-for(let r=36;r<=38;r++)val(scenario,`G${r}`,null);
-assert.equal(get(scenario,'H40'),'Add estimates');assert.equal(get(scenario,'F40'),447);
+val(scenario,'C4','No experience');val(creators,'I10',null);assert.equal(get(scenario,'E24'),'Missing source');assert.equal(get(scenario,'D16'),'Missing source');val(creators,'I10',0);assert.equal(get(scenario,'D16'),0);val(creators,'I10',49);
+val(creators,'C10',null);assert.equal(get(scenario,'B23'),'Missing source');assert.equal(get(scenario,'B31'),'Missing source');val(creators,'C10',5300);
+val(scenario,'C15',0);val(scenario,'C7',1);assert.equal(get(scenario,'C30'),'Check paid total');val(scenario,'C15',null);val(scenario,'C7',null);val(scenario,'C4','All creators');
+
 wb.recalculate();
 const checks=await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:30},summary:'Final formula error scan'});
 console.log(checks.ndjson);
-for(const [s,range,file] of [[scenario,'A1:K29','scenario'],[scenario,'A32:K41','scenario-status'],[creators,'A1:L31','creators'],[creators,'A28:L49','gaps'],[products,'A1:L31','products'],[paid,'A1:H29','paid'],[paid,'A32:H46','paid-chart'],[signals,'A1:H35','signals'],[signals,'A37:L66','survey']]){const img=await wb.render({sheetName:s.name,range,scale:1.5,format:'png'});await fs.writeFile(`${OUT}/${file}-preview.png`,new Uint8Array(await img.arrayBuffer()));}
+for(const [s,range,file] of [[scenario,'A1:E21','scenario'],[scenario,'A23:E32','scenario-details'],[creators,'A1:L31','creators'],[creators,'A28:L49','gaps'],[products,'A1:L31','products'],[paid,'A1:H29','paid'],[paid,'A32:H46','paid-chart'],[signals,'A1:H35','signals'],[signals,'A37:L66','survey']]){const img=await wb.render({sheetName:s.name,range,scale:1.5,format:'png'});await fs.writeFile(`${OUT}/${file}-preview.png`,new Uint8Array(await img.arrayBuffer()));}
 const xlsx=await SpreadsheetFile.exportXlsx(wb);await xlsx.save(`${OUT}/beehiiv-case-study.xlsx`);
-const audit={creatorRevenue:get(creators,'J15'),productRevenue:get(products,'J13'),weightedARPU:get(creators,'I15'),onboardingLoss:get(creators,'B35'),onboardingLossRate:get(creators,'B45'),trueTestNonpublishRate:get(paid,'C24'),paidAssociation:get(paid,'D18'),nonpublishers:{people:get(paid,'B13'),paid:get(paid,'C13'),rate:get(paid,'D13'),subtotalOf:'Test only + never sent; excluded from total to avoid double counting'},inputEditTests:'Passed: paid count, zero/missing/negative revenue, survey size, blank/out-of-range changes, blank/out-of-range assumption, subtotal edits, all status revenue scenarios; source values restored',scenarioChecks,sheets:5};
+const simulatorManifest={sheetName:'What if',range:'A1:E32',values:scenario.getRange('A1:E32').values,formulas:scenario.getRange('A1:E32').formulas,groups:simulatorGroups.map(g=>g[0]),merges:simulatorMerges,columnWidthsPx:simulatorWidths,rowHeightsPx:simulatorHeights,inputRanges:['C4:E4','C7','C12:C16'],percentageRanges:['C7','B12:C16'],moneyRanges:['E6','E24','D12:E16'],countRanges:['B23','E23','B27:C31'],headerRanges:['A11:E11','A26:C26'],colors:C};
+await fs.writeFile(`${OUT}/simulator-cells.json`,JSON.stringify(simulatorManifest,null,2));
+const audit={creatorRevenue:get(creators,'J15'),productRevenue:get(products,'J13'),weightedARPU:get(creators,'I15'),onboardingLoss:get(creators,'B35'),onboardingLossRate:get(creators,'B45'),trueTestNonpublishRate:get(paid,'C24'),paidAssociation:get(paid,'D18'),nonpublishers:{people:get(paid,'B13'),paid:get(paid,'C13'),rate:get(paid,'D13'),subtotalOf:'Test only + never sent; excluded from total to avoid double counting'},inputEditTests:'Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits; source values restored',scenarioChecks,sheets:5};
 await fs.writeFile(`${OUT}/verification.json`,JSON.stringify(audit,null,2));console.log(JSON.stringify(audit));

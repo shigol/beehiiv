@@ -12,7 +12,7 @@
     "rate": 0.018518518518518517,
     "subtotalOf": "Test only + never sent; excluded from total to avoid double counting"
   },
-  "inputEditTests": "Passed: paid count, zero/missing/negative revenue, survey size, blank/out-of-range changes, blank/out-of-range assumption, subtotal edits, all status revenue scenarios; source values restored",
-  "scenarioChecks": 72,
+  "inputEditTests": "Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits; source values restored",
+  "scenarioChecks": 195,
   "sheets": 5
 }

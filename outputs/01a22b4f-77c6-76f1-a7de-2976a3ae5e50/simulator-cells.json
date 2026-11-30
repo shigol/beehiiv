@@ -1,0 +1,553 @@
+{
+  "sheetName": "What if",
+  "range": "A1:E32",
+  "values": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Change a percentage. See the revenue impact.",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Choose a group",
+      null,
+      "All creators",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Current beehiiv revenue per month: all signups",
+      null,
+      null,
+      null,
+      42358
+    ],
+    [
+      "Of extra people, share who pay (your estimate)",
+      null,
+      null,
+      "Needed only for the first four rows.",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Enter a target in yellow, such as 3%. Leave it empty to keep the current rate.",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Each row is a separate scenario. Do not add the results together.",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Improve this",
+      "Current %",
+      "Your target %",
+      "Monthly revenue change",
+      "New total monthly revenue"
+    ],
+    [
+      "Completed onboarding",
+      0.638,
+      null,
+      0,
+      42358
+    ],
+    [
+      "Created a post",
+      0.457,
+      null,
+      0,
+      42358
+    ],
+    [
+      "Sent a test",
+      0.315,
+      null,
+      0,
+      42358
+    ],
+    [
+      "Published a real post",
+      0.19,
+      null,
+      0,
+      42358
+    ],
+    [
+      "Paid beehiiv",
+      0.0447,
+      null,
+      0,
+      42358
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "For earlier steps, estimate the share of extra people who would start paying because of the change. The case does not give this percentage.",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Paid beehiiv needs no assumption: extra paying accounts × monthly revenue per account = revenue change.",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Rates use all group signups. Displayed rates are rounded; calculations use counts. People can skip testing or pay before publishing.",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Group signups",
+      10000,
+      null,
+      "Paying accounts",
+      447
+    ],
+    [
+      "Monthly revenue per paying account",
+      null,
+      null,
+      null,
+      94.76062639821029
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "How the change works",
+      "Extra people",
+      "Extra paying accounts",
+      null,
+      null
+    ],
+    [
+      "Completed onboarding",
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      "Created a post",
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      "Sent a test",
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      "Published a real post",
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      "Paid beehiiv",
+      0,
+      0,
+      null,
+      null
+    ],
+    [
+      "Clear targets to reset. Targets stay when you change groups. Each scenario changes this group only; revenue totals cover all signups.",
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "formulas": [
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "=IF(OR($C$4=\"Newsletter\",$C$4=\"Podcast\",$C$4=\"Digital products\"),'By product'!J13,'By creator'!J15)"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=IF(ISNUMBER($B$23),IF($B$23>0,IF(ISNUMBER(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!D15),'By creator'!D15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!D10),'By creator'!D10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!D11),'By creator'!D11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!D12),'By creator'!D12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!D13),'By creator'!D13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!D14),'By creator'!D14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!D10),'By product'!D10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!D11),'By product'!D11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!D12),'By product'!D12,\"Missing source\"),\"Choose a group\")))))))))),(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!D15),'By creator'!D15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!D10),'By creator'!D10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!D11),'By creator'!D11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!D12),'By creator'!D12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!D13),'By creator'!D13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!D14),'By creator'!D14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!D10),'By product'!D10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!D11),'By product'!D11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!D12),'By product'!D12,\"Missing source\"),\"Choose a group\"))))))))))/$B$23,\"Missing source\"),\"No signups\"),\"Missing source\")",
+      "",
+      "=IF(ISNUMBER(C27),IF(ISNUMBER($E$24),IF($E$24>=0,ROUND(C27*$E$24,2),\"Check revenue\"),\"Missing source\"),C27)",
+      "=IF(ISNUMBER(D12),IF(ISNUMBER($E$6),ROUND($E$6+D12,2),\"Missing source\"),D12)"
+    ],
+    [
+      "",
+      "=IF(ISNUMBER($B$23),IF($B$23>0,IF(ISNUMBER(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!E15),'By creator'!E15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!E10),'By creator'!E10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!E11),'By creator'!E11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!E12),'By creator'!E12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!E13),'By creator'!E13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!E14),'By creator'!E14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!E10),'By product'!E10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!E11),'By product'!E11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!E12),'By product'!E12,\"Missing source\"),\"Choose a group\")))))))))),(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!E15),'By creator'!E15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!E10),'By creator'!E10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!E11),'By creator'!E11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!E12),'By creator'!E12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!E13),'By creator'!E13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!E14),'By creator'!E14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!E10),'By product'!E10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!E11),'By product'!E11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!E12),'By product'!E12,\"Missing source\"),\"Choose a group\"))))))))))/$B$23,\"Missing source\"),\"No signups\"),\"Missing source\")",
+      "",
+      "=IF(ISNUMBER(C28),IF(ISNUMBER($E$24),IF($E$24>=0,ROUND(C28*$E$24,2),\"Check revenue\"),\"Missing source\"),C28)",
+      "=IF(ISNUMBER(D13),IF(ISNUMBER($E$6),ROUND($E$6+D13,2),\"Missing source\"),D13)"
+    ],
+    [
+      "",
+      "=IF(ISNUMBER($B$23),IF($B$23>0,IF(ISNUMBER(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!F15),'By creator'!F15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!F10),'By creator'!F10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!F11),'By creator'!F11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!F12),'By creator'!F12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!F13),'By creator'!F13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!F14),'By creator'!F14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!F10),'By product'!F10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!F11),'By product'!F11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!F12),'By product'!F12,\"Missing source\"),\"Choose a group\")))))))))),(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!F15),'By creator'!F15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!F10),'By creator'!F10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!F11),'By creator'!F11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!F12),'By creator'!F12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!F13),'By creator'!F13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!F14),'By creator'!F14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!F10),'By product'!F10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!F11),'By product'!F11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!F12),'By product'!F12,\"Missing source\"),\"Choose a group\"))))))))))/$B$23,\"Missing source\"),\"No signups\"),\"Missing source\")",
+      "",
+      "=IF(ISNUMBER(C29),IF(ISNUMBER($E$24),IF($E$24>=0,ROUND(C29*$E$24,2),\"Check revenue\"),\"Missing source\"),C29)",
+      "=IF(ISNUMBER(D14),IF(ISNUMBER($E$6),ROUND($E$6+D14,2),\"Missing source\"),D14)"
+    ],
+    [
+      "",
+      "=IF(ISNUMBER($B$23),IF($B$23>0,IF(ISNUMBER(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!G15),'By creator'!G15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!G10),'By creator'!G10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!G11),'By creator'!G11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!G12),'By creator'!G12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!G13),'By creator'!G13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!G14),'By creator'!G14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!G10),'By product'!G10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!G11),'By product'!G11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!G12),'By product'!G12,\"Missing source\"),\"Choose a group\")))))))))),(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!G15),'By creator'!G15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!G10),'By creator'!G10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!G11),'By creator'!G11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!G12),'By creator'!G12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!G13),'By creator'!G13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!G14),'By creator'!G14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!G10),'By product'!G10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!G11),'By product'!G11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!G12),'By product'!G12,\"Missing source\"),\"Choose a group\"))))))))))/$B$23,\"Missing source\"),\"No signups\"),\"Missing source\")",
+      "",
+      "=IF(ISNUMBER(C30),IF(ISNUMBER($E$24),IF($E$24>=0,ROUND(C30*$E$24,2),\"Check revenue\"),\"Missing source\"),C30)",
+      "=IF(ISNUMBER(D15),IF(ISNUMBER($E$6),ROUND($E$6+D15,2),\"Missing source\"),D15)"
+    ],
+    [
+      "",
+      "=IF(ISNUMBER($B$23),IF($B$23>0,IF(ISNUMBER(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!H15),'By creator'!H15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!H10),'By creator'!H10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!H11),'By creator'!H11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!H12),'By creator'!H12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!H13),'By creator'!H13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!H14),'By creator'!H14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!H10),'By product'!H10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!H11),'By product'!H11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!H12),'By product'!H12,\"Missing source\"),\"Choose a group\")))))))))),(IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!H15),'By creator'!H15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!H10),'By creator'!H10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!H11),'By creator'!H11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!H12),'By creator'!H12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!H13),'By creator'!H13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!H14),'By creator'!H14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!H10),'By product'!H10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!H11),'By product'!H11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!H12),'By product'!H12,\"Missing source\"),\"Choose a group\"))))))))))/$B$23,\"Missing source\"),\"No signups\"),\"Missing source\")",
+      "",
+      "=IF(ISNUMBER(C31),IF(ISNUMBER($E$24),IF($E$24>=0,ROUND(C31*$E$24,2),\"Check revenue\"),\"Missing source\"),C31)",
+      "=IF(ISNUMBER(D16),IF(ISNUMBER($E$6),ROUND($E$6+D16,2),\"Missing source\"),D16)"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!C15),'By creator'!C15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!C10),'By creator'!C10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!C11),'By creator'!C11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!C12),'By creator'!C12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!C13),'By creator'!C13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!C14),'By creator'!C14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!C10),'By product'!C10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!C11),'By product'!C11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!C12),'By product'!C12,\"Missing source\"),\"Choose a group\")))))))))",
+      "",
+      "",
+      "=IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!H15),'By creator'!H15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!H10),'By creator'!H10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!H11),'By creator'!H11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!H12),'By creator'!H12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!H13),'By creator'!H13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!H14),'By creator'!H14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!H10),'By product'!H10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!H11),'By product'!H11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!H12),'By product'!H12,\"Missing source\"),\"Choose a group\")))))))))"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "=IF($C$4=\"All creators\",IF(ISNUMBER('By creator'!I15),'By creator'!I15,\"Missing source\"),IF($C$4=\"No experience\",IF(ISNUMBER('By creator'!I10),'By creator'!I10,\"Missing source\"),IF($C$4=\"Experienced\",IF(ISNUMBER('By creator'!I11),'By creator'!I11,\"Missing source\"),IF($C$4=\"Migrating\",IF(ISNUMBER('By creator'!I12),'By creator'!I12,\"Missing source\"),IF($C$4=\"Business / brand\",IF(ISNUMBER('By creator'!I13),'By creator'!I13,\"Missing source\"),IF($C$4=\"Exploring / skipped\",IF(ISNUMBER('By creator'!I14),'By creator'!I14,\"Missing source\"),IF($C$4=\"Newsletter\",IF(ISNUMBER('By product'!I10),'By product'!I10,\"Missing source\"),IF($C$4=\"Podcast\",IF(ISNUMBER('By product'!I11),'By product'!I11,\"Missing source\"),IF($C$4=\"Digital products\",IF(ISNUMBER('By product'!I12),'By product'!I12,\"Missing source\"),\"Choose a group\")))))))))"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "=A12",
+      "=IF(ISNUMBER(B12),IF(ISBLANK(C12),0,IF(ISNUMBER(C12),IF(AND(C12>=0,C12<=1),ROUND($B$23*(C12-B12),10),\"Use 0% to 100%\"),\"Enter a percentage\")),\"Missing source\")",
+      "=IF(ISNUMBER(B27),IF(B27=0,0,IF(AND(ISNUMBER($C$7),$C$7>=0,$C$7<=1),IF(ISNUMBER($E$23),IF(OR($E$23+B27*$C$7<0,$E$23+B27*$C$7>$B$23),\"Check paid total\",ROUND(B27*$C$7,10)),\"Missing source\"),\"Enter paid share\")),B27)",
+      "",
+      ""
+    ],
+    [
+      "=A13",
+      "=IF(ISNUMBER(B13),IF(ISBLANK(C13),0,IF(ISNUMBER(C13),IF(AND(C13>=0,C13<=1),ROUND($B$23*(C13-B13),10),\"Use 0% to 100%\"),\"Enter a percentage\")),\"Missing source\")",
+      "=IF(ISNUMBER(B28),IF(B28=0,0,IF(AND(ISNUMBER($C$7),$C$7>=0,$C$7<=1),IF(ISNUMBER($E$23),IF(OR($E$23+B28*$C$7<0,$E$23+B28*$C$7>$B$23),\"Check paid total\",ROUND(B28*$C$7,10)),\"Missing source\"),\"Enter paid share\")),B28)",
+      "",
+      ""
+    ],
+    [
+      "=A14",
+      "=IF(ISNUMBER(B14),IF(ISBLANK(C14),0,IF(ISNUMBER(C14),IF(AND(C14>=0,C14<=1),ROUND($B$23*(C14-B14),10),\"Use 0% to 100%\"),\"Enter a percentage\")),\"Missing source\")",
+      "=IF(ISNUMBER(B29),IF(B29=0,0,IF(AND(ISNUMBER($C$7),$C$7>=0,$C$7<=1),IF(ISNUMBER($E$23),IF(OR($E$23+B29*$C$7<0,$E$23+B29*$C$7>$B$23),\"Check paid total\",ROUND(B29*$C$7,10)),\"Missing source\"),\"Enter paid share\")),B29)",
+      "",
+      ""
+    ],
+    [
+      "=A15",
+      "=IF(ISNUMBER(B15),IF(ISBLANK(C15),0,IF(ISNUMBER(C15),IF(AND(C15>=0,C15<=1),ROUND($B$23*(C15-B15),10),\"Use 0% to 100%\"),\"Enter a percentage\")),\"Missing source\")",
+      "=IF(ISNUMBER(B30),IF(B30=0,0,IF(AND(ISNUMBER($C$7),$C$7>=0,$C$7<=1),IF(ISNUMBER($E$23),IF(OR($E$23+B30*$C$7<0,$E$23+B30*$C$7>$B$23),\"Check paid total\",ROUND(B30*$C$7,10)),\"Missing source\"),\"Enter paid share\")),B30)",
+      "",
+      ""
+    ],
+    [
+      "=A16",
+      "=IF(ISNUMBER(B16),IF(ISBLANK(C16),0,IF(ISNUMBER(C16),IF(AND(C16>=0,C16<=1),ROUND($B$23*(C16-B16),10),\"Use 0% to 100%\"),\"Enter a percentage\")),\"Missing source\")",
+      "=B31",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "groups": [
+    "All creators",
+    "No experience",
+    "Experienced",
+    "Migrating",
+    "Business / brand",
+    "Exploring / skipped",
+    "Newsletter",
+    "Podcast",
+    "Digital products"
+  ],
+  "merges": [
+    "A2:E2",
+    "A4:B4",
+    "C4:E4",
+    "A6:D6",
+    "A7:B7",
+    "D7:E7",
+    "A9:E9",
+    "A10:E10",
+    "A18:E18",
+    "A19:E19",
+    "A21:E21",
+    "A24:D24",
+    "A32:E32"
+  ],
+  "columnWidthsPx": [
+    150,
+    85,
+    100,
+    130,
+    130
+  ],
+  "rowHeightsPx": {
+    "1": 8,
+    "2": 36,
+    "3": 8,
+    "4": 36,
+    "5": 8,
+    "6": 32,
+    "7": 40,
+    "8": 8,
+    "9": 30,
+    "10": 30,
+    "11": 44,
+    "12": 34,
+    "13": 34,
+    "14": 34,
+    "15": 34,
+    "16": 36,
+    "18": 50,
+    "19": 48,
+    "21": 40,
+    "23": 42,
+    "24": 36,
+    "26": 44,
+    "27": 36,
+    "28": 36,
+    "29": 36,
+    "30": 36,
+    "31": 36,
+    "32": 48
+  },
+  "inputRanges": [
+    "C4:E4",
+    "C7",
+    "C12:C16"
+  ],
+  "percentageRanges": [
+    "C7",
+    "B12:C16"
+  ],
+  "moneyRanges": [
+    "E6",
+    "E24",
+    "D12:E16"
+  ],
+  "countRanges": [
+    "B23",
+    "E23",
+    "B27:C31"
+  ],
+  "headerRanges": [
+    "A11:E11",
+    "A26:C26"
+  ],
+  "colors": {
+    "navy": "#0D0B28",
+    "purple": "#3936B8",
+    "pink": "#F45CC3",
+    "soft": "#F1EFFA",
+    "input": "#FFF5D6",
+    "red": "#F6B9B3",
+    "green": "#C8E9D8",
+    "line": "#DEDCE8",
+    "gray": "#625D74"
+  }
+}

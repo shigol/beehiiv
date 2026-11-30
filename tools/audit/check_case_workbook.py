@@ -97,27 +97,37 @@ def main():
         eq(sheet, row, 3, rate)
 
     sheet = workbook["What if"]
-    for first, data in [(11, CREATOR), (22, PRODUCT)]:
-        for i, values in enumerate(data):
-            row = first + i
-            for col, value in [
-                (2, values[0]), (3, values[5] / values[0]), (4, 0),
-                (5, values[5] / values[0]), (6, values[5]), (7, values[5]),
-                (8, values[5] * values[6]), (9, 0), (10, 0),
-            ]:
-                eq(sheet, row, col, value)
-        eq(sheet, first + len(data), 8, sum(row[5] * row[6] for row in data))
-        eq(sheet, first + len(data), 9, 0)
-    # This subtotal repeats the last two groups; the total counts each person once.
-    eq(sheet, 39, 2, 8100)
-    eq(sheet, 39, 6, 150)
-    eq(sheet, 40, 2, 10000)
-    eq(sheet, 40, 6, 447)
+    assert sheet["C4"].value == "All creators", "Restore the default simulator group"
+    assert sheet["C7"].value is None, "Restore the blank paid-share assumption"
+    eq(sheet, 6, 5, 42358)
+    eq(sheet, 23, 2, 10000)
+    eq(sheet, 23, 5, 447)
+    eq(sheet, 24, 5, 42358 / 447)
+    # Each milestone is an independent scenario. Blank targets leave it unchanged.
+    for row, count in enumerate([6380, 4570, 3150, 1900, 447], start=12):
+        eq(sheet, row, 2, count / 10000)
+        assert sheet.cell(row, 3).value is None, f"What if!C{row}: target not reset"
+        eq(sheet, row, 4, 0)
+        eq(sheet, row, 5, 42358)
+        eq(sheet, row + 15, 2, 0)
+        eq(sheet, row + 15, 3, 0)
 
     sheet = workbook["Other signals"]
     for row, value in [
         (8, .85), (9, 14), (10, .05), (11, 19), (12, 90), (25, .57),
         (26, .84), (31, 1.6), (32, 1.3), (33, 3), (37, 1200),
+    ]:
+        eq(sheet, row, 2, value)
+    for row, days, audience in [
+        (17, 3, 4800), (18, 6, 250), (19, 7, 60), (20, 9, 12),
+    ]:
+        eq(sheet, row, 2, days)
+        eq(sheet, row, 3, audience)
+    eq(sheet, 25, 3, .43)
+    eq(sheet, 26, 3, .16)
+    for row, value in [
+        (55, 3), (56, 4), (57, 3), (58, 1), (59, 60),
+        (60, 30), (61, 30), (62, 1),
     ]:
         eq(sheet, row, 2, value)
     for row, share in [(40, .31), (41, .24), (42, .19), (43, .14), (44, .12)]:
