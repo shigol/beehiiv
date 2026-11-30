@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "spreadsheetId": "16w2SN5NKFO0Qe5SIjg0rFngeXoBWOd5EgpN0CVOn8OM",
+  "url": "https://docs.google.com/spreadsheets/d/16w2SN5NKFO0Qe5SIjg0rFngeXoBWOd5EgpN0CVOn8OM/edit#gid=900301",
+  "visibleSheets": [
+    "Revenue model",
+    "Source data"
+  ],
+  "preservedHiddenSheets": [
+    "What if",
+    "By creator",
+    "By product",
+    "Publishing and paid",
+    "Other signals"
+  ],
+  "default": {
+    "action": "Paid beehiiv",
+    "comparison": "Creator type",
+    "beginnerTarget": 0.03,
+    "assumedPaidShare": null
+  },
+  "baselineCheck": {
+    "numericCellsCompared": 185,
+    "errors": []
+  },
+  "nativeScenarioTests": [
+    "Missing assumption stays unknown",
+    "20% publishing, assumed 10% paid: +$1,568",
+    "Zero assumption means zero revenue increase",
+    "Product comparison: correct $42,513 baseline and +$8,008",
+    "Blank target restores baseline"
+  ],
+  "combinedGroupsExample": {
+    "beginnerTarget": 0.03,
+    "experiencedTarget": 0.065,
+    "revenueChange": 3745
+  },
+  "limits": [
+    "Source is illustrative case data, not production telemetry.",
+    "Action rates divide counts by all signups in that group, not the preceding activity.",
+    "Earlier-action revenue depends on a user-supplied causal assumption.",
+    "Revenue is monthly run-rate for one weekly signup cohort; not 90-day cash or company revenue.",
+    "Creator and product comparisons must not be added together.",
+    "Targets persist when changing the selected action or comparison; the interface instructs clearing them.",
+    "Google Sheets edits are not automatically synchronized back to GitHub."
+  ],
+  "visualReview": {
+    "main": "Native Google Sheets at 100% zoom; all five group rows and revenue totals visible together.",
+    "source": "Native Google Sheets plus artifact renders of the source tables, signals and survey.",
+    "excelApplication": "Not separately tested"
+  },
+  "reproduction": "Run build-workbook.mjs with the bundled Node runtime and artifact-tool. The final Python ZIP pass sets only worksheet visibility and collapsed calculation rows because those operations are not exposed in this artifact-tool API."
+}

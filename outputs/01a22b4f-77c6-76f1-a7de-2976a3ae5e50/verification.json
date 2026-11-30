@@ -20,5 +20,10 @@
   },
   "inputEditTests": "Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits, non-publisher changes without inventing matched overlap changes; source values restored",
   "scenarioChecks": 195,
-  "sheets": 5
+  "sheets": 7,
+  "visibleSheets": [
+    "Revenue model",
+    "Source data"
+  ],
+  "originalSheetsPreservedHidden": true
 }

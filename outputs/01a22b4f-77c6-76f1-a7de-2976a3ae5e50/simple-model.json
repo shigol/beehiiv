@@ -1,0 +1,4437 @@
+{
+  "sheets": [
+    {
+      "name": "Revenue model",
+      "rows": 36,
+      "cols": 8,
+      "widths": [
+        135,
+        75,
+        80,
+        100,
+        100,
+        85,
+        130,
+        130
+      ],
+      "merges": [
+        "A2:F2",
+        "A3:F3",
+        "A4:B4",
+        "A5:B5",
+        "C4:D4",
+        "C5:D5",
+        "E4:F4",
+        "E5:F5",
+        "A7:B7",
+        "A8:B8",
+        "A9:B9",
+        "C7:F7",
+        "C8:F8",
+        "D9:F9",
+        "A11:F11",
+        "A24:F24",
+        "A25:C25",
+        "A20:F20",
+        "A21:F21",
+        "A22:F22"
+      ],
+      "formats": [
+        {
+          "range": "A2:F2",
+          "style": {
+            "font": {
+              "name": "Arial",
+              "size": 17,
+              "bold": true,
+              "color": "#0D0B28"
+            }
+          }
+        },
+        {
+          "range": "A3:F3",
+          "style": {
+            "font": {
+              "name": "Arial",
+              "size": 10,
+              "color": "#625D74"
+            }
+          }
+        },
+        {
+          "range": "A4:B5",
+          "style": {
+            "fill": "#F1EFFA"
+          }
+        },
+        {
+          "range": "A5:B5",
+          "style": {
+            "font": {
+              "name": "Arial",
+              "size": 17,
+              "bold": true,
+              "color": "#3936B8"
+            }
+          }
+        },
+        {
+          "range": "A5:B5",
+          "style": {
+            "numberFormat": "$#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "C4:D5",
+          "style": {
+            "fill": "#F1EFFA"
+          }
+        },
+        {
+          "range": "C5:D5",
+          "style": {
+            "font": {
+              "name": "Arial",
+              "size": 17,
+              "bold": true,
+              "color": "#3936B8"
+            }
+          }
+        },
+        {
+          "range": "C5:D5",
+          "style": {
+            "numberFormat": "$#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "E4:F5",
+          "style": {
+            "fill": "#F1EFFA"
+          }
+        },
+        {
+          "range": "E5:F5",
+          "style": {
+            "font": {
+              "name": "Arial",
+              "size": 17,
+              "bold": true,
+              "color": "#3936B8"
+            }
+          }
+        },
+        {
+          "range": "E5:F5",
+          "style": {
+            "numberFormat": "$#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "C7:F8",
+          "style": {
+            "fill": "#FFF5D6",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "color": "#25418A"
+            }
+          }
+        },
+        {
+          "range": "C9",
+          "style": {
+            "fill": "#FFF5D6",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "color": "#25418A"
+            }
+          }
+        },
+        {
+          "range": "C13:C17",
+          "style": {
+            "fill": "#FFF5D6",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "color": "#25418A"
+            }
+          }
+        },
+        {
+          "range": "C9",
+          "style": {
+            "numberFormat": "0.00%",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "B13:C17",
+          "style": {
+            "numberFormat": "0.00%",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "D9:F9",
+          "style": {
+            "wrapText": true,
+            "font": {
+              "name": "Arial",
+              "size": 10,
+              "color": "#625D74"
+            }
+          }
+        },
+        {
+          "range": "A11:F11",
+          "style": {
+            "wrapText": true,
+            "font": {
+              "name": "Arial",
+              "size": 10,
+              "color": "#625D74"
+            }
+          }
+        },
+        {
+          "range": "A12:F12",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true,
+            "horizontalAlignment": "center"
+          }
+        },
+        {
+          "range": "A26:G26",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true,
+            "horizontalAlignment": "center"
+          }
+        },
+        {
+          "range": "D13:D18",
+          "style": {
+            "numberFormat": "#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "E13:F18",
+          "style": {
+            "numberFormat": "$#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "A18:F18",
+          "style": {
+            "fill": "#F1EFFA",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#0D0B28"
+            }
+          }
+        },
+        {
+          "range": "A20:F20",
+          "style": {
+            "wrapText": true,
+            "font": {
+              "name": "Arial",
+              "size": 10,
+              "color": "#625D74"
+            }
+          }
+        },
+        {
+          "range": "A21:F21",
+          "style": {
+            "wrapText": true,
+            "font": {
+              "name": "Arial",
+              "size": 10,
+              "color": "#625D74"
+            }
+          }
+        },
+        {
+          "range": "A22:F22",
+          "style": {
+            "wrapText": true,
+            "font": {
+              "name": "Arial",
+              "size": 10,
+              "color": "#625D74"
+            }
+          }
+        },
+        {
+          "range": "A13:F17",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A26:G31",
+          "style": {
+            "wrapText": true
+          }
+        }
+      ],
+      "rowHeights": {
+        "1": 6,
+        "2": 28,
+        "3": 22,
+        "4": 20,
+        "5": 28,
+        "6": 6,
+        "7": 28,
+        "8": 28,
+        "9": 36,
+        "10": 6,
+        "11": 30,
+        "12": 54,
+        "13": 28,
+        "14": 28,
+        "15": 28,
+        "16": 28,
+        "17": 28,
+        "18": 28,
+        "19": 8,
+        "20": 36,
+        "21": 36,
+        "22": 36,
+        "26": 56,
+        "27": 40,
+        "28": 40,
+        "29": 40,
+        "30": 40,
+        "31": 40
+      },
+      "validations": [
+        {
+          "range": "C7",
+          "values": [
+            "Completed onboarding",
+            "Created a post",
+            "Sent a test",
+            "Published a post",
+            "Paid beehiiv"
+          ]
+        },
+        {
+          "range": "C8",
+          "values": [
+            "Creator type",
+            "Product type"
+          ]
+        },
+        {
+          "range": "C9",
+          "min": 0,
+          "max": 1
+        },
+        {
+          "range": "C13:C17",
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "conditional": [
+        {
+          "range": "E13:E17",
+          "operator": "greaterThan",
+          "color": "#C8E9D8"
+        },
+        {
+          "range": "E13:E17",
+          "operator": "lessThan",
+          "color": "#F6B9B3"
+        }
+      ],
+      "values": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "beehiiv revenue model",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "One week’s signups. Paid within 90 days. Revenue in USD per month.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Current / month",
+          null,
+          "Change / month",
+          null,
+          "New total / month",
+          null,
+          null,
+          null
+        ],
+        [
+          42358,
+          null,
+          2597,
+          null,
+          44955,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Improve",
+          null,
+          "Paid beehiiv",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Compare",
+          null,
+          "Creator type",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Extra people who pay (%)",
+          null,
+          null,
+          "Not needed for paid conversion",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Edit yellow cells. Blank targets keep current rates. Clear targets when changing the action or comparison.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Group",
+          "Current %",
+          "Your target %",
+          "Extra paying creators",
+          "Revenue change / month",
+          "New revenue / month",
+          null,
+          null
+        ],
+        [
+          "No experience",
+          0.02,
+          0.03,
+          53,
+          2597,
+          7791,
+          null,
+          null
+        ],
+        [
+          "Experienced",
+          0.055,
+          null,
+          0,
+          0,
+          6314,
+          null,
+          null
+        ],
+        [
+          "Migrating",
+          0.16666666666666666,
+          null,
+          0,
+          0,
+          29500,
+          null,
+          null
+        ],
+        [
+          "Business / brand",
+          0.016,
+          null,
+          0,
+          0,
+          1080,
+          null,
+          null
+        ],
+        [
+          "Exploring / skipped",
+          0.004615384615384616,
+          null,
+          0,
+          0,
+          270,
+          null,
+          null
+        ],
+        [
+          "Total",
+          null,
+          null,
+          53,
+          2597,
+          44955,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "All percentages use each group’s signups. This is a scenario, not a measured step-by-step funnel.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Revenue is for one weekly signup cohort after conversion within 90 days. USD per month, not cash collected in 90 days.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Earlier actions need your estimate of the additional people who would pay because of the change. Fractional people are expected values.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Calculation details",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Selected action column",
+          null,
+          null,
+          5,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Group",
+          "Signups",
+          "Action count",
+          "Paying creators",
+          "Revenue per paid creator",
+          "Extra doing action",
+          "Extra payers before limit",
+          null
+        ],
+        [
+          "No experience",
+          5300,
+          106,
+          106,
+          49,
+          53,
+          53,
+          null
+        ],
+        [
+          "Experienced",
+          1400,
+          77,
+          77,
+          82,
+          0,
+          0,
+          null
+        ],
+        [
+          "Migrating",
+          1500,
+          250,
+          250,
+          118,
+          0,
+          0,
+          null
+        ],
+        [
+          "Business / brand",
+          500,
+          8,
+          8,
+          135,
+          0,
+          0,
+          null
+        ],
+        [
+          "Exploring / skipped",
+          1300,
+          6,
+          6,
+          45,
+          0,
+          0,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "=IF(COUNT(D27:E31)=IF(C8=\"Creator type\",10,6),SUMPRODUCT(D27:D31,E27:E31),\"Missing source\")",
+          "",
+          "=E18",
+          "",
+          "=F18",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "=IF(C7=\"Paid beehiiv\",\"Not needed for paid conversion\",\"Your estimate, not supplied by the case\")",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "=A27",
+          "=IF(A27=\"\",\"\",IF(COUNT(B27:C27)<2,\"Missing source\",IF(B27=0,\"No signups\",C27/B27)))",
+          "",
+          "=IF(A27=\"\",\"\",IF(NOT(ISNUMBER(G27)),G27,IF(OR(D27+G27<0,D27+G27>B27),\"Check target\",G27)))",
+          "=IF(A27=\"\",\"\",IF(ISNUMBER(D13),ROUND(D13*E27,2),D13))",
+          "=IF(A27=\"\",\"\",IF(ISNUMBER(E13),ROUND(D27*E27+E13,2),E13))",
+          "",
+          ""
+        ],
+        [
+          "=A28",
+          "=IF(A28=\"\",\"\",IF(COUNT(B28:C28)<2,\"Missing source\",IF(B28=0,\"No signups\",C28/B28)))",
+          "",
+          "=IF(A28=\"\",\"\",IF(NOT(ISNUMBER(G28)),G28,IF(OR(D28+G28<0,D28+G28>B28),\"Check target\",G28)))",
+          "=IF(A28=\"\",\"\",IF(ISNUMBER(D14),ROUND(D14*E28,2),D14))",
+          "=IF(A28=\"\",\"\",IF(ISNUMBER(E14),ROUND(D28*E28+E14,2),E14))",
+          "",
+          ""
+        ],
+        [
+          "=A29",
+          "=IF(A29=\"\",\"\",IF(COUNT(B29:C29)<2,\"Missing source\",IF(B29=0,\"No signups\",C29/B29)))",
+          "",
+          "=IF(A29=\"\",\"\",IF(NOT(ISNUMBER(G29)),G29,IF(OR(D29+G29<0,D29+G29>B29),\"Check target\",G29)))",
+          "=IF(A29=\"\",\"\",IF(ISNUMBER(D15),ROUND(D15*E29,2),D15))",
+          "=IF(A29=\"\",\"\",IF(ISNUMBER(E15),ROUND(D29*E29+E15,2),E15))",
+          "",
+          ""
+        ],
+        [
+          "=A30",
+          "=IF(A30=\"\",\"\",IF(COUNT(B30:C30)<2,\"Missing source\",IF(B30=0,\"No signups\",C30/B30)))",
+          "",
+          "=IF(A30=\"\",\"\",IF(NOT(ISNUMBER(G30)),G30,IF(OR(D30+G30<0,D30+G30>B30),\"Check target\",G30)))",
+          "=IF(A30=\"\",\"\",IF(ISNUMBER(D16),ROUND(D16*E30,2),D16))",
+          "=IF(A30=\"\",\"\",IF(ISNUMBER(E16),ROUND(D30*E30+E16,2),E16))",
+          "",
+          ""
+        ],
+        [
+          "=A31",
+          "=IF(A31=\"\",\"\",IF(COUNT(B31:C31)<2,\"Missing source\",IF(B31=0,\"No signups\",C31/B31)))",
+          "",
+          "=IF(A31=\"\",\"\",IF(NOT(ISNUMBER(G31)),G31,IF(OR(D31+G31<0,D31+G31>B31),\"Check target\",G31)))",
+          "=IF(A31=\"\",\"\",IF(ISNUMBER(D17),ROUND(D17*E31,2),D17))",
+          "=IF(A31=\"\",\"\",IF(ISNUMBER(E17),ROUND(D31*E31+E17,2),E17))",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "=IF(COUNT(D13:D17)=IF(C8=\"Creator type\",5,3),SUM(D13:D17),\"Check inputs\")",
+          "=IF(COUNT(E13:E17)=IF(C8=\"Creator type\",5,3),SUM(E13:E17),\"Check inputs\")",
+          "=IF(COUNT(F13:F17)=IF(C8=\"Creator type\",5,3),SUM(F13:F17),\"Check inputs\")",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "=MATCH(C7,'Source data'!C6:G6,0)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "=IF($C$8=\"Creator type\",'Source data'!A7,'Source data'!A17)",
+          "=IF($C$8=\"Creator type\",'Source data'!B7,'Source data'!B17)",
+          "=IF($C$8=\"Creator type\",INDEX('Source data'!C7:G7,1,$D$25),INDEX('Source data'!C17:G17,1,$D$25))",
+          "=IF($C$8=\"Creator type\",'Source data'!G7,'Source data'!G17)",
+          "=IF($C$8=\"Creator type\",'Source data'!H7,'Source data'!H17)",
+          "=IF(A27=\"\",\"\",IF(COUNT(B27:E27)<4,\"Missing source\",IF(C13=\"\",0,IF(NOT(ISNUMBER(C13)),\"Enter a rate\",IF(OR(C13<0,C13>1),\"Use 0–100%\",ROUND(C13*B27-C27,10))))))",
+          "=IF(A27=\"\",\"\",IF(NOT(ISNUMBER(F27)),F27,IF(F27=0,0,IF($C$7=\"Paid beehiiv\",F27,IF(AND(ISNUMBER($C$9),$C$9>=0,$C$9<=1),F27*$C$9,\"Add estimate\")))))",
+          ""
+        ],
+        [
+          "=IF($C$8=\"Creator type\",'Source data'!A8,'Source data'!A18)",
+          "=IF($C$8=\"Creator type\",'Source data'!B8,'Source data'!B18)",
+          "=IF($C$8=\"Creator type\",INDEX('Source data'!C8:G8,1,$D$25),INDEX('Source data'!C18:G18,1,$D$25))",
+          "=IF($C$8=\"Creator type\",'Source data'!G8,'Source data'!G18)",
+          "=IF($C$8=\"Creator type\",'Source data'!H8,'Source data'!H18)",
+          "=IF(A28=\"\",\"\",IF(COUNT(B28:E28)<4,\"Missing source\",IF(C14=\"\",0,IF(NOT(ISNUMBER(C14)),\"Enter a rate\",IF(OR(C14<0,C14>1),\"Use 0–100%\",ROUND(C14*B28-C28,10))))))",
+          "=IF(A28=\"\",\"\",IF(NOT(ISNUMBER(F28)),F28,IF(F28=0,0,IF($C$7=\"Paid beehiiv\",F28,IF(AND(ISNUMBER($C$9),$C$9>=0,$C$9<=1),F28*$C$9,\"Add estimate\")))))",
+          ""
+        ],
+        [
+          "=IF($C$8=\"Creator type\",'Source data'!A9,'Source data'!A19)",
+          "=IF($C$8=\"Creator type\",'Source data'!B9,'Source data'!B19)",
+          "=IF($C$8=\"Creator type\",INDEX('Source data'!C9:G9,1,$D$25),INDEX('Source data'!C19:G19,1,$D$25))",
+          "=IF($C$8=\"Creator type\",'Source data'!G9,'Source data'!G19)",
+          "=IF($C$8=\"Creator type\",'Source data'!H9,'Source data'!H19)",
+          "=IF(A29=\"\",\"\",IF(COUNT(B29:E29)<4,\"Missing source\",IF(C15=\"\",0,IF(NOT(ISNUMBER(C15)),\"Enter a rate\",IF(OR(C15<0,C15>1),\"Use 0–100%\",ROUND(C15*B29-C29,10))))))",
+          "=IF(A29=\"\",\"\",IF(NOT(ISNUMBER(F29)),F29,IF(F29=0,0,IF($C$7=\"Paid beehiiv\",F29,IF(AND(ISNUMBER($C$9),$C$9>=0,$C$9<=1),F29*$C$9,\"Add estimate\")))))",
+          ""
+        ],
+        [
+          "=IF($C$8=\"Creator type\",'Source data'!A10,\"\")",
+          "=IF($C$8=\"Creator type\",'Source data'!B10,\"\")",
+          "=IF($C$8=\"Creator type\",INDEX('Source data'!C10:G10,1,$D$25),\"\")",
+          "=IF($C$8=\"Creator type\",'Source data'!G10,\"\")",
+          "=IF($C$8=\"Creator type\",'Source data'!H10,\"\")",
+          "=IF(A30=\"\",\"\",IF(COUNT(B30:E30)<4,\"Missing source\",IF(C16=\"\",0,IF(NOT(ISNUMBER(C16)),\"Enter a rate\",IF(OR(C16<0,C16>1),\"Use 0–100%\",ROUND(C16*B30-C30,10))))))",
+          "=IF(A30=\"\",\"\",IF(NOT(ISNUMBER(F30)),F30,IF(F30=0,0,IF($C$7=\"Paid beehiiv\",F30,IF(AND(ISNUMBER($C$9),$C$9>=0,$C$9<=1),F30*$C$9,\"Add estimate\")))))",
+          ""
+        ],
+        [
+          "=IF($C$8=\"Creator type\",'Source data'!A11,\"\")",
+          "=IF($C$8=\"Creator type\",'Source data'!B11,\"\")",
+          "=IF($C$8=\"Creator type\",INDEX('Source data'!C11:G11,1,$D$25),\"\")",
+          "=IF($C$8=\"Creator type\",'Source data'!G11,\"\")",
+          "=IF($C$8=\"Creator type\",'Source data'!H11,\"\")",
+          "=IF(A31=\"\",\"\",IF(COUNT(B31:E31)<4,\"Missing source\",IF(C17=\"\",0,IF(NOT(ISNUMBER(C17)),\"Enter a rate\",IF(OR(C17<0,C17>1),\"Use 0–100%\",ROUND(C17*B31-C31,10))))))",
+          "=IF(A31=\"\",\"\",IF(NOT(ISNUMBER(F31)),F31,IF(F31=0,0,IF($C$7=\"Paid beehiiv\",F31,IF(AND(ISNUMBER($C$9),$C$9>=0,$C$9<=1),F31*$C$9,\"Add estimate\")))))",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "Source data",
+      "rows": 110,
+      "cols": 11,
+      "widths": [
+        220,
+        95,
+        100,
+        100,
+        100,
+        105,
+        105,
+        105,
+        110,
+        110,
+        100
+      ],
+      "merges": [
+        "A2:H2",
+        "A3:H3",
+        "A4:H4",
+        "A13:H13",
+        "A14:H14",
+        "A30:H30",
+        "A32:H32",
+        "A34:H34",
+        "A35:H35",
+        "A44:H44",
+        "A52:H52",
+        "A58:H58",
+        "A65:H65",
+        "A77:H77",
+        "A93:H93",
+        "A94:H94",
+        "A96:H96"
+      ],
+      "formats": [
+        {
+          "range": "A2:H2",
+          "style": {
+            "font": {
+              "name": "Arial",
+              "size": 17,
+              "bold": true,
+              "color": "#0D0B28"
+            }
+          }
+        },
+        {
+          "range": "A3:H3",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A4:H4",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A6:H6",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true,
+            "horizontalAlignment": "center"
+          }
+        },
+        {
+          "range": "A16:H16",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true,
+            "horizontalAlignment": "center"
+          }
+        },
+        {
+          "range": "B7:G11",
+          "style": {
+            "numberFormat": "#,##0",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "H7:H11",
+          "style": {
+            "numberFormat": "$#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "A12:H12",
+          "style": {
+            "fill": "#F1EFFA",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#0D0B28"
+            }
+          }
+        },
+        {
+          "range": "B12:G12",
+          "style": {
+            "numberFormat": "#,##0"
+          }
+        },
+        {
+          "range": "H12",
+          "style": {
+            "numberFormat": "$#,##0.00"
+          }
+        },
+        {
+          "range": "B17:G19",
+          "style": {
+            "numberFormat": "#,##0",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "H17:H19",
+          "style": {
+            "numberFormat": "$#,##0.00",
+            "horizontalAlignment": "right"
+          }
+        },
+        {
+          "range": "A20:H20",
+          "style": {
+            "fill": "#F1EFFA",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#0D0B28"
+            }
+          }
+        },
+        {
+          "range": "B20:G20",
+          "style": {
+            "numberFormat": "#,##0"
+          }
+        },
+        {
+          "range": "H20",
+          "style": {
+            "numberFormat": "$#,##0.00"
+          }
+        },
+        {
+          "range": "A13:H13",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A23:G23",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true,
+            "horizontalAlignment": "center"
+          }
+        },
+        {
+          "range": "B24:C28",
+          "style": {
+            "numberFormat": "#,##0"
+          }
+        },
+        {
+          "range": "E24:E28",
+          "style": {
+            "numberFormat": "#,##0"
+          }
+        },
+        {
+          "range": "D24:D28",
+          "style": {
+            "numberFormat": "0.00%"
+          }
+        },
+        {
+          "range": "F24:G28",
+          "style": {
+            "numberFormat": "0.00%"
+          }
+        },
+        {
+          "range": "A24:G28",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A27:G27",
+          "style": {
+            "fill": "#F3F3F6"
+          }
+        },
+        {
+          "range": "A28:G28",
+          "style": {
+            "fill": "#F1EFFA",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#0D0B28"
+            }
+          }
+        },
+        {
+          "range": "A30:H30",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A32:H32",
+          "style": {
+            "font": {
+              "bold": true,
+              "name": "Arial",
+              "size": 14
+            }
+          }
+        },
+        {
+          "range": "A34:H96",
+          "style": {
+            "wrapText": true
+          }
+        },
+        {
+          "range": "B38",
+          "style": {
+            "numberFormat": "0.0%"
+          }
+        },
+        {
+          "range": "B40",
+          "style": {
+            "numberFormat": "0.0%"
+          }
+        },
+        {
+          "range": "B55:C56",
+          "style": {
+            "numberFormat": "0.0%"
+          }
+        },
+        {
+          "range": "B70:B75",
+          "style": {
+            "numberFormat": "0.0%"
+          }
+        },
+        {
+          "range": "B61:B63",
+          "style": {
+            "numberFormat": "0.0\"x\""
+          }
+        },
+        {
+          "range": "A37:C37",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A46:C46",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A54:C54",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A60:C60",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A69:C69",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true
+          }
+        },
+        {
+          "range": "A84:C84",
+          "style": {
+            "fill": "#0D0B28",
+            "font": {
+              "name": "Arial",
+              "size": 11,
+              "bold": true,
+              "color": "#FFFFFF"
+            },
+            "wrapText": true
+          }
+        }
+      ],
+      "rowHeights": {
+        "3": 42,
+        "4": 40,
+        "6": 56,
+        "13": 40,
+        "14": 36,
+        "16": 56,
+        "23": 56,
+        "27": 58,
+        "30": 40,
+        "34": 48,
+        "35": 48,
+        "36": 48,
+        "37": 48,
+        "38": 48,
+        "39": 48,
+        "40": 48,
+        "41": 48,
+        "42": 48,
+        "43": 48,
+        "44": 48,
+        "45": 48,
+        "46": 48,
+        "47": 48,
+        "48": 48,
+        "49": 48,
+        "50": 48,
+        "51": 48,
+        "52": 48,
+        "53": 48,
+        "54": 48,
+        "55": 48,
+        "56": 48,
+        "57": 48,
+        "58": 48,
+        "59": 48,
+        "60": 48,
+        "61": 48,
+        "62": 48,
+        "63": 48,
+        "64": 48,
+        "65": 48,
+        "66": 48,
+        "67": 48,
+        "68": 48,
+        "69": 48,
+        "70": 48,
+        "71": 48,
+        "72": 48,
+        "73": 48,
+        "74": 48,
+        "75": 48,
+        "76": 48,
+        "77": 48,
+        "78": 48,
+        "79": 48,
+        "80": 48,
+        "81": 48,
+        "82": 48,
+        "83": 48,
+        "84": 48,
+        "85": 48,
+        "86": 48,
+        "87": 48,
+        "88": 48,
+        "89": 48,
+        "90": 48,
+        "91": 48,
+        "92": 48,
+        "93": 48,
+        "94": 48,
+        "95": 48,
+        "96": 48
+      },
+      "validations": [],
+      "conditional": [],
+      "values": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Original case data",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Illustrative weekly signup cohort. Paid conversion within 90 days. Monthly ARPU is rounded in the case.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Source: Growth PM Case study, pages 1–3. These are separate activity totals, not a sequential funnel.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Creator group",
+          "Signups",
+          "Completed onboarding",
+          "Created a post",
+          "Sent a test",
+          "Published a post",
+          "Paid beehiiv",
+          "Revenue per paid creator / month",
+          null,
+          null,
+          null
+        ],
+        [
+          "No experience",
+          5300,
+          3380,
+          2302,
+          1452,
+          740,
+          106,
+          49,
+          null,
+          null,
+          null
+        ],
+        [
+          "Experienced",
+          1400,
+          980,
+          758,
+          548,
+          350,
+          77,
+          82,
+          null,
+          null,
+          null
+        ],
+        [
+          "Migrating",
+          1500,
+          1200,
+          1050,
+          900,
+          690,
+          250,
+          118,
+          null,
+          null,
+          null
+        ],
+        [
+          "Business / brand",
+          500,
+          300,
+          200,
+          140,
+          70,
+          8,
+          135,
+          null,
+          null,
+          null
+        ],
+        [
+          "Exploring / skipped",
+          1300,
+          520,
+          260,
+          110,
+          50,
+          6,
+          45,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total (case)",
+          10000,
+          6380,
+          4570,
+          3150,
+          1900,
+          447,
+          95,
+          null,
+          null,
+          null
+        ],
+        [
+          "Creator revenue: $42,358/month. Product revenue: $42,513/month. Do not add them: they describe the same cohort.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "The $155 difference comes from the case’s separately rounded revenue per paid creator.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Product",
+          "Signups",
+          "Completed onboarding",
+          "Created a post",
+          "Sent a test",
+          "Published a post",
+          "Paid beehiiv",
+          "Revenue per paid creator / month",
+          null,
+          null,
+          null
+        ],
+        [
+          "Newsletter",
+          7800,
+          5150,
+          3900,
+          2750,
+          1700,
+          380,
+          91,
+          null,
+          null,
+          null
+        ],
+        [
+          "Podcast",
+          900,
+          470,
+          290,
+          170,
+          95,
+          34,
+          112,
+          null,
+          null,
+          null
+        ],
+        [
+          "Digital products",
+          1300,
+          760,
+          380,
+          230,
+          105,
+          33,
+          125,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total (case)",
+          10000,
+          6380,
+          4570,
+          3150,
+          1900,
+          447,
+          95,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Publishing status",
+          "People",
+          "Paid beehiiv",
+          "Paid rate",
+          "Did not pay",
+          "Did not pay %",
+          "Share of paid",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Published a real post",
+          1900,
+          297,
+          0.1563157894736842,
+          1603,
+          0.8436842105263158,
+          0.6644295302013423,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Sent a test only",
+          1500,
+          45,
+          0.03,
+          1455,
+          0.97,
+          0.10067114093959731,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Never sent anything",
+          6600,
+          105,
+          0.015909090909090907,
+          6495,
+          0.9840909090909091,
+          0.2348993288590604,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Did not publish\nSubtotal: the two rows above",
+          8100,
+          150,
+          0.018518518518518517,
+          7950,
+          0.9814814814814815,
+          0.33557046979865773,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total: all three groups",
+          10000,
+          447,
+          0.0447,
+          9553,
+          0.9553,
+          1,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "“Did not publish” combines test only and never sent. It is a subtotal, not a fourth group.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Additional case signals and assignment details",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Source: Growth PM case study, pages 1-3. Illustrative weekly signup cohort; conversion within 90 days.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "The survey and feature figures have their own populations. They are not extra signup cohorts.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Timing",
+          "Value",
+          "Unit",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "First posts within 14 days",
+          0.85,
+          "Share of first posts",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Early window",
+          14,
+          "Days after signup",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Later publish chance below",
+          0.05,
+          "For users unpublished at day 14",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "First post to paid",
+          19,
+          "Median days",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Paid conversion window",
+          90,
+          "Days after signup",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "The case says “below 5%”, not exactly 5%. Separate medians cannot be added into a median total journey.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Creator group",
+          "Days to first post",
+          "Audience at first send",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Migrating",
+          3,
+          4800,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Experienced",
+          6,
+          250,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Business / brand",
+          7,
+          60,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Starting from scratch",
+          9,
+          12,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Both columns are medians. Audience is measured among first senders, not users who never published.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Device measure",
+          "Share",
+          "Calculated complement",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Signups on mobile",
+          0.57,
+          0.43000000000000005,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "First real posts on desktop",
+          0.84,
+          0.16000000000000003,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Complements mean other devices. These percentages do not identify how many people switched devices.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Feature used",
+          "Publishing\nrate multiple",
+          "Measure",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Started from a template",
+          1.6,
+          "Association",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "AI tools in first draft",
+          1.3,
+          "Association",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "AI assistant onboarding (MCP)",
+          3,
+          "Association",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "The case does not supply group sizes or exact comparison definitions. These are not causal lift estimates.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Non-publisher survey respondents",
+          1200,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Reason for not publishing",
+          "Share",
+          "Implied respondents",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Do not know what to write",
+          0.31,
+          372,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Too few subscribers",
+          0.24,
+          288,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Just exploring",
+          0.19,
+          228,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Editor or design felt complex",
+          0.14,
+          168.00000000000003,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Still setting up website / branding",
+          0.12,
+          144,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total",
+          1,
+          1200,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Estimated counts = each rounded share × survey size above. The case does not supply exact response counts.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Assignment requirement",
+          "Amount",
+          "Unit",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Preparation budget: lower end",
+          3,
+          "Hours",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Preparation budget: upper end",
+          4,
+          "Hours",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Experiments to propose",
+          3,
+          "Experiments",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Functional prototype",
+          1,
+          "Prototype",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Panel session",
+          60,
+          "Minutes",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Suggested presentation",
+          30,
+          "Minutes",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Suggested discussion",
+          30,
+          "Minutes",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Share solution in advance",
+          1,
+          "Day before panel",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "The case asks for a maximum of 3–4 hours of preparation. It does not require a minimum of 3 hours.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Panel named in the case: Tyler (CEO), Darren (CMO), Jake and Shreya (Product), Sisi (Design).",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Original file: https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By creator'!A10",
+          "=IF(ISNUMBER('By creator'!C10),'By creator'!C10,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!D10),'By creator'!D10,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!E10),'By creator'!E10,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!F10),'By creator'!F10,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!G10),'By creator'!G10,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!H10),'By creator'!H10,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!I10),'By creator'!I10,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By creator'!A11",
+          "=IF(ISNUMBER('By creator'!C11),'By creator'!C11,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!D11),'By creator'!D11,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!E11),'By creator'!E11,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!F11),'By creator'!F11,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!G11),'By creator'!G11,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!H11),'By creator'!H11,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!I11),'By creator'!I11,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By creator'!A12",
+          "=IF(ISNUMBER('By creator'!C12),'By creator'!C12,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!D12),'By creator'!D12,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!E12),'By creator'!E12,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!F12),'By creator'!F12,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!G12),'By creator'!G12,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!H12),'By creator'!H12,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!I12),'By creator'!I12,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By creator'!A13",
+          "=IF(ISNUMBER('By creator'!C13),'By creator'!C13,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!D13),'By creator'!D13,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!E13),'By creator'!E13,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!F13),'By creator'!F13,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!G13),'By creator'!G13,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!H13),'By creator'!H13,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!I13),'By creator'!I13,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By creator'!A14",
+          "=IF(ISNUMBER('By creator'!C14),'By creator'!C14,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!D14),'By creator'!D14,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!E14),'By creator'!E14,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!F14),'By creator'!F14,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!G14),'By creator'!G14,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!H14),'By creator'!H14,\"Missing source\")",
+          "=IF(ISNUMBER('By creator'!I14),'By creator'!I14,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "='By creator'!C15",
+          "='By creator'!D15",
+          "='By creator'!E15",
+          "='By creator'!F15",
+          "='By creator'!G15",
+          "='By creator'!H15",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By product'!A10",
+          "=IF(ISNUMBER('By product'!C10),'By product'!C10,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!D10),'By product'!D10,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!E10),'By product'!E10,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!F10),'By product'!F10,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!G10),'By product'!G10,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!H10),'By product'!H10,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!I10),'By product'!I10,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By product'!A11",
+          "=IF(ISNUMBER('By product'!C11),'By product'!C11,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!D11),'By product'!D11,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!E11),'By product'!E11,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!F11),'By product'!F11,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!G11),'By product'!G11,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!H11),'By product'!H11,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!I11),'By product'!I11,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='By product'!A12",
+          "=IF(ISNUMBER('By product'!C12),'By product'!C12,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!D12),'By product'!D12,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!E12),'By product'!E12,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!F12),'By product'!F12,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!G12),'By product'!G12,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!H12),'By product'!H12,\"Missing source\")",
+          "=IF(ISNUMBER('By product'!I12),'By product'!I12,\"Missing source\")",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "='By product'!C13",
+          "='By product'!D13",
+          "='By product'!E13",
+          "='By product'!F13",
+          "='By product'!G13",
+          "='By product'!H13",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Publishing and paid'!A10",
+          "='Publishing and paid'!B10",
+          "='Publishing and paid'!C10",
+          "='Publishing and paid'!D10",
+          "='Publishing and paid'!E10",
+          "='Publishing and paid'!F10",
+          "='Publishing and paid'!G10",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Publishing and paid'!A11",
+          "='Publishing and paid'!B11",
+          "='Publishing and paid'!C11",
+          "='Publishing and paid'!D11",
+          "='Publishing and paid'!E11",
+          "='Publishing and paid'!F11",
+          "='Publishing and paid'!G11",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Publishing and paid'!A12",
+          "='Publishing and paid'!B12",
+          "='Publishing and paid'!C12",
+          "='Publishing and paid'!D12",
+          "='Publishing and paid'!E12",
+          "='Publishing and paid'!F12",
+          "='Publishing and paid'!G12",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Publishing and paid'!A13",
+          "='Publishing and paid'!B13",
+          "='Publishing and paid'!C13",
+          "='Publishing and paid'!D13",
+          "='Publishing and paid'!E13",
+          "='Publishing and paid'!F13",
+          "='Publishing and paid'!G13",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Publishing and paid'!A14",
+          "='Publishing and paid'!B14",
+          "='Publishing and paid'!C14",
+          "='Publishing and paid'!D14",
+          "='Publishing and paid'!E14",
+          "='Publishing and paid'!F14",
+          "='Publishing and paid'!G14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A4",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A5",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A7",
+          "='Other signals'!B7",
+          "='Other signals'!C7",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A8",
+          "='Other signals'!B8",
+          "='Other signals'!C8",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A9",
+          "='Other signals'!B9",
+          "='Other signals'!C9",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A10",
+          "='Other signals'!B10",
+          "='Other signals'!C10",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A11",
+          "='Other signals'!B11",
+          "='Other signals'!C11",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A12",
+          "='Other signals'!B12",
+          "='Other signals'!C12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A16",
+          "='Other signals'!B16",
+          "='Other signals'!C16",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A17",
+          "='Other signals'!B17",
+          "='Other signals'!C17",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A18",
+          "='Other signals'!B18",
+          "='Other signals'!C18",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A19",
+          "='Other signals'!B19",
+          "='Other signals'!C19",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A20",
+          "='Other signals'!B20",
+          "='Other signals'!C20",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A22",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A24",
+          "='Other signals'!B24",
+          "='Other signals'!C24",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A25",
+          "='Other signals'!B25",
+          "='Other signals'!C25",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A26",
+          "='Other signals'!B26",
+          "='Other signals'!C26",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A28",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A30",
+          "",
+          "='Other signals'!C30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A31",
+          "='Other signals'!B31",
+          "='Other signals'!C31",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A32",
+          "='Other signals'!B32",
+          "='Other signals'!C32",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A33",
+          "='Other signals'!B33",
+          "='Other signals'!C33",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A35",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A37",
+          "='Other signals'!B37",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A39",
+          "='Other signals'!B39",
+          "='Other signals'!C39",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A40",
+          "='Other signals'!B40",
+          "='Other signals'!C40",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A41",
+          "='Other signals'!B41",
+          "='Other signals'!C41",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A42",
+          "='Other signals'!B42",
+          "='Other signals'!C42",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A43",
+          "='Other signals'!B43",
+          "='Other signals'!C43",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A44",
+          "='Other signals'!B44",
+          "='Other signals'!C44",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A45",
+          "='Other signals'!B45",
+          "='Other signals'!C45",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A47",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A54",
+          "='Other signals'!B54",
+          "='Other signals'!C54",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A55",
+          "='Other signals'!B55",
+          "='Other signals'!C55",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A56",
+          "='Other signals'!B56",
+          "='Other signals'!C56",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A57",
+          "='Other signals'!B57",
+          "='Other signals'!C57",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A58",
+          "='Other signals'!B58",
+          "='Other signals'!C58",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A59",
+          "='Other signals'!B59",
+          "='Other signals'!C59",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A60",
+          "='Other signals'!B60",
+          "='Other signals'!C60",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A61",
+          "='Other signals'!B61",
+          "='Other signals'!C61",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A62",
+          "='Other signals'!B62",
+          "='Other signals'!C62",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A63",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A64",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "='Other signals'!A66",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "hideSheets": [
+    "What if",
+    "By creator",
+    "By product",
+    "Publishing and paid",
+    "Other signals"
+  ],
+  "tests": {
+    "baselineCreator": 42358,
+    "baselineProduct": 42513,
+    "paidTarget": {
+      "target": 0.03,
+      "extraPaid": 53,
+      "extraMonthlyRevenue": 2597,
+      "totalMonthlyRevenue": 44955
+    },
+    "publishingTarget": {
+      "target": 0.2,
+      "assumedPayingShare": 0.1,
+      "extraPaid": 32,
+      "extraMonthlyRevenue": 1568,
+      "totalMonthlyRevenue": 43926
+    },
+    "tested": [
+      "blank targets",
+      "multiple disjoint groups",
+      "missing assumption",
+      "zero assumption",
+      "negative impossible paid total",
+      "rate above 100%",
+      "text rate",
+      "product switch"
+    ]
+  }
+}
