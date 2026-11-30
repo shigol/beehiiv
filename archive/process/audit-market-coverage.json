@@ -1324,22 +1324,30 @@
     {
       "path": "archive/conversion/mobbin/img/descript/01.jpg",
       "depth": "individual_visual_inspection",
-      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+      "notes": "Visible UI checked against mechanism card; outcome effects not established.",
+      "sha256": "c2020913a2b3baa80ffddc19d539e1088d93e2fb0e5ae3db168bb16aac280777",
+      "version_note": "Hash added at closeout after verifying unchanged baseline Git blob."
     },
     {
       "path": "archive/conversion/mobbin/img/canva/01.jpg",
       "depth": "individual_visual_inspection",
-      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+      "notes": "Visible UI checked against mechanism card; outcome effects not established.",
+      "sha256": "393609f5da9af9cb5cdbdf0fcecc07584ccb0f5d65db787ff6de8ebbb0d92eda",
+      "version_note": "Hash added at closeout after verifying unchanged baseline Git blob."
     },
     {
       "path": "archive/conversion/mobbin/img/buffer/01.jpg",
       "depth": "individual_visual_inspection",
-      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+      "notes": "Visible UI checked against mechanism card; outcome effects not established.",
+      "sha256": "3dc5a560cdfe18c105751575519f04b6721488022447aa340b6a29261c47e985",
+      "version_note": "Hash added at closeout after verifying unchanged baseline Git blob."
     },
     {
       "path": "archive/conversion/mobbin/img/sprig/01.jpg",
       "depth": "individual_visual_inspection",
-      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+      "notes": "Visible UI checked against mechanism card; outcome effects not established.",
+      "sha256": "88c9da3ebea78ab7e89558277e57a818e09f79a28cb96cc91e43fe1ff1685f3b",
+      "version_note": "Hash added at closeout after verifying unchanged baseline Git blob."
     },
     {
       "path": "archive/conversion/companies/calendly.md",

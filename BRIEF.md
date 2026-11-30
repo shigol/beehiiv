@@ -2,6 +2,8 @@
 
 Last substantively audited: 30 November 2026. This is the starting point for Eugene's Growth PM hiring project. GitHub is the shared source of truth for Claude and Codex. Read the [audit](knowledge/audit/README.md) alongside this brief. The [coverage record](knowledge/audit/COVERAGE.md) distinguishes indexed sources from material actually read or visually inspected. The previous brief is preserved [here](archive/old-summaries/BRIEF-20261127-pre-audit.md).
 
+The captured-content pass covers all 1,899 original Markdown files, all 3,419 saved images and the four-page case PDF. Targeted repeat reviews challenged contradictions and decision implications. This does not mean three complete rereads, independent verification of every assertion or review of every linked video. Machine-payload and legibility limits are recorded in coverage. Confidence: high from the per-file review receipts.
+
 ## The assignment
 
 The actual [case PDF](case/Growth_PM_Case_study.pdf) asks how to raise the share of new users publishing a genuine first post. Bring a view on the metric, three experiments spanning a safe bet to a big swing, prioritization, and one functional prototype. The chosen design needs first-time, empty, success, and error states, experiment eligibility and allocation, a success measure, guardrails, a kill condition, a first-release scope, and concrete AI use. The intended preparation time is three to four hours. The panel session is one hour, and the designed solution should be shared the previous day. Confidence: high. Source: all four PDF pages, visually checked.
@@ -98,4 +100,4 @@ The priorities are the current authenticated first-post journey, actual publish-
 
 ## Bottom line
 
-beehiiv's hiring case connects first publishing with paid conversion, but its illustrative data does not identify the causal mechanism. The strongest preparation combines a precise customer problem with current product evidence and a measurable experiment. The research is broad; the project should be focused, and every important conclusion should remain distinguishable from its assumptions.
+beehiiv's hiring case connects first publishing with paid conversion, but its illustrative data does not identify the causal mechanism. The completed captured-content pass strengthens the evidence base while preserving its limits. The research is broad; the project should be focused, and every important conclusion should remain distinguishable from its assumptions.

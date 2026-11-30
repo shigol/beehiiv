@@ -12,11 +12,11 @@ Updated 30 November 2026. This is an ordered backlog, not a claim that the work 
 - Corrected the brief, case interpretation, charts, methods and affected canonical area notes. Preserved historical snapshots.
 - Established [project instructions](../../AGENTS.md) so the knowledge and corrections persist across agents and chats.
 
-## Finish the explicit completeness request
+## What the completeness pass established
 
-Continue the raw-text and image review from [coverage](COVERAGE.md) and the machine-readable receipts. Prioritize legible close inspection of images used for consequential claims; contact sheets are overview inspection, not reading every control or number. Record duplicate-format equivalence where verified, and distinguish unread machine payloads from human-readable source text. Remaining material must never be silently promoted to reviewed.
+All original Markdown files and saved images now have full-text or individual-visual receipts in [coverage](COVERAGE.md). The PDF was read and all four pages visually checked. Machine-format equivalence and structural inspection are recorded separately. Blurred details, intervening animation frames, blocked source content and linked media remain outside those claims. A revisit is warranted when a specific missing detail could change a decision.
 
-Repeated passes should have different purposes: understand the material, search for contradictions, then assess decision implications. The current targeted second and third passes are not three complete rereads of the archive. A finished inventory is not a finished exhaustive review.
+The passes had different purposes: understand the material, search for contradictions, then assess decision implications. The targeted second and third passes are not three complete rereads of the archive. The receipts preserve that distinction.
 
 ## Next evidence, in order of decision value
 
@@ -47,4 +47,4 @@ The eventual deliverable should follow the actual assignment: three experiments 
 
 ## Bottom line
 
-The highest-value next work combines the exhaustive review still requested with firsthand task evidence and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.
+The captured text and image pass is complete with documented limits. The largest remaining evidence gaps concern firsthand task behavior and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.

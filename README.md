@@ -31,8 +31,10 @@ The case's 8.44 paid-rate association is real arithmetic on its illustrative dat
 
 The starting commit contains 5,375 files, including 1,899 Markdown files and 3,419 images. There are 3,192 distinct image blobs. A complete [inventory](archive/process/audit-inventory.json) records the source commit and every file. Indexing is not reading. The [review receipts](knowledge/audit/COVERAGE.md) separately record full-text reading, targeted source checks, image overviews, and close visual inspection. They do not imply every archive file has been repeatedly reviewed.
 
+The November 30 captured-content pass is complete: all 1,899 original Markdown files read, all 3,419 saved images individually inspected, and the four-page assignment read and visually checked. Structured payloads, illegible details and linked media have explicit limits. Targeted repeat checks challenged source interpretation and decision implications.
+
 Raw sources remain under [archive](archive/). Historical screenshots and prior conclusions are preserved, with current corrections in the canonical knowledge pages. Public claims, observed behavior, arithmetic, models, and hypotheses must stay distinguishable.
 
 ## Bottom line
 
-This is a durable, shared knowledge base for a focused hiring project. Its broad source collection is being checked against original evidence, current product behavior, and independent calculations. The brief and audit provide the current interpretation; the coverage log records what has actually been reviewed.
+This is a durable, shared knowledge base for a focused hiring project. The captured text and image pass is complete, with dated source checks and independent case calculations. The brief and audit provide the current interpretation; the coverage log records the review and its limits.

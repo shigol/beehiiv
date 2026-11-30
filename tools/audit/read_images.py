@@ -1,7 +1,7 @@
 """Bounded image-review queue. Print paths, inspect images, then explicitly acknowledge.
 
-No image is marked reviewed merely because its path was printed. Parent owns
-the numeric article interval 36314026489239 through 41830646352535.
+No image is marked reviewed merely because its path was printed. The saved
+queue records the parent's original and subsequently delegated intervals.
 """
 from pathlib import Path
 import argparse

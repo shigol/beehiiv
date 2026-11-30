@@ -1,0 +1,1395 @@
+{
+  "reviewer": "strategy_evidence",
+  "as_of": "2026-11-30",
+  "limits": "One individual visual pass. Blurred, tiny, occluded text and animation frames absent from the static capture are not claimed read. UI examples are not observed customer outcomes.",
+  "files": [
+    {
+      "path": "archive/raw/product/articles/30001145528599/img01.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "3af6eb60f4d6b24745e909b26723a15cf9439bb4bf4e2153c394c57ed55548cb"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img02.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "e797e60f49225de1f3596a3c8ab9c3f26f12cd86a084843384174febee0b97e2"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img03.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "521981b7acbd8c82b2d556bf5ffaa6d94d981b71cd14f882c9270fd5c6cd9ea8"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img04.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "98e9f3a9286435669862bef0a6d2ccc70abd6dec38ed9754d802c31618d45ec8"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img05.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "01d7e249b05029170294ed31cf3c839e02b025a8891bf87ea09204248e97474b"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img06.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "cc969a3f203392c2e959af463e6fe8f09b994678ddc68302d6b36b7044069bbf"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img07.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "224e947a42ace2a33440c660b04ce15f5fbdb547897e1ecba0a676d53aa4165d"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img08.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "0a35e6f27d47b68bb4fc824c9ec6c3d75f620381e1ccdff8268e17203777af8a"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img09.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "7987e2fd50d8c00ebcbcabecdc9cf76ab96359b6aeb9e677ce35a4ed8a5acd95"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img10.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "294a370c3b1a9e9eac1f4cd62279a444b900a5030a3a5127d8fcdbaa174ff4ff"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img11.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "65054c90ac150bcb32565bfd8de6a361227bc2d413b7f8f2399c9287ea68d3a7"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img12.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "18696037dacf5be11c2b699b93854a0422681108e00e70339b45fb0f694d2c08"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img13.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "1eea8ecf04a8e461e97200444a55fc0fc2436d9daeb2443dfba1887789ee7614"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img14.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "2495b20498419e8d1d9ed4244ca9265ee3c04a84ba2fb700d79dd7956f71b79b"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img15.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "4bd35e5cbc25163c05562366c01ff1839149ec298b33fac32804ea7f371899f6"
+    },
+    {
+      "path": "archive/raw/product/articles/30001145528599/img16.png",
+      "depth": "close_view",
+      "note": "Wallet capture: available/withdrawable/cumulative earnings differ; example snapshots do not establish company economics. Some totals/breakdowns fail to reconcile. Filters and transaction aggregation change the displayed scope. Blurred account details not read.",
+      "sha256": "912eb2b82ba4455b9abb7655c6f74f6296d1eb5560a01d8c7d168988a54a982a"
+    },
+    {
+      "path": "archive/raw/product/articles/30064926230679/img01.png",
+      "depth": "close_view",
+      "note": "Stripe account navigation with blurred account identity; no account details inferred.",
+      "sha256": "9752f9451b05534ae7cdedf4e1b7a67b7bfd0a92e2049778c0f0775838b2a751"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img01.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "08a4ff24cc5b76e840e8e680475bfd886769fe0657ac72baa2315d444708a359"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img02.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "cf874ab0e2849b5c914d6071f79eea7c292fe3d8cb45fe4ecfe0d225b340862c"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img03.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "4c69784599df992594246dd4d991b94ee677dd5a8f138f44065758a50f4ca6f6"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img04.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "8d713616ea5622f22cfce998bb7f219e8068eb3df268b89f8ec8bbe175505bba"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img05.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "57938cb1a35d6e73742f9087a5e34cbb8ea419898c2729386f5d8121c0336cf5"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img06.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "acec70a797cc9ff03573e514fd2c22a78aed61f02c4a0aa3411ed63614555ed5"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img07.png",
+      "depth": "close_view",
+      "note": "Stripe Express publication-specific setup/connect flow; country/business/account/email verification steps and transfer activation. Distinct from workspace billing. No account submitted or created.",
+      "sha256": "c9f273832f57d53a7cf44da7f8d74f8f55877dc70f16362353168422cf43ce66"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img08.png",
+      "depth": "close_view",
+      "note": "Stripe required for Ad Network wallet payments; delete/disconnect Express control. img10 is a near-blank corner crop, no semantic text.",
+      "sha256": "5872b05d35567277268d511677d7c67cfb16e334efca342a52b69fb67a62f8d2"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img09.png",
+      "depth": "close_view",
+      "note": "Stripe required for Ad Network wallet payments; delete/disconnect Express control. img10 is a near-blank corner crop, no semantic text.",
+      "sha256": "2ebfe35652cfdda15c30c19878b2eb3d1af5e729d79d395bfb51ef3f82a6f2d8"
+    },
+    {
+      "path": "archive/raw/product/articles/30065237532823/img10.png",
+      "depth": "close_view",
+      "note": "Stripe required for Ad Network wallet payments; delete/disconnect Express control. img10 is a near-blank corner crop, no semantic text.",
+      "sha256": "2ebfe35652cfdda15c30c19878b2eb3d1af5e729d79d395bfb51ef3f82a6f2d8"
+    },
+    {
+      "path": "archive/raw/product/articles/30302043994903/img01.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "e9ae2fa71b73d03964b4fe3744f0465c27469a9eb6223ddf74088aae585a907e"
+    },
+    {
+      "path": "archive/raw/product/articles/30302043994903/img02.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "49501fdbb06b8d4eecd2c4895362ffad57e411e804a39e743999188fc124d22d"
+    },
+    {
+      "path": "archive/raw/product/articles/30302043994903/img03.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "6d1c90debb254ee216b6828afaa4d0e86190d6e6a29ee359cff3dbd79e3ecece"
+    },
+    {
+      "path": "archive/raw/product/articles/30302043994903/img04.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "b5bfa9dde358ba4848fb5e24224495d54987c21c53e10facd3fd4d0adbade78b"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img01.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "e9ae2fa71b73d03964b4fe3744f0465c27469a9eb6223ddf74088aae585a907e"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img02.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "83541449c39c19d9097d666d88556b94d80c14d2704cc870babacff3e05e65c2"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img03.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "b5bfa9dde358ba4848fb5e24224495d54987c21c53e10facd3fd4d0adbade78b"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img04.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "ab4b0af8af64be6a470282344d2158024bb3b7f50d6b843ff266686ad0786e72"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img05.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "c4324bcf063ed75cece9da57914becc595ad5c309eaf42afcd436f8b336eed14"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img06.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "afc9111bfe2bf954c1d09ac20746497a9c28e66b41c136ecde0222861940b0a6"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img07.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "11fca54445877b50c42389688235721bb8296ec796c71726a4f97f5b34953d56"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img08.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "6fc13ec0979dd54873d8470cec36855d735437e51d2ff0a16e83d7333d87ad46"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img09.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "c60dcbacfacaf30d1c114928635570aa2b2716530dceda6517d1f52ed4e2ebf4"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img10.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "56cb241a0e4d975217d96e842aea5e005e309b8b7bcf3b676aa68348aa2cf026"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img11.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "b57f627e127655b6bf48649c5bb14e956ff92713203c1d31d0549a9771b662f3"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img12.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "c7d5d40f6cc494a39eae8ed18506b9bf26ffbcdcabfc1c5001270f3ad6a4d792"
+    },
+    {
+      "path": "archive/raw/product/articles/30424084438551/img13.png",
+      "depth": "close_view",
+      "note": "Integration browsing and Stocktwits connection/publishing UI. Workspace-level publication metadata access, subsequent updates shared; OAuth permits publishing and reading streams/friendships/stocks, not password/email. Post toggle, up to five cashtags, 1000-character message including URL, bullish/bearish. Historical March 2025 examples.",
+      "sha256": "2fb8e49a81912674f615bca32661a1bc53a7e620aff3771e2d59742c188b5824"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img01.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "cffd48439f984efe59101cd1eaa775b58279235142407bde7bf2f88146459fe1"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img02.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "d1af267098943555c5cf56d3f44ab8592aabf92089effa72887a5d9378302a11"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img03.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "616e9afff68352ec65e98b9b474a7b6e84252b1a6eabc496bb9bcb9a9fd55fd6"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img04.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "a4a55c78e865e43f02dca9421fe016ab61eaeae3b37d42aea6b4108307ac7b51"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img05.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "dd6152adc63e96c9253eee818c52c11706c2fe72a75e22fec76e7c3dd5a96ef2"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img06.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "ba314f794953fd4dbf34a6c32dcdde2acb7dd94f60fed30e399147571dbeefd7"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img07.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "f5ed22b3526e8c8fd8e06935167ee83075f0eb60a82e22d6a3ef9ff9582fff5c"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img08.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "89b834f1bac093a83b278bfadc9dd2026c230d040024bc9fb3de21ec20acfa64"
+    },
+    {
+      "path": "archive/raw/product/articles/30466984678679/img09.png",
+      "depth": "close_view",
+      "note": "Email composition settings: subject-line A/B variants with 60-minute, 10% example (zero subscribers); header social/like controls; custom Read Online URL can redirect off-platform. No experimental outcome shown.",
+      "sha256": "5fbff5026746ae0d537c2484bbe4a68041da593dd9f1469c89458084199baaff"
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img01.png",
+      "depth": "close_view",
+      "note": "Direct sponsorship product setup. Empty opportunities does not mean network demand. Product price screenshot explicitly includes flat $10 service fee and Stripe processing fee; example booking restriction copy is placeholder, not platform policy.",
+      "sha256": "8f1e2e0e3f52334d5d431453014be06db0edb88bf62da8e5b3fd765be78e369f"
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img02.png",
+      "depth": "close_view",
+      "note": "Direct sponsorship product setup. Empty opportunities does not mean network demand. Product price screenshot explicitly includes flat $10 service fee and Stripe processing fee; example booking restriction copy is placeholder, not platform policy.",
+      "sha256": "d027e0512a065c157febfff79e25bf43d623f8a5ac0ea879643b1482b774c232"
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img03.png",
+      "depth": "close_view",
+      "note": "Direct sponsorship product setup. Empty opportunities does not mean network demand. Product price screenshot explicitly includes flat $10 service fee and Stripe processing fee; example booking restriction copy is placeholder, not platform policy.",
+      "sha256": "13678af6963ab85b1b46c12a520326aff7cdb2b2ae0b9509f793a7bebb285b33"
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img04.png",
+      "sha256": "44109923a5a392191ba54f154cc5d11b0927297341fa4c360e9b184194f02e44",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img05.png",
+      "sha256": "db475b634af26e8977bc81d9be1f2e218e2963c7c6735b2322a4a9b67b9dd15d",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img06.png",
+      "sha256": "fe836f42a098c725f16ea07ee9ebcb95f639ee1900674b022d51e030846c010e",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img07.png",
+      "sha256": "414122841a052e474e24633d029b57eff6720cac52672ed284c8401ae1f304c8",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img08.png",
+      "sha256": "4df3006e1ef239b068803d9d8cd09f136ff3dd50c802a3cc1beae80d7d814fd5",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img09.png",
+      "sha256": "ff7933a2e9ba98a39b2709116b8438bdf6808a40e75897ba6a367a320cc0160c",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img10.png",
+      "sha256": "30ee1d9e530709ba225ac7f7dd0be51c4e185036b0007b49840f3855d90d1e19",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img11.png",
+      "sha256": "4df3006e1ef239b068803d9d8cd09f136ff3dd50c802a3cc1beae80d7d814fd5",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img12.png",
+      "sha256": "493cd28f43b80bfdc143af9315a80e4a1cc172d1560cd2997748120443652790",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img13.png",
+      "sha256": "b8e640aa991e94b5d37529c37ab9225ce6e577144ec358d94ee0d68381ea72d6",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img14.png",
+      "sha256": "f2f3f2e428e16ebfd2e5a07dbb531db74e1bcd80420bd9646371e6bcb7f7415b",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img15.png",
+      "sha256": "e2aee179ea56cbe30a28e6359fe2b7b776d68165b89583c9dc4d316dfae64da7",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img16.png",
+      "sha256": "559e36ee2d08a598580c9b8257fdbbd75667b09d59a458adc746f0c76c150a54",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img17.png",
+      "sha256": "b2151541b9ec4800d770afba945d9f25feb75b85bba8f4f85df102f457102dcf",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img18.png",
+      "sha256": "52cda4f02e60dd2ee92ba765acebed1d3e3590900ce10ad0f9d1e79c8a5793aa",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img19.png",
+      "sha256": "5a6df6a69f8a787651cc83d47c596da15d278d4dfaea72272dc73c4dd86442d1",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img20.png",
+      "sha256": "1f583879b82d9c55b7064e329dc2b03af932f6b9debf8545cd7e98327cd5b38a",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img21.png",
+      "sha256": "89a279d98bcc756b9bc0875b6b53a5e7606efcea88cb10ccbbbfa6e39344b213",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img22.png",
+      "sha256": "619f0d85ddc043302974c3b6b742c115d15d6b60e555d3f6e49d2f088bf47f7a",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img23.png",
+      "sha256": "c7a1d6beebc014fde7de81896a4adcde2c7e98647fb52acb80e24378db98bb12",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img24.png",
+      "sha256": "531ac6bcc35cbad109072f9a3939d08f07351e43f1c94e6eeaf096458efc9f68",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img25.png",
+      "sha256": "9bed8c331ace5f8012ce5007efd63739d4a2b9f417f5d1a6e2386db6afe5d573",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img26.png",
+      "sha256": "85ddfa255b1723e98e9bd7f2fab11d86b49a9a8bec43f7ac833dbe50c1f51efb",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img27.png",
+      "sha256": "d47d6c81adc6461e52ea4bc398083784e69248183a32f863a9294d78abc437eb",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img28.png",
+      "sha256": "a50c735794fbe0dc4cbe0a8e398835469d775f5f014956428c327a638b4baf69",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img29.png",
+      "sha256": "1d4076c08e4978bfcae17cb94885520d03a362048179f2355730d7daffa70cbb",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img30.png",
+      "sha256": "c3e97aa1f8cf5480182da9242e87be69087c2b799a50354becf9174c108104ab",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img31.png",
+      "sha256": "ba691c4191fbf6ae52205a1dfdf2036f2d6a7a0669ae7e04bb0b3d8430ade49d",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img32.png",
+      "sha256": "11f10b5ef50f79e22795c8b2b83eff3f9e8fa188ec44ea2c0effe792d36af9cd",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img33.png",
+      "sha256": "e7f26bd635733b078d0163f714800da7e7ca5ae2b00680e325a8c4266815e176",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img34.png",
+      "sha256": "ea1c604b7cec5ec8f66b83ac01e7ff936d31adc75ce7f926c92c81a55bee7233",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img35.png",
+      "sha256": "8ac1f7881940d9aa211f8a36aafed6bed9fbe32140fb8dfe8d85312942a83142",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img36.png",
+      "sha256": "0b4befffd52709aad64579cbf66e767b68babf4480b2a42be194e9dabedf8483",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img37.png",
+      "sha256": "cef11a9bca7ce1effcf21981462ddb92cec962f9b8c6b2785e267c04a60f291f",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img38.png",
+      "sha256": "a2a20c6e916e705d85d73b9998076785d4b4d8c7491f04c1f1e4ccaf2e06ac96",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img39.png",
+      "sha256": "ac5c6095181f6c11138262885b5260688fecc11fc5462721bada8cf30734cdfa",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img40.png",
+      "sha256": "c752f860036105c6a8ad7abaa254326c1c8279b5066a4f63d977e0ca42dc9c3b",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img41.png",
+      "sha256": "c6cf795a6a5e74f2325dc43b40015b47616095c4ef85a55d38aa7a9b25579c80",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img42.png",
+      "sha256": "d520c978e4dc298369cfdcbffe604cb718f9d43e1c8d43d50a356ba9166723fb",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img43.png",
+      "sha256": "1b336ef7600ce2f32db3b59c52b7a86c4dd0e2d00510ad40e41356138d3b1b82",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img44.png",
+      "sha256": "efa12614593df5b87dd715c312288cbadc24cf72de46f92ab645a0b64c1856b0",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img45.png",
+      "sha256": "566cbbc9b0e85f1dbc0f1f795a0233c5a6c6a096e0e99712736e2ad1c03501b6",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img46.png",
+      "sha256": "6753fd8ebf5104b051136b0f1632e755f2e8fd62c4cb1405d0d6fc686ea65343",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30651400536727/img47.png",
+      "sha256": "2f0498c6a7cb2718e29f9b1092a269c2be8d9ebde01a400e3399c515083bafed",
+      "depth": "close_view",
+      "note": "Direct sponsorship product and package setup: editable descriptions, booking copy, frequency and assets; hosted storefront publishes list size/open/click stats and contact address. Price minus flat $10 fee plus Stripe fees (img44); inventory visible is not sold revenue. Example weekly setup and monthly listing differ; storefront $10K primary-ad example differs from $100 builder demo."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img01.png",
+      "sha256": "cf164b9e0fcf163dca861f2861f504abf24a1da3e04cc6383dcaec3280bdd029",
+      "depth": "close_view",
+      "note": "Paid recommendation auto-accept setup explicitly trades subscriber quality against growth speed; illustrative Moderate growth is paired with 0% publisher access. No realized growth or engagement result shown."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img02.png",
+      "sha256": "f9679006f23b6bc8147c637bd420cc6ceaad08799b2850a8162cf12d485dfbc2",
+      "depth": "close_view",
+      "note": "Paid recommendation auto-accept setup explicitly trades subscriber quality against growth speed; illustrative Moderate growth is paired with 0% publisher access. No realized growth or engagement result shown."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img03.png",
+      "sha256": "3dbf90a4456d0d1a4c07e9f7d49c65991ac673633f7d1988ba7bdf011ac78163",
+      "depth": "close_view",
+      "note": "Paid recommendation auto-accept setup explicitly trades subscriber quality against growth speed; illustrative Moderate growth is paired with 0% publisher access. No realized growth or engagement result shown."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img04.png",
+      "sha256": "b4e45b6c89f1a3030d5e12d1f8ba377ead20f4c5776670745084b3701c4f052b",
+      "depth": "close_view",
+      "note": "Paid recommendation auto-accept setup explicitly trades subscriber quality against growth speed; illustrative Moderate growth is paired with 0% publisher access. No realized growth or engagement result shown."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img05.png",
+      "sha256": "ac8840182640b26109d43822b17572cd0d5d32f35d413fb987433de8bca46968",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img06.png",
+      "sha256": "ac8840182640b26109d43822b17572cd0d5d32f35d413fb987433de8bca46968",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img07.png",
+      "sha256": "811036b0b27f30f9719c840b6377455ac687c7443e429cac9d643f829da42edc",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img08.png",
+      "sha256": "a8e2ceaa09714aef9cd9374c7278338f53510391ff683a27abfdaa9fb105cbc3",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img09.png",
+      "sha256": "ec20694c957320c6ebc7f2dd3004ea85f61adcf97921f094fd8f6b4ccbac6b1f",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img10.png",
+      "sha256": "dffaf4291e799f01ca311195d8fa9590b5b0cba38a396be8e8303854f462af4e",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img11.png",
+      "sha256": "2aae48bf12ac5d78fac1caa3da9a60260af1311433c04f447f422ac16566f8c0",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img12.png",
+      "sha256": "d5d7980b6db3745b30cc895dcfd1739aab1c7c14357e18ce944321e1a3aa1ec9",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img13.png",
+      "sha256": "c3796a207fda1aabca7e535c7b5a92169aafa31e058540aa4f01de65e9095110",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img14.png",
+      "sha256": "31fd9df63925d488f10cadc447a8bc31ffb9f0a42c6296bf7a5b95bf1d864b11",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img15.png",
+      "sha256": "b2ac9c0181cfb1aca1ccd9bf003f2459d0bd2676a85ced2b25fadb60e68f4519",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img16.png",
+      "sha256": "fb7679c4803ba50571b22ae5c1359341f67c0a01b0dbd5214e587daff0525a28",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img17.png",
+      "sha256": "f77973406e3db374217ef114987208e64e22817598f8b0c40aa6f6fd4325aa52",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30775009360535/img18.png",
+      "sha256": "c803153aca91af066574d1738491c48c35218bff1c2730227531afd75c598212",
+      "depth": "close_view",
+      "note": "Recommendation controls: auto-accept applies to current and future matching applications; auto-deposit capped once per chosen period, Stripe card required; auto-pause uses open-rate threshold after minimum 100 subscribers and applies current/future paid partners. Open proxy does not establish revenue/retention. img06 near-blank corner."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img01.png",
+      "sha256": "8433e8f0811445152bd89beffbf7b54efcb1821799ef7e678444be494c2ce215",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img02.png",
+      "sha256": "0b3618849629f4e4b7185d77f4cc450c620ba37ed0f7be8bccbdce768b757a6c",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img03.png",
+      "sha256": "0e65d230449f8c72ae61a99bee05bc83092ee47865b51117e981f0f9dacea9e9",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img04.png",
+      "sha256": "d88e59547d3ae161edbf8f4112e37f03108ba5b26b76c10d463af720468df2ee",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img05.png",
+      "sha256": "f5442c3885bc8c118c4aa97779886b03dcb49489f6abc8bef0b56ee2531318eb",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img06.png",
+      "sha256": "8433e8f0811445152bd89beffbf7b54efcb1821799ef7e678444be494c2ce215",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img07.png",
+      "sha256": "eae8c81cbf095f10ffa90a8704369b12db0371c60f726cb9393d80cbade8c6d4",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img08.png",
+      "sha256": "8433e8f0811445152bd89beffbf7b54efcb1821799ef7e678444be494c2ce215",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img09.png",
+      "sha256": "2c5b01c2302f678919cb68d1a0dddb5572abc3cfb83625a6411195154d263e3d",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img10.png",
+      "sha256": "75763178fbfef1cc64272ab041e09ca0a156f22cbf941cb26dbfb1e5446c00a5",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img11.png",
+      "sha256": "35e9033953390796003f457c023b7414453ecc0965aadff1b035a2674958d467",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img12.png",
+      "sha256": "032689d51415cf47be5289c410ff66e450e57408529d3e053cdc0c6ffd67834e",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img13.png",
+      "sha256": "7e500592266ec5dee291432be4234fb37a2200a68d53912a09f5e4eb66e01375",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img14.png",
+      "sha256": "64ff22c96ca62a0d9e0d77b32b5d750145fd63778f449a0f3c4b312a4b3ae272",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img15.png",
+      "sha256": "ba6989a97040490627911d14fa1c327c6f4e4966017e880a88b03115e3a568e2",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img16.png",
+      "sha256": "f74710e1bd8cf9fb2a8e98860ca7264e168a2c6b8268cc0fb7f802b24f0b1cae",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img17.png",
+      "sha256": "edb54eb92957fa2d93ade91f19b8f0e00d080f46f040bd983a28512068b6c7f3",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img18.png",
+      "sha256": "cc5722255bf297cad046d85276d5786acecd1653366e6af7185811749703f3e2",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img19.png",
+      "sha256": "35e9033953390796003f457c023b7414453ecc0965aadff1b035a2674958d467",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img20.png",
+      "sha256": "032689d51415cf47be5289c410ff66e450e57408529d3e053cdc0c6ffd67834e",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img21.png",
+      "sha256": "62d93ac8614ac85b31f9dd55dd747294b3011d58261d7b171eb8500779bac680",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img22.png",
+      "sha256": "64ff22c96ca62a0d9e0d77b32b5d750145fd63778f449a0f3c4b312a4b3ae272",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img23.png",
+      "sha256": "a4a79dacbfd5e2fb95098d36ec2358717e76ee39c513b0ed1e139e2253e1203f",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img24.png",
+      "sha256": "0366302bd6099639feaa49c646f3a15ca0b7e14cf3c74c7c852fc9b6d65024cc",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30974963947031/img25.png",
+      "sha256": "64ff22c96ca62a0d9e0d77b32b5d750145fd63778f449a0f3c4b312a4b3ae272",
+      "depth": "close_view",
+      "note": "Post template creation/use/edit/rename/default/duplicate-to-publications and save-post-as-template flows. Template stores audience channel/tier/segments. Tiny template sample text not fully legible; no performance outcome."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img01.png",
+      "sha256": "edbe61890f3ef61e632e85ed20cbeaac15ac05579ca0ad1ee2cae188ff4b9f6b",
+      "depth": "close_view",
+      "note": "Historical dashboard Ad Network preference prompt says best effort to bring right advertisers, no fill guarantee."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img02.png",
+      "sha256": "c13ae06fa9f5434559c09d1a4e62199d0648baae95543530e847e28efeb7ad09",
+      "depth": "close_view",
+      "note": "Ad Network preferences include tags, frequency, advertiser exclusions/requests, current monetization and format/pricing preferences, plus opt-out. Best-effort matching wording. img04 has $50M flat-rate example: do not use as market-rate evidence."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img03.png",
+      "sha256": "857509ff1cfb3b302a65426b371141cbc995425ee8624250adf859c4c0f163ac",
+      "depth": "close_view",
+      "note": "Ad Network preferences include tags, frequency, advertiser exclusions/requests, current monetization and format/pricing preferences, plus opt-out. Best-effort matching wording. img04 has $50M flat-rate example: do not use as market-rate evidence."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img04.png",
+      "sha256": "03f3e17f29083d14fafb64002a231e0f9cfeda203ad9279b4371c1cd46ebc2ad",
+      "depth": "close_view",
+      "note": "Ad Network preferences include tags, frequency, advertiser exclusions/requests, current monetization and format/pricing preferences, plus opt-out. Best-effort matching wording. img04 has $50M flat-rate example: do not use as market-rate evidence."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img05.png",
+      "sha256": "bc2f8f266e2106c7e2fcf597c7576cceffc1255a539439b9c5c1dd1f31a3e8a3",
+      "depth": "close_view",
+      "note": "Ad Network preferences include tags, frequency, advertiser exclusions/requests, current monetization and format/pricing preferences, plus opt-out. Best-effort matching wording. img04 has $50M flat-rate example: do not use as market-rate evidence."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img06.png",
+      "sha256": "27b00376d585833ebec2b454d5f1cd7e1ee9a38104d618ac67d6ed394647f114",
+      "depth": "close_view",
+      "note": "Ad Network preferences include tags, frequency, advertiser exclusions/requests, current monetization and format/pricing preferences, plus opt-out. Best-effort matching wording. img04 has $50M flat-rate example: do not use as market-rate evidence."
+    },
+    {
+      "path": "archive/raw/product/articles/30982364411159/img07.png",
+      "sha256": "96a23218578353dc6b3d74e9d884ec8c1af9860c9133c6c6f14294395138fb16",
+      "depth": "close_view",
+      "note": "Ad Network preferences include tags, frequency, advertiser exclusions/requests, current monetization and format/pricing preferences, plus opt-out. Best-effort matching wording. img04 has $50M flat-rate example: do not use as market-rate evidence."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img01.png",
+      "sha256": "a83f2287d9e223e084730b3e700a74128a81ae93e20599027ba8a1ba5f4ff859",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img02.png",
+      "sha256": "45a38fe1f8b82b7329cc61a6404f893378305a1646a3bad1df576e599fe15f90",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img03.png",
+      "sha256": "6b4bee983b6505f5563655d440bc6c1819f4fcb7e1470dbc5ee0e10588dc6c4c",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img04.png",
+      "sha256": "73227de7143d4a3a7c911968cabdc5fa706292f7295f67d217efe15b860e56cf",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img05.png",
+      "sha256": "1e7f4476cd125dc6dae53447e752e94007fed93c1f793217e1278ac254414537",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img06.png",
+      "sha256": "6b1f3a684ac60f2fe07e05ca5e94b5cb2202f2e954a231b38827a1c0439855fe",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img07.png",
+      "sha256": "ee5053a72d9504bee241d3b16fc557c3a0384c6e19a77a8efb0c2c62486f7e56",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img08.png",
+      "sha256": "88ffa046d75db94cd13d377eac392bca28a0a2ad3c10719a677d8eaadec278e8",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img09.png",
+      "sha256": "f996f9d83b081f3a4cdf9a597eb69598dab22dd7cdbd52be7549f455af6a9c1b",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img10.png",
+      "sha256": "62225f9a3b8a41d4edada3e47b8530ecb734478d27daecb9519cf1458006e74c",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31258673154455/img11.png",
+      "sha256": "35861e76a8bd77e8e674afbf31cf8b6e6db248562f030a348b1c7e0996bae642",
+      "depth": "close_view",
+      "note": "Post style controls, basic and advanced: colors, typography, margin/padding/border, header/body/widgets/footer and custom footer content. UI capability only, not engagement uplift."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img01.png",
+      "sha256": "89075206d1e1d75e1f88492ffe06b41d0a9381ed9b12f5f2be0eb23ef29381ba",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img02.png",
+      "sha256": "d6968ad572f1691e1a64abb345a354402336ab0e2545ff6dca6c8ee33bb4f7aa",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img03.png",
+      "sha256": "550c78a948dd02cf028ad1e0c8b9e3139c107ffa9fe864f6be1a1a08c840f745",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img04.png",
+      "sha256": "420ccf3e2d274b8309ee5ceedd022db4bb860d9868b4e27cb50835111c920237",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img05.png",
+      "sha256": "1d9bcca300fdee961520f7035d6082ce97b4a1e6b26e8f7545653771f0355804",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img06.png",
+      "sha256": "c16a140b0181e45d77832206c801ea46e6579229277b3894a78f1b66bf3cc2d7",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img07.png",
+      "sha256": "48dbafc5e19ad9f20df9fe6cf4794266b55e785290117b33a178ce4d811e5636",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img08.png",
+      "sha256": "690a3a546a2aacfa7be064f7cac80df15004954f4959d1c56c1b8d0efad1e65e",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img09.png",
+      "sha256": "92ab5f7bbd077f520e7a83753e63f4a33910964a2ba2be0d56bc7e0d789ebea0",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img10.png",
+      "sha256": "1335eeb8a5aa0ac955f39ace6f46e79440b17ae8544a5e75f7b65441d9812b86",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img11.png",
+      "sha256": "664a84c1cabcfb609c01e0229b214858f5458d305c90a850a929c126040a9cf2",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img12.png",
+      "sha256": "65d862bd9d71f3c215f559a825060e5ca55356ba7b5a9eee05e6e03f4216c052",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img13.png",
+      "sha256": "098b0b4d058883209dba8646098b8d24319cde02a5fcffd3c825cceca9b92e70",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img14.png",
+      "sha256": "35fed9da61bfc81857a34cc6733ce5c4e2edd5c5ec2949a29fd8217ccd6dea82",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img15.png",
+      "sha256": "3692dc703eed41c6192eeed2a43dd045e211451143c486622e2aa7ebf171e71e",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img16.png",
+      "sha256": "56c397f8de3e3359fb3f812530d4806187c0dc7b0b125c81e8077034bf0c2795",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img17.png",
+      "sha256": "5b12af0d93a5915bf7f127a30f22cb6fd0fa8a708d39babe665550742ec51855",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img18.png",
+      "sha256": "2afd72bb1f491bd419bc247bac5f9c515542d1097959c0fa21baa4711ecc1834",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img19.png",
+      "sha256": "7aafbc7739373de93e4dabf4ad0ecb552669caffbdb67b6d3d9035bc62d29005",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img20.png",
+      "sha256": "4d9f287bdbb5ce6d0b8566f5c45c46611c50c4fdfea8f21ac04cdf8d62598ea4",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img21.png",
+      "sha256": "7d152e2d951d2f609341c451a74b92eddad8173423930124f7bb306342284d37",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img22.png",
+      "sha256": "80fd9a77d5ccbb34e61f6c77702011c5c585c2b13a65b60646b48089953cb4a3",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img23.png",
+      "sha256": "d6c2b14cf221aa2dd71d58560dc29f572f6465f8415f61f321308d8f80f17f82",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img24.png",
+      "sha256": "efa63c7be523f59f9b4cb693997e76f082b35d1c8a6c1e05400ef866261ba83a",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img25.png",
+      "sha256": "65667afbdd183b84cd97c69df87017a5dea04b2c7a0f34b72db4f68997bd0eb4",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img26.png",
+      "sha256": "5a34763cd8d7a76db06375ad7586e02fda62fcb97542795d2659ba2b4c27e94a",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649457623319/img27.png",
+      "sha256": "d7824236a471cb1d880eb675673bf79df15c86ecf84976945884121bcfbe917e",
+      "depth": "close_view",
+      "note": "Direct sponsorship proposal/partner/contact/date/price/preview/accept/update flow. $360 gross minus $10 flat service and $10.74 estimated Stripe = $339.26; example names explicitly Fake company/Testing. Card hold before approval; escrow until all ads publish. Builder May19 versus preview May18 (and Apr21 vs Apr20) one-day mismatch, cause unknown; not confirmed live bug. Copy link to manually share by email."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img01.png",
+      "sha256": "83c944ff231112feb90a7c504efa98ee7085c47182c58240eb191496c2b00483",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner CRUD: records auto-created from storefront requests or added manually, with required company/contact fields and logo field (required-marker differs across screenshots). No partner outreach performed."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img02.png",
+      "sha256": "70a8af31cd221017f8cce7093defa6fbb7b1281a6994ea40654266b53b6af240",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner CRUD: records auto-created from storefront requests or added manually, with required company/contact fields and logo field (required-marker differs across screenshots). No partner outreach performed."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img03.png",
+      "sha256": "4f53f506b943772ce5ca8353314f88ca1ce5877619c93b4001406c6b29405fbb",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner CRUD: records auto-created from storefront requests or added manually, with required company/contact fields and logo field (required-marker differs across screenshots). No partner outreach performed."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img04.png",
+      "sha256": "36f5d533d50b11338271fd1d78048abc263a7af5d06319d646bdcbf665734dc0",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner CRUD: records auto-created from storefront requests or added manually, with required company/contact fields and logo field (required-marker differs across screenshots). No partner outreach performed."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img05.png",
+      "sha256": "020b9233729c2b95c137d19827d3c939ff7ca487c95faaf1a7e120f4cd759a32",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img06.png",
+      "sha256": "6f6723366399273abb5dae1744245a6327aacd1bb7ff4e98dcbbc42ebd5657b6",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img07.png",
+      "sha256": "18adba2eac3721776261c29353c673ed693b68a84f18d5831db6a34e0e003851",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img08.png",
+      "sha256": "582ca6253f411101a72f9eef1b81f1c2463934de2b7ff25753cadca09a0ac4d8",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img09.png",
+      "sha256": "24db5534c8200f00b736fca55c6445f6b94dd0eb7e07211d3bf4e145d4980540",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img10.png",
+      "sha256": "329fd5baa6caa4847927dc33351c997556eee8f43a600385556fbeecffdeb4a1",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img11.png",
+      "sha256": "68818682e0cf3f5ad6f265d8c17f7930421b3fa1b2550a0dce37d1e7c0fd160a",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img12.png",
+      "sha256": "de122feea0116c462528ba5b93143dec2d9029796badecdd9f3b4cc0b9e94688",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img13.png",
+      "sha256": "1ef68d434694df38abc3a54604379ac4ef7d3d44131f6a3cb1017fb3e32d7628",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img14.png",
+      "sha256": "c108127607d149316667445d90f030ce43f3fd67b0cbc21da3629f26b7d232d0",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img15.png",
+      "sha256": "487703eba098cf819a85f4d95fa03657943fe124cefef09c398439b1626c0d33",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img16.png",
+      "sha256": "b2c94ee022d9c7dbcd16dc088fc687fb69c807c511dc61af768700844a56d83a",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31649835840919/img17.png",
+      "sha256": "3c49de35d81ac02312967f256dce4f6baca742c80bd87adc1446ca7ef339d772",
+      "depth": "close_view",
+      "note": "Direct sponsorship partner details/contact/edit/archive/unarchive. Demo records and zero revenue; img13 shows pending $400 proposal while total revenue remains zero. Logo required marker differs across captures, cannot establish universal validation rule."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img01.png",
+      "sha256": "11f10b5ef50f79e22795c8b2b83eff3f9e8fa188ec44ea2c0effe792d36af9cd",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img02.png",
+      "sha256": "ea1c604b7cec5ec8f66b83ac01e7ff936d31adc75ce7f926c92c81a55bee7233",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img03.png",
+      "sha256": "8ac1f7881940d9aa211f8a36aafed6bed9fbe32140fb8dfe8d85312942a83142",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img04.png",
+      "sha256": "a2f6913aa45a748ad3b6eddb266e2e8c2982522864e5805aedfc99b3f0af1b9c",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img05.png",
+      "sha256": "371be264e973e9d2e7ae7a6c6a8b5cb7381279630d44e37e7c19995854d40339",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img06.png",
+      "sha256": "41ec91bb34535dcea1909c6c970e470d8604989c7f29e8d04623af7983b2f5c4",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img07.png",
+      "sha256": "deaedf38a37b29a634cd74b4722b2e365622f62239e43d3d4f10fba92849faf1",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/31674987552535/img08.png",
+      "sha256": "b71050bc2cfec4fbd749744c84b34c180e19f801c9c19d6af7c5a1fa774489f6",
+      "depth": "close_view",
+      "note": "Storefront and sponsorship cancellation/completion/report. Full $200 refund leaves $6.10 Stripe cost debited; partial $50 refund example returns $133.90 after remaining ads publish. Completed $150 price minus $10 fee minus $4.65 Stripe = $135.35 wallet payout. Report impressions combines email unique opens and web views, not necessarily deduplicated people; sample all four are web views."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img01.png",
+      "sha256": "1bbb58523e7d8902fef9be33797b732bab0c6815bb6bd1edededcb24e13bf727",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img02.png",
+      "sha256": "d038d1245fd51a4c158fabaec1aa7bd91f60f7ef4a1327807656579b312bdddd",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img03.png",
+      "sha256": "d74311b613a1df6ef32d394e81dad6c68da400d449756592c653e06b56014c3c",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img04.png",
+      "sha256": "0c6396718d93f3c0c2a3aadc4ac76b57192fc4b7adbbca8a08c0c51b9631fca0",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img05.png",
+      "sha256": "790c454ddfcc7a5bf0012e98d946612226dd2b52be52d447bb1efe36d8385596",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img06.png",
+      "sha256": "47ed10f6ee0113fd5123750d7fe5290bcba1d56b342e8880581877c3b574f277",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32057514798231/img07.png",
+      "sha256": "a657204e52f1dbb206f4dc1d7a463a4410da6d1fbc16b8d66821dfd24c9d9834",
+      "depth": "close_view",
+      "note": "Unsubscribe/footer versus account profile deletion controls. Workspace owner must transfer/delete workspace before profile deletion; explicit DELETE plus confirmation, irreversible warning. 2FA shown, no live changes made."
+    },
+    {
+      "path": "archive/raw/product/articles/32701518762775/img01.png",
+      "sha256": "2745541473a08ed2fbfe78934d1251133ddce16e295d77c5843081f6d1ff07e0",
+      "depth": "close_view",
+      "note": "Partner Program Vision dashboard: historical 50% commission for 12 months, 14-day trial and 20% off three months; selected 556 visitors/30 leads/5 conversions/$2532.56 commissions not representative funnel. Monthly $79 vs annual $1257.60 different billing periods and potentially list sizes, not comparable ARPU."
+    },
+    {
+      "path": "archive/raw/product/articles/32701518762775/img02.png",
+      "sha256": "d85be6e46d4a2a0ef772d6c322257fb5393b49eb272629d795c56d916e8daa2b",
+      "depth": "close_view",
+      "note": "Partner Program Vision dashboard: historical 50% commission for 12 months, 14-day trial and 20% off three months; selected 556 visitors/30 leads/5 conversions/$2532.56 commissions not representative funnel. Monthly $79 vs annual $1257.60 different billing periods and potentially list sizes, not comparable ARPU."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img01.png",
+      "sha256": "78c388b498e3bacea21942e37bd3a55db38b0ceeb784a16effecad85b92c0cd9",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img02.png",
+      "sha256": "a02f02f0863436092745ba0449da48e118bb25b55fa45bff02758c8d7c284971",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img03.png",
+      "sha256": "80952137153194e26996642592188d2d462b2163f5d1ee3470cf35b69cbad455",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img04.png",
+      "sha256": "78bd4ce7d1bacf314eadb96418755452aa367ac489046dad7f2690e21eebd298",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img05.png",
+      "sha256": "d102e599f916a433a3a7b71fc10cf56f7127ae24d7b960261e57afc63f56d41a",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img06.png",
+      "sha256": "0a1dca46d19b099b5218325d309e9740f8c7baf6aab96995026aef7bf0b5a95e",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img07.png",
+      "sha256": "1aa09e8896ad05fad8893718f0e09d58e7f8b6e454301814fe21df09e1445dc8",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img08.png",
+      "sha256": "d020788c185a07a4e7119d5fb05e5f17198e9b8d4d3ec2d6c412a93136af0134",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    },
+    {
+      "path": "archive/raw/product/articles/32747448031255/img09.png",
+      "sha256": "9b7605e2aaffcdbb41178a0fe017523fcff8d9e3336dd2775f070f17dea12cc5",
+      "depth": "close_view",
+      "note": "Review/publish/share and AI Social Helper: six network share controls; purpose/tone/platform generation, editable/copy result and explicit Share button. Output partly scrolled; unseen generated copy not read. No autonomous posting or actual traffic improvement demonstrated."
+    }
+  ],
+  "completed_count": 231,
+  "queue_count": 231
+}

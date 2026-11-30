@@ -1,6 +1,6 @@
 # What the screenshots add to the text
 
-Reviewed November 30, 2026. These are observations of archived images, not a current live usability study. A help article's edit date does not date its screenshots. Blurred identities and cropped content cannot be recovered. The [visual receipt](../../archive/process/audit-visual-coverage.json) lists the actual images examined individually. Confidence is high about the visible controls, while user comprehension and business impact remain unmeasured.
+Reviewed November 30, 2026. These are observations of archived images, not a current live usability study. A help article's edit date does not date its screenshots. Blurred identities and cropped content cannot be recovered. The [coverage report](COVERAGE.md) aggregates the individual-image receipts across reviewers. Confidence is high about the visible controls, while user comprehension and business impact remain unmeasured.
 
 ## Publishing: action labels and separate states
 
@@ -44,6 +44,38 @@ An automation analytics screenshot labels 16.31% as CTR, alongside 15,617 unique
 
 The automation interface explicitly says **Completed subscribers** includes subscribers who exited because conditions were not met, and may include email sent but not delivered. Thus, completion alone is not evidence of an email reaching a recipient. The interface already offers a link to email analytics for the distinction. Sources: [email-step completion](../../archive/raw/product/articles/37117281443351/img11.png), [delay-step completion](../../archive/raw/product/articles/37117281443351/img14.png).
 
+A second screenshot labels 0.97% as Click Through Rate with 1,440 unique clicks and 148,103 unique opens. Again the displayed number matches clicks divided by opens; dividing by the 378,752 delivered emails gives about 0.38%. This reinforces the need for an explicit denominator when comparing beehiiv metrics with industry reports. Source: [post analytics](../../archive/raw/product/articles/38340775067415/img05.png).
+
+The subscriber cohort table defines active as at least one open or click in a given month without unsubscribing that month. That is monthly measured engagement, not proof of continuous retention, actual human readership, or retained creator payment. Several rows rise after month zero; the image supplies no cohort sizes or experiment assignment. Source: [cohort definition](../../archive/raw/product/articles/38340775067415/img07.png).
+
+Dynamic-content preview already supports a specific subscriber or selected conditions and warns when a selection asks for both free and paid status. A proposal for audience-specific preview or contradictory-selection warnings must explain its additional value. Sources: [preview controls](../../archive/raw/product/articles/37679600724375/img11.png), [conflicting selection warning](../../archive/raw/product/articles/37679600724375/img12.png).
+
+## Preview, publishing and downstream availability
+
+The website builder offers a draft-site preview, but its dynamic-post preview explicitly excludes draft posts and permits only published posts. This is a specific boundary between two existing preview capabilities. It suggests a useful first-publisher comprehension question: can someone confidently check their first unpublished post within their intended site design? It does not establish that ordinary post preview is missing, that publication is required for every preview, or that this boundary causes abandonment. Sources: [draft-site preview](../../archive/raw/product/articles/41662013195415/img03.png), [published-post restriction](../../archive/raw/product/articles/41662013195415/img04.png), [earlier example](../../archive/raw/product/articles/38837333313559/img14.png).
+
+Podcast setup can accept a publish or schedule instruction while uploaded audio is still processing; the screen says publication will wait for processing to finish. A custom display date is also separate from actual publication. Thus, a publisher's accepted instruction, a public episode and successful distribution are separate milestones. Sources: [processing state](../../archive/raw/product/articles/39459323549591/img11.png), [display date](../../archive/raw/product/articles/39459323549591/img09.png).
+
+The webinar test invitation explicitly does not buy a seat, and a recording can be converted directly to a digital product. Copying a custom website into a default page includes an option to preserve the old page as a new custom page. These are existing test, reuse and recovery mechanisms to consider before proposing new ones. Sources: [test invitation](../../archive/raw/product/articles/39972846379927/img13.png), [recording reuse](../../archive/raw/product/articles/39972846379927/img20.png), [page preservation](../../archive/raw/product/articles/40639483362711/img04.png).
+
+## Integration is a sequence, not a logo
+
+The ManyChat walkthrough shows separate app installation, API/publication configuration, flow construction, preview and setting the flow live. The installation-success screen itself asks the user to configure settings before starting. Connection success therefore cannot stand in for a functioning subscriber-acquisition flow. Sources: [installation success](../../archive/raw/product/articles/40783416502807/img09.png), [configuration](../../archive/raw/product/articles/40783416502807/img10.png), [flow preview and live action](../../archive/raw/product/articles/40783416502807/img19.png).
+
+Newsletter-list migration has explicit temporary syncing from a custom field, selected internal entry-point updates, and a separate acknowledgment that API, Zapier and Make integrations need manual changes. This supplies concrete implementation boundaries for a migration hypothesis. The interface already explains them; comprehension, failure incidence and the benefit of additional guidance still need evidence. Sources: [temporary sync](../../archive/raw/product/articles/41827440725783/img05.png), [entry-point review](../../archive/raw/product/articles/41827440725783/img06.png), [external acknowledgment](../../archive/raw/product/articles/41827440725783/img07.png).
+
+LinkedIn capability sharing is explicitly summarized by beehiiv from app usage, with unlocked skills, recalculation and a user selection. It should not be presented as an independent assessment of expertise. Source: [capability provenance](../../archive/raw/product/articles/41298215895319/img09.png).
+
+Group subscriptions also separate purchased seats, invitations and active members. The example has 30 seats available before anyone accepts; removing a member ends access immediately, while reducing paid seat capacity takes effect at renewal. An expansion analysis must specify which of those populations it measures. Sources: [available seats](../../archive/raw/product/articles/41479441846423/img01.png), [immediate member removal](../../archive/raw/product/articles/41479441846423/img09.png), [capacity reduction at renewal](../../archive/raw/product/articles/41479441846423/img11.png).
+
+## Additional safeguards and measurement distinctions
+
+Mailchimp migration shows three contacts but only two email subscribers, followed by an explicit consent constraint on importing the CSV. Its content importer also excludes campaigns created with the Legacy Email Builder. Contact count, consented audience, imported content and an operational publication are separate migration milestones. Sources: [contacts](../../archive/raw/product/articles/19592149829399/img02.png), [import constraint](../../archive/raw/product/articles/19592149829399/img06.png), [legacy-content restriction](../../archive/raw/product/articles/19592149829399/img15.png).
+
+An automation's enrollment action already warns that it bypasses the destination automation's triggers and conditions. Another screen totals completions across current and previous versions; that combined count cannot measure the current version's effect. A custom-field action writing `paid_subscriber` into a free-subscriber field is a text update, not evidence of a billing conversion. Sources: [enrollment action](../../archive/raw/product/articles/18743686099991/img15.png), [version totals](../../archive/raw/product/articles/18743686099991/img14.png), [custom-field action](../../archive/raw/product/articles/16681141352343/img02.png).
+
+The website AI assistant already exposes **Auto-apply** and **Review first**, plus structured feedback on responses. This is evidence against proposing human review as an entirely absent capability. It does not establish the default for every account, how often users review, or whether an accepted edit improves the completed website. Sources: [review settings](../../archive/raw/product/articles/36309935373591/img03.png), [response feedback](../../archive/raw/product/articles/36309935373591/img05.png).
+
 ## Bottom line
 
-The screenshots make several research questions concrete: understanding immediate publication, distinguishing accepted imports from usable recipients, and recognizing existing inline controls. They support more precise observation and instrumentation questions, while leaving current behavior, incidence and conversion effects unresolved.
+The screenshots make several research questions concrete: understanding immediate publication, distinguishing accepted imports from usable recipients, and recognizing existing inline setup and AI-review controls. They support more precise observation and instrumentation questions, while leaving current behavior, incidence and conversion effects unresolved.

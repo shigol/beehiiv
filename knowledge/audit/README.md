@@ -2,7 +2,7 @@
 
 This audit began on 30 November 2026 to make the repository dependable for Eugene’s beehiiv Growth PM hiring project. It challenges earlier research, checks important claims against their sources, and records what remains unknown. GitHub is the shared source of truth. [AGENTS.md](../../AGENTS.md) and [CLAUDE.md](../../CLAUDE.md) make these corrections part of project startup for future work.
 
-Start with [BRIEF.md](../../BRIEF.md). Use the audit below when a claim affects prioritization, a business case or the interview story. [COVERAGE.md](COVERAGE.md) is the authority on review depth: inventory and original Markdown reading are complete, while individual image inspection and remaining machine-artifact review are still in progress. No claim is made that every file or image has been read several times.
+Start with [BRIEF.md](../../BRIEF.md). Use the audit below when a claim affects prioritization, a business case or the interview story. [COVERAGE.md](COVERAGE.md) is the authority on review depth: all 1,899 original Markdown files were read, all 3,419 saved images individually inspected, and the four-page case PDF read and visually checked. Structured-artifact, legibility and linked-media limits remain explicit. No claim is made that every file or image has been read several times.
 
 ## Findings that change decisions
 
@@ -77,4 +77,4 @@ The [next-work list](NEXT.md) prioritizes evidence that can change a decision. T
 
 ## Bottom line
 
-Trust comes from traceable claims, visible uncertainty and willingness to revise a conclusion. This repository now has a shared audit layer so future work can build on the corrections instead of repeating the earlier overclaims.
+The captured text and image pass is complete, with explicit limits for machine payloads, unreadable details and linked media. This repository now has a shared audit layer so future work can build on the corrections instead of repeating the earlier overclaims.

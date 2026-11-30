@@ -30,8 +30,8 @@ Ran [check_product_capture.py](../../tools/audit/check_product_capture.py) with 
 
 Parsed all regular members of the compressed sitemap archive in memory, preserving the original archive. Read all 359 news records and four redirect bodies. Ordinary URL entries were counted and structurally inspected, not all read individually or visited. The archive remains explicitly partial in coverage.
 
-The second pass completed original Markdown reading and corrected additional source interpretation errors. Individual image review continues with per-file hashes and explicit acknowledgment only after display. New visual findings distinguish documented interface states from current production behavior.
+The text pass completed original Markdown reading and corrected additional source interpretation errors. The subsequent individual-image pass covers all 3,419 saved images, with version hashes and review receipts. New visual findings distinguish documented interface states from current production behavior. The final image-receipt check matched current SHA-256 hashes or the recorded baseline Git blobs; four older receipts received hashes only after verifying their files were unchanged from baseline.
 
 ## Bottom line
 
-The case arithmetic, corrected visuals and selected interactive controls have concrete verification. Source interpretation remains open to challenge, and incomplete archive review is explicitly tracked in [COVERAGE.md](COVERAGE.md).
+The case arithmetic, corrected visuals and selected interactive controls have concrete verification. All original Markdown and saved images have review receipts. Source interpretation remains open to challenge, and machine-payload, legibility and linked-media limits are explicitly tracked in [COVERAGE.md](COVERAGE.md).
