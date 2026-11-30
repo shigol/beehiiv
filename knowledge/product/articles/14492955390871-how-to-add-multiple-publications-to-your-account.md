@@ -28,4 +28,4 @@
 - Adding a second publication requires 3 fields and lands the user on General settings, not on a post editor.
 
 ## Insight lines
-- Creating a publication asks only name, one-line description and subdomain, then drops the user into General Info settings rather than the editor | onboarding | exploring | https://beehiivhelp.zendesk.com/hc/en-us/articles/14492955390871-How-to-add-multiple-publications-to-your-account | med
+- Adding another publication from an existing account asks name, description and subdomain, then opens General Info; this does not establish first-account signup behavior | onboarding | exploring | https://beehiivhelp.zendesk.com/hc/en-us/articles/14492955390871-How-to-add-multiple-publications-to-your-account | med

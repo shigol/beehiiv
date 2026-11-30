@@ -27,11 +27,11 @@
 - img06: Review page shows "Publish to Web Only" summary; a Schedule modal with "Schedule for later" and "Publish now" options and a Cancel / "Publish Now" confirm; top right button reads "Schedule".
 
 ## First-post relevance
-- Publishing a post takes a multi-page flow (Compose, Audience, Web, Review) plus a confirm modal; the Audience step forces an email/web decision.
+- The manual-migration example changes the destination to web-only and illustrates Compose, Audience, Web and Review. Direct Review navigation exists; the example is not a universal minimum path.
 - Web-only publish is available by unchecking all email options; default audience state is not stated in article text.
 - Article is aimed at migrating users, whose first post may be a backdated copy rather than new content.
 - Several manual items (authors, tags, thumbnail) are not carried by paste.
 
 ## Insight lines
 - Migrating users with unsupported source platforms can create their first beehiiv post by pasting old content and publishing web-only, so no email needs to go to subscribers | publish | migrating | https://beehiivhelp.zendesk.com/hc/en-us/articles/35440331244823-Manually-migrating-post-content-to-beehiiv | med
-- Publishing requires passing through four stepper pages (Compose, Audience, Web, Review) plus a Publish now/Schedule choice and confirm modal | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/35440331244823-Manually-migrating-post-content-to-beehiiv | high
+- The example illustrates four tabs (Compose, Audience, Web, Review), with a publishing dialog; it does not establish four mandatory visits because direct Review navigation exists | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/35440331244823-Manually-migrating-post-content-to-beehiiv | high

@@ -40,7 +40,7 @@
 - img17: Advanced settings is collapsible; field labelled "Custom display date (Eastern Daylight Time)" with placeholder "Click to select a date"; helper "By default, the publish date is displayed in the post."
 
 ## First-post relevance
-- Web tab is the 4th of 5 steps; the Web, Email and Audience steps are optional to edit but all sit between Compose and Review, so a first post passes through up to 5 screens before publishing.
+- Web is the fourth named tab for email-and-web posts. Audience, Email and Web settings can use defaults, and users can jump directly to Review; their position does not make them mandatory screen visits.
 - Many decisions are offered at once (slug, thumbnail, email capture, comments, SEO, AEO, visibility, date); article does not say which are required. Only Post URL carries a required asterisk in the screenshot.
 - Defaults visible: slug can sync from title, thumbnail falls back to publication default, display date defaults to publish date, comments "All subscribers" in example.
 - Plan gating: audio and AEO need Pro/Enterprise; Stocktwits needs integration; comments need publication-level enablement.

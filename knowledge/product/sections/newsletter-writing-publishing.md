@@ -28,7 +28,7 @@ First-post relevance:
 Paid-plan feature on the post builder Audience page to cap an email send to a random percentage/number of recipients and exclude recipients of past posts.
 
 First-post relevance:
-- None directly; an advanced, paid-plan send control on a page every email post passes through.
+- None directly; an advanced, paid-plan send control on the Audience tab, which users may skip visiting when defaults suffice.
 - Audience page defaults for a new publication: Email and web, all free subscribers selected, segment/exclude/limit toggles off, so a first post needs no decisions there.
 - Post flow is five steps (Compose, Audience, Email, Web, Review); publishing happens from Review.
 - Exclude list is empty for a new user (no published posts to pick).
@@ -39,7 +39,7 @@ First-post relevance:
 End-to-end walkthrough of the Visual Editor post flow (Compose, Audience, Email, Web, Review) from starting a draft to scheduling or publishing.
 
 First-post relevance:
-- Minimum path is 5 pages (Compose, Audience, Email, Web, Review); Next button walks them in order, though tabs can be jumped.
+- The email-and-web flow has five named tabs (Compose, Audience, Email, Web, Review). Next visits them in order, but users can jump directly to Review; five visits are not the minimum path (Review article 31813557023255).
 - Most fields are prefilled from the post title (subject line, URL slug, meta title), so only content is strictly required (per screenshots); required fields are marked with an asterisk (subject line, post URL).
 - On Review, the publish dialog defaults to "Pick a specific time" with Schedule disabled; "Publish now" is a second option, so publishing immediately requires choosing it.
 - Audience defaults to Email and web, with All free subscribers checked; a new user with zero or few subscribers sees counts (e.g., 5) and paid tiers at 0, and a paid tiers/segments choice appears even for new users.
@@ -53,7 +53,7 @@ Describes the Visual Editor's Compose page: header toolbar, slash menu blocks, i
 
 First-post relevance:
 - Post creation begins with selecting a newsletter template, then the editor opens on Compose; the template content in the example arrives pre-populated rather than blank.
-- Post flow has 5 stages (Compose, Audience, Email, Web, Review); Next moves through them in order, so publishing involves passing through multiple tabs.
+- Post flow offers five tabs (Compose, Audience, Email, Web, Review). Next follows their order, but users can jump directly to Review; not all tabs require a visit.
 - Title doubles as email subject and subtitle as preview text by default; author is auto-set; thumbnail defaults to publication logo; content tags optional. Few mandatory decisions on Compose itself.
 - Large slash menu (about 40 block types across 8 groups) and several AI entry points (AI writer, AI writing tools, Agent) are available on the canvas; new users face many options.
 - Editor experience differs by account creation date (new workspaces after Aug 3, 2026 get Visual Editor by default; legacy editor documented separately).
@@ -65,7 +65,7 @@ First-post relevance:
 Describes the Email step (3rd of 5 tabs) of the post flow: subject line/preview text, A/B test toggle (paid), header buttons, and custom Read Online URL.
 
 First-post relevance:
-- Publishing requires passing through up to 5 tabs; Email step has defaults that auto-fill, so only the required subject line (pre-filled from title) needs no input.
+- The Email tab is available for email posts, with subject prefilled from title. Users can jump directly to Review; valid email settings do not require visiting every tab (Review article 31813557023255).
 - Subject line is a required field (asterisk); prefilled from post title.
 - A/B test is paid-gated; header toggles default on per screenshot.
 - Terms like Socials, Read Online, Likes & Comments may be unfamiliar to new users.
@@ -76,7 +76,7 @@ First-post relevance:
 Describes every setting on the Web tab (step 4 of 5) of the post editor flow: URL slug, thumbnail, email capture, comments, audio, SEO/AEO, visibility, display date.
 
 First-post relevance:
-- Web tab is the 4th of 5 steps; the Web, Email and Audience steps are optional to edit but all sit between Compose and Review, so a first post passes through up to 5 screens before publishing.
+- Web is the fourth named tab for email-and-web posts. Audience, Email and Web settings can use defaults, and users can jump directly to Review; their position does not make them mandatory screen visits.
 - Many decisions are offered at once (slug, thumbnail, email capture, comments, SEO, AEO, visibility, date); article does not say which are required. Only Post URL carries a required asterisk in the screenshot.
 - Defaults visible: slug can sync from title, thumbnail falls back to publication default, display date defaults to publish date, comments "All subscribers" in example.
 - Plan gating: audio and AEO need Pro/Enterprise; Stocktwits needs integration; comments need publication-level enablement.
@@ -88,11 +88,11 @@ First-post relevance:
 The Audience tab is step 2 of the 5-tab post builder, where the user picks email/web/both and which subscriber tiers and segments receive the post.
 
 First-post relevance:
-- Audience step is a forced stop between Compose and Review; defaults (Email and web, All Free Subscribers) mean a user can click Next without any decision.
+- Audience settings have defaults (Email and web, All Free Subscribers); the tab is not a forced stop because users can jump directly to Review (Review article 31813557023255).
 - A new user sees tier/segment/exclusion/Enterprise controls on this page even with 5 subscribers and 0 paid; vocabulary (tiers, segments, cohort, community) adds decision load.
 - Final action on Review is labelled "Schedule" (article text says "click Schedule to set a time to send"), not "Publish"; no immediate-publish option described here.
 - Publish count depends on subscriber count: the audience page shows recipients (e.g. 2 or 5), so a new publication with few/no subscribers has a small or empty email audience; Web only skips the Email page.
-- 5 tabs total in the flow; Compose, Audience, Email, Web, Review each need Next.
+- Five tabs are available for email-and-web posts; tab selection can skip Next-button sequencing. Web-only hides Email and email-only skips Web.
 
 ## Options on the Review page of the post flow
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/31813557023255-Options-on-the-Review-page-of-the-post-flow) · [note](../articles/31813557023255-options-on-the-review-page-of-the-post-flow.md) · updated 2026-10-09 · 21 images, images read
@@ -100,11 +100,11 @@ First-post relevance:
 Describes the final Review step of the 5-tab Post Builder (summary panels, optional style save/preview/test, Schedule vs Publish now modal, post-publish share modal) plus troubleshooting for posts that fail to publish.
 
 First-post relevance:
-- Publishing a first post requires passing through Audience, Email (subject line mandatory if email audience) and Web tabs, or at least having valid settings in each; missing settings only surface as an error at publish time.
+- Publishing requires valid settings for the selected destination, not a visit to every tab. This article explicitly permits jumping directly to Review; it does not establish that every validation message appears only at publish time.
 - Schedule modal defaults to "Schedule for later" with a prefilled future time (about a day out in the example), so immediate publish requires switching to "Publish now" tab; the primary button is labeled "Schedule", not "Publish".
 - A brand-new publication with no active subscribers cannot publish with an email audience (blocked with error); user must add subscribers or uncheck all email audience options to publish web-only. A new user's own subscriber state is a likely trigger.
 - Test email is optional and framed as best practice; separate from publishing.
-- Many forced/optional decisions before publish (audience, A/B test, SEO, gating, audio, style template); desktop-oriented UI shown, mobile not addressed.
+- Many optional controls exist (A/B test, SEO, gating, audio, style template); defaults can avoid deliberate decisions. Their presence does not establish mandatory effort. Desktop-oriented UI is shown; mobile is not addressed.
 - Posts can silently revert to draft (email-only, scheduled, empty audience at send time) or be published web-only.
 
 ## Creating and using newsletter templates
@@ -113,7 +113,7 @@ First-post relevance:
 How to use quick start templates, create/manage/save your own post templates (including default audience and save-from-existing-post), in the Visual Editor.
 
 First-post relevance:
-- Templates are optional; "Blank draft post" is offered alongside Template post, and a first-time Posts page offers a single "Start writing" button with a dropdown choice (Blank draft vs Template post), so a new user faces a blank-vs-template decision.
+- Templates are optional; Blank draft and Template post are offered. The navigation guide (39454763210903) also documents clicking the main + New button directly to start a post; menu availability is not proof of a mandatory template choice.
 - Empty Posts state copy ("Write your first post... Start from scratch or pick a template") and the library's "Create your first template" state both surface templates before any post exists.
 - Quick start templates (e.g., Classic Editorial, Featured Interview, Tech Roundup, Community Pulse) open directly in the editor on click (one click to a pre-populated draft).
 - Post creation flow (per img24) has five steps Compose, Audience, Email, Web, Review; template builder has only Compose and Audience.

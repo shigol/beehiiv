@@ -14,7 +14,7 @@ print("== Totals check")
 for name,T in (('intent',I),('product',P)):
     t=tot(T); arpu=sum(v[5]*v[6] for v in T.values())/t[5]
     print(name, t, "paid-weighted ARPU %.2f"%arpu)
-print("\n== Step rates (conditional on previous column)")
+print("\n== Aggregate column ratios (not observed transitions)")
 hdr="%-17s %6s %8s %8s %9s %8s %9s %9s %8s"
 print(hdr%("segment","onb","cre|onb","test|cre","pub|test*","pub|cre","pub|sign","paid|sig","paid/pub"))
 for T in (I,P):
@@ -23,7 +23,7 @@ for T in (I,P):
         print(hdr%(k,f"{o/s:.0%}",f"{c/o:.0%}",f"{t/c:.0%}",f"{p/t:.0%}",f"{p/c:.0%}",f"{p/s:.1%}",f"{pd/s:.1%}",f"{pd/p:.0%}"))
     print()
 print("* pub|test is a ratio, not a pure step: some publishers never sent a test.")
-print("\n== Absolute losses per step (people per week)")
+print("\n== Net count differences (not tracked transitions; membership assumptions required)")
 for T in (I,P):
     for k,v in T.items():
         s,o,c,t,p,pd,_=v
@@ -33,7 +33,7 @@ print("\n== Where the 10,000 end up (table 3 + funnel, assuming columns nest)")
 pub,testonly,never=1900,1500,6600
 pub_with_test=3150-testonly; pub_no_test=pub-pub_with_test
 created_nothing_sent=4570-3150-pub_no_test
-print("publishers who sent a test first:",pub_with_test,"(%.0f%%)"%(100*pub_with_test/pub),"| published with no test:",pub_no_test)
+print("publishers who also sent a test (event order unknown):",pub_with_test,"(%.0f%%)"%(100*pub_with_test/pub),"| published with no test:",pub_no_test)
 print("never onboarded",10000-6380,"| onboarded, never created",6380-4570,"| created, sent nothing",created_nothing_sent,"| test only",testonly,"| published",pub)
 print("check never-sent = never created + created-sent-nothing:",10000-4570+created_nothing_sent,"vs 6600")
 print("minimum test-only per intent segment (test - published):",{k:max(0,v[3]-v[4]) for k,v in I.items()}, "sum",sum(max(0,v[3]-v[4]) for v in I.values()))
@@ -43,8 +43,8 @@ print("publishers vs test-only: %.2fx | test-only vs never-sent: %.2fx"%((297/19
 print("share of all paid who never published: %.0f%%"%(100*150/447))
 # mix-only counterfactual
 ep=sum(v[4]*v[5]/v[0] for v in I.values()); en=sum((v[0]-v[4])*v[5]/v[0] for v in I.values())
-print("If paid depended ONLY on intent segment (publishing irrelevant): publishers %.1f%% vs non %.2f%% -> %.2fx"%(100*ep/1900,100*en/8100,(ep/1900)/(en/8100)))
-print("share of the 8.4x (log scale) explained by intent mix alone: %.0f%%"%(100*log((ep/1900)/(en/8100))/log((297/1900)/(150/8100))))
+print("If payment and publishing were independent within each intent group (hypothetical): publishers %.1f%% vs non %.2f%% -> %.2fx"%(100*ep/1900,100*en/8100,(ep/1900)/(en/8100)))
+print("log comparison of hypothetical ratio with observed ratio (NOT explained causal share): %.0f%%"%(100*log((ep/1900)/(en/8100))/log((297/1900)/(150/8100))))
 # uniform within-segment multiplier r
 def pubpaid(r,T): return sum(v[4]*r*v[5]/(v[4]*r+(v[0]-v[4])) for v in T.values())
 for name,T in (('intent',I),('product',P)):
@@ -63,7 +63,7 @@ print("\n== Timing check")
 early=0.85*1900; late=1900-early; still=10000-early
 print("published by day 14: %.0f | after day 14: %.0f | not yet published at day 14: %.0f | later-publish chance %.1f%% (case says <5%%)"%(early,late,still,100*late/still))
 print("\n== Exit survey vs population")
-print("options sum to",31+24+19+14+12,"% (single choice, no 'other')")
+print("options sum to",31+24+19+14+12,"% (question format and omitted categories unknown)")
 print("non-publishers per week 8100; survey n=1200 = %.0f%% of one week"%(100*1200/8100))
 print("'just exploring' signups among non-publishers: %d = %.1f%%; survey says 19%%"%(1250,100*1250/8100))
 print("\n== Revenue frame")
@@ -76,17 +76,17 @@ def size(label,dp,seg,share):
         print(f"   causal fraction {c}: ", end="")
         for segname,per in seg:
             pd=dp*per*c; arpu=I[segname][6] if segname in I else 95
-            print(f"[{segname}] +{pd:.1f} paid/wk, +{pd*52:,.0f}/yr, +${pd*52*arpu*12/1e3:,.0f}K ARR/yr  ", end="")
+            print(f"[{segname}] +{pd:.1f} paid/wk, +{pd*52:,.0f}/yr, +${pd*52*arpu*12/1e3:,.0f}K mature-cohort annualized revenue  ", end="")
         print()
 
-print("\n== Gap decomposition: why No experience publishes at 14% (log shares of the gap per step)")
+print("\n== Algebraic ratio decomposition only; does NOT locate a behavioral bottleneck")
 steps=["onboard","create|onboard","test|create","publish|test"]
 def rates(v): s,o,c,t,p,*_=v; return [o/s,c/o,t/c,p/t]
 for ref in ('Experienced','Migrating'):
     a,b=rates(I['No experience']),rates(I[ref]); gaps=[log(y/x) for x,y in zip(a,b)]; G=sum(gaps)
     print(f" vs {ref}: total {I[ref][4]/I[ref][0]:.1%} vs 14.0% ->", ", ".join(f"{s} {g/G:.0%} (ratio {x/y:.2f})" for s,g,x,y in zip(steps,gaps,a,b)))
 
-print("\n== What if No experience matched a better segment at ONE step (rest unchanged)")
+print("\n== Ratio substitutions only; not intervention effects or observed transitions")
 s,o,c,t,p,*_=I['No experience']; base=rates(I['No experience'])
 for ref in ('Experienced','Migrating'):
     rr=rates(I[ref])
@@ -110,7 +110,7 @@ def sz(label,dp_by_seg,base=150/8100):
         model*=(r-k)/(r-1)
     print(f"\n{label}: +{dp:.0f} publishers/wk = +{dp*52:,.0f}/yr; overall publish rate 19.0% -> {19+dp/100:.1f}%")
     for name,paid,arpu in ((f"naive gap ({(297/1900-base)*100:.1f} points)",naive,arpu_pub),("segment model, fully causal",model,arpu_model),("segment model, half causal",model/2,arpu_model)):
-        print(f"   {name:30s}: +{paid:5.1f} paid/wk, +{paid*52:6,.0f}/yr, +${paid*52*arpu*12/1e6:.2f}M ARR/yr (ARPU ${arpu:.0f}, no churn)")
+        print(f"   {name:30s}: +{paid:5.1f} paid/wk, +{paid*52:6,.0f}/yr, +${paid*52*arpu*12/1e6:.2f}M mature-cohort annualized revenue (ARPU ${arpu:.0f}, no churn)")
 # per-segment marginal paid per publisher from the shared-multiplier model (exact r, solved as above)
 lo,hi=1.0,200.0
 for _ in range(100):
@@ -143,7 +143,7 @@ print("\n== Survivorship baselines for the multipliers")
 print("  creators publish at %.1f%% vs all signups 19.0%% -> merely creating a post = %.2fx"%(100*1900/4570,(1900/4570)/0.19))
 print("  onboarded users publish at %.1f%% -> merely completing onboarding = %.2fx"%(100*1900/6380,(1900/6380)/0.19))
 print("  test senders: 1,650 of 3,150 publish = %.1f%% -> %.2fx vs all signups"%(100*1650/3150,(1650/3150)/0.19))
-print("\n== Device")
+print("\n== Device scenarios assuming a mobile/desktop partition; unconditional minimum switchers is ZERO")
 for mob_rate_ratio in (1.0,0.5,0.25):
     # publish rate of mobile signups = ratio x desktop signups' rate
     d=1900/(0.43+0.57*mob_rate_ratio)/10000; m=d*mob_rate_ratio
@@ -152,6 +152,6 @@ for mob_rate_ratio in (1.0,0.5,0.25):
 
 print("\n== Free plan cap vs audience at first send")
 print("  Free cap 2,500 subscribers (pricing page). Medians: migrators 4,800 (above cap), experienced 250, business 60, from scratch 12")
-print("  => over half of migrator first sends go to lists larger than Free allows; their 'publish -> paid' link is partly mechanical")
-print("\n== Timing chain")
+print("  => at least half of migrator first sends go to lists larger than Free allows; a plan-limit mechanism is plausible among first senders; its causal share is unknown")
+print("\n== Sums of separate medians, NOT estimates of median total journey")
 for med in (3,6,7,9): print(f"  median first post day {med} + median 19 days to paid ~ day {med+19} (Pro trial ends day 14)")

@@ -9,7 +9,7 @@
 - Best practice: send a test email before publishing to preview across inboxes.
 - Image blocking by client/security/sender reputation can't be overridden; mitigations: web-version link (auto-added by beehiiv), set alt attribute on all images at upload, balance text and images.
 - Strict firewalls may block images; admins must safelist media.beehiiv.net, *.beehiiv.com, *.beehiiv.net.
-- Subscriber privacy settings may block images; enabling double opt in can help.
+- Subscriber privacy settings may block images. The source suggests double opt-in, but supplies no evidence that confirmation changes rendering permissions.
 - Large emails may be clipped by Gmail; beehiiv notifies during drafting when approaching the size limit.
 - Dark mode: beehiiv generates darkened theme colors only for clients with dark mode detection (Apple Mail). Gmail inverts and ignores beehiiv dark values; Outlook differs Mac/Windows, typically inverts on mobile; Yahoo inverts less.
 - Dark mode tips: transparent PNG logos, good contrast, off-white/light grey backgrounds, clear link colors, test on Outlook, Apple Mail, Gmail, Yahoo; Litmus mentioned as third-party.
@@ -17,7 +17,7 @@
 - Custom email header CSS: Style > Advanced > Email Header; footer colors: Style > Advanced > Email Footer.
 - Fonts: Post Builder offers curated email-safe fonts; each has fallback list (Poppins falls back to Helvetica in Gmail and most clients). Uploaded custom fonts are not available in email at all.
 - Most reliable fonts (12): Helvetica, Arial, Verdana, Trebuchet MS, Georgia, Garamond, Times New Roman, Didot, Palatino, Courier, Lucida Console, Monaco.
-- Gmail strips <style> blocks; inline styles most compatible.
+- Correction: [Google’s Gmail CSS reference](https://developers.google.com/workspace/gmail/design/css) supports eligible style blocks in the head for Google accounts; non-Google accounts in Gmail mobile have different limits. The source’s blanket stripping claim is false. Inline critical styles and test actual client/account combinations.
 - Forwarding can shift formatting. If the issue appears across clients, likely the post's styling.
 
 ## What the images add

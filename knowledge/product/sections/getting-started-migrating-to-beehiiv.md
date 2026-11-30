@@ -140,7 +140,7 @@ First-post relevance:
 Explains how to use the content import tool (Substack, WordPress, Ghost, Mailchimp, Other) during onboarding or from Settings, with WordPress feed caveats and FAQs.
 
 First-post relevance:
-- Onboarding checklist presents "Import content and list" alongside "Finish your settings", "Build your website", "Design your newsletter"; no row is labeled "write/publish first post"; user can "Skip onboarding".
+- The import-guide example shows four setup rows and Skip onboarding, with no dedicated first-post row. The article says options vary by onboarding answers; the screenshot text points toward writing. It cannot establish a universal absence of writing direction.
 - Import is optional and aimed at migrating users; imported posts are website-only and not emailed, so they do not equal a sent first post.
 - Import wizard forces a platform decision and a rightful-ownership consent; a "Skip" option exists.
 - Whether import appears depends on onboarding answers.
@@ -161,7 +161,7 @@ First-post relevance:
 Walks a migrating user through recreating an old post by copy-paste in the Post Builder, web-only, backdated, and published.
 
 First-post relevance:
-- Publishing a post takes a multi-page flow (Compose, Audience, Web, Review) plus a confirm modal; the Audience step forces an email/web decision.
+- The manual-migration example changes the destination to web-only and illustrates Compose, Audience, Web and Review. Direct Review navigation exists; the example is not a universal minimum path.
 - Web-only publish is available by unchecking all email options; default audience state is not stated in article text.
 - Article is aimed at migrating users, whose first post may be a backdated copy rather than new content.
 - Several manual items (authors, tags, thumbnail) are not carried by paste.

@@ -34,7 +34,7 @@ Show the pace of shipping publicly for six weeks; remove setup friction (domain,
 > The beehiiv MCP checks what you've done, shows what's missing and walks you through the rest.
 
 ## Why it matters for first-post activation
-- Directly relevant: the test-send fix shows beehiiv saw users publishing real posts as tests, which pollutes a 'first non-test post' metric.
+- Directly relevant: the test-send fix shows beehiiv saw users publishing real posts as tests, which could affect a first-post metric if its test exclusions did not remove them; that is unverified.
 - Mobile editor closes part of the 57% mobile signup vs 84% desktop first-post gap; worth checking whether mobile first posts moved after 2026-10-19.
 - AI onboarding guide is an activation surface outside the app.
 

@@ -26,12 +26,12 @@
 - img04: Settings-path import screen with a Summary panel: "Any posts that you import will only be published on your website and not sent to your subscribers." Dropdown order Substack, WordPress, Mailchimp, Ghost, Other; Back/Next buttons.
 
 ## First-post relevance
-- Onboarding checklist presents "Import content and list" alongside "Finish your settings", "Build your website", "Design your newsletter"; no row is labeled "write/publish first post"; user can "Skip onboarding".
+- The import-guide example shows four setup rows and Skip onboarding, with no dedicated first-post row. The article says options vary by onboarding answers; the screenshot text points toward writing. It cannot establish a universal absence of writing direction.
 - Import is optional and aimed at migrating users; imported posts are website-only and not emailed, so they do not equal a sent first post.
 - Import wizard forces a platform decision and a rightful-ownership consent; a "Skip" option exists.
 - Whether import appears depends on onboarding answers.
 
 ## Insight lines
-- Onboarding home shows four equal-weight setup rows (settings, import, website, design) with a "Skip onboarding" button and no explicit write-first-post row | onboarding | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/14492963813143-How-to-import-previous-content-into-beehiiv | med
+- The import guide screenshot shows four setup rows and Skip onboarding, without a dedicated first-post row; the article conditions this screen on prior answers, and the screenshot text points toward writing | onboarding | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/14492963813143-How-to-import-previous-content-into-beehiiv | med
 - Imported posts are published to the website only and are not sent to subscribers, so import does not produce a sent post | publish | migrating | https://beehiivhelp.zendesk.com/hc/en-us/articles/14492963813143-How-to-import-previous-content-into-beehiiv | high
 - Import path is gated by onboarding answers and by platform support; "Other" platforms need support or manual copy/paste | onboarding | migrating | https://beehiivhelp.zendesk.com/hc/en-us/articles/14492963813143-How-to-import-previous-content-into-beehiiv | med

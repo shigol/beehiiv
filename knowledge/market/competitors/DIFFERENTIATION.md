@@ -1,5 +1,6 @@
 # Why creators pick beehiiv over Kit, Substack and Ghost, and where each one wins
 
+> Audit note, 2026-11-30: this synthesis contains historical observations and hypotheses. See the [evidence audit](../../audit/market-methods-audit.md) before treating inferred causes, denominators, current competitor capabilities or Five Whys chains as established facts.
 Written 2026-11-27. We read beehiiv's comparison page (the one with the four "Full Comparison" buttons), each of beehiiv's three full comparison pages, each rival's own comparison page about beehiiv, all four pricing pages, and every rival's product launches from June to November 2026. Raw copies of every page are in [archive/raw/comparison/](../../../archive/raw/comparison/README.md). beehiiv's own launches are in [releases/](../../releases/README.md).
 
 For which strengths last as the industry consolidates, see [CONSOLIDATION.md](CONSOLIDATION.md).

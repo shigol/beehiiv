@@ -30,8 +30,8 @@ Published % = sum over segments of share x P(onboard) x P(create | onboard) x P(
 | If... | Extra publishers/wk | Overall publish % |
 |---|---|
 | Baseline | 0 | 19.0% |
-| No-experience publish-given-create rises from 32% to the experienced rate (46%) | ~318 | 22.2% |
-| No-experience onboarding rises from 64% to 70%, rest of funnel unchanged | ~69 | 19.7% |
+| No-experience publish-given-create rises to 46% (rounded experienced rate) | ~319 | 22.2% |
+| No-experience onboarding rises from 64% to 70%, rest of funnel unchanged | ~72 | 19.7% |
 | Everyone who created a post publishes at the migrators' rate (66%) | ~1102 | 30.0% |
 
 ## Other signals from the case (verbatim facts)
@@ -50,4 +50,4 @@ Published % = sum over segments of share x P(onboard) x P(create | onboard) x P(
 
 ## Bottom line
 
-Of 10,000 weekly signups, 1,900 publish, and they pay at 15.6% against 1.85% for everyone else. The no-experience group is more than half of signups, and 1,562 of them a week start a post but never publish. Getting those creators to publish at the experienced writers' rate adds about 318 publishers a week, about 4.6 times more than a 6-point lift in onboarding (69). Every multiplier in the case, from the 8.4 times to the 3 times for AI assistants, is a correlation.
+Of 10,000 weekly signups, 1,900 publish, and they pay at 15.6% against 1.85% for everyone else. The no-experience group is more than half of signups, and 1,562 of them a week start a post but never publish. A scenario in which 46% of beginner post creators publish adds about 319 publishers a week. Raising onboarding completion to 70% while holding subsequent aggregate rates fixed adds about 72. These assumed changes differ in size and do not establish which intervention is achievable. Every multiplier in the case, from the 8.4 times to the 3 times for AI assistants, is a correlation.

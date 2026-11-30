@@ -1,0 +1,303 @@
+{
+  "as_of": "2026-11-30",
+  "source_commit": "f30e250ea430087094600d7b811bf5cfe925e0e9",
+  "reviewer": "Codex parent",
+  "status": "in_progress",
+  "files": [
+    {
+      "path": "BRIEF.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "fd04223fde232277011800916b4292843140ac86",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "CLAUDE.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "98deafd2fafe428b48f8a7d2995071d9651407ce",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "INDEX.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "db829bd594b736b848ba1b01b253022fbfa096af",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "README.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "9ffe21588f83b8cb65a397cc44ff9169d3187509",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/counter-arguments.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "f8401c256bd9cd01f736a8e1c002e725661f98cb",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/CALCULATIONS.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "ed28c8c042ea8ae4136c82d90d9943233c76f35e",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/README.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "8203f72a7c3adf6fb02c6dca14feed2cb6358613",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/calc.py",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "adc7e32513816426a0cd6c115da928e700aa94d7",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/calc_output.txt",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "f44c825d249eea65ec4ca310bb5bfd0133dfbe1e",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/case-numbers.html",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "384edcd5a60e0f58aed76a49c348339831941778",
+      "note": "Original read; consequential case/root conclusions additionally challenged and revised. HTML embedded font payload excluded from semantic read."
+    },
+    {
+      "path": "case/data/charts.py",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "6c0600aa4cadafec5dba13a8fa18846b4d87a8ab",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/design-system.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "cbec8e2ea0d086f3c110e67d691441a002ddb4fe",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/funnel.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "39db613b1a20a89790c3a2291318c9d122c4f9d2",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/insights.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "f3732b4d67b31e1e1faf58e2c9ca846f65e0bf5f",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/open-questions.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "cb2e5bdc85502d51c26216c16921c1653e7ecd50",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/role.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "90a3fe696ca53522824f5b0aaa5e8ee6c1d3679d",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/test-data/README.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "ef2cb1fcaf19c370e9bf0dee2974f4d99eedaed1",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "tools/revenue/verify_sources.py",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "f0f8863942f7c4ac1369364b7dacb6a1643552d6",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/releases-posts-log.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "82dd7647576657f73b62de25919fd9903fe963b1",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/critique-insight-bank.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "2c4928fb24af82ce1c563e2c291e464ecbc10a32",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/recall-test-case.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "d24d65fd979256de22dccb9bde36e923e3242ab7",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/product-test-run.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "1723524a057c491ca5bf579d43771bd4273a7090",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/case-page-qa-2026-11-24.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "baa6e79a4ff46a0d84c0ba5141edcae372f2e4bf",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/cmo-candidates.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "d78d44b36ffdb3cd638e1f1db88f23582d2f8443",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/sentiment-candidates.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "eb13a19516f1c896413b41a13e44d8a6e31ef1f4",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/plan/stream-briefs.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "831f12abb5123584a01ab3660c0559a11ece4e88",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/plan/PLAN.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "7d51d567b85b58ff10bdcd6ce0a3ad388750305b",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/recall-test.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "4c4faf54f0df5f343365948564838228010165ef",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/PLAN.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "dbd4a48a698447f8674ca4df63dfdc8fe3a4ac6f",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/AGENT-BRIEF.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "63695570f155a98e7801b3983d9df725ffbb275b",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/inbox/inbox-X.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "8169594e26af43bfd9a33cb9423af3b21332857f",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/inbox/inbox-A.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "21c8ca36a1df31095dfc52a113e89d337aeb0445",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/inbox/inbox-P.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "f68e081cef4ac87f80db2a35d4fe98c7d3ec1239",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/inbox/inbox-M.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "348d267c7cd3c4f6e135791f955329062fe760cf",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/conversion/inbox/inbox-C.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "863d44a4edd63966b7bb6625855e2d590c29f63a",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/insights-inbox/S2.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "db8fd7bdd671494cecb426f2060aac3ea2fb1925",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/insights-inbox/S3.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "f6bc9b54a99c10c5a4fb89d84c18ed4dc2c8c44d",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "archive/process/insights-inbox/S4.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "b5f2c093a86bef472e940fc6c7212ec3cf509746",
+      "note": "Full text read; targeted contradiction/decision review is not a second complete reread."
+    },
+    {
+      "path": "case/data/charts/1-where-signups-end-up.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "d110968706ff5d3d0fc73bf51a3cbbbfa81dcd44",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "case/data/charts/2-step-rates-by-intent.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "c6a1079e9af3b0ca1b9ffe9c52eeb9e87921f9c7",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "case/data/charts/3-the-8x-taken-apart.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "2d0e96d6b4db36eee37392284974d30d8ad6bb19",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "case/data/charts/4-where-paid-comes-from.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "c1b50bcebafe42c1efb72af915054ba8c900a484",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "case/data/charts/5-audience-vs-free-cap.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "eda2adb870339509e9224cb0a8f5ba577b6b703e",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "case/data/charts/6-sizing.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "2eeb47da0f182e06291e02f638569c4aa95e64a4",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "case/data/charts/7-exit-survey.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "f4d2b175e6435a4d97c93d3506fc152ff03bc698",
+      "note": "Original chart visually inspected; regenerated charts checked separately in validation record."
+    },
+    {
+      "path": "archive/process/positioning-map-eugene-v3-2026-11-27.png",
+      "depth": "full_image_view",
+      "git_blob_reviewed": "e4f2ed5b31d0fa82214c9cc1c09ea1e023715034",
+      "note": "Original image visually inspected."
+    },
+    {
+      "path": "case/Growth_PM_Case_study.pdf",
+      "depth": "full_text_and_all_pages_visual",
+      "git_blob_reviewed": "a79a32defa6c3b6baf45f6d1814b35d0ddea96df",
+      "pages": 4,
+      "note": "All four pages extracted and rendered; text and images read. Independent arithmetic and interpretation challenge."
+    },
+    {
+      "path": "archive/process/insights-inbox/S1.md",
+      "depth": "full_text_read",
+      "git_blob_reviewed": "b4a811732f7eb0aee84548751cffae8b94ffa2f7",
+      "note": "Full historical inbox text read in four nontruncated portions; old product friction hypotheses are not current verified behavior. Targeted contradictions recorded in product audit."
+    }
+  ],
+  "limits": [
+    "No claim of three complete rereads.",
+    "Unrecorded archive material remains unreviewed.",
+    "New authored audit documents are not counted as newly read original research.",
+    "HTML source and rendered desktop checks do not establish every viewport or interaction."
+  ]
+}

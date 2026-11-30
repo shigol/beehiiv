@@ -16,7 +16,7 @@ First-post relevance:
 Tab-by-tab guide to the Subscribers Report (growth, acquisition source, engagement, cohorts).
 
 First-post relevance:
-- Analytics based on emails delivered and posts sent; empty/meaningless until posts are published and subscribers exist.
+- Email-engagement metrics need sends; subscriber growth and acquisition metrics can be useful before a first newsletter post.
 
 ## Understanding your Posts Report
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/12404046405015-Understanding-your-Posts-Report) · [note](../articles/12404046405015-understanding-your-posts-report.md) · updated 2026-10-01 · 18 images, text only

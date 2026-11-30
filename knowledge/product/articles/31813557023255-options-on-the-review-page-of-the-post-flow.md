@@ -38,11 +38,11 @@
 - img21: share modal "Your post is live! Spread the news" with Copy link field, share to Facebook, X, LinkedIn, Threads, Mastodon, Bluesky; "Generate social posts" button (AI Social Helper); link to post metrics; Close button.
 
 ## First-post relevance
-- Publishing a first post requires passing through Audience, Email (subject line mandatory if email audience) and Web tabs, or at least having valid settings in each; missing settings only surface as an error at publish time.
+- Publishing requires valid settings for the selected destination, not a visit to every tab. This article explicitly permits jumping directly to Review; it does not establish that every validation message appears only at publish time.
 - Schedule modal defaults to "Schedule for later" with a prefilled future time (about a day out in the example), so immediate publish requires switching to "Publish now" tab; the primary button is labeled "Schedule", not "Publish".
 - A brand-new publication with no active subscribers cannot publish with an email audience (blocked with error); user must add subscribers or uncheck all email audience options to publish web-only. A new user's own subscriber state is a likely trigger.
 - Test email is optional and framed as best practice; separate from publishing.
-- Many forced/optional decisions before publish (audience, A/B test, SEO, gating, audio, style template); desktop-oriented UI shown, mobile not addressed.
+- Many optional controls exist (A/B test, SEO, gating, audio, style template); defaults can avoid deliberate decisions. Their presence does not establish mandatory effort. Desktop-oriented UI is shown; mobile is not addressed.
 - Posts can silently revert to draft (email-only, scheduled, empty audience at send time) or be published web-only.
 
 ## Insight lines

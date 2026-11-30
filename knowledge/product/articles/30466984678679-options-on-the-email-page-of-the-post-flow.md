@@ -27,7 +27,7 @@
 - img09: toggled on, "Enter URL" field shown.
 
 ## First-post relevance
-- Publishing requires passing through up to 5 tabs; Email step has defaults that auto-fill, so only the required subject line (pre-filled from title) needs no input.
+- The Email tab is available for email posts, with subject prefilled from title. Users can jump directly to Review; valid email settings do not require visiting every tab (Review article 31813557023255).
 - Subject line is a required field (asterisk); prefilled from post title.
 - A/B test is paid-gated; header toggles default on per screenshot.
 - Terms like Socials, Read Online, Likes & Comments may be unfamiliar to new users.

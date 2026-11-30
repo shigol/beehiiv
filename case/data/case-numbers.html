@@ -1,3 +1,6 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inside the Case Numbers</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -192,9 +195,9 @@ footer b { color: var(--on-navy); font-weight: 700; }
 
 <header class="hero" id="top"><div class="wrap">
   <div class="hero-copy">
-    <p class="byline">beehiiv Growth PM case. One typical week of signups, read closely. Here "publish" and "first post" mean the case's first non-test post. Analysis 24 November 2026.</p>
+    <p class="byline">beehiiv Growth PM case. One typical week of signups, read closely. Here "publish" and "first post" mean the case's first non-test post. Interpretation audited 30 November 2026.</p>
     <h1>Inside the case <em>numbers</em></h1>
-    <p class="lede">Publishers pay <b class="num" data-f="ratioAll"></b> as often as everyone else. Even if publishing did nothing, the mix of who signs up would still give them <b class="num" data-f="mixRatio"></b> the paid rate. And <b class="num" data-f="paidNeverShare"></b> of new paying users never published at all.</p>
+    <p class="lede">Publishers pay <b class="num" data-f="ratioAll"></b> as often as everyone else. A hypothetical with payment independent of publishing inside each intent group gives <b class="num" data-f="mixRatio"></b> the paid rate. And <b class="num" data-f="paidNeverShare"></b> of new paying users never published at all.</p>
     <ul class="finds">
       <li><a href="#gap" style="--c: var(--flamingo)"><span class="v" data-f="ratioTestN"></span><span>times the paid rate of people who sent a test and stopped. The case's headline is 8.4.</span></a></li>
       <li><a href="#paid" style="--c: #ff8a66"><span class="v" data-f="migPaidShare"></span><span>of new paying users are migrators, who are only <span data-f="migSignupShare"></span> of signups.</span></a></li>
@@ -203,10 +206,10 @@ footer b { color: var(--on-navy); font-weight: 700; }
     </ul>
   </div>
   <div class="waffle-card">
-    <div><h2>Where one week's 10,000 signups end up</h2><p class="sub">Each square is 100 people, placed at the furthest step they reached. Hover a square or a row.</p></div>
-    <div class="waffle" id="waffle" role="img" aria-label="Of 10,000 weekly signups, 1,900 publish, 1,500 send only a test, 1,170 start a post and send nothing, 1,810 finish onboarding without a post, and 3,620 never finish onboarding."></div>
+    <div><h2>Where one week's 10,000 signups end up</h2><p class="sub">Each square is 100 people, grouped by reported publication status. Hover a square or a row.</p></div>
+    <div class="waffle" id="waffle" role="img" aria-label="Of 10,000 signups, 1,900 publish, 1,500 send only a test, and 6,600 do neither."></div>
     <div class="wl" id="wl"></div>
-    <p class="wnote">The case says its steps are not strictly in order, so read this as a sorting, not a path. The top two rows come straight from the case. The bottom three are our estimate: they assume everyone who started a post finished onboarding first, which the case does not confirm. We know the order breaks at least twice. 250 of the 1,900 publishers never sent a test, and 105 people paid without ever sending anything.</p>
+    <p class="wnote">These three groups come from the case. They do not establish event order: 250 publishers never sent a test. Yellow dots round the 297 paying publishers to 300; they are not individual observations.</p>
   </div>
 </div></header>
 
@@ -217,14 +220,14 @@ footer b { color: var(--on-navy); font-weight: 700; }
 <main class="wrap">
   <section id="gap">
     <div class="sec-head">
-      <h2>The 8.4 times gap shrinks once you pick a fairer comparison</h2>
-      <p>Publishers pay at <b data-f="pubRate"></b>. Against people who got as far as a test email, the gap is <b data-f="ratioTest"></b>. And if publishing did nothing at all, the mix of user groups alone would still give publishers <b data-f="mixRatio"></b> the paid rate, because migrators both publish and pay the most.</p>
+      <h2>Different comparison populations give different paid-rate gaps</h2>
+      <p>Publishers pay at <b data-f="pubRate"></b>. Against people who got as far as a test email, the gap is <b data-f="ratioTest"></b>. A within-group independence hypothetical gives publishers <b data-f="mixRatio"></b> the paid rate, because migrators both publish and pay the most.</p>
     </div>
     <div class="card">
       <h3>How many times more often publishers pay, against four comparisons</h3>
       <div class="legend"><span class="tag case">From the case</span><span class="tag model">Model or what-if</span></div>
       <div class="chart" id="c-gap"></div>
-      <p class="why">Giving every new publisher the full 8.4 times overstates the gain for most groups. For migrators it understates it, because under the model each extra migrator publisher brings more paying users than the headline gap does. The 4.7 comes from a model, not the data. It is the one gap, shared by every group, that reproduces the case's <span data-f="paidPub"></span> paying publishers.</p>
+      <p class="why">The model can change the ranking of hypothetical investments. It does not establish the paid effect of an additional publisher. Zero or negative causal effects remain possible. The 4.7 comes from a model, not the data. It is the one gap, shared by every group, that reproduces the case's <span data-f="paidPub"></span> paying publishers.</p>
     </div>
   </section>
 
@@ -235,7 +238,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
     </div>
     <div class="row two">
       <div class="card">
-        <h3>New paying users a week</h3>
+        <h3>Paid within 90 days per signup cohort</h3>
         <div class="legend"><span>Full color: published. Pale: never published.</span><span class="tag model">Split is a model</span></div>
         <div class="chart" id="c-paid"></div>
         <p class="why">Without a model, migrators are between 34% and 84% of paying publishers. The model puts them at 200 of 297, and then publishers in the other groups pay about 8%. At the low end of 100, the others would pay 16%. So the 15.6% may be mostly a migrator number, but the case alone can't show it.</p>
@@ -244,15 +247,15 @@ footer b { color: var(--on-navy); font-weight: 700; }
         <h3>Median subscribers at the first send</h3>
         <div class="legend"><span><i class="sw dash"></i>Free plan limit, 2,500 subscribers</span></div>
         <div class="chart" id="c-aud"></div>
-        <p class="why">The median migrator sends to almost twice what the Free plan allows, so part of their link between publishing and paying is a plan limit. The median new writer sends to 12 people. The scale is logarithmic. The Free limit comes from beehiiv's pricing page, not the case. The case labels the 12 subscribers and the day 9 "starting from scratch", which we read as the no-experience group.</p>
+        <p class="why">The median migrator sends to almost twice what the Free plan allows, which suggests a possible plan-limit mechanism among first senders. Its causal contribution is unknown. The median new writer sends to 12 people. The scale is logarithmic. The Free limit comes from beehiiv's pricing page, not the case. The case labels the 12 subscribers and the day 9 "starting from scratch", which we read as the no-experience group.</p>
       </div>
     </div>
   </section>
 
   <section id="funnel">
     <div class="sec-head">
-      <h2>Where each week's 10,000 signups stop</h2>
-      <p>Pick a group to see its funnel. The dashed line on each bar marks the same step for all signups. The biggest loss in raw numbers is onboarding, but people with no experience fall furthest behind at the very last step, between a test email and a real send.</p>
+      <h2>Event counts in a typical signup cohort</h2>
+      <p>Pick a group to see its funnel. The dashed line on each bar marks the same step for all signups. These are aggregate event counts. The case does not identify the segment-level overlap or event sequence needed to locate the final-step bottleneck.</p>
     </div>
     <div class="card">
       <div class="seg-ctl" id="fx-ctl" role="group" aria-label="User group"></div>
@@ -261,21 +264,21 @@ footer b { color: var(--on-navy); font-weight: 700; }
     </div>
     <div class="row two">
       <div class="card">
-        <h3>Each step as a ratio to the step before it</h3>
+        <h3>Each event as a share of signups</h3>
         <div class="legend" id="lg-steps"></div>
         <div class="chart" id="c-steps"></div>
-        <p class="why">Every group except people just exploring loses the most ground at the last step. If people with no experience matched experienced writers at that step alone, about 187 more of them would publish each week. No other single step adds as many.</p>
+        <p class="why">All four events now use the same signup denominator. A test-to-publish transition cannot be recovered by dividing all publishers by all test senders. The case audit constructs opposite segment rankings that fit every supplied table.</p>
       </div>
       <div class="card">
-        <h3>Signups a week, by where they stop</h3>
-        <div class="legend"><span class="legend-note">In each group's color, darkest to palest: published, started a post but never published, onboarded with no post, never finished onboarding.</span></div>
+        <h3>Published versus not published, by intent</h3>
+        <div class="legend"><span class="legend-note">Full color: published. Pale: did not publish. Both use the same signup cohort.</span></div>
         <div class="chart" id="c-stack"></div>
-        <p class="why">This split assumes each column is part of the one before it. Every week, <span data-f="noexpStuck"></span> people with no experience start a post and never publish it. No other group has as many people stuck after starting a post.</p>
+        <p class="why">Assuming a publication requires creating a post, <span data-f="noexpStuck"></span> people with no experience start a post and never publish it. No other group has as many people stuck after starting a post.</p>
       </div>
     </div>
     <details class="card">
-      <summary>Every step rate, by intent and by product</summary>
-      <div class="tbl-wrap"><table id="t-steps"><thead><tr><th>Group</th><th>Signups a week</th><th>Finish onboarding</th><th>Start a post</th><th>Send a test</th><th>Publish, per test sender</th><th>Publish, of post starters</th><th>Publish, of signups</th><th>Pay, of signups</th><th>Paying users per publisher</th></tr></thead><tbody></tbody></table></div>
+      <summary>Aggregate event ratios, by intent and by product</summary>
+      <div class="tbl-wrap"><table id="t-steps"><thead><tr><th>Group</th><th>Signups a week</th><th>Finish onboarding</th><th>Created / onboarded</th><th>Tested / created</th><th>Publish, per test sender</th><th>Publish, of post starters</th><th>Publish, of signups</th><th>Pay, of signups</th><th>Paying users per publisher</th></tr></thead><tbody></tbody></table></div>
       <p class="why">In red: the lowest value in each column among the four groups that came to create something (so leaving out "just exploring"). "Paying users per publisher" is all of a group's paying users divided by its publishers. It is not a conversion rate, because people who never publish pay too.</p>
     </details>
   </section>
@@ -283,27 +286,27 @@ footer b { color: var(--on-navy); font-weight: 700; }
   <section id="signals">
     <div class="sec-head">
       <h2>The side signals need a baseline before they mean much</h2>
-      <p>Just starting a post already goes with <b data-f="creatorLift"></b> the average publishing rate, and finishing onboarding with <b data-f="onboardLift"></b>. The case doesn't say what its template (1.6) and AI (1.3) lifts are measured against. If it is all signups, both are smaller than what simply starting a post gives.</p>
+      <p>The case reports template, AI and MCP associations without exposure counts or comparison definitions. Their magnitudes cannot rank feature effects or establish causation.</p>
     </div>
     <div class="row two">
       <div class="card">
         <h3>Most signups happen on mobile, most first posts on desktop</h3>
         <div class="legend"><span><i class="sw" style="background:var(--case)"></i>Signups: mobile. First posts: not desktop.</span><span><i class="sw" style="background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--case)"></i>Everything else</span></div>
         <div class="chart" id="c-device"></div>
-        <p class="why">The case doesn't give the publishing rate by signup device. The case only gives the mobile share of signups and the desktop share of first posts. If mobile signups publish as often as other signups, at least <span data-f="switchEqual"></span> people a week switch device before publishing. At a quarter of that rate, at least <span data-f="switchQuarter"></span>.</p>
+        <p class="why">The case gives marginal device shares, not matched journeys. Zero device switchers fits those totals. If mobile signups publish as often as other signups, at least <span data-f="switchEqual"></span> people a week switch device before publishing. At a quarter of that rate, at least <span data-f="switchQuarter"></span>.</p>
       </div>
       <div class="card">
         <h3>Why non-publishers say they didn't publish</h3>
         <div class="chart" id="c-survey"></div>
-        <p class="why">The 1,200 answers add up to exactly 100%, so each person seems to have picked one reason from a fixed list with no "other". No answer covers a locked account, phone verification or price.</p>
+        <p class="why">The reported categories total 100%, but the questionnaire format, sampling window, and omitted categories are unknown. A missing named category does not prove the company lacks data on that problem.</p>
       </div>
     </div>
     <div class="row two">
       <div class="card">
-        <h3>The case's lifts, next to the lift from simply getting further</h3>
-        <div class="legend"><span><i class="sw" style="background:var(--case)"></i>Lift claimed in the case</span><span><i class="sw" style="background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--case)"></i>Baseline we worked out from the case tables</span></div>
+        <h3>Reported feature associations; baselines unspecified</h3>
+        <div class="legend"><span><i class="sw" style="background:var(--case)"></i>Lift claimed in the case</span></div>
         <div class="chart" id="c-lifts"></div>
-        <p class="why">Only people who already started a post can use a template or AI. If the case compares them with all signups, those users publish less than other post starters.</p>
+        <p class="why">The comparison populations are unspecified. These multipliers cannot establish feature effects or be ranked against differently defined post-creator baselines.</p>
       </div>
       <div class="card">
         <h3>Most first posts come in the first two weeks</h3>
@@ -320,12 +323,12 @@ footer b { color: var(--on-navy); font-weight: 700; }
     </div>
     <div class="card">
       <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center">
-        <h3>Extra per year, five what-if scenarios</h3>
+        <h3>Five scenarios across 52 mature signup cohorts</h3>
         <div class="toggle" role="group" aria-label="Measure"><button id="sz-paid" aria-pressed="true">Paying users</button><button id="sz-rev" aria-pressed="false">Revenue run rate</button></div>
       </div>
       <div class="legend"><span><i class="sw" style="background:var(--model)"></i>Model: half caused by publishing to fully caused</span><span><i class="sw ring" style="border-color:var(--ink-2)"></i>Headline: every new publisher gets the case's full gap (for B, the gap against test-only users)</span></div>
       <div class="chart" id="c-size"></div>
-      <p class="why">Each row counts 52 weekly cohorts of new users, each over its own 90 days, so some of them pay after the year ends. Nobody is assumed to cancel. Revenue is the yearly run rate those paying users reach by the end of the year, using each group's average monthly revenue from the case. Cash earned in the first year would be roughly half, because users arrive through the year and pay weeks after publishing. Use them to compare scenarios, not as forecasts. Confidence: low.</p>
+      <p class="why">Each row counts 52 weekly cohorts of new users, each over its own 90 days, so some of them pay after the year ends. Nobody is assumed to cancel. Revenue is an annualized run rate after all modeled cohorts mature, using the case average revenue. It is not a guaranteed year-end run rate or a first-year cash estimate. Use them to compare scenarios, not as forecasts. Confidence: low.</p>
     </div>
   </section>
 
@@ -352,7 +355,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
         <li>Both funnel tables add up to their totals, and the paying-user-weighted revenue is $94.76, matching the stated $95.</li>
         <li>The model finds one number r so that, inside every group, publishers pay r times as often as non-publishers and the 297 paying publishers come out exactly. r = <span data-f="rExact"></span>.</li>
         <li>"Where they stop" assumes each case column is part of the one before it. The case does not confirm this, and its 6,600 "never sent anything" cannot check it, because the stages add up to 6,600 either way.</li>
-        <li>The 2.2 (if publishing did nothing) and the 4.7 (the model) rest on different assumptions, so they don't multiply to 8.4. Under the model, group mix explains 8.4 divided by 4.7, about 1.8 times. Five broad groups can only show part of who-signs-up effects, so the true share of the gap from selection may be larger.</li>
+        <li>The 2.2 (if publishing did nothing) and the 4.7 (the model) rest on different assumptions, so they don't multiply to 8.4. The model implies a different composition contrast. Neither calculation identifies the actual causal or confounding contribution.</li>
         <li>Scenario B moves test-only users, who already pay 3.0%, so its headline uses a gap of 12.6 points, not 13.8. Their group mix alone predicts they pay 2.3%, so they pay about 1.3 times that. The model leg assumes each one keeps that edge, so each gains less than a typical non-publisher would: about 1,230 paying users and $1.31M, not the 1,335 and $1.42M a typical non-publisher would give. On paying users that puts B level with E, within the model's error, and well ahead of A.</li>
         <li>The case's table rounds the non-publisher rate to 1.9%. The text uses 1.85%. With 1.9% the gap is 8.2.</li>
         <li>Full write-up and script: case/data in the shigol/beehiiv repository.</li>
@@ -360,7 +363,7 @@ footer b { color: var(--on-navy); font-weight: 700; }
     </details>
   </section>
 </main>
-<footer><div class="wrap"><span><b>Source:</b> beehiiv Growth PM case study, "directionally representative of a typical week".</span><span>Colors and type follow beehiiv.com. Analysis 24 November 2026.</span></div></footer>
+<footer><div class="wrap"><span><b>Source:</b> beehiiv Growth PM case study, "directionally representative of a typical week".</span><span>Colors and type follow beehiiv.com. Interpretation audited 30 November 2026.</span></div></footer>
 <div class="tip" id="tip" hidden></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
@@ -520,17 +523,17 @@ const draws = {
   gap(el) {
     const rows = [
       { label: 'All non-publishers (case headline)', v: F.ratioAll, c: 'var(--case)', tip: [`Publishers pay: ${P1(pubRate)}`, `Non-publishers pay: ${d3.format('.2%')(nonRate)}`, ['The case rounds the second number to 1.9%, which gives 8.2.']] },
-      { label: 'Sent a test, never published', v: F.ratioTest, c: 'var(--case)', tip: [`Publishers pay: ${P1(pubRate)}`, `Test-only users pay: ${P1(testRate)}`, ['They sent a test but did not publish, so they are the closest comparison in the case. They lean towards people with no experience, so part of the 5.2 is still group mix.']] },
+      { label: 'Sent a test, never published', v: F.ratioTest, c: 'var(--case)', tip: [`Publishers pay: ${P1(pubRate)}`, `Test-only users pay: ${P1(testRate)}`, ['They sent a test but did not publish. They differ from publishers in unknown ways; the smaller ratio is not a causal adjustment.']] },
       { label: 'Same gap inside every group', v: R, c: 'var(--model)', tip: ['From a model, not the case. One multiplier, shared by every group, reproduces the case totals.'] },
-      { label: 'If publishing did nothing', v: F.mixRatio, c: 'var(--model)', tip: ['Everyone pays at their group\'s rate.', ['What group mix alone would give. It and the 4.7 rest on different assumptions, so they do not multiply to 8.4.']] }
+      { label: 'Within-group independence hypothetical', v: F.mixRatio, c: 'var(--model)', tip: ['Everyone pays at their group\'s rate.', ['A statistical assumption, not an estimate of zero causal effect. This and 4.7 use different assumptions.']] }
     ].map((r) => ({ ...r, valText: d3.format('.1f')(r.v) }));
     hbars(el, rows, { scale: d3.scaleLinear().domain([0, 9]), rowH: 30, label: 'Paid-rate gap against four comparison groups: 8.4, 5.2, 4.7 and 2.2.' });
   },
   paid(el) {
     const rows = SEG.map((s) => ({ seg: s.k, label: s.name, v: s.paid, end: s.paid, valText: `${s.paid} (${P0(s.paid / T.paid)})`,
       parts: [{ v: s.paidPub, c: s.c, op: 1 }, { v: s.paidNever, c: s.c, op: 0.38 }],
-      tip: [`New paying users a week: ${s.paid}`, `Share of all new paying: ${P0(s.paid / T.paid)}`, `Published: about ${N0(s.paidPub)}`, `Never published: about ${N0(s.paidNever)}`, ['The total is case data. The split is the shared-gap model.']] }));
-    hbars(el, rows, { scale: d3.scaleLinear().domain([0, 260]), rowH: 26, label: 'New paying users a week by group. Migrating 250, no experience 106, experienced 77, business 8, exploring 6.' });
+      tip: [`Paid within 90 days per signup cohort: ${s.paid}`, `Share of all new paying: ${P0(s.paid / T.paid)}`, `Published: about ${N0(s.paidPub)}`, `Never published: about ${N0(s.paidNever)}`, ['The total is case data. The split is the shared-gap model.']] }));
+    hbars(el, rows, { scale: d3.scaleLinear().domain([0, 260]), rowH: 26, label: 'Paid within 90 days per signup cohort by group. Migrating 250, no experience 106, experienced 77, business 8, exploring 6.' });
   },
   aud(el) {
     const rows = SEG.filter((s) => s.aud).sort((a, b) => a.aud - b.aud).map((s) => ({ seg: s.k, label: s.name, v: s.aud, c: s.c, valText: N0(s.aud),
@@ -540,11 +543,11 @@ const draws = {
     svg.append('text').attr('class', 't-note').attr('x', x(FREE_LIMIT) - 6).attr('y', 10).attr('text-anchor', 'end').style('fill', 'var(--crit)').text('Free limit 2,500');
   },
   steps(el) {
-    const steps = [['onb', 'Finish onboarding', (s) => s.onb / s.signups], ['create', 'Start a post', (s) => s.created / s.onb], ['test', 'Send a test', (s) => s.test / s.created], ['pub', 'Publish', (s) => s.pub / s.test]];
+    const steps = [['onb', 'Finish onboarding', (s) => s.onb / s.signups], ['create', 'Start a post', (s) => s.created / s.signups], ['test', 'Send a test', (s) => s.test / s.signups], ['pub', 'Publish', (s) => s.pub / s.signups]];
     const W = el.clientWidth, H = 300, m = { t: 12, r: 64, b: 34, l: 38 };
-    const svg = newSvg(el, H, 'Step conversion by group. Migrating is highest at every step, and every group except just exploring drops most at the last step.');
+    const svg = newSvg(el, H, 'Each event as a share of segment signups. These are not sequential transition rates.');
     const x = d3.scalePoint().domain(steps.map((s) => s[1])).range([m.l + 8, W - m.r]);
-    const y = d3.scaleLinear().domain([0.3, 0.95]).range([H - m.b, m.t]);
+    const y = d3.scaleLinear().domain([0, 0.95]).range([H - m.b, m.t]);
     svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(P0).tickSize(-(W - m.l - m.r + 8)))
       .call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--grid)'); g.selectAll('text').attr('class', 't-axis'); });
     svg.append('g').attr('transform', `translate(0,${H - m.b + 10})`).call(d3.axisBottom(x).tickSize(0))
@@ -556,16 +559,16 @@ const draws = {
       g.append('path').attr('d', line(pts)).attr('fill', 'none').style('stroke', s.c).attr('stroke-width', 2.5).attr('stroke-linejoin', 'round');
       pts.forEach((p) => g.append('circle').attr('cx', x(p[0])).attr('cy', y(p[1])).attr('r', 4.5).style('fill', s.c).style('stroke', 'var(--surface)').attr('stroke-width', 2));
     });
-    const ends = SEG.map((s) => ({ s, v: s.pub / s.test, y: y(s.pub / s.test) })).sort((a, b) => a.y - b.y);
+    const ends = SEG.map((s) => ({ s, v: s.pub / s.signups, y: y(s.pub / s.signups) })).sort((a, b) => a.y - b.y);
     for (let k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 14) ends[k].y = ends[k - 1].y + 14;
     ends.forEach((e) => svg.append('text').attr('data-seg', e.s.k).attr('class', 't-val').attr('x', x('Publish') + 10).attr('y', e.y).attr('dy', '0.35em').style('fill', e.s.c).text(P0(e.v)));
     steps.forEach((st) => hover(svg.append('rect').attr('x', x(st[1]) - x.step() / 2).attr('y', 0).attr('width', x.step()).attr('height', H - m.b + 4).attr('rx', 8), st[1], [...SEG.map((s) => `${s.name}: ${P0(st[2](s))}`), `All signups: ${P0(st[2](T))}`]));
   },
   stack(el) {
     const rows = SEG.map((s) => ({ seg: s.k, label: s.name, v: s.signups, end: s.signups, valText: N0(s.signups),
-      parts: [{ v: s.pub, c: s.c, op: 1 }, { v: s.created - s.pub, c: s.c, op: 0.6 }, { v: s.onb - s.created, c: s.c, op: 0.35 }, { v: s.signups - s.onb, c: s.c, op: 0.14 }],
-      tip: [`Published: ${N0(s.pub)} (${P0(s.pub / s.signups)})`, `Started a post, never published: ${N0(s.created - s.pub)}`, `Onboarded, no post: ${N0(s.onb - s.created)}`, `Never finished onboarding: ${N0(s.signups - s.onb)}`] }));
-    hbars(el, rows, { scale: d3.scaleLinear().domain([0, 5300]), rowH: 26, label: 'Signups a week by group, split by where they stop.' });
+      parts: [{ v: s.pub, c: s.c, op: 1 }, { v: s.signups - s.pub, c: s.c, op: 0.2 }],
+      tip: [`Published: ${N0(s.pub)} (${P0(s.pub / s.signups)})`, `Did not publish: ${N0(s.signups - s.pub)}`] }));
+    hbars(el, rows, { scale: d3.scaleLinear().domain([0, 5300]), rowH: 26, label: 'Signups by intent, split into published and not published.' });
   },
   device(el) {
     const rows = [
@@ -586,13 +589,11 @@ const draws = {
   },
   lifts(el) {
     const rows = [
-      { label: 'Started a post (baseline)', v: F.creatorLift, c: 'var(--case)', outline: true, tip: [`Post starters publish at ${P1(T.pub / T.created)}, against ${P1(T.pub / T.signups)} of all signups`] },
-      { label: 'Used MCP in onboarding', v: SIG.liftMCP, c: 'var(--case)', tip: ['Claimed in the case', ['Finishing onboarding alone goes with 1.6 times, so part of the 3 times may come from that.']] },
+      { label: 'Used MCP in onboarding', v: SIG.liftMCP, c: 'var(--case)', tip: ['Claimed in the case', ['Exposure definition, comparison population and plan state are unknown.']] },
       { label: 'Started from a template', v: SIG.liftTemplate, c: 'var(--case)', tip: ['Claimed in the case', ['Only post starters can start from a template.']] },
-      { label: 'Finished onboarding (baseline)', v: F.onboardLift, c: 'var(--case)', outline: true, tip: [`Onboarded users publish at ${P1(T.pub / T.onb)}`] },
       { label: 'Used AI in first draft', v: SIG.liftAI, c: 'var(--case)', tip: ['Claimed in the case', ['Only post starters have a first draft.']] }
     ].map((r) => ({ ...r, valText: d3.format('.1f')(r.v) }));
-    const { svg, x, H } = hbars(el, rows, { scale: d3.scaleLinear().domain([1, 3.2]), base: 1, axis: { values: [1, 1.5, 2, 2.5, 3], format: (d) => d === 1 ? '1, no lift' : d + ' times' }, rowH: 24, label: 'Publishing lifts: MCP 3, started a post 2.2, template 1.6, finished onboarding 1.6, AI 1.3.' });
+    const { svg, x, H } = hbars(el, rows, { scale: d3.scaleLinear().domain([1, 3.2]), base: 1, axis: { values: [1, 1.5, 2, 2.5, 3], format: (d) => d === 1 ? '1, no lift' : d + ' times' }, rowH: 24, label: 'Reported associations: MCP 3, template 1.6, AI 1.3. Comparison populations are unspecified.' });
   },
   time(el) {
     const W = el.clientWidth, dots = SEG.filter((s) => s.days).sort((a, b) => a.days - b.days);
@@ -619,7 +620,7 @@ const draws = {
     const metric = sizeMetric;
     const W = el.clientWidth, narrow = W < 640, rowH = narrow ? 88 : 56;
     const H = SCEN.length * rowH + 26;
-    const svg = newSvg(el, H, 'Extra paying users or revenue a year for five scenarios, model range against the headline estimate.');
+    const svg = newSvg(el, H, 'Hypothetical paid users or annualized revenue after 52 signup cohorts mature, with no churn.');
     const lab = (s) => `${s.id}. ${s.label}`;
     const left = narrow ? 0 : Math.min(W * 0.42, measure(svg, SCEN.map(lab), 't-label') + 18);
     const val = (v) => metric === 'paid' ? N0(v) : '$' + d3.format('.2f')(v / 1e6) + 'M';
@@ -679,7 +680,7 @@ function drawFx() {
       const gap = document.createElement('div'); gap.className = 'fx-gap';
       const a = document.createElement('span');
       const b = document.createElement('span'); const bb = document.createElement('b'); bb.textContent = P0(rate);
-      const note = k === 'pub' ? ' of test senders' : k === 'paid' ? ' of publishers (some payers never published)' : ' of the step above';
+      const note = k === 'pub' ? ' aggregate ratio to test senders; not a transition' : k === 'paid' ? ' of publishers (some payers never published)' : ' of the step above';
       b.append(bb, document.createTextNode(note + (s.k !== 'all' ? `  ·  all signups ${P0(allRate)}` : '')));
       const c = document.createElement('span'); c.className = 'loss'; c.style.textAlign = 'right'; c.textContent = k === 'paid' ? '' : '−' + N0(s[prev] - s[k]);
       gap.append(a, b, c); fx.appendChild(gap);
@@ -727,16 +728,12 @@ drawAll(); drawFx();
 (function waffle() {
   const pubTest = T.test - STATUS.test.users;
   const stages = [
-    { k: 'pub', name: 'Published a first post', n: T.pub, c: 'var(--flamingo)', paid: STATUS.pub.paid, tip: [`Paid within 90 days: ${N0(STATUS.pub.paid)} (${P1(STATUS.pub.paid / T.pub)})`, `Sent a test first: ${N0(pubTest)}`, `Skipped the test: ${N0(T.pub - pubTest)}`] },
-    { k: 'test', name: 'Sent a test, never published', n: STATUS.test.users, c: 'var(--lavender)', paid: STATUS.test.paid, tip: [`Paid within 90 days: ${N0(STATUS.test.paid)} (${P1(testRate)})`, ['They sent a test but did not publish. The closest comparison group, though it leans towards people with no experience.']] },
-    { k: 'created', name: 'Started a post, sent nothing', n: T.created - pubTest - STATUS.test.users - (T.pub - pubTest), c: '#8c8aa8', tip: [['Assumes every publisher started a post first. The case does not confirm this.']] },
-    { k: 'onb', name: 'Onboarded, no post', n: T.onb - T.created, c: '#4e4c6e' },
-    { k: 'none', name: 'Never finished onboarding', n: T.signups - T.onb, c: 'var(--navy-3)' }
+    { k: 'pub', name: 'Published a first post', n: T.pub, c: 'var(--flamingo)', paid: STATUS.pub.paid, tip: [`Paid within 90 days: ${N0(STATUS.pub.paid)} (${P1(STATUS.pub.paid / T.pub)})`, `Also sent a test; order unknown: ${N0(pubTest)}`, `Skipped the test: ${N0(T.pub - pubTest)}`] },
+    { k: 'test', name: 'Sent a test, never published', n: STATUS.test.users, c: 'var(--lavender)', paid: STATUS.test.paid, tip: [`Paid within 90 days: ${N0(STATUS.test.paid)} (${P1(testRate)})`, ['This is a different comparison population, not a controlled comparison.']] },
+    { k: 'none', name: 'Neither tested nor published', n: STATUS.never.users, c: 'var(--navy-3)', paid: STATUS.never.paid }
   ];
   stages.forEach((s) => { s.cells = Math.round(s.n / 100); });
   const never = STATUS.never;
-  stages.slice(3).forEach((s) => { s.tip = [...(s.tip || []), ['Assumes each case column is part of the one before it. The case says its columns are not strictly sequential.']]; });
-  stages.slice(2).forEach((s) => { s.tip = [...(s.tip || []), ['Paying users among everyone who never sent anything: ' + N0(never.paid) + ' of ' + N0(never.users) + ' (' + P1(never.paid / never.users) + '). The case does not split them further.']]; });
   const wf = document.getElementById('waffle'), wl = document.getElementById('wl');
   const focus = (k) => { wf.classList.toggle('focus', !!k); wf.querySelectorAll('.cell').forEach((c) => c.classList.toggle('on', c.dataset.k === k)); wl.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.k === k)); };
   const tipFor = (s) => [`People a week: ${N0(s.n)}`, `Share of signups: ${P1(s.n / T.signups)}`, ...(s.tip || [])];

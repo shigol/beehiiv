@@ -29,7 +29,7 @@
 - img06: selected post shows chip with title, date, "Originally sent to 3", and "3 recipients removed from this send".
 
 ## First-post relevance
-- None directly; an advanced, paid-plan send control on a page every email post passes through.
+- None directly; an advanced, paid-plan send control on the Audience tab, which users may skip visiting when defaults suffice.
 - Audience page defaults for a new publication: Email and web, all free subscribers selected, segment/exclude/limit toggles off, so a first post needs no decisions there.
 - Post flow is five steps (Compose, Audience, Email, Web, Review); publishing happens from Review.
 - Exclude list is empty for a new user (no published posts to pick).

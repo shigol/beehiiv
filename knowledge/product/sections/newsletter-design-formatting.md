@@ -73,7 +73,7 @@ Paid-plan feature to test up to 4 subject lines on a share of the audience via t
 First-post relevance:
 - Optional and paid-gated; toggle is off by default so a first post does not need it.
 - Subject line and preview text are auto-filled from post title/subtitle, so first-time users get working defaults but an empty title yields an empty subject line (required field, asterisk).
-- Flow to publish passes through Audience > Email > Web > Review with final button "Schedule"; on Web page the next button reads "Review".
+- The example uses Audience > Email > Web > Review and a Schedule button. Users can also jump directly to Review; the illustrated sequence is not mandatory.
 - A/B test with default 10% sample and 60 minutes delays the full send; irreversible once started.
 
 ## Using AI features in the beehiiv post editor

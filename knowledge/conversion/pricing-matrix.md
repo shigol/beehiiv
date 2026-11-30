@@ -102,8 +102,8 @@ Multiplier format: limit ×N for price ×M. "Credits per $" is our arithmetic on
 | Tool (billing basis) | Tier | Price | Limits | Step: limit ×N for price ×M |
 |---|---|---|---|---|
 | beehiiv (yearly, 1,000 subs) | Free | $0 | subs 2,500; seats 1; guests 1; publications 1; analytics 30 d | n/a |
-| | Lite | $49 | subs 100,000; seats 2; guests 3; pubs 3; analytics 12 mo | subs ×40, seats ×2, pubs ×3 for price $0 to $49 |
-| | Pro | $95 | subs 250,000; seats 10; guests unlimited; pubs 10; analytics unlimited | subs ×2.5, seats ×5, pubs ×3.3 for price ×1.94 |
+| | Lite | $49 at displayed 1,000-subscriber setting | tier supports up to 100,000 subscribers; seats 2; guests 3; pubs 3; analytics 12 mo | subscriber allowance at $49 not established by this extract; seats ×2, pubs ×3 |
+| | Pro | $95 at displayed 1,000-subscriber setting | tier supports up to 250,000 subscribers; seats 10; guests unlimited; pubs 10; analytics unlimited | subscriber multiplier at these prices not established; seats ×5, pubs ×3.3 for displayed price ×1.94 |
 | Kit (monthly, 1,000 subs) | Free | $0 | subs 10,000; users 1; A/B 2 subjects | n/a |
 | | Creator | $39 | subs unlimited (price scales); users 2; A/B 2 | users ×2 for $0 to $39 |
 | | Pro | $79 | users unlimited; A/B 5 | A/B ×2.5 for price ×2.03 |
@@ -209,11 +209,11 @@ By category (sum of the rows above, ours): newsletter/docs about 17 Q to 40 F; v
 
 ## 8. Gaps
 
-**Big jumps (our arithmetic).** beehiiv subs 2,500 to 100,000 (×40) at Lite; Notion files 5 MB to 5 GB (×1,000); Canva stock 4.7M to 141M (×30); Descript 1 h to 10 h media (×10); Gamma slides 10 to 100 (×10) and credits from 400 once to 1,500 per month; Async 10 lifetime credits to 450 per month (×45); Riverside multitrack 2 h once to 15 h per month; Lovable 30 to 130 credits per month (×4.3). Free-to-first-paid price steps range from $6 (ElevenLabs) to $49 (beehiiv).
+**Big jumps (our arithmetic).** beehiiv's 100,000 Lite and 250,000 Pro ceilings describe tier support, not proven included volumes at the displayed 1,000-subscriber prices (corrected 2026-11-30); Notion files 5 MB to 5 GB (×1,000); Canva stock 4.7M to 141M (×30); Descript 1 h to 10 h media (×10); Gamma slides 10 to 100 (×10) and credits from 400 once to 1,500 per month; Async 10 lifetime credits to 450 per month (×45); Riverside multitrack 2 h once to 15 h per month; Lovable 30 to 130 credits per month (×4.3). Free-to-first-paid price steps range from $6 (ElevenLabs) to $49 (beehiiv).
 **Feature absent until the second paid tier.** beehiiv branding removal (Pro), Gamma custom domains and analytics (Pro), Runway brand kit, voice clone and MCP (Pro), Riverside scheduling, newsletter and website (Grow), Suno Studio (Premier), Descript 4K (Creator), HeyGen 4K (Pro), Async video enhancement (Pro), Kit referral system (Pro).
 **No tier explains it.** beehiiv "AI Credits: HIGH" on Pro with no number; ChatGPT, Claude and Perplexity limits are words, not numbers; Gamma and Canva USD prices and feature tables, CapCut free benefits, Captions and VEED free cards are not in page text.
 **Generous versus stingy (renewing free allowance as share of first paid allowance, ours):** Suno free 1,500 vs 2,500 credits per month (60%); Opus 60 vs 150 (40%); ElevenLabs 10k vs 30k (33%); Lovable 30 vs 130 (23%); Runway, Gamma, Async renewing share 0% (one-time grant). Suno's free credits are close to paid; the fence there is rights, downloads and models. Among newsletter tools the free subscriber cap ranges 2,500 (beehiiv) to 10,000 (Kit); Substack and Kit allow selling on free, beehiiv does not.
 
 ## Bottom line
 
-Of 22 tools, 21 have a free plan, and Ghost is the only one without. beehiiv stands out twice: it gates paid subscriptions behind Lite at $49 while Kit sells on its free plan, and it removes its branding only on its second paid plan. AI tools often give a one-time pack of free credits that never refills, from Async's 10 to Gamma's 400. Paid shares vary widely, from beehiiv's 0.62% median for paid newsletters to Canva's 11.7%, and they use different bases.
+Of 22 hosted offerings compared, 21 list a free plan; managed Ghost(Pro) does not, while Ghost software is free to self-host with separate infrastructure costs. beehiiv stands out twice: it gates paid subscriptions behind Lite at $49 while Kit sells on its free plan, and it removes its branding only on its second paid plan. AI tools often give a one-time pack of free credits that never refills, from Async's 10 to Gamma's 400. Paid shares vary widely, from beehiiv's 0.62% median for paid newsletters to Canva's 11.7%, and they use different bases.

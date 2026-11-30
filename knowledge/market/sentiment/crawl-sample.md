@@ -1,5 +1,6 @@
 # New beehiiv publications found by a public web crawl (checked 2026-11-27)
 
+> Audit note, 2026-11-30: this synthesis contains historical observations and hypotheses. See the [evidence audit](../../audit/market-methods-audit.md) before treating inferred causes, denominators, current competitor capabilities or Five Whys chains as established facts.
 Our earlier sample of first posts came from Reddit, where people choose to post ([first-posts.md](first-posts.md)). This one does not depend on anyone speaking up. We took every beehiiv address in the November 2026 Common Crawl, a free public crawl of the web. That gave 3,031 publications on a beehiiv.com address. We read the public sitemap of each one, which lists every live post and the date it was last changed. 2,677 had at least one post. 259 had their first live post between 2026-06-01 and 2026-10-28, which is old enough to see what came next.
 
 Raw data: [hosts, sitemaps and results](../../../archive/raw/sentiment/crawl-2026-11-27/). Scripts: [archive/tools/crawl/](../../../archive/tools/crawl/).

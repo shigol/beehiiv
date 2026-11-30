@@ -142,4 +142,4 @@ Switch-in sources named: Mailchimp x4, Kit x2, WordPress, Podia. Switch-out: 1 (
 
 ## Bottom line
 
-Trustpilot has 418 reviews averaging 3.9 stars, split into two camps: 65% five stars and 24% one star. Beginners often praise how easy the start is, and about 12 reviews credit the Jumpstart webinars. The most common one-star complaint is an account lock right after paying or after the first post, about 20 of the roughly 60 we read. beehiiv itself replied that its editor "does currently prioritize a desktop experience".
+Trustpilot has 418 reviews averaging 3.9 stars, split into two camps: 65% five stars and 24% one star. Beginners often praise how easy the start is, and about 12 reviews credit the Jumpstart webinars. A broad account-restriction theme appears in about 20 of the roughly 60 selected one-star reviews; it includes established publishers and cannot be treated as a count or rate of first-send blocks. beehiiv itself replied that its editor "does currently prioritize a desktop experience".

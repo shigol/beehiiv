@@ -42,7 +42,7 @@
 - img24: in a post editor the stepper shows five steps **Compose — Audience — Email — Web — Review**; "Save as template" is a floppy-disk icon with tooltip in the toolbar.
 
 ## First-post relevance
-- Templates are optional; "Blank draft post" is offered alongside Template post, and a first-time Posts page offers a single "Start writing" button with a dropdown choice (Blank draft vs Template post), so a new user faces a blank-vs-template decision.
+- Templates are optional; Blank draft and Template post are offered. The navigation guide (39454763210903) also documents clicking the main + New button directly to start a post; menu availability is not proof of a mandatory template choice.
 - Empty Posts state copy ("Write your first post... Start from scratch or pick a template") and the library's "Create your first template" state both surface templates before any post exists.
 - Quick start templates (e.g., Classic Editorial, Featured Interview, Tech Roundup, Community Pulse) open directly in the editor on click (one click to a pre-populated draft).
 - Post creation flow (per img24) has five steps Compose, Audience, Email, Web, Review; template builder has only Compose and Audience.
@@ -50,6 +50,6 @@
 - The "Save as template" feature and default audience are aimed at recurring sends; not required for a first publish.
 
 ## Insight lines
-- Start writing button offers Blank draft vs Template post, forcing an early template-or-not choice | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/30974963947031-Creating-and-using-newsletter-templates | med
+- The dropdown offers Blank draft and Template post; this does not establish a forced choice because the navigation guide says the main + New button starts a post directly | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/30974963947031-Creating-and-using-newsletter-templates | med
 - Quick start templates open in the editor with one click, giving a pre-built layout to edit | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/30974963947031-Creating-and-using-newsletter-templates | med
 - Template terminology is layered (Template post, Quick start, My templates, default post style, template builder with only Compose/Audience steps) | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/30974963947031-Creating-and-using-newsletter-templates | low

@@ -2,7 +2,7 @@
 
 Our own math on the case numbers, 2026-11-25. The findings that matter are in [README.md](README.md). This file holds the tables. The script is [power.py](power.py). Run it with `python3 knowledge/methods/power.py`.
 
-Every row assumes a 50-50 split, 95% confidence and 80% power. "Weeks" means weeks of that group's signups before you stop enrolling. After that, wait 14 days to read publishing, or 90 days to read payment. "Smallest lift" is the smallest relative lift the test can reliably see.
+Every row uses a fixed-horizon two-sided two-proportion normal approximation, alpha 0.05, 80% power and 50:50 assignment. Rates and weekly volumes are case assumptions, not verified current traffic. The script rounds some segment baselines. These calculations exclude multiple testing, peeking, clustering, uneven allocation and attrition. Started-post and sent-test rows are hypothetical sizing scenarios, not observed prospective eligibility cohorts. In particular, 1,650/3,150 is the case intersection of ever testing and publishing; the tables do not show whether testing happened before publication. A prospective test must establish eligibility and non-publication before assignment, then re-estimate its baseline rate and weekly eligible volume; do not select on treatment-induced or future behavior. "Weeks" means weeks of that group's signups before you stop enrolling. After that, wait 14 days to read publishing, or 90 days to read payment. "Smallest lift" is the smallest relative lift the test can reliably see.
 
 | Who is in the test | Signups a week | Base rate | Weeks for a 10% lift | Weeks for a 5% lift | Smallest lift after 2 weeks | Smallest lift after 4 weeks |
 |---|---|---|---|---|---|---|
@@ -25,15 +25,15 @@ Take a test that adds 190 publishers a week, a 10% lift. How many more paying us
 | If publishing causes payment at | Extra paying users a week | Relative lift in paid | Weeks of all signups to see it, plus 13 weeks of waiting |
 |---|---|---|---|
 | The headline gap: 15.6% against 1.85% | 26 | 5.8% | 20 |
-| The fairer gap: 15.6% against 3.0% for test-only users | 24 | 5.4% | 24 |
+| A different observational comparison: 15.6% against 3.0% for test-only users (not a causal adjustment) | 24 | 5.4% | 24 |
 | A third of the headline gap, close to our model in [case/data](../../case/data/README.md) | 9 | 1.9% | 178 |
 
 ## Simple limits
 
-- A 4-week test of all signups can only catch a drop in paid conversion bigger than about 13% relative. Smaller harms stay hidden. So paid conversion works as a tripwire for big damage, not as proof of a gain.
-- One surface can host about 9 tests a year in a row if each must see a 5% lift (about 55,000 signups plus a 2-week wait each). At a 10% lift it is about 37.
+- Four weeks of enrollment plus 90 days of maturation gives an approximately 13.4% relative-lift MDE in the script. A decline needs its own calculation. Smaller effects remain uncertain; a non-significant result does not show no harm. An explicit non-inferiority margin and its own sample size are needed for a safety claim.
+- Fully serial tests: 5% lift needs 54,552 signups, 5.4552 enrollment weeks plus 2 maturation weeks, allowing floor(52/7.4552) = 6 tests/year. At 10%, 13,888 signups need 1.3888 + 2 weeks, allowing 15. Whole-week enrollment yields 6 and 13 respectively. Enrollment-only throughput is about 9 and 37; it is not fully mature serial throughput.
 - These numbers ignore the split between trial and Free, holdouts, ramp-up days and weekly cycles. Real tests should run in whole weeks.
 
 ## Bottom line
 
-Publishing is easy to test at beehiiv: a 10% lift shows up in about 1.4 weeks of all signups, plus 14 days of waiting. Payment is not. Even if the full 8.4 times gap were causal, a 10% publishing lift adds only about 26 paying users a week, and seeing that takes about 20 weeks. If the real effect is a third of the gap, it takes 178 weeks. So paid conversion can only work as an alarm for big damage, not as proof of a gain.
+At the assumed traffic, a 10% publishing lift needs about 1.4 weeks of enrollment plus 14 days of maturation. A 10% paid-conversion lift needs about 7 weeks plus 90 days. If a publishing change produces only the modeled smaller payment gain, enrollment can take about 20 to 178 weeks. The available sample and decision horizon determine what can be learned; non-significance does not prove either no benefit or no harm.

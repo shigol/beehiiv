@@ -2,7 +2,7 @@
 intent [10000, 6380, 4570, 3150, 1900, 447] paid-weighted ARPU 94.76
 product [10000, 6380, 4570, 3150, 1900, 447] paid-weighted ARPU 95.11
 
-== Step rates (conditional on previous column)
+== Aggregate column ratios (not observed transitions)
 segment              onb  cre|onb test|cre pub|test*  pub|cre  pub|sign  paid|sig paid/pub
 No experience        64%      68%      63%       51%      32%     14.0%      2.0%      14%
 Experienced          70%      77%      72%       64%      46%     25.0%      5.5%      22%
@@ -16,7 +16,7 @@ Digital products     58%      50%      61%       46%      28%      8.1%      2.5
 
 * pub|test is a ratio, not a pure step: some publishers never sent a test.
 
-== Absolute losses per step (people per week)
+== Net count differences (not tracked transitions; membership assumptions required)
 No experience     signup->onb  1920 | onb->create  1078 | create->publish  1562
 Experienced       signup->onb   420 | onb->create   222 | create->publish   408
 Migrating         signup->onb   300 | onb->create   150 | create->publish   360
@@ -28,7 +28,7 @@ Digital products  signup->onb   540 | onb->create   380 | create->publish   275
 ALL               signup->onb  3620 | onb->create  1810 | create->publish  2670
 
 == Where the 10,000 end up (table 3 + funnel, assuming columns nest)
-publishers who sent a test first: 1650 (87%) | published with no test: 250
+publishers who also sent a test (event order unknown): 1650 (87%) | published with no test: 250
 never onboarded 3620 | onboarded, never created 1810 | created, sent nothing 1170 | test only 1500 | published 1900
 check never-sent = never created + created-sent-nothing: 6600 vs 6600
 minimum test-only per intent segment (test - published): {'No experience': 712, 'Experienced': 198, 'Migrating': 210, 'Business': 70, 'Just exploring': 60} sum 1250
@@ -37,8 +37,8 @@ minimum test-only per intent segment (test - published): {'No experience': 712, 
 publishers 15.63% | non-publishers 1.852% | ratio 8.44 | with the rounded 1.9%: 8.23
 publishers vs test-only: 5.21x | test-only vs never-sent: 1.89x
 share of all paid who never published: 34%
-If paid depended ONLY on intent segment (publishing irrelevant): publishers 7.9% vs non 3.66% -> 2.16x
-share of the 8.4x (log scale) explained by intent mix alone: 36%
+If payment and publishing were independent within each intent group (hypothetical): publishers 7.9% vs non 3.66% -> 2.16x
+log comparison of hypothetical ratio with observed ratio (NOT explained causal share): 36%
 
 Same within-segment multiplier r that reproduces 297 paid publishers (intent): r = 4.68
   No experience     non-pub 1.32% | pub 6.2% | paid publishers 46 | paid non-pub 60 | extra paid per extra publisher if fully causal 0.049
@@ -60,7 +60,7 @@ if migrators take 200 of 297, publishers in the other 4 segments convert at 8.0%
 published by day 14: 1615 | after day 14: 285 | not yet published at day 14: 8385 | later-publish chance 3.4% (case says <5%)
 
 == Exit survey vs population
-options sum to 100 % (single choice, no 'other')
+options sum to 100 % (question format and omitted categories unknown)
 non-publishers per week 8100; survey n=1200 = 15% of one week
 'just exploring' signups among non-publishers: 1250 = 15.4%; survey says 19%
 
@@ -69,11 +69,11 @@ new paid per week 447 x $95 = $42465 MRR per weekly cohort; x52 = 23244 new paid
 
 == Sizing (52 weeks; ARR = paid x ARPU x 12, no churn)
 
-== Gap decomposition: why No experience publishes at 14% (log shares of the gap per step)
+== Algebraic ratio decomposition only; does NOT locate a behavioral bottleneck
  vs Experienced: total 25.0% vs 14.0% -> onboard 16% (ratio 0.91), create|onboard 22% (ratio 0.88), test|create 23% (ratio 0.87), publish|test 39% (ratio 0.80)
  vs Migrating: total 46.0% vs 14.0% -> onboard 19% (ratio 0.80), create|onboard 21% (ratio 0.78), test|create 26% (ratio 0.74), publish|test 34% (ratio 0.66)
 
-== What if No experience matched a better segment at ONE step (rest unchanged)
+== Ratio substitutions only; not intervention effects or observed transitions
   onboard         at Experienced level: +  72 publishers/wk
   create|onboard  at Experienced level: + 100 publishers/wk
   test|create     at Experienced level: + 108 publishers/wk
@@ -86,30 +86,30 @@ new paid per week 447 x $95 = $42465 MRR per weekly cohort; x52 = 23244 new paid
 == SIZING
 
 A. No experience: publish|create 32% -> 46% (Experienced level): +319 publishers/wk = +16,584/yr; overall publish rate 19.0% -> 22.2%
-   naive gap (13.8 points)       : + 43.9 paid/wk, + 2,285/yr, +$1.34M ARR/yr (ARPU $49, no churn)
-   segment model, fully causal   : + 15.5 paid/wk, +   807/yr, +$0.47M ARR/yr (ARPU $49, no churn)
-   segment model, half causal    : +  7.8 paid/wk, +   403/yr, +$0.24M ARR/yr (ARPU $49, no churn)
+   naive gap (13.8 points)       : + 43.9 paid/wk, + 2,285/yr, +$1.34M mature-cohort annualized revenue (ARPU $49, no churn)
+   segment model, fully causal   : + 15.5 paid/wk, +   807/yr, +$0.47M mature-cohort annualized revenue (ARPU $49, no churn)
+   segment model, half causal    : +  7.8 paid/wk, +   403/yr, +$0.24M mature-cohort annualized revenue (ARPU $49, no churn)
    test-only users pay 1.29 times what their group mix predicts
 
 B. 20% of the 1,500 test-only users publish (split like the minimum test-only mix): +300 publishers/wk = +15,600/yr; overall publish rate 19.0% -> 22.0%
-   naive gap (12.6 points)       : + 37.9 paid/wk, + 1,971/yr, +$1.67M ARR/yr (ARPU $70, no churn)
-   segment model, fully causal   : + 23.6 paid/wk, + 1,230/yr, +$1.31M ARR/yr (ARPU $88, no churn)
-   segment model, half causal    : + 11.8 paid/wk, +   615/yr, +$0.65M ARR/yr (ARPU $88, no churn)
+   naive gap (12.6 points)       : + 37.9 paid/wk, + 1,971/yr, +$1.67M mature-cohort annualized revenue (ARPU $70, no churn)
+   segment model, fully causal   : + 23.6 paid/wk, + 1,230/yr, +$1.31M mature-cohort annualized revenue (ARPU $88, no churn)
+   segment model, half causal    : + 11.8 paid/wk, +   615/yr, +$0.65M mature-cohort annualized revenue (ARPU $88, no churn)
 
 C. No experience onboarding 64% -> 70%: +72 publishers/wk = +3,757/yr; overall publish rate 19.0% -> 19.7%
-   naive gap (13.8 points)       : + 10.0 paid/wk, +   518/yr, +$0.30M ARR/yr (ARPU $49, no churn)
-   segment model, fully causal   : +  3.5 paid/wk, +   183/yr, +$0.11M ARR/yr (ARPU $49, no churn)
-   segment model, half causal    : +  1.8 paid/wk, +    91/yr, +$0.05M ARR/yr (ARPU $49, no churn)
+   naive gap (13.8 points)       : + 10.0 paid/wk, +   518/yr, +$0.30M mature-cohort annualized revenue (ARPU $49, no churn)
+   segment model, fully causal   : +  3.5 paid/wk, +   183/yr, +$0.11M mature-cohort annualized revenue (ARPU $49, no churn)
+   segment model, half causal    : +  1.8 paid/wk, +    91/yr, +$0.05M mature-cohort annualized revenue (ARPU $49, no churn)
 
 D. +1 point overall, spread like today's non-publishers: +100 publishers/wk = +5,200/yr; overall publish rate 19.0% -> 20.0%
-   naive gap (13.8 points)       : + 13.8 paid/wk, +   717/yr, +$0.55M ARR/yr (ARPU $64, no churn)
-   segment model, fully causal   : +  6.8 paid/wk, +   355/yr, +$0.35M ARR/yr (ARPU $81, no churn)
-   segment model, half causal    : +  3.4 paid/wk, +   177/yr, +$0.17M ARR/yr (ARPU $81, no churn)
+   naive gap (13.8 points)       : + 13.8 paid/wk, +   717/yr, +$0.55M mature-cohort annualized revenue (ARPU $64, no churn)
+   segment model, fully causal   : +  6.8 paid/wk, +   355/yr, +$0.35M mature-cohort annualized revenue (ARPU $81, no churn)
+   segment model, half causal    : +  3.4 paid/wk, +   177/yr, +$0.17M mature-cohort annualized revenue (ARPU $81, no churn)
 
 E. Migrators publish|create 66% -> 76%: +108 publishers/wk = +5,616/yr; overall publish rate 19.0% -> 20.1%
-   naive gap (13.8 points)       : + 14.9 paid/wk, +   774/yr, +$1.10M ARR/yr (ARPU $118, no churn)
-   segment model, fully causal   : + 24.6 paid/wk, + 1,280/yr, +$1.81M ARR/yr (ARPU $118, no churn)
-   segment model, half causal    : + 12.3 paid/wk, +   640/yr, +$0.91M ARR/yr (ARPU $118, no churn)
+   naive gap (13.8 points)       : + 14.9 paid/wk, +   774/yr, +$1.10M mature-cohort annualized revenue (ARPU $118, no churn)
+   segment model, fully causal   : + 24.6 paid/wk, + 1,280/yr, +$1.81M mature-cohort annualized revenue (ARPU $118, no churn)
+   segment model, half causal    : + 12.3 paid/wk, +   640/yr, +$0.91M mature-cohort annualized revenue (ARPU $118, no churn)
 
 == Mix shift: overall rate moves with no product change
   if 5% of signups shift from No experience to Just exploring: publish rate 18.5% (from 19.0%)
@@ -133,16 +133,16 @@ E. Migrators publish|create 66% -> 76%: +108 publishers/wk = +5,616/yr; overall 
   onboarded users publish at 29.8% -> merely completing onboarding = 1.57x
   test senders: 1,650 of 3,150 publish = 52.4% -> 2.76x vs all signups
 
-== Device
+== Device scenarios assuming a mobile/desktop partition; unconditional minimum switchers is ZERO
   mobile signups publish at 100% of desktop rate: mobile 19.0%, desktop 19.0%; mobile-signup publishers 1083; at least 779 of them switched to desktop (only 304 first posts are sent from mobile)
   mobile signups publish at 50% of desktop rate: mobile 13.3%, desktop 26.6%; mobile-signup publishers 757; at least 453 of them switched to desktop (only 304 first posts are sent from mobile)
   mobile signups publish at 25% of desktop rate: mobile 8.3%, desktop 33.2%; mobile-signup publishers 473; at least 169 of them switched to desktop (only 304 first posts are sent from mobile)
 
 == Free plan cap vs audience at first send
   Free cap 2,500 subscribers (pricing page). Medians: migrators 4,800 (above cap), experienced 250, business 60, from scratch 12
-  => over half of migrator first sends go to lists larger than Free allows; their 'publish -> paid' link is partly mechanical
+  => at least half of migrator first sends go to lists larger than Free allows; a plan-limit mechanism is plausible among first senders; its causal share is unknown
 
-== Timing chain
+== Sums of separate medians, NOT estimates of median total journey
   median first post day 3 + median 19 days to paid ~ day 22 (Pro trial ends day 14)
   median first post day 6 + median 19 days to paid ~ day 25 (Pro trial ends day 14)
   median first post day 7 + median 19 days to paid ~ day 26 (Pro trial ends day 14)

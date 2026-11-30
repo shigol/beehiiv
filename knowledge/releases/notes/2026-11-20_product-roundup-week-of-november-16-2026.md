@@ -23,7 +23,7 @@ Monetize free-tier and small audiences (tips need no subscription), and make AI 
 > Ask which posts drove signups ... Now you know what to write more of.
 
 ## Why it matters for first-post activation
-- 'MCP Created' badge means beehiiv can now measure posts made through AI clients; a possible cut of first posts by creation surface.
+- The badge announcement suggests a useful creation-source cut, but the captured June demo already displays it. Availability and historical tracking must be verified before choosing a comparison window.
 - Ranking posts by signups answers 'what should I write' only for people who already published.
 
 ## What the images show

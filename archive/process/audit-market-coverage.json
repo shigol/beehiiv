@@ -1,0 +1,4183 @@
+{
+  "agent": "growth_role_evidence",
+  "date": "2026-11-30",
+  "source_commit": "f30e250ea430087094600d7b811bf5cfe925e0e9",
+  "status": "curated_read_complete_archive_expansion_in_progress",
+  "curated_count": 121,
+  "coverage_rule": "Full text means output was actually read. Targeted excerpts, image views and HTML source are explicitly separate. No claim of repeated full rereads. Historical UX inspected for completeness is not current evidence.",
+  "files": [
+    {
+      "path": "knowledge/market/README.md",
+      "sha256": "9b526d75d97669d5b71ffee8be92999f8273281d13302b3b7d357e0f27f3571f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/BUSINESS-MODELS.md",
+      "sha256": "77fde35c5a029bc1a3fe5be20c07a3575cec27e81e51f295eb1d8c593748da8e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/COMPARISON.md",
+      "sha256": "5d67101e6315995341f08b8fa712f4ecbe979a22f8f66e8a5d54f0bf94127615",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/CONSOLIDATION.md",
+      "sha256": "8d2b8eb1d977fa85ce1626d579e07341912d39645da344ecc4767aec2f9291f7",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/DIFFERENTIATION.md",
+      "sha256": "ed5b38ff491944d631c60f74d9d10925297fb63bf45e7e9a0088c6a0f4206d1f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/beehiiv-comparisons.md",
+      "sha256": "73ea2ce2176a563ef5fc29915454f29c218e70fb68e69ef360292936c61a0ddb",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/ghost.md",
+      "sha256": "f2dc05b279837e3b84a7b96e4ce7af608f4e338559cc87ced20f668e774af12a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/kit.md",
+      "sha256": "52f68f922c4b258d981f0e987957935f664dcf1d1b4ed5a78d756332fb5ae355",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/mailchimp.md",
+      "sha256": "86dbc8217038ffbe67bbde826e2d29f448f0fa79e4d7d0c5978e314fc7774c25",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/competitors/positioning-map.html",
+      "sha256": "07af73a00fb41da11d2f194a4357ce7596bf2d914dc872d62591e44ccf874daf",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": false
+    },
+    {
+      "path": "knowledge/market/competitors/substack.md",
+      "sha256": "9462a218b2236d71109a051aad7547b2f087aae6cd665b2f1ce7a34184360c24",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/media/README.md",
+      "sha256": "0cb060376882e8f96a5a9a1e54f448679b07e14be65b880868bb8dfb24dbcd7b",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/metrics.md",
+      "sha256": "a560492d986fb4c7e71249ce771092f89a8a1722e7ce1a9ae40bdecce1869ccc",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/README.md",
+      "sha256": "20b6a1368671e81792aebb05d8a7f523fa2d7a10e00da416c965e706b156bbed",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/THEMES.md",
+      "sha256": "633f5f20dfed568d46bf539d4097a1375bc5acc513627b1d184b8e1eb9a4fe91",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/crawl-sample.md",
+      "sha256": "9000644f1477a3eb473c662a83fed87a18f4d5a1dcc993d10dbaafd8b8e2ac5a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/first-posts.md",
+      "sha256": "7408f6ff489125d5842649662cc0816ec751f87365457f451cca07a606f5036d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/reddit.md",
+      "sha256": "43a5519a4d300d0b43540ac0da429fef4b866f9abe8e762e76d417ee66d79aa6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/threads.md",
+      "sha256": "a3ae3c184068b23da6f3654c47f0285199282c24e241170c514b592b4f159550",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/market/sentiment/trustpilot.md",
+      "sha256": "fb25e1ffe73588fb1e92d7b33a472121a25531ddb3cb0b63111dec0e9f29edac",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/GAPS.md",
+      "sha256": "7507c0b655118023ccb3dd8a2c7bc814339338ca852a22cfbb13e73aa7512184",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/README.md",
+      "sha256": "7596a2419758e1cc049aa7810ed9dde55fcd4e0e9199539134c3cef145a26fbf",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/critique.md",
+      "sha256": "75b8d3681c145d8e3e634f95bc406c583745dc4a5fae4567e1ddd8ef97556246",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A01.md",
+      "sha256": "9a2f04bedda6dd191540843a1e51e8cd125fa00b464b9b1e50c9ec5ed86e38fa",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A02.md",
+      "sha256": "f636df9fa9e18bef035878064c841923fb4e8f6b74477feb3ddaabc7a17fb77b",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A03.md",
+      "sha256": "76fd5496fca91fa0d706dcaf2d7e43d78880a0c64613b60f507918896fe66ec0",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A04.md",
+      "sha256": "58e1e8a8ef010b97f85f4adcc7c16a5ca85d48c65571385309e45c03cc4bc3b8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A05.md",
+      "sha256": "0ae408195f2a525db5777d1fa72aff7c7a3d1428e70e0b3cff75330ca1cffa71",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A06.md",
+      "sha256": "048ab450df4aecd8c4a2fa3ff9a30eac93409c8bcc3d766f56e549278452e9b8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A07.md",
+      "sha256": "7b4b258616f864b4f663b6a821d46d09895ae130f5b218a1d7dc1355b488fc64",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A08.md",
+      "sha256": "e76cf3b31f11d3d9a13eed2e25547cd8537f67a806c8112f6c2b434f135591b2",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A09.md",
+      "sha256": "614104d846c640f229d2365f746209cbd8d311d68caa30de1436c37820438c45",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A10.md",
+      "sha256": "61e44829dca9c6e82f56f27ef3cd53bc22a8722f5af8f8137ce1f2387cdb8f36",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A11.md",
+      "sha256": "51d0487903192b770cf0282f29f14bec5ae871670f54c3295f46f4aef976eba7",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A12.md",
+      "sha256": "f93200d6484e6aa24e22af2ace0e8ff8453312d026df39c5752d60a02aada7df",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A13.md",
+      "sha256": "63ddc006dfaadc63f2a769aa2758f2af41ec01ce6282fa35ea7b332ee130eec5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A14.md",
+      "sha256": "f13467aef031a8607c6fcbe53555f8df164455b5ce6fa7403a0885e8578bfc68",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A15.md",
+      "sha256": "95690c9cf82b3990ee7d5a5838eea4dc67efd7592678112ac886935a5ddd3fc4",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A16.md",
+      "sha256": "e76e0547ed623977d167f641b27c7a4bd91edad33d4e6121a3ac434c8c2d7c9c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A17.md",
+      "sha256": "c31a21ec3fa859c93ed2c418a82c2581f919bde6d9f3cfb4764c55f1e8775fb6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A18.md",
+      "sha256": "2a5b3d36053534b657640eeb9f90aa3990f639112f3fabd243e02c82aa4aa022",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A19.md",
+      "sha256": "230e982ba0165121d56c31215d99fa53a837070e260c6ce066a6272514e71b5d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/A20.md",
+      "sha256": "2d5359766b3266e020d8ff1fd42d914908746890eeacf4103ee1dc834dd652b4",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C01.md",
+      "sha256": "97bd869f2f1bcda7670d3566ae7879bacc18c475b04a9c790304479028cd8138",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C02.md",
+      "sha256": "099b5ec485f925ea7ef269967bf31a61458b3514b53c8dd7341f8b842b1040c1",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C03.md",
+      "sha256": "cdddfbb88a499c8555299c0dbbe80016398ec50dc54284d5654831cbdd8493d8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C04.md",
+      "sha256": "c0fe8271b66a1a249f960597cf796498e22d2e6cdc411a4e7a90b48f4699578c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C05.md",
+      "sha256": "57afb07346556ef7e0ec83a4649f3e80d5efed5f386976ed9fafaa452e2fd04c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C06.md",
+      "sha256": "81131de22f345b18a5d0db6d9abfd9fcf4d362895315e43a2af191892b39d516",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C07.md",
+      "sha256": "3c22c6bac412a7cf99e0181b76ec4bd0d804fd8a83b82e32bd5db1fd83f9ac95",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C08.md",
+      "sha256": "5909a81bcf94305cedf8608dd49953477d649c59f436bb882fb7e0d2fbe9b6de",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C09.md",
+      "sha256": "535f6545b6673d93638275dc260612b8930137643b3c6540296c74362b98a6a5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C10.md",
+      "sha256": "08936efc0a98e2bba0c8ff331f18143f9eb099a1355efe7698f8c265f9a8f46c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C11.md",
+      "sha256": "424b9205b6c2c7bfc9a03ea63f41c7776b309060033e72268574daff817183a8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C12.md",
+      "sha256": "5c72cbabd6a7acf9283ced7379139b6158be09a9a28fed8927fb1bfff7ddd70e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C13.md",
+      "sha256": "713b5ea29e67eb4d0f82ca23b1150d85555d23cdcbbe42ce20fc821a7346dbbf",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C14.md",
+      "sha256": "68d426526b0202600f09b8263124e245e26275d64b48ab4e7c1c21dc5863b1b2",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C15.md",
+      "sha256": "c4925e20c96c08045c9c8411ee89d2b52197b2c17b21e22678d4b3a5d7604bb9",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C16.md",
+      "sha256": "3d24e8449a6ac397eb00bdc9e311337b5b5adaba52323ea18cb0a3b813c65a3a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C17.md",
+      "sha256": "d40b5ebb60fdf0e722080c4b928ffdee140abcde554e34e5de9940403f172603",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C18.md",
+      "sha256": "884147493dfcd6bdcb419cd3ffcf8c146493c61b9ab85b5c042f3d14ed6c871d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C19.md",
+      "sha256": "b53d20e7d548faa0c63597922c02e40457aadacbaf678218645688d7ae20da9e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C20.md",
+      "sha256": "7e5947f65359b393b8428b8784d3d60e4cdd6195e08b566dd9699ac01b821e25",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C21.md",
+      "sha256": "22e9292ed03c7e136d1104afe507f0d40773e8159b72c497893500fb40fe3950",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C22.md",
+      "sha256": "1ff55f6f079b4d2476948316024240b7ac656eb5954ddc0cc79ec093c6911093",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C23.md",
+      "sha256": "5fc858032dbcf55363eb75e589a892db555447b1ddfc2273d7e2d6c02a894b79",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C24.md",
+      "sha256": "b1cc73846a2745d908ef789d74fbb38ddadda352b3b0b596c737cdf6defd196f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/C25.md",
+      "sha256": "4501562fb1ae93c1533bf8126b02989fcdd493e941ab20c6f45ef8a128924bf6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M01.md",
+      "sha256": "e81b05250bbe8ea55ed1697a4faf5bf8c34de8e733ec88d3ddca4b100a6d7904",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M02.md",
+      "sha256": "5493e9dc70b122d887204fb2d6187935ac13880ec83206860c33f2e2c590cac3",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M03.md",
+      "sha256": "b6a21009ba70aabbf112c5667d7d8a7159370d4731e41ebd78458cc69bdad13b",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M04.md",
+      "sha256": "29f40d73fe83bffc409442743c780f3e9f03622e0e88fc2a4e325cad6bf23f3a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M05.md",
+      "sha256": "448b5ffc52e4724a747cd725749c35b2c838b5775b6e40bc540c36b2bb278aa6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M06.md",
+      "sha256": "00073b9a82e41e830f819a1fd85efd2153e4d52161f013279a7df98ab4dba2b1",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M07.md",
+      "sha256": "e83e60542538abe8e364572875613adf3299b9d2c3f3c7ac8d57135516469a2c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M08.md",
+      "sha256": "a0812196b167408280c4517cef3b590162378124edd14944d7c33a4243d37d4d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M09.md",
+      "sha256": "6ae206b88bfea9446cb9e368153a2a82f008cefaa7c4d25ac586dfa258edc41f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M10.md",
+      "sha256": "a893c39f990dcc86e823a5090821a2d7f42d23dfac3ca2d05aab0ce28a4a84e9",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M11.md",
+      "sha256": "37819a9506756be8e21e5e455ca17189391e3ed1c5a1ce49c3f6e265d623439f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M12.md",
+      "sha256": "6502e90287dbf01385919d4fe858f819a0a49584146036e40f5299e9df1a1897",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/M13.md",
+      "sha256": "c18113daeecd70692d469de4757f81007ccb4dc141e80f59761082e2c28ae27f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P01.md",
+      "sha256": "6638dc5edf9396735d6a7982dc832890e352af1fd1e0fe10538f69f20a213364",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P02.md",
+      "sha256": "9db39634b9581da214e863eb9194fe67d30269812d06cc5f1a261772b0cbcc7d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P03.md",
+      "sha256": "06caac425c66c38c567e581c2b6e7dd408748d4623df00f7cbff6bcd9b098b0a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P04.md",
+      "sha256": "046c352e709ac0c1c2ddae4cd41bdeccda54d15ed975deb16be8f23f3c6dfef8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P05.md",
+      "sha256": "1a5c2523a6a2891c8d97be02ba8f11aa3cd35a52ff55a5ab18882a18d7b621db",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P06.md",
+      "sha256": "d181d47e2c2ed62d19f72187da34094ea4c9c3f5d13859c24144c11782a4c728",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P07.md",
+      "sha256": "2977a6cd16747134b6eddeb92c4ba606d2af6e950252028dcaef881fa5553661",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P08.md",
+      "sha256": "6b3ec55ca93ab6266a2d5294bf4bfc53d96abc42ab7999ebae4183dfccd2cfd5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P09.md",
+      "sha256": "00597f3d183bbcbe3784fbaf5b08e53fb9d006b00cc12a5909aaf1faa6b71a11",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P10.md",
+      "sha256": "f6b264392172f88fb1e3f104cf01f744e36de03b5bcdeed2503e199d33e12597",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P11.md",
+      "sha256": "0100ede26155d794fc3d4cdfb96ed0d28a998a09500435c613ee80d406c82a5f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P12.md",
+      "sha256": "0f6f53fc3e01cf4759ddf73bb21c3fdfa9ca41aacaaa0046c726dd73e983c871",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P13.md",
+      "sha256": "14189c5e6abd3ffd1548ed5cdc3a4e349e0d1a3742d1d6aa2b365d041dc56652",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P14.md",
+      "sha256": "bcacc70f5ba01f7ce3e8634cef239beb82b1d6adb426b9c49d65f20ac75c8645",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P15.md",
+      "sha256": "3f747a9fe24f47e31c3f607743a3691f2865aa32871f8691bda35e91251131e6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P16.md",
+      "sha256": "1a082933d00c2b5ee51bc7b90e03ae1cb6c527cd98ff3bc9bb9ffd62ca0841f3",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P17.md",
+      "sha256": "2cf7a5e8f21d3be5101ae2e13ad5245821c5f259ba7785ecabdc62fc2da00fc0",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P18.md",
+      "sha256": "cb7a47325a968a0d3758deb092b0314f08dc76be23b51090de0781ec8ffc6310",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P19.md",
+      "sha256": "d63e908abb50027f521990c37e6423c722ae466f12e2d335ea2b449087582484",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P20.md",
+      "sha256": "57b65350760db4148d0fb11907adcd55030847e58d0a3c7c589c7fc9e1996a23",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P21.md",
+      "sha256": "d645cc48a390c3af26f2487df21e4f897bd6cbcaee2581d0c74deafa5a2e6c84",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P22.md",
+      "sha256": "b041d8695c976a1629d9c535b68f000575300c5e2de9440ab88ee49b512fc471",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P23.md",
+      "sha256": "fd290080614394c3e9136be1b697e19247d2f425008b50dbfbf8e76b64ffb5a5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P24.md",
+      "sha256": "15e8b22610b1a351dfbaa2fc5e3bc62823fce706a860133fb19e72e77d416a8f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P25.md",
+      "sha256": "fad392eb7b307e32cde66ba3a34aee6ef1b4529dc83060604b34325b38727dde",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P26.md",
+      "sha256": "2ef6e64848d0fef04bb6f95cc776dc5cc1b80665164bb28faac5a7e52f373f81",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/P27.md",
+      "sha256": "7a720e579a99a0a334b2a28785337d5a4023191b09ddd0cf16f5cf641dd675c1",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/POOL.md",
+      "sha256": "db6baa7248e2835247beb53073b4f4e13a0cd5ec8a6c160721c7b360f35c9bae",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X01.md",
+      "sha256": "417b67e9670b7ee9c90112bd3baf523db3af131a1e503c0869f9d4b1dfb37bc5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X02.md",
+      "sha256": "887511cf2811378030c0193799a0aaf8a83fa23c820a360307ddfcdc391b72ab",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X03.md",
+      "sha256": "810e5cc84ca1fbcb16a8d45a77c07a16edfa30679ff8576003a78684daeda153",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X04.md",
+      "sha256": "e92f9a2754901a245f42a10fd48d2e5bda39d8fd41e66a6685a4220a2fb60de3",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X05.md",
+      "sha256": "02d0b8b381a026a321cb621a231cef24224840d607858571aaa1c148e03e49cf",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X06.md",
+      "sha256": "9f7b6fea0dba8690c93d757f4094032fa81b545d4cfe236ef47fa3d641e81206",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/ideas/X07.md",
+      "sha256": "3776143770969d16d3ccd1075603a00cc715ddc0eb45d232602d4ba82ba46377",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/patterns.md",
+      "sha256": "4ff8cfbba6707ebc8efc06c0ca91fce9ab47b63ab8e87b0d754b18c40691804c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/conversion/pricing-matrix.md",
+      "sha256": "085d8817e8c90f6b2cbcc21eb1a8cf4822bcf8f961e8cba017701f633064c671",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/methods/README.md",
+      "sha256": "926e57ce6cbf9904e56927e55814e97b41beb44a2d90df15174006e0dadc969d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/methods/SIZING.md",
+      "sha256": "8f8e228e3260ac729e789236cba3e349a562e2c732abeecebfce0565f4e598cc",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "knowledge/methods/power.py",
+      "sha256": "b8a0b667af215db0d607d9b95f6a3b89c88776f89eed295ac71a858ae6ee77ea",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "cross-file contradiction and decision-relevance synthesis"
+      ],
+      "visual_rendered": null
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "8bbb448cde7b39082047d12b70c7c0152412116e690979e49efd49a855b3a2b6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "BRIEF.md",
+      "sha256": "3ab21d40a3eb88e210b3e27a37c66514492cf8d95420d5d98f9103a06d4ed916",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "INDEX.md",
+      "sha256": "675ff492bdfbafa6045c8d60038a6395630ba60091b4365c3e35c34e2d62fd84",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "tools/audit/check_case.py",
+      "sha256": "49d4bb1aa3a0b5aed577c41caa5c361aee576f3c488065a3eeaaa2a501b899c8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/revenuecat-everlove-onboarding.md",
+      "sha256": "fb18740d8323aa5be022ef05c4b961c2dfc3d1c9f0bf7f0737b5561065fe1b19",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/lenny-determine-activation.md",
+      "sha256": "9899b313a3fda1ab560bd02c4e879d8b278fb57e21d929530f32ddc8e2e478c5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/attio-activation-more-than-activity.md",
+      "sha256": "f406e790820f5e2663552ab78e884e9e874f3893b61abbf8f600ec58f9cb705a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/beehiiv-pricing-live.md",
+      "sha256": "b959cd7e0925754b7530703e05863e72b9c31f486bb824e6e20bc3a4b164130b",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-stars1-p1.md",
+      "sha256": "3c757a1f18a6d0cdf21d4adb7b4734cf9d42498c02220e400ca25f4589e15c42",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-stars1-p2.md",
+      "sha256": "cc20feef916ffa590c30c45c7b1e899312d2f23cec95be06da9076d1f1afeafc",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-stars1-p3.md",
+      "sha256": "3f99ce32e6d51f7fc4c8e80e5ed50a8006611123a083e68b8b1a70df2390e032",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted audit reasoning"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/deng-lambrecht-liu-paywall-pdf.md",
+      "depth": "targeted_keyword_excerpts",
+      "query": "difference|parallel|identif|8.9|Table 4|fixed effects",
+      "full_text_read": false
+    },
+    {
+      "path": "archive/conversion/mobbin/img/descript/01.jpg",
+      "depth": "individual_visual_inspection",
+      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/01.jpg",
+      "depth": "individual_visual_inspection",
+      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/buffer/01.jpg",
+      "depth": "individual_visual_inspection",
+      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/sprig/01.jpg",
+      "depth": "individual_visual_inspection",
+      "notes": "Visible UI checked against mechanism card; outcome effects not established."
+    },
+    {
+      "path": "archive/conversion/companies/calendly.md",
+      "sha256": "989cd1d29ee1c824ddcbecd44166b8b81a1ba8abb25b74364e4f9269ee8247d9",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/canva.md",
+      "sha256": "ed40c536bc82adfc5d093c3e67a1ffe388948856184746b22f5a901f93ab8313",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/chatgpt-openai.md",
+      "sha256": "29927857f9bd1697124e82d9f160b52e169d20b21cef90e57d5b86f886e7817c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/cursor.md",
+      "sha256": "24bdaf6e1ad9a50a4b024ac629025698a63e33ec6508e3a32bff27e632935a38",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/descript.md",
+      "sha256": "96930bfcd00011e5c539906d0b8b16774c67ef3152f7f0023f68eac1cf0b8268",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/duolingo.md",
+      "sha256": "888a95a6c52fe0d2fcbf72bd1cdc559d8749d023ebcc4ef0201c827f618e9217",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/figma.md",
+      "sha256": "6fa3e9f2b6e88a64526397e1966fe8ce71d1703affcc4559c2b85cb0ee907013",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/gamma.md",
+      "sha256": "ea41777eec14128c604774ade9d818e18abb6123896e1a2c178d075a4ba6f7d5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/kit.md",
+      "sha256": "4ea77b5aef887a6d2aaceb1354ea03e9da4d223a7110bed76088f6ade680aa11",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/light-passes.md",
+      "sha256": "72d5ee09c6aa577dcf7fb8beceb802d99b84dc5b4c2603232ca473ceeb9a51cd",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/lovable.md",
+      "sha256": "a9e334e84cc9ad7aae64701a531a62aaad1a811f5a9e983473c946b34a5e20ba",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/midjourney.md",
+      "sha256": "33326fe660c8503e3d4b1700d261f193e08bc85fcefc05fc760b47e5ae56a084",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/notion.md",
+      "sha256": "c39001bdd7b3faaae59d8e1671a9dbb7171e2aa3114be61211e487e87401f207",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/companies/substack.md",
+      "sha256": "5f289c02166ce3338dfe8792a36b9bd323e0f30349d6d54373893ddeb055d4d5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/PATTERNS.md",
+      "sha256": "01508e6b4810f993b18346d982392ef56d8f9cffa73e45ea17b981cd1dcfcc1e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/base44.md",
+      "sha256": "44ca9cfee08c87026a031a3fe86ffbba2d3ed7fc35c2b23738e59676b5bde981",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/buffer.md",
+      "sha256": "93e333b509e66bbc02bb5173031537289e07e2a3b4fcf06a7bab446a3ce68204",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/calendly.md",
+      "sha256": "9a55bbfd0e74ba1f18186c639ec4ae01c00b9febe563efc63171bce964d7f9c5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/canva.md",
+      "sha256": "8931400bfafd20c8197a121a18ff0129828e14d39e8269936ea3a22611c49f01",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/chatgpt.md",
+      "sha256": "e76e84dda5a9ca8adc696bbcd61fdecb2148594a481bdc9ad8844b4a48a6a0f6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/cursor.md",
+      "sha256": "b4b2ac5700654af5912b44653728d7cda95fba165981ce639e3a3bad6572cbd8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/img/base44/01.jpg",
+      "sha256": "72d2a4d16ba1c705dcbe93ef299b8846dca8a127aaeb9df401ddcdac7837a209",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/02.jpg",
+      "sha256": "738752312dcf8b8f523639cb38714e4fa0ba1806f80ba2dfb4b2759ead08657c",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/03.jpg",
+      "sha256": "8a3ab91dc3640f86a75b2937fd6bca858454f02cc75ee664f40d85d2cfbbf7ca",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/04.jpg",
+      "sha256": "3d5d8d0cc3ab1f2b83eff558a7babf13c3cf591bd57b2363779e6d6263c5435e",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/05.jpg",
+      "sha256": "8d3abd019010f96141c2ab6ef0fe326ffd0c695eaf7402a00d6d9e4848a4b282",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/06.jpg",
+      "sha256": "61f7ce160f909e121a382ed28798f1777b0d67073be7f71b34b117fea8e922c8",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/07.jpg",
+      "sha256": "c204d45225e92c20cef8ebe4da2c8b543fcf0c662c5cd6f37a82e3750df707d0",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/canva/08.jpg",
+      "sha256": "dad9934ddd35a7fea4af5ad773e8a4f1e6429ea60e06d19cf7f5df7d45295a39",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/descript/02.jpg",
+      "sha256": "ddc7af4ebbbde80910160125e844d7079e6bb8b355589c157f862203e8556096",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/descript/03.jpg",
+      "sha256": "52dce0c216e953a16f4ce6c0bdce749904641b4508a4b06c51d5a97defd18211",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/descript/04.jpg",
+      "sha256": "233133e2d1aa32132bba3949ac6a38dd4541a6f7253329e5f0fde6025d1cd6fa",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/descript/08.jpg",
+      "sha256": "b07cf7041d6f29644331cb08230ba33b8e7f64ab84382c21887ec9bd0a25ca10",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/descript/09.jpg",
+      "sha256": "d2c86b16e66714dd039ffff082f45552625523914478e120bab16d34549b0d8e",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/perplexity/01.jpg",
+      "sha256": "b6cb48bb689d0aaabeb307eebb7682d0334ebf11b7e2b9667cbe94e67b00d497",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/img/veed/01.jpg",
+      "sha256": "68e9a3680a12b0da8a8a767f679eebfcac0be8b0dd2d5346095afac3154e52b1",
+      "depth": "individual_visual_inspection",
+      "historical_only": false,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/01.jpg",
+      "sha256": "40735905fba5af704845c074a2ba21e79097b00f4237848b44313ed4ff7ae6b9",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/02.jpg",
+      "sha256": "4a741a156020c96cdc10240177352d77cf1458c8eac71423ae935ecca33264fb",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/03.jpg",
+      "sha256": "755bb60ec23481cf8285ba00638d4a6780ed15612282ff610c43a56b3effdde2",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/04.jpg",
+      "sha256": "8a6061dd4d162c0485f67a9bca1de680d3dc5c0171ad69cb12ff41f5f43f621b",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/05.jpg",
+      "sha256": "2dde67f74259737b041eff28803c84b2b4543c637b5fbedeee3c8cf2cbbf6b32",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/06.jpg",
+      "sha256": "d741cc8302c9661c02d44286dc7482ca044f7e1c151d8aab71e9e82f4599b1f3",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/07.jpg",
+      "sha256": "78bc81aed48f7887800d43ca354d080449d798640159a94d9be54840d28d8337",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/08.jpg",
+      "sha256": "3f3b6ce6c5a91ed3573b36975185a64747b146704155c3e9d555f47b2641030a",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/09.jpg",
+      "sha256": "6b599ae3cbd4f54e45a3210341f4756c9375d0cc5826ef851eeb6c460e08e68c",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/10.jpg",
+      "sha256": "d1c56ea7fc5a4baad6226a14ea4b6c3a73b6b4d7785c7b2a973af40d8b9013af",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/11.jpg",
+      "sha256": "c122f71bd5c7cdbb9cc6e6d1e616b135ddb7383a90bdee793e5bef97c9605362",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/img-gamma-2025-12/12.jpg",
+      "sha256": "2c4c5279535d2ab4dbb217903c8c739c7f02b9816e7f3c3dbd03fa60ac9156ea",
+      "depth": "individual_visual_inspection",
+      "historical_only": true,
+      "notes": "All visible preview UI inspected; no conversion outcome inference."
+    },
+    {
+      "path": "archive/conversion/mobbin/descript.md",
+      "sha256": "f943a9202cf8417bfca959b6187c14ba6fb6edc7a3a9c7f2cd8b033ab557d802",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/duolingo.md",
+      "sha256": "1085792de38daf3c694e46a3b35af46d3189a8b2f88baf80c4655dc1d7e58082",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/elevenlabs.md",
+      "sha256": "a780d55612346d52c692ec675718d7958b07d24e1320f56c4324b03bf7f9b3e1",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/figma.md",
+      "sha256": "9ba77bda1991c6000b97e3dfe6bd6ee5b302177307c50aaa447b7b241b06e41c",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/ghost.md",
+      "sha256": "de2e282704bce3045b802338287feb35da57385c325f1e2d3ffcd9634951993a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/kit.md",
+      "sha256": "99de8ee9263b06089978d7cf57f88d7b0fd01195bebb68f8e8ceea11574cec8a",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/linktree.md",
+      "sha256": "8ce1e982c0d842d0026d18ffc4475a30e72a66edcddfee41cc953c918d19e7fc",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/lovable.md",
+      "sha256": "843677a3a725400d7b80bd7e352efd0477a56ece9b3e080788404aafed41976e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/medium.md",
+      "sha256": "dd174e913dbed1d43e4da113cee47730718b1f96c0d0265c15d83b20d517c815",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/notion.md",
+      "sha256": "76ce7607c0489fd6ade63d56b0a90d920cba2db91e999103e6341b7f13415589",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/INDEX.md",
+      "sha256": "9bec36751b8b0411d1a5ee2277f9387b96518a953a247ad000ed4883d4139857",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/outdated/gamma-2025-12.md",
+      "sha256": "f836f159c1f1c4a347607c9f2a328a175f9935e4e95348435b658e5e14df33e8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/patreon.md",
+      "sha256": "f264a22f2ef53be0b62c6328a2ad5ec45c06f9c89bf2ce075e40e06c0f5f319f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/perplexity.md",
+      "sha256": "8fb99a0566c60250c9c3f2605b63b34fc041754924e11cb878c8ec692b2ca010",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/sprig.md",
+      "sha256": "de30201f31d1c044af13c01d5b9f4cb187bc66c6fbd32426f33597b00aa4c48d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/substack.md",
+      "sha256": "c9ab1d846ba335b42e2ef1bcaa5c049d43e1cf5e19050c7799205e4da602cd17",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/suno.md",
+      "sha256": "78f85f6a1ebda9b1db4aeb4578a832a062c5210beb175f6fceba1109ad1652ce",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/conversion/mobbin/veed.md",
+      "sha256": "46eec35f14b69da8e0b358ffbf9717b4bdcd8b07e11c4511c6c610f9fa4a7743",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/aakash-history-of-activation.md",
+      "sha256": "ca3f1359eacc302ce800d3609960893880ce024b4371756e69e2014aefe0e793",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/arxiv-2601.09620-ai-disclosure-trust.md",
+      "sha256": "ff172d21a9d42dd7db1722a5fc2fc263d33a8a5fffa750542b26515375f72cbe",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/frost-build-activation-metric.md",
+      "sha256": "9be88b11d7c2f43aa44b46af20742c1cdbb2d8d46a168c2b805d5726f1a5bc2d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/lenny-good-activation-rate.md",
+      "sha256": "0d643b392971d247e4b495b067cd126481a31214dea0976fd9859ccb5454ba1f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/martech-ai-content-known.md",
+      "sha256": "ec1523e93b7b29fc79802b98984dcc1c181c755fa628a92368f87f6a197878a1",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/mode-facebook-aha-simpler.md",
+      "sha256": "7c969bf815d7fb152c2629f6e3a7be2d4a3f265ac6ae4b6ef7c7f99c3ce09639",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/posthog-wtf-activation.md",
+      "sha256": "20237465ccc6b2828c2d110dd25c95076e0a27f1b95b5404794ef65c3359e88f",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/revenuecat-activation-metrics.md",
+      "sha256": "fe03614ca697e0273d7503762ae1fbc070b30183e1ce1099e3ef4388f27ad416",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/rows-pick-activation.md",
+      "sha256": "35ba7c38815a5bfa0bc64bfb81f92b903defd4ba0e83ea940f2adccd8e0ecdc1",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/methods/uxcam-wrong-aha.md",
+      "sha256": "cb69530207a6f8931f38a4c3e7f61cd453dcf1b5c7c16daabb6474019069c16b",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-blog-substack-cost.md",
+      "sha256": "5ff58ac5d2622df11515996430c5af2e3cf05e98efe8266474c7b731b46a73d3",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-blog-substack-vs-ghost.md",
+      "sha256": "43415c6881c475c34a3f0f58b1191ad52a100e24f8b9c7bea5485d7fb4494203",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-blog-why-cant-post-substack.md",
+      "sha256": "32ab6e9497e9e28d39e95132e87c8277cd8cb1cf085603229c3efc017c114af5",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-comparisons-index.md",
+      "sha256": "18e23e0822cba7dbda00fdc04defd87b4bccde8229fa9f2b168b1003e37c03b6",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-help-create-publish-post.md",
+      "sha256": "e838b6f9c22380dd0df1f301a1bc31e7b6fb1ea1f1c8bbdc7fb502db04d86561",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-help-migrate.md",
+      "sha256": "6c27409300ada41eeceb03e9cbc33e2e30ae173d942e1e81f0109f0a6cc67465",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-help-platform-walkthrough.md",
+      "sha256": "86dddbc5d74cb682d485778c48036f6cd5d36547cd5b9ff9bdad0b5f6ae359e4",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-help-review-page.md",
+      "sha256": "2d7456d94bd88d2f92da6d265832a5dc31dcd84b1c306555beff755c46fdb07e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-help-test-emails.md",
+      "sha256": "689017b0684813ebf00968374c9670118c698112d110b5efaea8a791c17eef67",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-pricing.md",
+      "sha256": "22eb7d39238cef63ad425f6cc66ba0609d0422f5d7b41340d9d9ef12a585af5e",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-vs-ghost.md",
+      "sha256": "c7abbe2dbb187e03b0ef278fe51272bade069474bf454868db57c1797649565d",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-vs-kit.md",
+      "sha256": "371fa96653d54353643115ac4bd53efa0095233db8dea6de4e29501abe45249b",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-vs-mailchimp.md",
+      "sha256": "b1175dcc7e8cd4222b92d8e3c596370e894ff23a66b0e5f8d90e930525d90a67",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/beehiiv-vs-substack.md",
+      "sha256": "718b93ae4412f0cfb72705eec4cd66f6bcbc9a40382e3c78ac2b4d066c6904a3",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-docs-publishing.md",
+      "depth": "full_human_text_read_machine_payload_structurally_inspected",
+      "visible_text_characters": 10851,
+      "excluded": "Mintlify docsConfig and compiled page JSON payload; duplicate article and syntax styling, metadata/nav. Parsed top-level keys and verified full human-visible article read before JSON. Raw bytes not all semantically reread.",
+      "parent_authorized": "2026-11-30 human-visible/source text target; explicit machine-payload exclusion allowed"
+    },
+    {
+      "path": "archive/raw/competitors/ghost-first-post.md",
+      "sha256": "c1ac39a3310e45aeb243f4c190e0d459e0f62eb1c4b662677f3618a262ecbcff",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-help-getting-started.md",
+      "sha256": "248ed5a9deb4bc6aa581376f38bf0f715c5f991a5c533789086099613f6472bd",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-help-publishing-content.md",
+      "sha256": "2e3ffc6028acf977975a115cea028a9d6363b42a1cbe0b9861b8de5fdf55aaf8",
+      "depth": "full_text_read",
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-import-substack.md",
+      "sha256": "f10144fc49ea5ef467b300e0ad330bf68b7507f3ad7f4ea38e3fe446c0562ca2",
+      "depth": "full_human_text_read_machine_payload_structurally_inspected",
+      "excluded_machine_characters": 40542,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-importing.md",
+      "sha256": "d1ddb6a38ff144c7b23bdacf7f72ba2183436dfa6834d58f5c3b3fa956a7df41",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-pricing.md",
+      "sha256": "0a0859c90dc4d693f33d8b29e5929205c6abb7542759b055582b504a30355a8d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-sending-newsletters.md",
+      "sha256": "0e987e0ecf8ca8d6f52652e8fd5cf09e2f8a18b1a3fd5e8e45fec34c5a63aeee",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/ghost-setup-publication.md",
+      "sha256": "05630a05b41ecc6adb308e9fcb50c8c0f03ca7592121e7b7acc84d13890dc626",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-ai.md",
+      "sha256": "c4b883c04b51f8e33661dfbd51c1e966deefe5c7417ea3690f27029ee66f10f3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-broadcasts.md",
+      "sha256": "854dd7b6088216f59b8fe7c2fc39ece432a50374cbafd05d4d402c32f82fa23e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-first-newsletter-browser.md",
+      "sha256": "fdf19a080a5fbaa1715fa4ba16acd0f599a2acef792c2c6b55c6179d74eeafcf",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-first-newsletter.md",
+      "sha256": "654409c2809253de2e8ecf2ecd6ded7a03b0c93aade47a764548152b73771238",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-help-collections-browser.md",
+      "sha256": "c0da2e55c351c4a80b65e7a54bc23406131f5cdc2bd39ad8731e2d9a06c882d4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-pricing-browser.md",
+      "sha256": "6af3032c85cebd21917b8944136a55de74008b21d0fb8109be728e4959ff3fb5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-pricing.md",
+      "sha256": "ec3078533f531fc7cbffcb664336ca427ac79f52f1f2c4c9a1a401fe086c802b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-setup-checklist-browser.md",
+      "sha256": "ab1b6170feaba87b03b3e0349937f2f6a6a740b1665c6884f9edd72e0941af09",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/kit-signup-browser.md",
+      "sha256": "d3a172f47a9581994f9a02a380b6b9d72dbfee4ae6d4cd8e3c4582a04823a5f4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/mailchimp-email-platform.md",
+      "sha256": "5705c4f2b98fc7e8cbd722b54cc3e0b55f6a13fca0fe2aca39edaffbdd75da12",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/mailchimp-help-campaigns.md",
+      "sha256": "d87c48718766003015fd469f793432eac483764cc4b02fe080eef3c1fb9df0df",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/mailchimp-help-regular-campaign.md",
+      "sha256": "725181883e74ad2050bcefa3bd5668bda21131721e9f53d8ce0e2dc69863edb6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/mailchimp-pricing.md",
+      "sha256": "c082f1be1d31b293d5bd238e6ace0f44a0b6e9a4a674148024ec01f08728afff",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/searches.md",
+      "sha256": "acc2ce1420efe87094bb5a70f0cf2c1e28a18e633e05cbfcc81db41a4f0c2000",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-get-started.md",
+      "sha256": "3710313adbfe808145c4a3f5160596d10b88c9b4c4f201f6c5ee49742ead825d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-import-posts.md",
+      "sha256": "49b858b17eae55d725346e6f69d16de474d99d60bd6b01427e7b49690e90e18b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-paid-subs.md",
+      "sha256": "c8d8478a4fc5a540517291201d1f20b334d61902c81fae2bd6d59f5fc471a2cf",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-product-news.md",
+      "sha256": "32cdfb9be458ee5ce5875e1d1e27f289356cbe5e2c79fbca8afb8fcff688f358",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-setting-up.md",
+      "sha256": "58518d73578d7e45f0ad219681088be743bb0eafe16bf49a6da7b320b6137bb2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-start-basics.md",
+      "sha256": "bbde635d8a08c97c6f2beaaf2ae7b71a0c9598defc67caa614786b6a50ecd135",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/competitors/substack-switch.md",
+      "sha256": "391e2e2b56cb9f853ef24643367cb9f463a7e5823b156e2b50935b321971dfac",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/README.md",
+      "sha256": "76a6f24b83bb368b679e4590e18b92651d73ca71ed0b92a5797eb70044b4ce8f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/beehiiv-comparisons-index.md",
+      "sha256": "57b6db23f86cc12986240e2bf2a4582c8ba11db58d6ce8eeae39e21b0967df0f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/beehiiv-pricing.md",
+      "sha256": "729b52d6dbb70a6f8f48002cf8aa0a00ae87e70c8e6960d0f9fbc0e437a48705",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/beehiiv-vs-ghost.md",
+      "sha256": "5fdd81a504adf5854e8326f2bbb7c7df58bc14f49056d3b3f4930fbac4d23c6a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/beehiiv-vs-kit.md",
+      "sha256": "597b742edba55d20a31a9b996a640829a951abf6c3f9146b2e41b84276d0c2cf",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/beehiiv-vs-substack.md",
+      "sha256": "9112bccc2213b6d68e718e6fff314e8e7fdc614207f36572b5750268d8fa0aa7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/business-models/bde-creator-first.md",
+      "sha256": "9a3621671c747c21b9a6d657fe41f308c4789ffa211a50d3cfb6c48b52d90ceb",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/business-models/niemanlab-substack-sponsorships-2026-06.md",
+      "sha256": "c6a3f617c0a3f1368e7e14ead8f4b1a482be67a881dd31b0294b7c12ce313ca1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/business-models/simonowens-substack-sponsorships.md",
+      "sha256": "decea405cbb7d7731c3731409fd572944d64892b89a39548d2c5dc1105606b8c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/business-models/substack-business-model-post.md",
+      "sha256": "75c9baaac1d7100ebdab6144ae4543a413bdfb493a07286aa9ff2dc334a59348",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/business-models/substack-faq-paid-subs.md",
+      "sha256": "efd983be153373fc1f61db7edb26d24d61ee90f75e742d3097cbc2eb276b48da",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/business-models/techcrunch-patreon-fee-2025-06.md",
+      "sha256": "0a0992bbd959e0ca5a27eee65a43c27776c07c1445240d51026203cc8bd7372a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/contentgrip-creator-ma-2026.md",
+      "sha256": "d1164ef582e074a7ca5ab7cbbcea3865c76d49cd7439e5b6d3055772a936ac44",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/creatoreconomy-news.md",
+      "sha256": "71e5bc5dc457b1d32a4ae686afa4eb1e9c87e794dbcb7e4a3ff6167317d27bf5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/influencerstrategists-ma.md",
+      "sha256": "391b943e86fe1101f8921c5f202b17aa6cb7f87b81474b67fe8778f740d7a532",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/petapixel-bending-spoons-ipo-2026-06.md",
+      "sha256": "f1f5b6e717f704de7f14d4b28fbc3468e91a769c9d407aa45c5f7b410253cbcd",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/sacra-substack.md",
+      "sha256": "3adf8b282dbfb3b1705cf6d9b08f2a0eeedb342c2dfd0da187dedd6420d5f2c2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/simonowens-substack-growth.md",
+      "sha256": "682f72a7be526d80df28d770d118716796c8a04b8c5ecd9e98c73e7b749c3c03",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/smtpedia-mailchimp.md",
+      "sha256": "7010e8b50d1541a38139311c7be8a3aeb8dfc51205f04112121aa4e2d12a5127",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/consolidation/techcrunch-vimeo-layoffs-2026-01.md",
+      "sha256": "894465be239acbc4420dce0af96e03e04dab16e9cb1fb2066c9966738413153d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/ghost-changelog.md",
+      "sha256": "eaddfc1c0bedca624df505ef311b33cb0f8f60f0d36dff509fb85e7aed3f8d9c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/ghost-pricing.md",
+      "sha256": "20f47c43d39a607a62f9d61f8709e69675f7bdb06734afeedffd119b7fd6af33",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/ghost-vs-beehiiv.md",
+      "sha256": "c245e471dbb5cd15fbbdda5073bfd74886857fef2c34b314198f4d8f2fe75245",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/kit-pricing.md",
+      "sha256": "304548adc73d0727ee1f691c27c860eddcf941027c7218229a85173cef5b9c3e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/kit-pricingsaas-2026q2.md",
+      "sha256": "e4800b46bfe09d163e3adc88fbc894af8962d75269ec19ba809e0c72747d8720",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/kit-releasebot.md",
+      "sha256": "7e7060630f900bbc9d544eabc33d9389bbcebc3429eac9b3f38aede40bcc94e2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/kit-tubefilter-2026-07.md",
+      "sha256": "cc8233f4c414019c0e497fdeb91496db111993e1d67d22b4420ec75cb3788b1f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/kit-updates-oct-2026.md",
+      "sha256": "3b8ff30e6170e885f3cd1a363cd0beed43a073e71bf6596c7813d12d62ab8510",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/kit-vs-beehiiv.md",
+      "sha256": "b4ec9cc97a257d30c9964637f59fe558162f12bd562599e2400aca405977e3a4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/elevenlabs_io_docs_help-center_product_distribution-publishing_elevenreader-publishing_how.md",
+      "sha256": "59f79a0732008c386a90f037da1c2270f28b9053574360619e161db2ea4a752b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/ghost_org_blog_paid-sponsorships-email-newsletter.md",
+      "sha256": "5d1666d308be4e524f6c33032786cd3b07cf2d095393d59388c65001d7fdd02f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/ghost_org_changelog_6.md",
+      "sha256": "cdd41ca157dc618262ff641cfee1854d84c95682c1c292304ef6d2b40b556c31",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/ghost_org_help_social-web.md",
+      "sha256": "1b84c927b5bb5b74338a5665c6a31535e6ec8f12bab3f314cd8012a35def9983",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/kit_com_features_newsletter-sponsorships.md",
+      "sha256": "69e94f4f8e63ac935a679ff5862d80cc3dea19a7b120df1ee2d37eb1d64910a7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/mailchimp_com_pricing_marketing.md",
+      "sha256": "39c826dd4d64695b5bf52c42bdbca8e0b1bcb3dadad443fd7363ab78c6a3b607",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/riverside_com_pricing.md",
+      "sha256": "4afc0eb48e1316f73bc520680fec7f2b2dbdce193da102970a266afda8fc17cf",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/www_beehiiv_com_support_article_23235404312727_md.md",
+      "sha256": "58ce2147740e135058d8b7329aab742efd63d921de2a3efc2151781c24b5830a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/www_beehiiv_com_support_article_26615649310999_md.md",
+      "sha256": "1753dbef425d3eb3bd6fc074690fd6fc58a9af4805d23df364e95cae6cbc60c2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/www_opus_pro_tools_youtube-scheduler.md",
+      "sha256": "634d5279a0b1f331416853350fa43e28e517ec282e9d76f2ade2cca6894dc563",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/positioning-check/www_paved_com_help_articles_9529047-monetize-on-mailchimp-unlock-sponsorships-with-paved.md",
+      "sha256": "ab41f83ad18144be7d5ae5efd54f44a61eee81375b242a1c00a7a7be4db26f1c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/substack-going-paid.md",
+      "sha256": "0f4f736894cd1bf88bc5de3dadc733f3c76888c49a0519fbc8fe2e5236cb3fea",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/substack-new-subscriber-perks.md",
+      "sha256": "c4a3b8ca1c7f194bbc4db7e3efaeaefb153cb9b4b3a6952b0730fd52188d0943",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/substack-releasebot.md",
+      "sha256": "bbb1f441c326a457219cf0e68ff1ef5c43101669e117dd26fec37a00f71d09b3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/comparison/substack-vs-beehiiv.md",
+      "sha256": "5daef7247ec1bb89e8d809d3590b830897b0d321e75914940a5dacef347aee82",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/28b-emails.md",
+      "sha256": "762bfc8518677097953cb1784f469a3ebda99e2ebb9060b7cac3591536caf262",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/about.md",
+      "sha256": "e76a0cf7ee467711647a01a6f2454973914f20453833586c3a321bf006a42456",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/ad-network.md",
+      "sha256": "6128da45fca357647ee82890a5545a1e3dfd96cf9f63197ef9fbc53ccaf84a6e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/blog-seriesa.md",
+      "sha256": "c2338dd22f0bf5fdb0c40d9c820f2df7d6500f79667df3a1e6ed40e04563fdf1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/caplight.md",
+      "sha256": "539ca63ad288711380cde9f013dd6960447d8c0c8fcbb4907acae759d30b83a1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/careers.md",
+      "sha256": "eefb0467c42c6a340acce9a864926292a0d95b4150223991fa2899eec519258e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/cbinsights.md",
+      "sha256": "591e8d678869b5ec803ccc681933e3073c32fd584923596c992d3a5effeacee5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/digiday.md",
+      "sha256": "7e0f3c74cf53f2b697a854ec0cf33ccda830605c62b2fa80321086c2b9c52db5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/latka.md",
+      "sha256": "9e44f80ee8282998f3cb049c74729ace4c9fafc7692381d6255aec3661899c2a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/mediaconfidential.md",
+      "sha256": "d66ced965b57aaed02a367b8480f3efa26e8cf0926cd69f5f7a0d13e2d347f51",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/nea.md",
+      "sha256": "7e1abd6fd3f8307680ecd21e2575214b800764df45d83d184263450541b31e35",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/pressgazette.md",
+      "sha256": "2fa40a0cbebeb659151297e5dace6d0c363c98de293e7fb66ccaea57482e28fd",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/pricing-2026-11-25.md",
+      "sha256": "8e118680d31b6c7ee626aaf01b45ddd35d0fd4efe5d786a9033a0d57d9fa5276",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/pricing.md",
+      "sha256": "1d8191d209809f4d093bf07484257bcabecf3123eaa2e3183f47dfe16449402d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/revelio.md",
+      "sha256": "1cfd2eefffdbf7b15d615966d8ffceb1784db23867f6255d4c7a148e278621e6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/sacra-30m.md",
+      "sha256": "a9245a86b56bec2e7095af41d290dd6358758a375259e5186e4aa37fa9e5e550",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/sacra.md",
+      "sha256": "0a024c51ebd1d43eda830e35ad36598e62d3c76425e710cdf50d85808d4ae38f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/startuphub.md",
+      "sha256": "9331f72cd0e9927eb00ad20f22a77d711228e28396375b0995f41b50f0782166",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/state-2025.md",
+      "sha256": "18e03220027c084b25985044a86ec65bb2eff29d406a7e9ec1150ef8cc1ae918",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/state-of-newsletters-2026.md",
+      "sha256": "e903f39560be022967c8c847d6f38b2074fa385bf80f9461234ae6477c5df72c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/story-chapter-4.md",
+      "sha256": "b431b14be4c311bb927b4cb03580d8b5aa6095a85fff464f51a23c3a64a2c72e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/techcrunch-2023-seriesa.md",
+      "sha256": "b05b585b908a137e21a6fe6717b6e1d9773b7f2ec5498cbc21361ab9051891ff",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/techcrunch-2024-seriesb.md",
+      "sha256": "7943613171dd6a16ddf90bef6fb93425ab7369d62f1c11d45d29505136397dd8",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/techcrunch-2025-11-expansion.md",
+      "sha256": "8f8558d2c5d5705e4bf20c3380900ada4d7c8afcba23ac1c87b5d254cdd293aa",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/techcrunch-2025-11-saturation.md",
+      "sha256": "2a8c63f259e0fc12c95c92f77bfb24473a2feba94c83996248354345a99095fc",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/market-metrics/techcrunch-2026-04.md",
+      "sha256": "031d2a0b9e2b14240f2361efedd1de8681bdb7d01b225bf94430053094cfc763",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/INDEX.md",
+      "sha256": "fc04613b372543bab8482a7fb59678d233506c54381cb70df5262d790e789c26",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/adexchanger-podcast-dai.md",
+      "sha256": "ae75b4d1f6cefdce543558c2e9ac050db1087ed682999cc0329213ffcfdbab6f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/adexchanger-roundup.md",
+      "sha256": "c82d20eef0ed4c81f4361e6b8e054fef695eea76f99b558b174f5ed4021cab69",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/adweek-full-platform.md",
+      "sha256": "985c6f81acd47e3f0c5eba06d8c4b5ae7d5a0f5adc2d409286c880c8ab527aaa",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/beehiiv-blog-pricing-2026.md",
+      "sha256": "4d5bbe74443e97d33de8f3338d0759945b1718a87e2c13df5a9f7118f037aff5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/beehiiv-enterprise-2026.md",
+      "sha256": "622b3ec23dbbe81ce8ba01a2310e666a30ac60025698b2bb7fb5aa2e5c0ee768",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/beehiiv-hex.md",
+      "sha256": "da2fd48182cfbce3fa52f870e75d33503f14a030350a2b5e8e416ce3246a8873",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/buttondown-emails-2026.md",
+      "sha256": "f6112d7c4e47b82dfa6aaa4ff947687d02e8c019c295132c7b337762f80c252f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/cjr-123877.md",
+      "sha256": "b3dec11f748adc6ade5338390360b00b461f7803975a3ac2d279956503258748",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/cjr-peak-newsletter.md",
+      "sha256": "44013dae38ce3167085d8ce228b0b665ba79d0c531c76bb7c4ab6d7cb78f8a80",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/devopscube-vs-substack.md",
+      "sha256": "456df053da8a531ddf2b7bbd71a9d0ad6173933d1a31f8fad2abfe04fa4af372",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/digiday-creators-embrace.md",
+      "sha256": "f67e399839ee081db4910c0049668b644adf8b6886ce40c2b5f58bfeba461400",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/digiday-former-substack-creators.md",
+      "sha256": "4aa63cad84cd2cfc9f5dfb2eb198532f04b687dfb0633c7e5e3e9cff368fee22",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/elevatecx-endorsement.md",
+      "sha256": "ab4bf52573242d59664c3593aad003b0643f95748af6d19d8dbe3b700f29618b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/ghost-vs-beehiiv.md",
+      "sha256": "2fac8204aaa46f003ac080072cb476e955061bfe79bad580424050e0ff07fa2c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/groundnews-substack-tax.md",
+      "sha256": "465cffdf1acfcb9b39d49efd77ac5308e8361fdc2e90d0b274c3db417e75e7a1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/ilpost-autori-lasciano-substack.md",
+      "sha256": "faf8ff34aa5bc3d1e07b6db3cedbd090b717fce4cce02f1ddcf731c91ed3fc7b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/inboxreads-controversy.md",
+      "sha256": "266556436d0c066a10b52be8cfc27f19b79a243a1e2cfefd0a67ccaab66aab38",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/inspirepreneur-revenue-double.md",
+      "sha256": "9f97b63245e648efe36dcfac14a96d365273216071527a9581def2d92973f8c9",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/meanceo-oct-2026.md",
+      "sha256": "73ad32cb2899aa79f833f4ecaf376c3b6af685a109249998a04070836e7f380b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/mediacopilot-summer-release.md",
+      "sha256": "46a995a48b3be8a3ffa254f0322419000fe2c7c1b20d63e320949549333ec2b3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/netinfluencer-london-conf.md",
+      "sha256": "3be10a2f23df6b64ed2f8ddcdb3875519c37bc0ee60b2d051e7949d4a22371f2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/netinfluencer-podcast-ads.md",
+      "sha256": "ce7dca52346de4fce42bab74e069562d2694c56bf29a4c22539d0fa5f8d4542f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/netinfluencer-price-pushback.md",
+      "sha256": "d44a1502f13378bbfecea1ab2cb7cca8135fcb5b706b173ca78e2a287bd3c61a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/netinfluencer-summer-event.md",
+      "sha256": "0441bf311f44644ccd53200fc8abcc6a75a007dca75072d08a069e6a59946375",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/niemanlab-251673.md",
+      "sha256": "23118a5ebdc19310e445c4101ef00b40e728c97ce5c48d916e3b641eb23797b9",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/niemanlab-253033.md",
+      "sha256": "661f24a4944bb0a48976c328824a6fefd1e5ceefb017520fd16a6bcb719e5b35",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/niemanlab-253602.md",
+      "sha256": "ca2d82f35f01607e41bd06e53b7b2015c4c5d1dba7bfc45942ed407a1c19cd11",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/paywalled-summaries-2026-11-27.md",
+      "sha256": "c8bdb8b1c8fe0889957b5157789031842b4ef45962f850e7bcff2d7122fd9682",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/pondero-summer-review.md",
+      "sha256": "beafcba787f19f8a54f0ad8af0e6db323673154c2782c0109c4532d417be2455",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/pressgazette-252138.md",
+      "sha256": "150abc4bb8fc448faf9a27feac98a93ca04015fb7019792ffde992d3c1562594",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/pressgazette-253934.md",
+      "sha256": "88cae7cfe87124f07afaaa68c2cf579e6b0536ad3d0e2f0de6a1a5789780d35b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/pressgazette-platforms-compared.md",
+      "sha256": "e3c0343ee021076940024b36d297145e0d61b674e12918afc2554b07a553308c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/pressgazette-summer-release.md",
+      "sha256": "f869dc7ccd99b9233380f56b93dbe202b92502023178b1b0f6eb0341f2e02759",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/pricingsaas-diff-2026D275.md",
+      "sha256": "cb945ca10d782778660d22927e6f9113e88bd781e89124bf580d6a376e6200e5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/renascence-backlash-trust.md",
+      "sha256": "2f883fdde35c696f7bc267d85bc4a36473f78d79e6ca93f7086e854035210899",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/renascence-backlash-value.md",
+      "sha256": "f9edf5f4a2d70c49b26a04b8c61601dd70f37037afb1ab5e3eefbf0df198e107",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/saastr-mailchimp.md",
+      "sha256": "d31354781883f3b98f1f74987d6a3cdccb6d9a8301b6e43f509d96f3ba371cd6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/smtpedia-42320.md",
+      "sha256": "de105d5af7231b307c679cf6e8cd781a9a75193e4e62e8d8e05a641bcbb56c28",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/smtpedia-at-five.md",
+      "sha256": "34a121126f88bef80c6f8d207c7b72ef17ae76048fa0aa62f5f6ff02261b6fe9",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/smtpedia-bending-spoons-mailchimp.md",
+      "sha256": "f99c5993cec8cf6588353d0dacb766bb3eb1b614d5b459512aa7bf3dcbe20de2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/stopbeehiivspam.md",
+      "sha256": "36024d400f676aec5a51232cb755a6cb2281b42d69e925e1fb5af98eda8ead48",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/substack-vs-beehiiv-page.md",
+      "sha256": "766ced2beec1a5ac7f6a34204d80d64c585e2dc3d31557c9e43e884824d8ba12",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/techintelpro-denk.md",
+      "sha256": "d84b45247bddf26e50fb5e696d906c5ae59995272f7364edde6daf041bb203ba",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/techradar-review.md",
+      "sha256": "8aa012907b018c0abda76240b34a4f18985551884a98789131b79c6312d5edf1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/thecurrent-programmatic.md",
+      "sha256": "0b441f1d9f1005bd0c56fded0a4ee1b053b0c1398dfcb3d5736c287e0cd8172e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/thewrap-one-platform.md",
+      "sha256": "2112b29cf7106b431c9896772626456863c3356a86da2fb3a7631be393c45f55",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/tubefilter-kit-2026-07.md",
+      "sha256": "aa4b58fb05fa38dc46531232dddb557d05b9a35b1d26ed389952d0065970d2fc",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/variety-podcast.md",
+      "sha256": "fbb266ecc5bcce9c7c58bbf550c3c09052d0e4c34ce276137e1a0c2fd62ec7a4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/media/wersm-raises-prices.md",
+      "sha256": "be18b65245812faa6cbe88a381279356ac3c007b6f2d2c791650b5c2dfe3ce46",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-devopscube.md",
+      "sha256": "a3cc043a2fd317740f57d40855df8280bd2307ae0a80611d108b10e4cdcb9dbd",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-fingers.md",
+      "sha256": "500e5c0d17023fb58ac9a374c7751dd28ae877aabefa8de92b680c461969a9a0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-nicheranger.md",
+      "sha256": "be97b98381297468b18911ab546804db596cdf673eea7b2e8eb0bd3bf0c2a894",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-phr.md",
+      "sha256": "dd1295639c98a0a75b46c75a5648794297eddb5e03db2e4a412052631c65c9f3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-superpath.md",
+      "sha256": "fbdd9439b7f0d8afddf73bfd256e26b5a841788cc295b1a36f6f81c58e66841c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-teardown.md",
+      "sha256": "96dd1e5eb4c9f031d1888c152225b8fd138f7b184c59ffe7aa1fced107128895",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/blog-vagabond.md",
+      "sha256": "d7cb1121f487f6b9aee4e568c622907b945c3103afee605deb0c983506294ce2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/capterra-reviews-p1.md",
+      "sha256": "f653eb156f174659514b7921decc9cd7719298811c4f24b3d39e1e2c91efbcd8",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/capterra.md",
+      "sha256": "d310dd6b123fa48b32f70fe0451edb8427ecd82ab5c118853b91de47feb7b10f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/crawl-2026-11-27/hosts47.txt",
+      "sha256": "ff077075e45b02bc13509228b34b420af0ed4433910e554760e7ffdb54249824",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/crawl-2026-11-27/sample.json",
+      "sha256": "a66b0f564365d8a3e951cff8c7805f9dab02afa0282b3ee9c6aa9fb1c9b18cf8",
+      "depth": "full_human_text_read_machine_payload_structurally_inspected",
+      "excluded_machine_characters": 28795,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/comments_1v0qf50.json",
+      "sha256": "b3509bbd436abec811f9e2c24293c4193fd46add8b4d0dd7de7b9223ec6271b8",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/comments_1wxjdhc.json",
+      "sha256": "d4b6f1f6024691b44adeb870432ee31e5db6e7e72162a2771e066ee46bab95cd",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/comments_1wy9a83.json",
+      "sha256": "74094dd774a091903ed409c14322c961bf5d90ad3feaf96685fb4c22658c0e5f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/comments_1xcbplp.json",
+      "sha256": "f66158b8af6b040fd323f5ecc9f6685befaa52b680e37c8315856dd04dabc10b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/r-beehiiv-posts-2026-05-25_to_2026-11-25.json",
+      "sha256": "50e4522919c4c827e08a783da6937995c7d3ca5402ae569da04185d9c80bde33",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/rn_domains.json",
+      "sha256": "7bd10e7731b0e43f50a6fc2ea0e0345e6470c01046a25f220abcaf62f48debff",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/first-posts-2026-11-25/stories.json",
+      "sha256": "7caa93f539bf8a83edfacc62bb6a13113302b5e2f65a6a1e914a95cfa0fde2c7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/hn-34750462.md",
+      "sha256": "fb3beccad8d074793b860a618332824e8bf269420d9b438102ced369cbc4985f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/hn-37464463.md",
+      "sha256": "be243602c0ec711dee15a6c9a2f27508e30e34ec8d10dd274a2e6a0123085de5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/hn-47379363.md",
+      "sha256": "1aeceb1547e25e16589a909411303bf53cc1a3bb8f9dc88caf4cf7b23ff45d69",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/hn-ask-37464463.md",
+      "sha256": "0dad84ed3e8898efd10534abc07ef3811605d1d04ecd32229d7f4085dfb44224",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/ih-switching-to-beehiiv.md",
+      "sha256": "2b689baf0fcad385bd7a51852db6b262ef5359853fea46914733ca9fd6827ce0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-01-beehiiv-1kc5ixh.md",
+      "sha256": "64062305747bb5c7ee1e2e357a950c889d31b1494cb207506339681ef56e5dea",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-01-beehiiv-1kcbpc4.md",
+      "sha256": "8747cf265a57af67089178778cf82dfc6b963c8646fc5c88427716c472aeb10c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-07-beehiiv-1kgxvzk.md",
+      "sha256": "592fdfad251da24ea2de334c1a4015768523d8f5c3560e23a8fd232a83121ead",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-20-beehiiv-1kr7z9j.md",
+      "sha256": "22cce7a9f659fca113b2476424c8f1cb5a3d74f269d46b259e0d8ca1c16a2c30",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-26-beehiiv-1kvjoxp.md",
+      "sha256": "b32f43077cbebadb3c4c5a7275cc9e4752ac4fd1b4b7e5f77146d0d8f2ebcf54",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-27-beehiiv-1kwp933.md",
+      "sha256": "547803205fe53b9f92159bc333adf77ff4df598217b413f2cdaa210c5afe1ea0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-05-28-beehiiv-1kximmi.md",
+      "sha256": "cc31a53109dd35e568a95148b9bd465b82fc1f36aacda7d2da7a32177528dec8",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-06-06-beehiiv-1l4krdj.md",
+      "sha256": "9d1bbb55003e5852b3b083b056f56d2cc06b8c38465b201712279dd89fc7e658",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-06-19-beehiiv-1lfhwcw.md",
+      "sha256": "26d909b1c4694ff3cbaf3802baad45d45ae1bc3e4f537dc008740669101ee769",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-07-05-beehiiv-1ls8uho.md",
+      "sha256": "f899bbf4d7a40e4f13f9b8dbd07c9da322eb7d97a5a08a43988f1d2ee9af1144",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-07-16-beehiiv-1m1g1e1.md",
+      "sha256": "94026803c75c8cc5c990b928c658aec71c24dc892f05ea0505f09936f562e6fb",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-07-18-beehiiv-1m2qid9.md",
+      "sha256": "35eceb2cbdc6379242d0bbd1c9969be19f4d475a41b7ac10878abd9b1c68fff7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-07-21-beehiiv-1m57wi5.md",
+      "sha256": "8d7922eebad6ac0ad8766e3bfa59f96c419ca0264b114603e8d12ee18ca90848",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-08-05-beehiiv-1mieqc3.md",
+      "sha256": "2718e80a3f87e5820e7721c88ec5195fcaa5ff6f6010d7158d88690e9bc7e9ec",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-08-07-beehiiv-1mjzdpz.md",
+      "sha256": "c1609d6a6d144a8f10f986d8162c9f28d6ac626f02484384a08e7de8051183e5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-08-08-beehiiv-1ml7v2e.md",
+      "sha256": "5d594a6afc8193c7a6f082ae5f2a6d165b41ef7c8dd3c89d50c4a5a6f72cc315",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-08-14-beehiiv-1mq665v.md",
+      "sha256": "7010ef720833ecf004ac079c8b8d44408ba15f6b004f3b663fca06b0e9c4a68d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2025-10-26-beehiiv-1ogmybe.md",
+      "sha256": "157d4ef216b8f569afd63520f727bd0aaa2966e0240f0e1ce02d8577c2708246",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-01-30-beehiiv-1qr95m7.md",
+      "sha256": "d46ce1cd91328c1a5746e40f09a63fc7de74479d0409664cad146a2c95bfdca0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-02-27-Newsletters-1rfre2w.md",
+      "sha256": "c46e2a42f4ddc1cec89049982d4cfde91d35f20dc0917d1d4b67577ec7b0392d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-07-07-Newsletters-1upqzmt.md",
+      "sha256": "9c26e18371ad2d762a55d83170e3695441f9377b0cf131af16f927332781bfe7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-07-19-beehiiv-1v0qf50.md",
+      "sha256": "44636b70247ea2845b25f053b93f346b531f680edc07f4b6f1c3bddeb51deb95",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-07-20-Newsletters-1v1e9an.md",
+      "sha256": "5e2724d3a2c45e80b3fd416af2a8ab3baa307810e4ee989ec66c886e07d3e1e0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-07-22-beehiiv-1v3a4f0.md",
+      "sha256": "fc8fc94797cee0cc369cea1b68e3d868382a40c63481d3b06abc2c300070c21c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-07-30-beehiiv-1vavgbf.md",
+      "sha256": "c9fece7b674602f88dac5745ca06cfa7d3f475e7dedc8a5cb31b88de43971910",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-07-31-Newsletters-1vbonnt.md",
+      "sha256": "268a191adaef4deab743bc351de451af9ab4d4e4e392d96a9f4a1237e5d87128",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-08-06-Newsletters-1vgocqu.md",
+      "sha256": "73d888eed0c693596fd5d177b28a92a68af46fc9365e3fcabda3bdafaa581a0e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-08-07-Newsletters-1vi8tc5.md",
+      "sha256": "07fb4a711c3d444b51033988d9d13d0e4a03110eaf3eb18bc14efa84f05da2a3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-08-08-Newsletters-1viu7wx.md",
+      "sha256": "7f0dbd7f6d482a780a5f254d545ba005278baba80b838d13a7dccba308045300",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-08-13-beehiiv-1vn937h.md",
+      "sha256": "af17bf65d35848c28347946186c5ee1f02b959a707653dd580e43f530233313e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-09-04-beehiiv-1w7kkfd.md",
+      "sha256": "661085b2ab9cbe0f4a194ef29f08eb7921779e8183227ad235ff0258a27d4d7e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit/2026-10-08-beehiiv-1x0it4z.md",
+      "sha256": "81ffc9e6b56771a3038e3cf09d77d996c5dc3533cb2c374243ea2c8552a8aa65",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    }
+  ],
+  "power_rerun": {
+    "publish_10pct_n_per_arm": 6944,
+    "publish_5pct_n_per_arm": 27276,
+    "serial_tests_per_52weeks_10pct_continuous": 15,
+    "serial_tests_per_52weeks_5pct_continuous": 6,
+    "serial_tests_per_52weeks_10pct_wholeweek": 13,
+    "serial_tests_per_52weeks_5pct_wholeweek": 6
+  },
+  "pending_archive_roots": [
+    "archive/raw/sentiment",
+    "archive/raw/conversion"
+  ],
+  "archive_progress": {
+    "complete_files": 275,
+    "total_files": 454,
+    "read_characters": 3075826,
+    "total_characters": 6411598,
+    "partial_files": [
+      {
+        "path": "archive/raw/sentiment/reddit-candidates.csv",
+        "sha256": "79d9f98c489e538c16dac48fb10549dd4db6b798d863e072e2c94ca112b931d4",
+        "chars": 85155,
+        "read_chars": 3746
+      }
+    ]
+  }
+}

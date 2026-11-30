@@ -36,7 +36,7 @@
 - img10: Review and publish page lists collapsed rows (Publish to Email and Web, Post Title, others). Modal "When should this publish?": "Pick a specific time..." (selected by default, natural-language input "Try 'tomorrow at 9am'" or calendar), "Publish now - Goes live immediately", "Choose a publish time", a Repeat option; the confirm button is labelled Schedule and is greyed out until a time is entered.
 
 ## First-post relevance
-- Minimum path is 5 pages (Compose, Audience, Email, Web, Review); Next button walks them in order, though tabs can be jumped.
+- The email-and-web flow has five named tabs (Compose, Audience, Email, Web, Review). Next visits them in order, but users can jump directly to Review; five visits are not the minimum path (Review article 31813557023255).
 - Most fields are prefilled from the post title (subject line, URL slug, meta title), so only content is strictly required (per screenshots); required fields are marked with an asterisk (subject line, post URL).
 - On Review, the publish dialog defaults to "Pick a specific time" with Schedule disabled; "Publish now" is a second option, so publishing immediately requires choosing it.
 - Audience defaults to Email and web, with All free subscribers checked; a new user with zero or few subscribers sees counts (e.g., 5) and paid tiers at 0, and a paid tiers/segments choice appears even for new users.
@@ -44,7 +44,7 @@
 - Editor differences: new workspaces after Aug 3, 2026 get the Visual Editor, existing ones may still be on legacy (different Write/Style navigation), so instructions depend on which editor the user has.
 
 ## Insight lines
-- Post creation is a fixed 5-tab flow (Compose, Audience, Email, Web, Review) with Next-button sequencing, so publishing requires passing through audience, email and web settings pages after writing | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575-How-to-create-and-publish-a-post | high
+- Post creation exposes up to five tabs with Next-button sequencing; users can jump directly to Review and destination selection can hide Email or Web | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575-How-to-create-and-publish-a-post | high
 - The publish dialog defaults to scheduling (Schedule button disabled until a time is entered) with Publish now as a secondary option | publish | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575-How-to-create-and-publish-a-post | med
 - Subject line, URL slug and meta title are auto-filled from the post title, reducing required inputs on the Email and Web pages | publish | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575-How-to-create-and-publish-a-post | med
 - Test email (up to 10 addresses) and draft link are in Preview, separate from the publish flow | test | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/26311866535575-How-to-create-and-publish-a-post | high

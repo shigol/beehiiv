@@ -73,4 +73,4 @@ The Advanced Website Builder offers desktop/mobile toggle and draft-site preview
 First-post relevance:
 - Website preview is optional and separate from publishing a newsletter post.
 - Post-page preview only lists published posts, so a draft first post cannot be previewed there.
-- Default publish scope is All pages; two builders mean one live design at a time.
+- The example screenshot shows All pages selected; it does not establish the default. The dedicated publishing guide (34055410040727) says This page only. Verify the entry point and current behavior; only one builder design is live.

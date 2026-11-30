@@ -22,3 +22,7 @@
 
 ## Insight lines
 - Posts Report is paid-plan gated and meaningful only after sent posts (percent change needs regular cadence) | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/12404046405015-Understanding-your-Posts-Report | low
+
+## Audit correction, 2026-11-30
+
+The source text defines CTOR and verified CTOR using delivered emails, but img01 contradicts that formula: 4,441 clicks / 237,141 opens is approximately the displayed 1.87%; clicks / 637,495 delivered is about 0.70%. The image also separates verified CTOR 1.73% from verified-click funnel share 0.65%. The screenshot was independently viewed at readable size. Use explicit denominators and verify current production semantics; do not reproduce the source formula as settled fact.

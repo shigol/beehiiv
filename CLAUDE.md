@@ -29,4 +29,8 @@ Eugene said the old docs were hard to read: "It's not how people speak." Write t
 8. The test: a smart person who has never seen this repo should understand every line on the first read.
 
 Bad: "Account locks cluster around the first send (about 20 of ~60 1-star Trustpilot reviews); no exit-survey reason captures them."
-Good: "About 20 of the 60 one-star Trustpilot reviews say beehiiv locked the account around the first send. None of the exit-survey answers cover this, so beehiiv's own data probably misses it."
+Good: "About 20 of the roughly 60 selected one-star reviews describe account restrictions at different stages. This sample cannot tell us how often restrictions affect all new users. The survey summary does not establish whether beehiiv tracks the issue elsewhere."
+
+## Shared research instructions added 30 November 2026
+
+Read [AGENTS.md](AGENTS.md) and [knowledge/audit/README.md](knowledge/audit/README.md) at startup. They record Eugene's authorization to challenge every claim, use independent specialist perspectives and the Five Whys, and save useful findings to GitHub for both assistants. The audit qualifies older summaries. Explicit whole-repository research requests override the ordinary fast-answer reading shortcut above. Never equate indexed files, source text read, image overviews, close visual inspection, and independent verification. Keep the [coverage record](knowledge/audit/COVERAGE.md) accurate.

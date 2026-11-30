@@ -6,7 +6,7 @@ Built 2026-11-24 (CP1, synthesis agent) from 85 idea cards: A01-A20 (AI companie
 
 ## How to read a row
 - **Stage** and **mechanism** use the taxonomy in [PLAN.md](../../../archive/process/conversion/PLAN.md) §5.
-- **Ev** = evidence grade after the CP1 audit. A = controlled test or disclosed before/after numbers; B = company-stated result with a number and a base; C = practitioner or company claim with a mechanism but no number or no base; D = our inference or a screen with no outcome. A merged row takes the grade of its strongest card.
+- **Ev** = evidence grade after the CP1 audit. A = randomized experiment or clearly identified quasi-experiment (state which); before/after alone is B at best; B = company-stated result with a number and a base; C = practitioner or company claim with a mechanism but no number or no base; D = our inference or a screen with no outcome. A merged row takes the grade of its strongest card.
 - **Transfer** = how directly the idea touches beehiiv's first post (H/M/L), with the [case/insights.md](../../../case/insights.md) cluster numbers it touches: 1 AI help gated on free · 2 gates and trust checks · 3 five-tab journey · 4 breadth pulls away · 5 too few subscribers · 6 mobile signup, desktop publish · 7 tests and what the metric counts · 8 human help · 9 migrators · 10 leadership lens (incl. "Powered by beehiiv" loop) · 11 don't know what to write. "none" = touches no cluster.
 - **Score** = evidence (A4 B3 C2 D1) × transfer (H3 M2 L1), +1 if any source company is AI-native or creator (Eugene's tie-break). Effort is shown, not divided in.
 - **Sort:** score, then evidence, then number of merged cards. One manual tie-break: I03 (P22, backed by a 200-product survey) above I04 (C07, one company).
@@ -15,7 +15,7 @@ Built 2026-11-24 (CP1, synthesis agent) from 85 idea cards: A01-A20 (AI companie
 Rule: a result with no number, or a number with no base (no denominator, sample or period), is C, not B; company-stated before/after numbers with no control are B, not A.
 - **B → C (18):** A01, A02, A03, A04, A08, A09, A15, A17, A20, C01, C02, C03, C08, C09, C11, P01, P05, P10.
 - **A → B (3):** C04 (Duolingo A/B tests "good for revenue", no figures), C05 (Kit 4.5-5% vs a 3% internal plan, founder-stated, no control), C06 (the $480,000 counterfactual is Barry's estimate).
-- After the audit only **2 cards are A**, both academic and outside software (P15 bookseller field experiment, P16 iOS games diff-in-diff). No software company in the pool has a controlled test with published numbers. Reasons per card: [critique.md](../critique.md) §e.
+- After the audit only **2 cards are A**, one randomized bookseller field experiment (P15) and one observational iOS-game difference-in-differences study (P16). Games are software. Neither is a published SaaS randomized experiment in this 92-card pool. Reasons per card: [critique.md](../critique.md) §e.
 
 ## Pool
 | Id | Cards | Idea | Stage | Mechanism | Ev | Transfer (clusters) | Effort | Company type | Score |
@@ -100,4 +100,4 @@ From [pricing-matrix.md](../pricing-matrix.md) (22 tools, live pages 2026-11-24)
 
 ## Bottom line
 
-The 85 idea cards from other companies merge into 62 distinct ideas, ranked by how strong the evidence is and how directly each touches beehiiv's first post. The top-scored ideas are AI that makes the first result, a high free limit that charges for breadth, and letting people try before signing up. After our audit only 2 cards have controlled tests, and neither is a software company, so the ranking sorts ideas, it does not prove them.
+The original 85 idea cards merged into 55 rows; 7 added pricing cards brought the total to 92 cards and 62 distinct ideas, ranked by how strong the evidence is and how directly each touches beehiiv's first post. The top-scored ideas are AI that makes the first result, a high free limit that charges for breadth, and letting people try before signing up. One card reports a randomized bookseller experiment and one an observational iOS-game quasi-experiment. The ranking sorts candidate ideas; it does not establish their effects on beehiiv.

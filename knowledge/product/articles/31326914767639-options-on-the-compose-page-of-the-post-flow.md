@@ -37,7 +37,7 @@
 
 ## First-post relevance
 - Post creation begins with selecting a newsletter template, then the editor opens on Compose; the template content in the example arrives pre-populated rather than blank.
-- Post flow has 5 stages (Compose, Audience, Email, Web, Review); Next moves through them in order, so publishing involves passing through multiple tabs.
+- Post flow offers five tabs (Compose, Audience, Email, Web, Review). Next follows their order, but users can jump directly to Review; not all tabs require a visit.
 - Title doubles as email subject and subtitle as preview text by default; author is auto-set; thumbnail defaults to publication logo; content tags optional. Few mandatory decisions on Compose itself.
 - Large slash menu (about 40 block types across 8 groups) and several AI entry points (AI writer, AI writing tools, Agent) are available on the canvas; new users face many options.
 - Editor experience differs by account creation date (new workspaces after Aug 3, 2026 get Visual Editor by default; legacy editor documented separately).

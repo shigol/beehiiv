@@ -11,7 +11,7 @@
 - Custom CSS/HTML is added in a template via Style > Advanced > Email Header > Code, or Style > Advanced > Email Footer > Custom.
 - Credentials: publication ID, Bearer token auth, token; POST https://api.beehiiv.com/v2/publications/[:publication_Id]/posts. Can test via API reference tester, Postman, Insomnia.
 - Minimum request objects: title, plus blocks or body_content (only one of the two).
-- Without status, a post publishes immediately with the default template to all free subscribers. From Aug 6, 2026 omitting status defaults to draft; "status": "confirmed" must be passed explicitly to publish/send. Applies to scheduled posts too (scheduled_at no longer publishes without status confirmed). An X-Beehiiv-Deprecation response header already appears on calls without status.
+- Historically, omitting status published immediately. The documented rule effective Aug 6, 2026 changes omitted status to draft; "status": "confirmed" must be passed explicitly to publish/send. Applies to scheduled posts too (scheduled_at no longer publishes without status confirmed). An X-Beehiiv-Deprecation response header already appears on calls without status.
 - blocks: widgets identical to UI; not every UI block is available. body_content: whole body is custom HTML; feature blocks (ads, polls) cannot be injected into body_content. Recommended to use blocks with the html block to mix custom HTML.
 - post_template_id merges a template's style; incoming content is placed after the template's existing content; suggests creating an "empty" template for API use.
 - Finding template ID: Start writing > My templates > 3 dots on a template > Edit template > ID in URL after /posts/.
@@ -35,5 +35,5 @@
 - Fixed header/footer means even API posts carry required compliance footer.
 
 ## Insight lines
-- Create post API publishes immediately unless status is set; default switches to draft on 2026-08-06 to prevent accidental publishes | publish | business | https://beehiivhelp.zendesk.com/hc/en-us/articles/36759164012439-Using-the-Send-API-and-Create-post-endpoint | high
+- The documented Create post API default is draft from 2026-08-06; explicit confirmed status is needed to publish, including scheduled sends. The source retains outdated future-tense wording | publish | business | https://beehiivhelp.zendesk.com/hc/en-us/articles/36759164012439-Using-the-Send-API-and-Create-post-endpoint | high
 - Send API is gated to paid plans and requires templates, IDs and JSON knowledge, so it is not a low-effort route to a first post | create | business | https://beehiivhelp.zendesk.com/hc/en-us/articles/36759164012439-Using-the-Send-API-and-Create-post-endpoint | med

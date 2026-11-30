@@ -36,44 +36,42 @@ Confidence in the numbers as beehiiv's own: high. Confidence that they apply to 
 
 The median publication in this top group first earns through beehiiv 104 days after it is created ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). The paid report says the median writer sets up a paid tier after 45 days ([paid report](paid-newsletters-2026.md)). In the case, 85% of first posts happen by day 14, and paying beehiiv is counted over 90 days ([BRIEF](../../BRIEF.md)).
 
-Why it matters: for the best-resourced customers, earning starts about three months after the first-post window. Earning cannot be the hook that gets a new user to publish in the first two weeks. Confidence: high for the number. Medium for the comparison, because the two reports measure different groups.
+Why it matters: for the best-resourced customers, earning starts about three months after the first-post window. This does not rule out expected future earnings motivating an earlier post; that mechanism was not tested. Confidence: high for the number. Medium for the comparison, because the two reports measure different groups.
 
-### 2. Fast list growth here mostly reflects imported lists
+### 2. List-growth milestones include imports, with the share unknown
 
-The median business publication reaches 1,000 subscribers in 36 days and 100,000 in 197 days ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). The fastest 10% reach 100,000 in 26 days, which is only possible with an uploaded list. The report's own note says so. In the case, the median no-experience user has 12 subscribers ([BRIEF](../../BRIEF.md)).
+The median business publication reaches 1,000 subscribers in 36 days and 100,000 in 197 days ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). The fastest 10% reach 100,000 in 26 days, which may reflect imported audiences, organic acquisition or both. The report says some publications arrived with a list; it does not quantify the import contribution or rule out rapid organic growth. In the case, the median no-experience user has 12 subscribers ([BRIEF](../../BRIEF.md)).
 
 Why it matters: these benchmarks are close to the case's migrators, who arrive with a list (median first send to 4,800 people), and far from beginners. Do not use 36 days to 1,000 as a goal for new writers. Confidence: high.
 
 ### 3. The first six months have the lowest open rates
 
-Median open rates are 39.96% in a publication's first six months, 44.52% from 6 to 24 months and 42.25% after two years ([chart data](../../archive/raw/reports/enterprise-2026/chart-data.md#image-19-median-open-rate-by-publication-age)). The report calls this proof that newsletters "get stronger with time". It is just as likely survivorship. Publications whose readers did not open are less likely to still be sending at month 6. The drop after two years also goes against the headline.
+Median open rates are 39.96% in a publication's first six months, 44.52% from 6 to 24 months and 42.25% after two years ([chart data](../../archive/raw/reports/enterprise-2026/chart-data.md#image-19-median-open-rate-by-publication-age)). The report calls this proof that newsletters "get stronger with time". Survivorship and cohort differences are alternative explanations that the report cannot separate. Publications whose readers did not open are less likely to still be sending at month 6. The drop after two years also goes against the headline.
 
-Why it matters: early sends are the weakest part of a publication's life, even for strong customers. Small lists open well, though: 42.5% under 1,000 subscribers ([chart data](../../archive/raw/reports/enterprise-2026/chart-data.md#image-17-median-open-rate-by-list-size)). So a beginner's first send is not doomed by list size. Confidence: high for the figures, medium for the survivorship reading.
+Why it matters: the youngest age group has the lowest median in this selected cross-section; this does not measure a given publication’s first sends. Small lists open well, though: 42.5% under 1,000 subscribers ([chart data](../../archive/raw/reports/enterprise-2026/chart-data.md#image-17-median-open-rate-by-list-size)). So a beginner's first send is not doomed by list size. Confidence: high for the figures; survivorship is a possible explanation, not an identified effect. The [list-size chart](../../archive/raw/reports/enterprise-2026/images/img17.png) has bar heights inconsistent with its printed percentages, so comparisons should use the numerical labels.
 
-### 4. beehiiv now screens out bought subscribers hard
+### 4. The classified bought-subscriber share fell; the cause is unknown
 
 Subscribers classed as bought fell from about 3.5% of new subscribers in late 2024 to about 0.5% through much of 2026 ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). Owned and earned sources are more than 99%. This fits beehiiv Hex, its own sending system, which screens out bought lists ([consolidation](../market/competitors/CONSOLIDATION.md)). It also fits the one-star reviews from new users whose accounts were locked around the first send ([BRIEF](../../BRIEF.md)).
 
-Why it matters: the checks that keep delivery at 98.90% are the same checks a new user meets at the first send. Confidence: medium. The report does not say how "bought" is detected.
+Why it matters: screening may affect both deliverability and first-send friction, but the report does not link the observed acquisition shift to a particular check or establish the cause of account reviews. Confidence: medium. The report does not say how "bought" is detected.
 
-### 5. The biggest accounts earn only a minority of creator money
+### 5. The cohort’s share of total creator earnings is unknown
 
-The 799 largest organizations earned $23 million through beehiiv's tools in the 24 months to September 2026 ([report](https://www.beehiiv.com/blog/beehiiv-for-enterprise-2026)). Over roughly the same 24 months, all creators earned about $45 million from subscriptions alone. That is our estimate from $19 million in 2025 and the $35 million forecast for 2026 ([paid report](paid-newsletters-2026.md)). Ad Network payouts come on top. So by our arithmetic these top accounts earned at most about a third of what creators earned through beehiiv.
+The report gives $23M earned through tracked tools over the preceding 24 months. Comparing that with a calendar-year subscription forecast or cumulative payout counter does not yield a matched platform-wide denominator. The earlier “at most a third” estimate is withdrawn. Revenue concentration needs the same time window, monetization scope and population. Confidence: high for this limitation. See [audit](../audit/strategy-audit.md).
 
-Why it matters: most creator earnings on beehiiv come from outside this top group, from the many mid-sized writers. That fits [segments](../segments/README.md), where creators under 75,000 subscribers are about 60% of plan revenue. Confidence: low to medium, because the 24-month subscription total is our estimate.
+### 6. Two comparisons need definitions
 
-### 6. Two numbers in the report do not fit together
-
-- **Paid subscriptions against revenue.** The group has 165,490 active paid subscriptions. At the $10 median price, that is about $1.65 million a month. Yet the group earned only $23 million in 24 months from all tools together, about $0.96 million a month. Either most of those subscriptions are new, discounted or free trials, or "active" means something else. Confidence: medium that the two do not match.
+- **Paid subscriptions against revenue.** The group has 165,490 active paid subscriptions. At the $10 median price, that is about $1.65 million a month. Yet the group earned only $23 million in 24 months from all tools together, about $0.96 million a month. A current stock times a median price is not historical realized revenue; growth, annual billing, prices and eligibility can all differ. This is not a proven contradiction. Confidence: high that the comparison is insufficient.
 - **Audience size.** The report says the group's "owned audience grew from 15 million in 2024 to 45 million in 2026". It also says the group has "more than 200 million subscribers". No definition explains the gap.
 
-Why it matters: treat the report's totals as rough marketing figures, not as data to calculate with.
+Why it matters: preserve the reported totals with their definitions, and avoid combining them until the time windows and populations match.
 
 ### 7. Its picture of the business user is far from the case's beginner
 
 Software companies are 34.82% of the 799 ([segments](../segments/README.md)). The case stories describe a newsletter as a sales or onboarding channel: Brex gets about one in four event sign-ups from its newsletter, made by one person in under two hours a week. Fiscal.ai runs 50,000 customers through an onboarding automation. Open Source CEO earns $10,000 to $15,000 of ads per send ([chart data](../../archive/raw/reports/enterprise-2026/chart-data.md#case-figures-text-and-images-6-to-11-21-22-26)).
 
-Why it matters: these customers sign up through sales, not through the self-serve flow in the case. Their main tools (automations, APIs, many publications) are the "valuable features" the job post wants new users to try before a paywall ([role](../../case/role.md)). Confidence: high.
+Why it matters: the report does not identify these customers’ acquisition routes; a sales-oriented page cannot prove they bypassed self-serve signup. Their main tools (automations, APIs, many publications) are the "valuable features" the job post wants new users to try before a paywall ([role](../../case/role.md)). Confidence: high.
 
 ## Where it agrees or disagrees with our other files
 
@@ -87,10 +85,10 @@ Why it matters: these customers sign up through sales, not through the self-serv
 1. **A hand-picked top group** with no rule for how it was chosen.
 2. **Imports inflate growth.** Milestones include uploaded lists.
 3. **Survivorship** in the age chart and the milestones. Only publications that reach a milestone get a time to reach it.
-4. **Totals that do not fit** (finding 6).
+4. **Definitions that do not reconcile on their face** (finding 6); a current stock and historical flow need not match.
 5. **Reused data.** The crawler figures are the same measurement as in the AI report.
 6. **Case stories** come from beehiiv case studies, sometimes from older periods. The report says they are not typical.
 
 ## Bottom line
 
-beehiiv's Enterprise report covers its 799 largest business accounts, with 4,755 publications and more than 200 million subscribers. It says nothing about self-serve beginners. Even this top group takes a median of 104 days to earn its first dollar and 36 days to reach 1,000 subscribers, and that 36 days includes uploaded lists. Open rates are lowest in a publication's first six months, at 39.96%, and bought subscribers fell from about 3.5% to about 0.5% of sign-ups. The group earned $23 million in 24 months, at most about a third of what creators earned through beehiiv. Some of its totals do not fit together.
+The selected business cohort covers 799 organizations and 4,755 publications. Its growth milestones include imports, and the median first tracked dollar is 104 days. These benchmarks do not establish beginner outcomes, the causal effect of screening or the cohort’s share of all creator earnings. The report explicitly shows that one publication can earn directly while also generating customers for another business.

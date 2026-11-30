@@ -43,4 +43,4 @@ All figures are Tyler's own claims (stated, not independently measured), with th
 
 ## Bottom line
 
-By Tyler's own numbers, beehiiv grew from $376K in 2022 to about $50M a year in 2026, with $3M of monthly recurring revenue in November 2026. It has 60,000+ active users, 15,000 to 20,000 paying customers and about 130 staff, with hiring frozen since March 2026. Several of his numbers conflict, mostly because he mixes yearly run rate with revenue, and counts ads in some figures but not others.
+By Tyler's own numbers, beehiiv grew from $376K in 2022 to about $50M a year in 2026, with $3M of monthly recurring revenue in November 2026. It has 60,000+ active users, 15,000 to 20,000 paying customers and about 130 staff, with November headcount described as more or less flat since March 2026. Several of his numbers conflict, mostly because he mixes yearly run rate with revenue, and counts ads in some figures but not others.

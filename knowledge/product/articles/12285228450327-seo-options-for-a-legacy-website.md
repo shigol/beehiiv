@@ -10,11 +10,15 @@
 - Meta Title and Meta Description: Website > Home/Signup/Upgrade page > cog icon next to Example Site > SEO panel > Save ("Saved" message). Custom internal pages get the same options at setup.
 - Breadcrumbs and Remove Indexing: Website > Settings tab (builder opens on Styles) > SEO; toggles save automatically.
 - Default: every publication gets a beehiiv website hosting a web archive of content (indexable by default).
-- Remove Indexing recommended if you have your own blog/site (avoid duplicate-content SEO penalty) or want the site private/out of search.
-- Breadcrumbs listed benefits: increased crawling, better indexing, improved ranking.
+- Source recommends Remove Indexing when duplicating content on another site. Its duplicate-content penalty and privacy wording are misleading: ordinary duplicate URLs do not by themselves cause a Google manual action, and noindex does not restrict visitor access. See audit correction below.
+- Source claims crawling/indexing/ranking benefits from breadcrumbs; these are general guidance, not measured results or a guaranteed ranking lift.
 
 ## First-post relevance
-- Each publication gets a website/web archive by default, so published posts are public and indexable unless Remove Indexing is toggled. Otherwise none directly.
+- Each publication includes a web archive. Whether a specific post is public depends on publication, audience and content-access settings. Remove Indexing changes search eligibility, not access control.
 
 ## Insight lines
 Every new publication auto-generates an indexable beehiiv website archive that hosts posts by default | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/12285228450327-SEO-options-for-a-legacy-website | med
+
+## Audit correction — 2026-11-30
+
+Google explains that [noindex requires crawling to detect the instruction](https://developers.google.com/search/docs/crawling-indexing/block-indexing). It does not prevent page access or guarantee privacy. Google also says [ordinary duplicate URLs are not a spam-policy violation or automatic manual-action penalty](https://developers.google.com/search/docs/fundamentals/seo-starter-guide#duplicate-content). Preserve the source as historical guidance, but do not repeat these technical claims as fact. Confidence: high for these distinctions; the live beehiiv toggle implementation was not tested.

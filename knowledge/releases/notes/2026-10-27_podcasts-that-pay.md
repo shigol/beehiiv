@@ -16,7 +16,7 @@
 - Podcast office hours with Head of Podcasts Ainsley Rossitto
 
 ## The bet behind it (our reading, not stated by beehiiv unless quoted)
-Podcasts as a second content type that earns from episode one, pulling podcasters (and their newsletters) onto beehiiv.
+Podcasts as a second content type eligible for ads from episode one, with fill and earnings dependent on demand, pulling podcasters (and their newsletters) onto beehiiv.
 
 ## Numbers beehiiv claims (as stated in the post, not verified)
 - Thousands of shows since the April podcast launch

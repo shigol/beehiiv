@@ -1,5 +1,6 @@
 # Themes (12 sources with readable content; Reddit unavailable; several are sponsored or affiliate)
 Counts are distinct sources among T1-T12 in threads.md. Small, non-random sample; indicative only.
+> Audit note, 2026-11-30: this synthesis contains historical observations and hypotheses. See the [evidence audit](../../audit/market-methods-audit.md) before treating inferred causes, denominators, current competitor capabilities or Five Whys chains as established facts.
 
 ## Praise
 | Theme | Count | Best quote |

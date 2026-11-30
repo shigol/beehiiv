@@ -1,0 +1,50 @@
+# Next research that can improve our judgment
+
+Updated 30 November 2026. This is an ordered backlog, not a claim that the work below is complete. The immediate objective remains a dependable knowledge base. The earlier project scope defers choosing experiments and building the hiring prototype until the knowledge phase is ready.
+
+## Work added and executed in this audit
+
+- Built a complete Git-tree inventory and separate review receipts.
+- Used independent product, strategy and market/methods agents to challenge the curated research, with explicit disciplinary perspectives and Five Whys stopping rules.
+- Read the original four-page assignment as text and rendered images; independently recalculated its totals and constructed counterexamples to misleading interpretations.
+- Checked current employer, company, pricing, competitor and product sources. Dated memos are under [archive/raw/audit](../../archive/raw/audit/).
+- Inspected an existing authenticated beehiiv account without sending, publishing or changing content; saved the [observations and limits](../product/onboarding/live-account-observation-20261130.md).
+- Corrected the brief, case interpretation, charts, methods and affected canonical area notes. Preserved historical snapshots.
+- Established [project instructions](../../AGENTS.md) so the knowledge and corrections persist across agents and chats.
+
+## Finish the explicit completeness request
+
+Continue the raw-text and image review from [coverage](COVERAGE.md) and the machine-readable receipts. Prioritize legible close inspection of images used for consequential claims; contact sheets are overview inspection, not reading every control or number. Record duplicate-format equivalence where verified, and distinguish unread machine payloads from human-readable source text. Remaining material must never be silently promoted to reviewed.
+
+Repeated passes should have different purposes: understand the material, search for contradictions, then assess decision implications. The current targeted second and third passes are not three complete rereads of the archive. A finished inventory is not a finished exhaustive review.
+
+## Next evidence, in order of decision value
+
+| Work | Why it could change the project | Completion evidence | Dependency |
+|---|---|---|---|
+| Current target-segment first-post journey | Distinguishes absent guidance from existing controls, and actual confusion from inferred complexity | Dated account/plan/state record; observed first-time, empty, error, success and return states | Designated test account/publication and clear live-action scope |
+| Trace publish eligibility and failure | Tests whether a documented edge case is frequent and recoverable | Representative event traces with client attempt, validation, queue, completion/failure and recovery | Internal telemetry or permitted test environment |
+| Reconcile metric definition and event overlaps | Changes population sizing and causal interpretation | Case SQL or explicit definitions; aligned windows; intent × test × publication × payment tables | Panel/data-team answers |
+| Observe intending non-publishers and successful peers | Distinguishes content, audience, confidence, technical and intent mechanisms | Consent-based interview/task notes; disconfirming examples; no invented conversion estimates | Recruiting access; no outreach sent by this audit |
+| Match device and agent journeys | Establishes where state or context is lost | Account-level sessions, exposure and task-resumption evidence | Current mobile walkthrough and internal identity/event data |
+| Follow trial expiry for a chosen workflow | Tests comprehension and continuity beyond the temporary capability | Entitlements and meaningful retained use before/after expiry | Relevant account states or cohort data |
+| Verify competitors on the same job | Avoids comparing a current product against an old screenshot | Dated like-for-like task path, plan and audience assumptions | Read-only research or test accounts |
+| Validate business impact | Separates durable retained value from earlier payment | Mature randomized cohorts, retained paid rate, support and trust costs | A shipped experiment and sufficient follow-up |
+
+The existing account observation does not authorize sending a newsletter, altering subscriber data or publishing a public test. Research and repository publication are authorized; live product side effects are a different scope.
+
+## A compact data request
+
+If the panel can answer only a few questions, ask for the first-publication definition and window, the current target-segment journey and largest observed failure categories, and overlap with experiments already running. Additional cuts should match the selected hypothesis. See [case/open-questions.md](../../case/open-questions.md).
+
+Do not demand internal financial disclosures to propose a useful small experiment. When exact economics are unavailable, present a transparent scenario with sensitivity to lift, retention and cost, and state what would make it unattractive.
+
+## When to move from knowledge to project design
+
+Move when we can explain one intended user’s job, show the actual difficulty or clearly state the remaining hypothesis, describe existing behavior, compare alternatives, and specify a test that could reject the proposal. Deep public research cannot substitute for inaccessible internal evidence; a rigorous hypothesis can still be a good case proposal.
+
+The eventual deliverable should follow the actual assignment: three experiments and one functional prototype, with first-time, empty, success and error states, experiment design, guardrails, kill condition, first-release cuts and concrete AI use. Keep the presentation focused enough for the stated session.
+
+## Bottom line
+
+The highest-value next work combines the exhaustive review still requested with firsthand task evidence and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.

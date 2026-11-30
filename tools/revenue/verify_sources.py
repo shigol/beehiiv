@@ -1,4 +1,6 @@
-"""Re-check every number in knowledge/revenue/README.md against its live source.
+"""Search selected source phrases used by knowledge/revenue/README.md.
+
+This is a retrieval smoke check, not validation of all numbers, definitions or inferences.
 
 Run: python3 -I tools/revenue/verify_sources.py > knowledge/revenue/SOURCES-CHECK.md
 Each row: claim, source link, the exact phrase we look for, and FOUND or MISSING today.
@@ -84,7 +86,7 @@ WEB = [
 def main():
     today = datetime.date.today().isoformat()
     out = [f"# Live source check for the revenue map ({today})", "",
-           "Made by tools/revenue/verify_sources.py. FOUND means the exact phrase is on the live page today. MISSING means it was not found, so check that line by hand (a page may block scripts, or the number may have changed).", "",
+           "Made by tools/revenue/verify_sources.py. FOUND means the exact phrase is on the live page today; it does not verify the whole claim, its denominator or its interpretation. MISSING means it was not found, so check that line by hand (a page may block scripts, or the number may have changed).", "",
            "| Claim | Source | Phrase we look for | Today |", "|---|---|---|---|"]
     cache = {}
     for claim, aid, phrase in HELP:

@@ -1,5 +1,6 @@
 # Cross-company patterns
 
+> Audit note, 2026-11-30: this synthesis contains historical observations and hypotheses. See the [evidence audit](../audit/market-methods-audit.md) before treating inferred causes, denominators, current competitor capabilities or Five Whys chains as established facts.
 Written 2026-11-24 (CP1, synthesis agent) from the 55 rows in [ideas/POOL.md](ideas/POOL.md). Each pattern is phrased "X works when ...; fails when ...", with the cards that support it and the cards that cut against it. Grades are after the CP1 audit ([critique.md](critique.md) §e). Most support is grade B or C: these are conditions people report, not tested laws. Knowledge phase only: no pattern here is a recommendation for beehiiv.
 
 ## 1. A generous free tier

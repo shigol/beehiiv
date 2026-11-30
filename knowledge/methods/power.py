@@ -12,6 +12,8 @@ def mde(p,n,alpha=0.05,power=0.8):
         if n_per_arm(p,m,alpha,power)>n: lo=m
         else: hi=m
     return hi
+# Started/tested rows are hypothetical scenarios: case intersections do not establish
+# pre-publication eligibility or event order. Re-estimate prospective risk and volume.
 pops={'All signups':(10000,0.19),'All signups, paid in 90 days':(10000,0.0447),
 'No experience':(5300,0.14),'No experience, paid':(5300,0.02),
 'Migrating':(1500,0.46),'Migrating, paid':(1500,0.167),
@@ -26,3 +28,17 @@ for k,(w,p) in pops.items():
 print("19->20% abs:", n_per_arm(0.19,1/19), 2*n_per_arm(0.19,1/19)/10000)
 print("paid 4.47% rel 10%:",n_per_arm(0.0447,0.1))
 # smaller arm: 10% holdout? 90/10 split, n for 10% arm
+# Serial throughput includes outcome maturation; enrollment-only is not serial.
+print("serial publication tests/year (continuous enrollment; whole weeks):")
+for lift in (0.05, 0.10):
+    enrollment = 2 * n_per_arm(0.19, lift) / 10000
+    print(lift, int(52 // (enrollment + 2)), int(52 // (ceil(enrollment) + 2)))
+print("hypothetical payment effects; not causal estimates:")
+for label, gap in [('headline', 297/1900 - 150/8100),
+                   ('test-only comparison', 297/1900 - 45/1500),
+                   ('one-third headline', (297/1900 - 150/8100)/3)]:
+    extra = 190 * gap
+    relative = extra / 447
+    weeks = 2 * n_per_arm(447/10000, relative) / 10000
+    print(label, 'extra payers/week', round(extra, 3), 'relative lift', round(relative, 4),
+          'enrollment weeks', round(weeks, 2), 'maturation weeks', round(90/7, 2))

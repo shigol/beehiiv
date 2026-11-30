@@ -48,3 +48,18 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [archive/old-summaries/](archive/old-summaries/): each area's summary from before the reorganisation, with notes on coverage and cost.
 - [archive/process/](archive/process/): the plan, the briefs for each research stream, each stream's insight inbox, the critique of the insight bank, recall tests, candidate lists and the costs of test runs.
 - [archive/tools/](archive/tools/): scripts for fetching pages and Reddit threads, and scripts that check quotes.
+
+## Shared audit and continuation
+
+- [AGENTS.md](AGENTS.md): shared Claude and Codex startup, evidence, delegation, and publishing instructions.
+- [knowledge/audit/README.md](knowledge/audit/README.md): current audit conclusions and source hierarchy.
+- [knowledge/audit/case-audit.md](knowledge/audit/case-audit.md): independent arithmetic and counterexamples to unsupported case interpretations.
+- [knowledge/audit/strategy-audit.md](knowledge/audit/strategy-audit.md): leadership, strategy, revenue, reports, and segment corrections.
+- [knowledge/audit/market-methods-audit.md](knowledge/audit/market-methods-audit.md): competitors, sentiment, external patterns, and experiment-design corrections.
+- [knowledge/audit/product-audit.md](knowledge/audit/product-audit.md): product documentation, UI evidence, and entitlement corrections.
+- [knowledge/audit/COVERAGE.md](knowledge/audit/COVERAGE.md): exact review depth and remaining coverage.
+- [knowledge/audit/NEXT.md](knowledge/audit/NEXT.md): prioritized evidence gaps and continuation work.
+- [knowledge/product/onboarding/live-account-observation-20261130.md](knowledge/product/onboarding/live-account-observation-20261130.md): direct read-only observations of the current authenticated account.
+- [archive/raw/audit](archive/raw/audit/): dated primary-source rechecks.
+- [archive/process/audit-inventory.json](archive/process/audit-inventory.json): complete file inventory of the starting commit.
+- [tools/audit](tools/audit/): reproducible inventory and independent case checks.

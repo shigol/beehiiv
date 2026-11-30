@@ -17,6 +17,6 @@
 - UTM parameters can be added to embedded subscribe form URLs.
 
 ## First-post relevance
-- Analytics based on emails delivered and posts sent; empty/meaningless until posts are published and subscribers exist.
+- Email-engagement metrics need sends; subscriber growth and acquisition metrics can be useful before a first newsletter post.
 
 ## Insight lines

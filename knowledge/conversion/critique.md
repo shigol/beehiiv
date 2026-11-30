@@ -73,7 +73,7 @@ CEO = does it build a moat or only copy? PM = which metric and which segment. En
 5. Root: **time to value, not the missing form, is the driver; ungating is possible because value is instant**. The survey is cross-sectional (200 products), not a test. For a newsletter the condition to check is whether the first post's value is visible without an audience.
 
 ## e. Evidence audit: A/B claims that were self-reported without a base
-21 cards regraded (all edited in the cards and in POOL.md). Rule: B needs a stated number with a base (denominator, sample or before/after period); A needs a controlled test or disclosed before/after numbers.
+21 cards regraded (all edited in the cards and in POOL.md). Rule: B needs a stated number with a base (denominator, sample or before/after period); A needs a randomized experiment or a clearly identified quasi-experiment, with the design stated. Before/after alone is B at best.
 
 | Card | Was | Now | Why |
 |---|---|---|---|
@@ -99,7 +99,7 @@ CEO = does it build a moat or only copy? PM = which metric and which segment. En
 | C05 | A | B | Founder-stated vs an internal plan, no control |
 | C06 | A | B | Counterfactual is the founder's estimate |
 
-Kept as B after review, but weak: P08 (Rootd 5x is one app), P11 (Blinkist +23% via a secondary blog), P13 (Mojo, one app), A12 (Canva $2M "recalled"). **Result: no software company in the pool has a controlled test with published numbers.** The two A cards (P15, P16) are a bookseller and iOS games.
+Kept as B after review, but weak: P08 (Rootd 5x is one app), P11 (Blinkist +23% via a secondary blog), P13 (Mojo, one app), A12 (Canva $2M "recalled"). **Result: the pool has one randomized bookseller field experiment (P15) and one observational iOS-game difference-in-differences study (P16).** Games are software; the latter depends on identification assumptions and is not randomized. The later Everlove A/B report in knowledge/methods is outside this pool.
 
 ## f. Contradictions, stated openly
 1. **Hard paywall vs freemium.** RevenueCat: hard paywalls convert about 5x (10.7% vs 2.1% by day 35) with the same year-one retention (P06). Duolingo, Linktree, Calendly and Verna: free users are the marketing engine (C03, P04, A11). Phil Carter moved two apps from hard paywall to freemium: one gained 75% LTV, the other lost over 50% of conversion (P06, P20). Not settled; it depends on whether free users bring other users.

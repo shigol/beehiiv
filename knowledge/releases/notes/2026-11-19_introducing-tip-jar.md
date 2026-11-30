@@ -27,7 +27,7 @@ A low-friction first dollar: readers who will never subscribe can still pay, so 
 > Readers didn't need convincing
 
 ## Why it matters for first-post activation
-- A tip needs a sent post: a reason to publish that pays even with few subscribers (exit survey: 24% cite too few subscribers).
+- A tip can be requested through a website page or newsletter block; it does not require a sent post. It is a possible motivation to publish, with earnings uncertain even with a few subscribers (exit survey: 24% cite too few subscribers).
 - Website Builder pitched as 'no design experience needed', which fits the no-experience segment.
 
 ## What the images show

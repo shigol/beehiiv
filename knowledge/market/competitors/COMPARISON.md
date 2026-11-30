@@ -1,5 +1,6 @@
 # Signup to first post: cross-platform comparison
 Compiled 2026-11-24 from the per-platform files in this folder (sources and raw extracts there). "n/v" = not verified. Facts only; first-hand signup screens were not observed for any platform.
+> Audit note, 2026-11-30: this synthesis contains historical observations and hypotheses. See the [evidence audit](../../audit/market-methods-audit.md) before treating inferred causes, denominators, current competitor capabilities or Five Whys chains as established facts.
 
 | Dimension | beehiiv | Substack | Kit | Ghost | Mailchimp |
 |---|---|---|---|---|---|

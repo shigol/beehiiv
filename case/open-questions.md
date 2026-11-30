@@ -1,34 +1,34 @@
-# Open questions for the case
+# Questions that could change the case
 
-Ordered by how much each answer would change the case. "Who answers" says where the answer can come from.
+Updated 30 November 2026. Ask the few questions that change eligibility, prioritization or experiment design; do not bring an exhaustive interrogation to the panel. Public research cannot answer internal telemetry questions.
 
-## Ask the panel (definitions and data only they have)
-1. How many first-post attempts hit the empty-audience error at Review, or revert silently to draft at send time? Those are real attempts that count as non-publishers. *Event data.* (The case already counts web-only posts: "sent or published to an audience".)
-2. What date range is the case data from? Before or after the Visual Editor (2026-08-03), the mobile editor and the test-send move (2026-10-19)? *Panel.*
-3. Which plan are users on when they publish their first post: the 14-day Pro trial or Free? *Panel data.*
-4. Is the 3x MCP effect (and 1.3x AI, 1.6x template) measured against any control? *Panel.*
-5. Where in the 5 tabs (Compose, Audience, Email, Web, Review) do creators who abandon stop? *Event data.*
-6. What share of signups drop at SMS phone verification, and is that inside the 64% "completed onboarding"? *Event data.*
-7. Are account locks concentrated in the first 14 days? *Trust and safety.*
-8. How does the metric treat podcast episodes, digital products, community posts and website pages? *Panel.*
-9. What are the two email-focused cofounder bets for early Q1 2027, and do they overlap first-post work? *Tyler.*
-10. Is "second post within 30 days" tracked, and does it predict paid better than the first post? *Panel data.*
+## Highest priority: definitions before diagnosis
 
-10b. What share of paying customers at $150 a month or more started on beehiiv with no list, and how long did they take to get there? This decides whether beginners are future revenue or a hedge ([consolidation](../knowledge/market/competitors/CONSOLIDATION.md)). *Data team.*
+1. What exactly qualifies as a genuine first publication, including web-only posts, imported archives, podcasts, scheduled sends and tests published through the normal flow? What is the unit: person, account, organization or publication?
+2. Which observation windows apply to each event and the 90-day paid outcomes? Are the columns the same signup cohort? Which product version and plan rules should the case assume?
+3. What are the overlaps and ordered event paths between creation, testing and publishing, by intent? Aggregate ratios do not identify transitions.
+4. Among people intending to publish, how many attempt and fail, encounter empty eligible audiences, enter trust review, abandon without attempting, or recover later? Distinguish user-facing error from missing analytics.
+5. What prior experiments, current roadmap work and actual product behavior would overlap the proposal?
 
-## We can answer ourselves (needs access or a walk-through)
-11. What does the live onboarding home look like after the Aug 2026 rework? Does it have a "write your first post" step? *Walkthrough, needs a phone number for SMS.*
-12. What does the empty-audience error at Review say, and does it point to web-only? Does the account owner count as a subscriber? *Walkthrough.*
-13. Which timezone do scheduled posts use (publication default or browser)? *Walkthrough.*
-14. Current plan rules for MCP and the Agent on Free, Lite and Pro, with today's date. *Pricing page.*
-15. What does the beehiiv Agent say to a brand-new account with no posts? *Walkthrough.*
-16. What lifecycle emails does a new signup receive in the first 14 days? *The +1 inbox, once signup completes.*
-17. Can a post be written and sent on mobile web today? *Mobile walkthrough.*
-18. What never-publishers say in public. Reddit is now covered (32 threads, [sentiment](../knowledge/market/sentiment/README.md)) but self-selected; never-publishers rarely post. *Interviews or the exit survey.*
+## Choose the next question to match the hypothesis
 
-## Data-team questions from the case-data analysis
-Ten specific asks (segment-level 8.4x, pay-before-publish share, publish rate by signup device, bases of the 1.6x, 1.3x and 3x, exit-survey design, and more) are in [data/README.md](data/README.md#questions-for-the-data-team).
+| Hypothesis | Needed evidence |
+|---|---|
+| Readiness or recovery | Attempt-level failures, destination, eligibility, queued/terminal status, recovery and user comprehension |
+| Writing assistance | Survey instrument and segment mix; prepared material; exposure counts and baseline definitions for AI/templates; genuine and repeat publication |
+| Trial continuity | Actual entitlements at exposure/outcome, expiry behavior, upgrade timing and retained workflow use |
+| Mobile continuity | Account-level device sequences, resumable state and outcomes after equal follow-up |
+| Migration | Import eligibility/errors, field preservation, safe sending, eventual versus accelerated conversion |
+| Revenue impact | Segment-level payment and publication cross-tab; pay-before-publish; retained paid outcomes and marginal costs |
+
+## What we can investigate directly
+
+- A [November 30 observation](../knowledge/product/onboarding/live-account-observation-20261130.md) now covers a live dashboard, automation entitlement banner, post list and existing draft overview. It was an existing account with a prior publication and trial, not clean first signup. The loaded editor and publish error were not observed.
+- The earlier [November 24 signup](../knowledge/product/onboarding/desktop-walkthrough.md) encountered a phone gate. That does not prove all routes or countries have the same requirement.
+- Still needed: a clean target-segment first-post flow, comprehension of the final action, empty-audience recovery, interruption and return, and relevant mobile behavior. Use a designated test publication and explicit live-action scope before creating sends or public content.
+- Documentation already supplies current plan distinctions, but conflicting scheduling timezone and subscriber-status rules remain in the [product audit](../knowledge/audit/product-audit.md). A controlled test needs to distinguish display timezone from the scheduled instant.
+- Public complaints and reviews are covered as qualitative evidence. Interviews with intending non-publishers and successful peers would be stronger evidence of mechanisms; they have not been conducted.
 
 ## Bottom line
 
-The answers that would change the case most sit with the panel, not in public sources. The top three are how many first posts fail on an empty list or quietly go back to draft, which dates the case data covers, and whether first publishers are on the Pro trial or Free. We also still need to know whether the 3 times effect of AI assistants was measured against a control group.
+Define the population and outcome, establish the real failing task, and check what already exists. Then request the smallest additional data cut that could change the chosen experiment.

@@ -30,11 +30,11 @@
 - img01, img03, img06, img09, img10: duplicate text (img01 top bar Compose with Next highlighted; img10 Back/Next/Preview on Audience).
 
 ## First-post relevance
-- Audience step is a forced stop between Compose and Review; defaults (Email and web, All Free Subscribers) mean a user can click Next without any decision.
+- Audience settings have defaults (Email and web, All Free Subscribers); the tab is not a forced stop because users can jump directly to Review (Review article 31813557023255).
 - A new user sees tier/segment/exclusion/Enterprise controls on this page even with 5 subscribers and 0 paid; vocabulary (tiers, segments, cohort, community) adds decision load.
 - Final action on Review is labelled "Schedule" (article text says "click Schedule to set a time to send"), not "Publish"; no immediate-publish option described here.
 - Publish count depends on subscriber count: the audience page shows recipients (e.g. 2 or 5), so a new publication with few/no subscribers has a small or empty email audience; Web only skips the Email page.
-- 5 tabs total in the flow; Compose, Audience, Email, Web, Review each need Next.
+- Five tabs are available for email-and-web posts; tab selection can skip Next-button sequencing. Web-only hides Email and email-only skips Web.
 
 ## Insight lines
 Post flow has 5 tabs and the final button is labelled Schedule rather than Publish, with defaults pre-filled on Audience | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/13064033042199-Options-on-the-Audience-page-of-the-post-flow | med
