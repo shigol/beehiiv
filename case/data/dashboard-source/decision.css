@@ -1,0 +1,25 @@
+.beehiiv-dashboard .decision-answer {display:flex;align-items:center;justify-content:space-between;gap:28px;padding:12px 0;}
+.beehiiv-dashboard .decision-answer h2 {font-size:30px;line-height:1.15;margin:10px 0;}
+.beehiiv-dashboard .decision-answer p {max-width:780px;margin:9px 0;line-height:1.6;}
+.beehiiv-dashboard .decision-eyebrow {font-size:12px;font-weight:600;color:var(--muted-foreground);letter-spacing:.04em;}
+.beehiiv-dashboard .decision-note,.beehiiv-dashboard .decision-method {font-size:14px;line-height:1.7;color:var(--muted-foreground);}
+.beehiiv-dashboard .decision-method {border-top:1px solid var(--border);padding-top:20px;margin-top:28px;}
+.beehiiv-dashboard .decision-method p {margin:8px 0;}
+.beehiiv-dashboard .scenario-inputs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:16px 0;}
+.beehiiv-dashboard .scenario-current,.beehiiv-dashboard .scenario-field {display:flex;flex-direction:column;gap:8px;font-size:14px;}
+.beehiiv-dashboard .scenario-current strong {font-size:28px;line-height:1.2;}
+.beehiiv-dashboard .scenario-current>span:last-child,.beehiiv-dashboard .scenario-field>span {font-size:12px;line-height:1.5;color:var(--muted-foreground);}
+.beehiiv-dashboard .scenario-field input {background:var(--background);color:var(--foreground);border:1px solid var(--border);border-radius:8px;padding:10px 12px;min-width:0;width:100%;font:inherit;font-size:20px;box-sizing:border-box;}
+.beehiiv-dashboard .scenario-field input:focus {outline:2px solid currentColor;outline-offset:2px;}
+.beehiiv-dashboard .scenario-assumption {border-top:1px solid var(--border);padding-top:20px;margin-top:12px;}
+.beehiiv-dashboard .scenario-assumption p {font-size:14px;line-height:1.6;max-width:800px;}
+.beehiiv-dashboard .scenario-assumption .scenario-field {max-width:380px;}
+.beehiiv-dashboard .scenario-presets {display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px;}
+.beehiiv-dashboard .scenario-result {padding:12px 0;}
+.beehiiv-dashboard .scenario-result p {max-width:950px;line-height:1.7;margin:8px 0;}
+.beehiiv-dashboard .scenario-money {display:block;font-size:clamp(32px,5vw,52px);line-height:1.2;margin:8px 0;letter-spacing:-.03em;overflow-wrap:anywhere;}
+.beehiiv-dashboard .cohort-totals {display:flex;flex-direction:column;gap:16px;padding:16px 0;}
+.beehiiv-dashboard .cohort-totals>span {display:flex;justify-content:space-between;gap:16px;}
+.beehiiv-dashboard .cohort-totals strong {font-size:23px;}
+.beehiiv-dashboard .cohort-totals p {font-size:14px;line-height:1.6;color:var(--muted-foreground);}
+@media(max-width:700px){.beehiiv-dashboard .decision-answer{align-items:flex-start;flex-direction:column;gap:12px;}.beehiiv-dashboard .scenario-inputs{grid-template-columns:1fr;gap:22px;}.beehiiv-dashboard .decision-answer h2{font-size:25px;}}

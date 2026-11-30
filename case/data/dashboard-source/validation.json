@@ -2,9 +2,16 @@
   "date": "2026-11-30",
   "source": "case/Growth_PM_Case_study.pdf",
   "textRead": "all four pages",
-  "visuallyInspectedSourcePages": [2, 3],
+  "visuallyInspectedSourcePages": [
+    2,
+    3
+  ],
   "sourcePopulation": "directionally representative example weekly cohort, not exact production data",
-  "arithmetic": ["creator and product sums reconcile across all six count columns", "three exclusive status groups reconcile to 10000 users and 447 paid accounts", "rates recomputed from counts, not rounded source percentages"],
+  "arithmetic": [
+    "creator and product sums reconcile across all six count columns",
+    "three exclusive status groups reconcile to 10000 users and 447 paid accounts",
+    "rates recomputed from counts, not rounded source percentages"
+  ],
   "renderedReview": {
     "surface": "in-app browser, local loopback preview",
     "desktop": "all four tabs and their authored components inspected",
@@ -12,8 +19,36 @@
     "interaction": "creator milestone selection No experience then All; counts and rates changed and restored",
     "sourceInspection": "No experience filter preserved; data preview contained one source row with 5300 signups and 106 paid",
     "finalChanges": "payment rates displayed at two decimals; visible association caveat; improved signal labels",
-    "runtime": "initial chartConfigEntries binding error repaired using documented direct EvidenceChart specs; no subsequent error entries observed"
+    "runtime": "initial chartConfigEntries binding error repaired using documented direct EvidenceChart specs; no subsequent error entries observed",
+    "revisionInteractions": [
+      "Numeric target and +0.1 percentage-point button update result",
+      "Publishing without assumption displays unknown; enabling 10% gives $1568; zero gives $0; blank draft returns unknown",
+      "Changing to Migrating refreshes 1500 signups, 46% publishing baseline, $118 ARPU and clears assumption",
+      "Product cut shows 6100 newsletter nonpublishers; drill into newsletter revenue uses 7800 signups and $91 ARPU",
+      "Keyboard slider advances target and result",
+      "Newsletter source inspector shows only selected original PDF row and case-only provenance",
+      "Below-baseline target shows validation error; restoring +1pp and reloading preserves scenario",
+      "Clearing upstream assumption stays unknown after blur and reload",
+      "Final browser error log empty"
+    ],
+    "revisionLayout": "390px and 1280px scenario layout inspected; evidence views retained"
   },
-  "limits": ["not every possible group selection tested", "no live data connection", "not published to Sites", "no causal effect estimated"],
-  "artifactId": "dashboard:d7586e50-03c5-42b5-b310-3ae791a71fc4"
+  "limits": [
+    "not every possible group selection tested",
+    "no live data connection",
+    "not published to Sites",
+    "no causal effect estimated"
+  ],
+  "artifactId": "dashboard:d7586e50-03c5-42b5-b310-3ae791a71fc4",
+  "revision": "Group exploration and revenue scenarios",
+  "baselineIntegrity": "All rows in every query compared to prior reviewed snapshot and unchanged",
+  "scenarioChecks": [
+    "Beginner paid 2% to 3%: 53 additional payers and $2597 monthly",
+    "Beginner publishing exact 740/5300 to 20%, explicit 10% incremental paid: 320 publishers, 32 payers, $1568 monthly",
+    "Missing assumption unknown, explicit zero $0",
+    "No change from exact baseline returns zero for all 8 groups and all 5 milestones",
+    "Fractional expected accounts preserved; invalid inputs and impossible paid capacity rejected",
+    "Creator and product baselines are separately $42358 and $42513"
+  ],
+  "independentReview": "Separate reviewer verified largest-count/rate distinction, scenario examples, rounding discrepancy and guardrails; follow-up code review identified and repaired blank-input persistence and sensitivity export scope"
 }

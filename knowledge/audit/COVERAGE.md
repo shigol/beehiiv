@@ -42,6 +42,10 @@ The table is authoritative for any remaining images. Individual inspection does 
 
 The live account observation is new evidence, but it is not a clean first-user walkthrough, and the current publishing error was not observed. User interviews and internal telemetry are not available in the repository. See [NEXT.md](NEXT.md) for concrete follow-up work.
 
+## Dashboard revision receipt · 30 November 2026
+
+The [dashboard validation receipt](../../case/data/dashboard-source/validation.json) records this focused revision separately from the full captured-content audit above. The dashboard uses only the original case PDF for baseline numbers. Its source counts are unchanged; adjustable scenarios are hypothetical arithmetic, not new research evidence. This revision did not reread the entire GitHub archive.
+
 ## Bottom line
 
 The repository is fully indexed, all original Markdown has full-text receipts, and the curated knowledge has been challenged against its sources. The captured Markdown and individual-image pass is complete, with the structured-artifact and media limits below. This is one complete captured-content pass with targeted contradiction and decision reviews, not three complete rereads or independent verification of every assertion.

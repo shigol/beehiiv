@@ -1,7 +1,8 @@
 import React from "react";
+import {Investigate, Revenue} from "./DecisionViews.jsx";
 import { EvidenceChart, DataComponent, DataTable, Filters, MetricCard, Section,
  SortableItem, SortableRegion, useDataApp, useDashboardTabs, useSectionFilters } from "../../data-app-public.jsx";
-const tabs=[{id:'creators',label:'Creator segments',filterIds:[]},{id:'products',label:'Product intent',filterIds:[]},{id:'publishing',label:'Publishing & payment',filterIds:[]},{id:'signals',label:'Survey & signals',filterIds:[]}];
+const tabs=[{id:'investigate',label:'Explore groups',filterIds:[],focusFields:['cut','metric']},{id:'revenue',label:'Revenue scenarios',filterIds:[],focusFields:['cut','segment','metric','target','share','assume']},{id:'creators',label:'Creator segments',filterIds:[]},{id:'products',label:'Product intent',filterIds:[]},{id:'publishing',label:'Publishing & payment',filterIds:[]},{id:'signals',label:'Survey & signals',filterIds:[]}];
 const num=n=>new Intl.NumberFormat('en-US').format(n);
 const pct=n=>`${(n*100).toFixed(1)}%`;
 const milestones=[['onboarded','Completed onboarding'],['created','Created a post'],['tested','Sent a test'],['published','Published'],['paid','Paid within 90 days']];
@@ -52,6 +53,6 @@ function Signals(){
  <DataComponent id="timing-device-signals" queryId="signals" title="Timing and device context" kind="table" sourceRows={signals} displayRows={signals} description="Mobile signups and desktop first posts have different denominators; they do not establish device switching."><DataTable rows={signals} rowKey="signal" searchable={false} columns={[{field:'signal',label:'Signal'},{field:'value',label:'Value',renderCell:(v,r)=>r.unit.startsWith('share')?pct(v):r.signal==='Publishing chance after day 14'?'<5%':`${v} days`},{field:'unit',label:'Population / unit'}]}/></DataComponent></Section></>;
 }
 export function DashboardContent(){
- const {activeTabId}=useDashboardTabs(tabs),tab=tabs.some(t=>t.id===activeTabId)?activeTabId:'creators';
- return <div className="beehiiv-dashboard"><p data-editable-id="case-scope" data-editable-narrative="true" style={{margin:'0 0 24px',color:'var(--muted-foreground)'}}>Illustrative weekly cohort from the supplied case PDF. Milestones overlap; no calendar trend or sequential funnel is supplied.</p>{tab==='creators'||tab==='products'?<Segments key={tab} queryId={tab}/>:tab==='publishing'?<Publishing/>:<Signals/>}</div>;
+ const {activeTabId}=useDashboardTabs(tabs),tab=tabs.some(t=>t.id===activeTabId)?activeTabId:'investigate';
+ return <div className="beehiiv-dashboard"><p data-editable-id="case-scope" data-editable-narrative="true" style={{margin:'0 0 24px',color:'var(--muted-foreground)'}}>Illustrative weekly cohort from the supplied case PDF. Milestones overlap; no calendar trend or sequential funnel is supplied.</p>{tab==='investigate'?<Investigate/>:tab==='revenue'?<Revenue/>:tab==='creators'||tab==='products'?<Segments key={tab} queryId={tab}/>:tab==='publishing'?<Publishing/>:<Signals/>}</div>;
 }

@@ -113,7 +113,9 @@
         "caveats": [
           "Milestones overlap and are not strictly sequential.",
           "Creator and product groups are separate cuts of the same cohort; no cross-tabulation is supplied.",
-          "ARPU is monthly dollars per paying account; supplied segment ARPUs are rounded."
+          "ARPU is monthly dollars per paying account; supplied segment ARPUs are rounded.",
+          "Scenario assumptions are not source facts or estimated causal effects. Retention and ARPU are held fixed; costs, timing and churn are not modeled.",
+          "Missing upstream paid-conversion assumptions produce unknown revenue, while explicit zero produces zero. Independent scenarios and overlapping cohort cuts must not be added."
         ],
         "evidenceFlow": [
           {
@@ -129,6 +131,18 @@
           {
             "label": "Case evidence",
             "definition": "The same 10,000 signups, grouped by creator intent. All milestone rates divide by that group’s signups. Paid conversion is within 90 days."
+          },
+          {
+            "label": "Investigation population",
+            "definition": "Missing a milestone = segment signups minus the milestone count. Rate divides by segment signups. Share of all missing divides by all people missing the same milestone within this one cohort cut. This is not an estimate of recoverable users."
+          },
+          {
+            "label": "Revenue scenario",
+            "definition": "Additional milestone achievers = signups times target rate minus existing milestone count. Direct paid conversion uses these as additional payers. Earlier milestones multiply them by an explicit user assumption for genuinely incremental paid conversion. Additional monthly revenue = additional payers times supplied segment ARPU. Expected fractional accounts are preserved."
+          },
+          {
+            "label": "Scenario baseline",
+            "definition": "Modeled monthly revenue from the illustrative signup cohort = sum of paid counts times segment ARPU. Creator cut: $42,358. Product cut: $42,513. Rounded source ARPUs cause the $155 difference. This is not observed company MRR, cumulative 90-day revenue or a forecast."
           }
         ],
         "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
@@ -203,7 +217,9 @@
         "caveats": [
           "Milestones overlap and are not strictly sequential.",
           "Creator and product groups are separate cuts of the same cohort; no cross-tabulation is supplied.",
-          "ARPU is monthly dollars per paying account; supplied segment ARPUs are rounded."
+          "ARPU is monthly dollars per paying account; supplied segment ARPUs are rounded.",
+          "Scenario assumptions are not source facts or estimated causal effects. Retention and ARPU are held fixed; costs, timing and churn are not modeled.",
+          "Missing upstream paid-conversion assumptions produce unknown revenue, while explicit zero produces zero. Independent scenarios and overlapping cohort cuts must not be added."
         ],
         "evidenceFlow": [
           {
@@ -219,6 +235,18 @@
           {
             "label": "Case evidence",
             "definition": "The same 10,000 signups, grouped by first intended product. All milestone rates divide by that group’s signups. Paid conversion is within 90 days."
+          },
+          {
+            "label": "Investigation population",
+            "definition": "Missing a milestone = segment signups minus the milestone count. Rate divides by segment signups. Share of all missing divides by all people missing the same milestone within this one cohort cut. This is not an estimate of recoverable users."
+          },
+          {
+            "label": "Revenue scenario",
+            "definition": "Additional milestone achievers = signups times target rate minus existing milestone count. Direct paid conversion uses these as additional payers. Earlier milestones multiply them by an explicit user assumption for genuinely incremental paid conversion. Additional monthly revenue = additional payers times supplied segment ARPU. Expected fractional accounts are preserved."
+          },
+          {
+            "label": "Scenario baseline",
+            "definition": "Modeled monthly revenue from the illustrative signup cohort = sum of paid counts times segment ARPU. Creator cut: $42,358. Product cut: $42,513. Rounded source ARPUs cause the $155 difference. This is not observed company MRR, cumulative 90-day revenue or a forecast."
           }
         ],
         "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
