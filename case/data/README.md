@@ -102,6 +102,8 @@ The XLSX contains six native charts with formula bindings and matching colors. N
 
 ## Reproduction and presentation
 
+The [interactive PDF dashboard](dashboard-source/README.md) adds four views for creator segments, product intent, publishing and payment, and survey and other signals. Its group selector changes the milestone section while retaining the full comparison above. Source rows and definitions are inspectable in each chart. The reproducible source and browser-check receipt are saved together; the generated local preview is not a published site. Confidence: high for transcription and checked arithmetic, with the PDF's evidence limits preserved.
+
 Run `python3 case/data/calc.py` for the original models with corrected qualifications. Run `python3 tools/audit/check_case.py` for independent arithmetic and counterexamples. [CALCULATIONS.md](CALCULATIONS.md) explains formulas. [case-numbers.html](case-numbers.html) and the [charts](charts/) are local presentation artifacts. The separately hosted Claude artifact does not automatically update when these files change.
 
 ## Bottom line
@@ -109,3 +111,5 @@ Run `python3 case/data/calc.py` for the original models with corrected qualifica
 The case supplies coherent counts and an 8.44 paid-rate association. It identifies large populations worth investigating, including 1,500 test-only users and 1,562 beginner creators who did not publish. It does not identify the final-step bottleneck, a causal revenue return, or the number of device switchers.
 
 The first tab lets Eugene enter a target percentage and read the revenue impact beside it. Earlier milestones need an explicit estimate of how many extra people would pay. Non-publishers remain a subtotal of two existing groups, so they are not added again to the 10,000-person total.
+
+The separate PDF dashboard visualizes the source figures without scenario assumptions and preserves these population boundaries in its four views.

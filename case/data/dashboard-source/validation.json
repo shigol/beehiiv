@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "source": "case/Growth_PM_Case_study.pdf",
+  "textRead": "all four pages",
+  "visuallyInspectedSourcePages": [2, 3],
+  "sourcePopulation": "directionally representative example weekly cohort, not exact production data",
+  "arithmetic": ["creator and product sums reconcile across all six count columns", "three exclusive status groups reconcile to 10000 users and 447 paid accounts", "rates recomputed from counts, not rounded source percentages"],
+  "renderedReview": {
+    "surface": "in-app browser, local loopback preview",
+    "desktop": "all four tabs and their authored components inspected",
+    "narrow": "390px creator and survey/signals views inspected",
+    "interaction": "creator milestone selection No experience then All; counts and rates changed and restored",
+    "sourceInspection": "No experience filter preserved; data preview contained one source row with 5300 signups and 106 paid",
+    "finalChanges": "payment rates displayed at two decimals; visible association caveat; improved signal labels",
+    "runtime": "initial chartConfigEntries binding error repaired using documented direct EvidenceChart specs; no subsequent error entries observed"
+  },
+  "limits": ["not every possible group selection tested", "no live data connection", "not published to Sites", "no causal effect estimated"],
+  "artifactId": "dashboard:d7586e50-03c5-42b5-b310-3ae791a71fc4"
+}

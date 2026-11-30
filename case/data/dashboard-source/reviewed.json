@@ -1,0 +1,527 @@
+{
+  "surface": "dashboard",
+  "title": "beehiiv · First-post activation",
+  "status": "supplied-example",
+  "buildStatus": "complete",
+  "id": "dashboard:d7586e50-03c5-42b5-b310-3ae791a71fc4",
+  "filters": [],
+  "queries": {
+    "creators": {
+      "rows": [
+        {
+          "segment": "No experience",
+          "signups": 5300,
+          "onboarded": 3380,
+          "created": 2302,
+          "tested": 1452,
+          "published": 740,
+          "paid": 106,
+          "arpu": 49,
+          "onboardedRate": 0.6377358490566037,
+          "createdRate": 0.43433962264150944,
+          "testedRate": 0.2739622641509434,
+          "publishedRate": 0.13962264150943396,
+          "paidRate": 0.02,
+          "signupShare": 0.53,
+          "paidShare": 0.2371364653243848,
+          "notPublished": 4560,
+          "notPublishedRate": 0.8603773584905661
+        },
+        {
+          "segment": "Experienced",
+          "signups": 1400,
+          "onboarded": 980,
+          "created": 758,
+          "tested": 548,
+          "published": 350,
+          "paid": 77,
+          "arpu": 82,
+          "onboardedRate": 0.7,
+          "createdRate": 0.5414285714285715,
+          "testedRate": 0.3914285714285714,
+          "publishedRate": 0.25,
+          "paidRate": 0.055,
+          "signupShare": 0.14,
+          "paidShare": 0.17225950782997762,
+          "notPublished": 1050,
+          "notPublishedRate": 0.75
+        },
+        {
+          "segment": "Migrating",
+          "signups": 1500,
+          "onboarded": 1200,
+          "created": 1050,
+          "tested": 900,
+          "published": 690,
+          "paid": 250,
+          "arpu": 118,
+          "onboardedRate": 0.8,
+          "createdRate": 0.7,
+          "testedRate": 0.6,
+          "publishedRate": 0.46,
+          "paidRate": 0.16666666666666666,
+          "signupShare": 0.15,
+          "paidShare": 0.5592841163310962,
+          "notPublished": 810,
+          "notPublishedRate": 0.54
+        },
+        {
+          "segment": "Business / brand",
+          "signups": 500,
+          "onboarded": 300,
+          "created": 200,
+          "tested": 140,
+          "published": 70,
+          "paid": 8,
+          "arpu": 135,
+          "onboardedRate": 0.6,
+          "createdRate": 0.4,
+          "testedRate": 0.28,
+          "publishedRate": 0.14,
+          "paidRate": 0.016,
+          "signupShare": 0.05,
+          "paidShare": 0.017897091722595078,
+          "notPublished": 430,
+          "notPublishedRate": 0.86
+        },
+        {
+          "segment": "Exploring / skipped",
+          "signups": 1300,
+          "onboarded": 520,
+          "created": 260,
+          "tested": 110,
+          "published": 50,
+          "paid": 6,
+          "arpu": 45,
+          "onboardedRate": 0.4,
+          "createdRate": 0.2,
+          "testedRate": 0.08461538461538462,
+          "publishedRate": 0.038461538461538464,
+          "paidRate": 0.004615384615384616,
+          "signupShare": 0.13,
+          "paidShare": 0.013422818791946308,
+          "notPublished": 1250,
+          "notPublishedRate": 0.9615384615384616
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 2",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "The same 10,000 signups, grouped by creator intent. All milestone rates divide by that group’s signups. Paid conversion is within 90 days.",
+        "caveats": [
+          "Milestones overlap and are not strictly sequential.",
+          "Creator and product groups are separate cuts of the same cohort; no cross-tabulation is supplied.",
+          "ARPU is monthly dollars per paying account; supplied segment ARPUs are rounded."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "The same 10,000 signups, grouped by creator intent. All milestone rates divide by that group’s signups. Paid conversion is within 90 days."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "The same 10,000 signups, grouped by creator intent. All milestone rates divide by that group’s signups. Paid conversion is within 90 days."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "products": {
+      "rows": [
+        {
+          "segment": "Newsletter",
+          "signups": 7800,
+          "onboarded": 5150,
+          "created": 3900,
+          "tested": 2750,
+          "published": 1700,
+          "paid": 380,
+          "arpu": 91,
+          "onboardedRate": 0.6602564102564102,
+          "createdRate": 0.5,
+          "testedRate": 0.3525641025641026,
+          "publishedRate": 0.21794871794871795,
+          "paidRate": 0.04871794871794872,
+          "signupShare": 0.78,
+          "paidShare": 0.8501118568232662,
+          "notPublished": 6100,
+          "notPublishedRate": 0.782051282051282
+        },
+        {
+          "segment": "Podcast",
+          "signups": 900,
+          "onboarded": 470,
+          "created": 290,
+          "tested": 170,
+          "published": 95,
+          "paid": 34,
+          "arpu": 112,
+          "onboardedRate": 0.5222222222222223,
+          "createdRate": 0.32222222222222224,
+          "testedRate": 0.18888888888888888,
+          "publishedRate": 0.10555555555555556,
+          "paidRate": 0.03777777777777778,
+          "signupShare": 0.09,
+          "paidShare": 0.07606263982102908,
+          "notPublished": 805,
+          "notPublishedRate": 0.8944444444444445
+        },
+        {
+          "segment": "Digital products",
+          "signups": 1300,
+          "onboarded": 760,
+          "created": 380,
+          "tested": 230,
+          "published": 105,
+          "paid": 33,
+          "arpu": 125,
+          "onboardedRate": 0.5846153846153846,
+          "createdRate": 0.2923076923076923,
+          "testedRate": 0.17692307692307693,
+          "publishedRate": 0.08076923076923077,
+          "paidRate": 0.025384615384615384,
+          "signupShare": 0.13,
+          "paidShare": 0.0738255033557047,
+          "notPublished": 1195,
+          "notPublishedRate": 0.9192307692307692
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 2",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "The same 10,000 signups, grouped by first intended product. All milestone rates divide by that group’s signups. Paid conversion is within 90 days.",
+        "caveats": [
+          "Milestones overlap and are not strictly sequential.",
+          "Creator and product groups are separate cuts of the same cohort; no cross-tabulation is supplied.",
+          "ARPU is monthly dollars per paying account; supplied segment ARPUs are rounded."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "The same 10,000 signups, grouped by first intended product. All milestone rates divide by that group’s signups. Paid conversion is within 90 days."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "The same 10,000 signups, grouped by first intended product. All milestone rates divide by that group’s signups. Paid conversion is within 90 days."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "status": {
+      "rows": [
+        {
+          "status": "Published",
+          "users": 1900,
+          "paid": 297,
+          "paidRate": 0.1563157894736842
+        },
+        {
+          "status": "Test only",
+          "users": 1500,
+          "paid": 45,
+          "paidRate": 0.03
+        },
+        {
+          "status": "Never sent",
+          "users": 6600,
+          "paid": 105,
+          "paidRate": 0.015909090909090907
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 3",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "Three mutually exclusive first-post status groups; paid conversion within 90 days.",
+        "caveats": [
+          "Association does not establish that publishing causes payment. Event order and within-segment intersections are unknown."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "Three mutually exclusive first-post status groups; paid conversion within 90 days."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "Three mutually exclusive first-post status groups; paid conversion within 90 days."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "comparison": {
+      "rows": [
+        {
+          "status": "Published",
+          "users": 1900,
+          "paid": 297,
+          "paidRate": 0.1563157894736842
+        },
+        {
+          "status": "Did not publish",
+          "users": 8100,
+          "paid": 150,
+          "paidRate": 0.018518518518518517
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 3",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "Non-publishers combine test-only and never-sent users. Paid rate is paid accounts divided by users in each group.",
+        "caveats": [
+          "The non-publisher subtotal is not an additional fourth population.",
+          "The 8.44 ratio is an association, not causal lift."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "Non-publishers combine test-only and never-sent users. Paid rate is paid accounts divided by users in each group."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "Non-publishers combine test-only and never-sent users. Paid rate is paid accounts divided by users in each group."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "survey": {
+      "rows": [
+        {
+          "reason": "Don’t know what to write",
+          "share": 0.31
+        },
+        {
+          "reason": "Too few subscribers",
+          "share": 0.24
+        },
+        {
+          "reason": "Just exploring",
+          "share": 0.19
+        },
+        {
+          "reason": "Editor or design complexity",
+          "share": 0.14
+        },
+        {
+          "reason": "Website or branding setup",
+          "share": 0.12
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 3",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "Exit survey of 1,200 non-publishers; supplied percentages by reported reason.",
+        "caveats": [
+          "Response rate, sampling period, questionnaire and segment breakdown are unavailable.",
+          "Results do not measure prevalence among all signups."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "Exit survey of 1,200 non-publishers; supplied percentages by reported reason."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "Exit survey of 1,200 non-publishers; supplied percentages by reported reason."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "timing": {
+      "rows": [
+        {
+          "segment": "Migrating",
+          "days": 3,
+          "audience": 4800
+        },
+        {
+          "segment": "Experienced",
+          "days": 6,
+          "audience": 250
+        },
+        {
+          "segment": "Business / brand",
+          "days": 7,
+          "audience": 60
+        },
+        {
+          "segment": "Starting from scratch",
+          "days": 9,
+          "audience": 12
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 3",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "Supplied medians for time to first post and audience at first send; these describe eventual publishers/senders.",
+        "caveats": [
+          "Starting from scratch is the source label; do not infer a combined population definition.",
+          "Medians cannot be added or averaged to recover a total journey.",
+          "Audience sizes do not describe users who never sent."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "Supplied medians for time to first post and audience at first send; these describe eventual publishers/senders."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "Supplied medians for time to first post and audience at first send; these describe eventual publishers/senders."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "feature": {
+      "rows": [
+        {
+          "feature": "Template start",
+          "ratio": 1.6
+        },
+        {
+          "feature": "AI in first draft",
+          "ratio": 1.3
+        },
+        {
+          "feature": "AI-assisted onboarding (MCP)",
+          "ratio": 3
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 3",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "Reported relative likelihood of publishing for feature users.",
+        "caveats": [
+          "Comparison groups, sample sizes, exposure denominators and controls are not supplied.",
+          "These ratios are associations; they are not experimental treatment effects."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "Reported relative likelihood of publishing for feature users."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "Reported relative likelihood of publishing for feature users."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    },
+    "signals": {
+      "rows": [
+        {
+          "signal": "First posts within 14 days",
+          "value": 0.85,
+          "unit": "share of first posts"
+        },
+        {
+          "signal": "Mobile signups",
+          "value": 0.57,
+          "unit": "share of signups"
+        },
+        {
+          "signal": "Desktop first posts",
+          "value": 0.84,
+          "unit": "share of first posts"
+        },
+        {
+          "signal": "First post to paid",
+          "value": 19,
+          "unit": "median days"
+        },
+        {
+          "signal": "Publishing chance after day 14",
+          "value": 5,
+          "unit": "users not yet published after day 14"
+        }
+      ],
+      "source": {
+        "label": "Growth PM case study · page 3",
+        "files": [
+          "case/Growth_PM_Case_study.pdf"
+        ],
+        "description": "Separate timing and device signals from the case.",
+        "caveats": [
+          "Device figures have different denominators and do not measure switching.",
+          "Post-to-paid median cannot be added to the median time to first post."
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "User-supplied four-page case PDF. Text extracted and relevant table pages visually inspected on 30 November 2026."
+          },
+          {
+            "title": "Population",
+            "detail": "Separate timing and device signals from the case."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Case evidence",
+            "definition": "Separate timing and device signals from the case."
+          }
+        ],
+        "notes": "Directionally representative example data, not exact production telemetry. Source dates and cohort calendar boundaries are not supplied."
+      }
+    }
+  }
+}
