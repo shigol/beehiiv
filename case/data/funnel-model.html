@@ -1,33 +1,59 @@
 <div id="beehiiv-case-model">
 <style>
-#beehiiv-case-model {color:var(--foreground, #222);font:inherit}
-#beehiiv-case-model .actions,#beehiiv-case-model .metrics {display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
-#beehiiv-case-model .metrics > div {min-width:140px;flex:1}
-#beehiiv-case-model strong {display:block}
+#beehiiv-case-model {color:var(--foreground,#17211e);font:inherit;max-width:930px;margin:auto}
+#beehiiv-case-model h2 {margin:0;font-size:1.45em}
+#beehiiv-case-model p {margin:.45em 0}
+#beehiiv-case-model .sub {color:var(--muted-foreground,#50615b)}
+#beehiiv-case-model .summary {border-bottom:1px solid var(--border,#d8e1dc);padding-bottom:12px;margin-bottom:14px}
+#beehiiv-case-model .toolbar {display:flex;gap:8px 16px;flex-wrap:wrap;align-items:end;margin:12px 0}
+#beehiiv-case-model label {display:grid;gap:4px}
+#beehiiv-case-model select,#beehiiv-case-model input,#beehiiv-case-model button {font:inherit;color:inherit;background:var(--background,#fff);border:1px solid var(--border,#bacac2);border-radius:6px;padding:5px 8px}
+#beehiiv-case-model button {cursor:pointer}
 #beehiiv-case-model .scroll {overflow-x:auto}
-#beehiiv-case-model table {border-collapse:collapse;width:100%}
-#beehiiv-case-model td,#beehiiv-case-model th {text-align:left;padding:6px;border-bottom:1px solid var(--border,#ccc)}
-#beehiiv-case-model input {width:5.4em}
-#beehiiv-case-model .bar-row {display:grid;grid-template-columns:minmax(7rem,1fr) 2fr 4em;align-items:center;gap:8px;margin:5px 0}
-#beehiiv-case-model meter {width:100%}
-#beehiiv-case-model details {margin:12px 0}
+#beehiiv-case-model table {border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+#beehiiv-case-model td,#beehiiv-case-model th {padding:7px 6px;border-bottom:1px solid var(--border,#d8e1dc);text-align:left}
+#beehiiv-case-model td input {width:5.8em}
+#beehiiv-case-model meter {width:100%;min-width:55px}
+#beehiiv-case-model .rate {display:grid;grid-template-columns:minmax(55px,1fr) 3.4em;gap:7px;align-items:center}
+#beehiiv-case-model .outcome {padding:10px 0;border-top:1px solid var(--border,#d8e1dc);font-variant-numeric:tabular-nums}
+#beehiiv-case-model details {margin-top:14px}
+#beehiiv-case-model summary {cursor:pointer;font-weight:600}
+#beehiiv-case-model .metrics {display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+#beehiiv-case-model .metrics > div {min-width:128px;flex:1}
+#beehiiv-case-model .metrics strong {display:block}
 </style>
-<div class="actions">
-<label>Breakdown <select class="form-select" data-cut><option value="intent">Signup intent</option><option value="product">Product they want to create</option></select></label>
-<button class="btn" type="button" data-reset>Reset this breakdown</button>
+<div class="summary">
+<h2>Where can beehiiv gain more first publishers?</h2>
+<p><strong>1,900 of 10,000 signups publish a genuine first post (19%).</strong> First-time newsletter creators are 53% of signups and publish at 14%.</p>
+<p class="sub">Illustrative signup cohort from the interview case.</p>
 </div>
-<div class="metrics" data-metrics aria-live="polite"></div>
+<label>Compare by <select data-cut><option value="intent">Signup intent</option><option value="product">Product they want to create</option></select></label>
+<div class="scroll">
+<table><thead><tr><th scope="col">Segment</th><th scope="col">Signups</th><th scope="col">First publishers</th><th scope="col">Publish rate</th><th scope="col">Yet to publish*</th></tr></thead><tbody data-chart></tbody></table>
+</div>
+<p class="sub">*Signups minus first publishers in the case. This count includes people who may never have intended to publish.</p>
+<h3>Model a publishing lift</h3>
+<p>Pick a segment and enter a target publish rate. Other segments stay at their current inputs.</p>
+<div class="toolbar">
+<label>Segment <select data-segment></select></label>
+<label>Target publish rate (%) <input data-target type="number" min="0" max="100" step="any" inputmode="decimal"></label>
+<button type="button" data-example>Try +2 percentage points</button>
+</div>
+<div class="outcome" data-outcome aria-live="polite"></div>
+<p class="sub">This estimates first publications under your target. Paid conversion and revenue depend on separate inputs.</p>
+<details>
+<summary>Edit underlying counts and paid assumptions</summary>
+<div class="toolbar"><button type="button" data-reset>Restore case inputs for this breakdown</button></div>
 <p data-error role="alert"></p>
-<p data-chart-title><b>Genuine first publications per 100 signups</b></p>
-<div data-chart role="group" aria-label="Publication rate by segment"></div>
-<div class="scroll" tabindex="0" aria-label="Editable cohort inputs">
+<div class="metrics" data-metrics aria-live="polite"></div>
+<div class="scroll">
 <table>
-<caption>Edit counts and paid monthly ARPU for one breakdown at a time.</caption>
 <thead><tr><th scope="col">Segment</th><th scope="col">Signups</th><th scope="col">Onboarded</th><th scope="col">Created</th><th scope="col">Tested</th><th scope="col">Published</th><th scope="col">Paid</th><th scope="col">Paid ARPU (USD)</th></tr></thead>
 <tbody data-rows></tbody>
 </table>
 </div>
-<p>Each breakdown starts from the same illustrative week. Edits affect only the active breakdown. Stages can overlap. Paid and revenue change when you edit paid counts or ARPU.</p>
+<p>The intent and product tables describe the same cohort. Each is editable on its own. The events can overlap.</p>
+</details>
 <details><summary>Baseline overlaps, supporting signals and definitions</summary>
 <p>PDF pages 2–3. Paid conversion is measured within 90 days of signup. The brief leaves the individual observation windows for the other columns unspecified. A genuine first post is a real email send or publication to an audience. A podcast post is an episode. Confirm eligibility for web-only posts, imported archives and digital-product events before instrumenting.</p>
 <p>First-post status and paid: published 297 / 1,900 (15.63%); test only 45 / 1,500 (3%); never sent 105 / 6,600 (1.59%); combined non-publishers 150 / 8,100 (1.85%). The combined row overlaps the two previous rows. The 8.44× association does not establish ordering or causality.</p>
@@ -60,6 +86,10 @@
   const cut = root.querySelector("[data-cut]");
   const table = root.querySelector("[data-rows]");
   const chart = root.querySelector("[data-chart]");
+  const segment = root.querySelector("[data-segment]");
+  const target = root.querySelector("[data-target]");
+  const outcome = root.querySelector("[data-outcome]");
+  const example = root.querySelector("[data-example]");
   const metrics = root.querySelector("[data-metrics]");
   const error = root.querySelector("[data-error]");
   const number = new Intl.NumberFormat("en-US");
@@ -80,7 +110,10 @@
       (index < 6 && (!Number.isSafeInteger(value) || value > row[1]))
     ));
     error.textContent = invalid ? invalid[0] + ": enter nonnegative whole counts at or below signups, and nonnegative ARPU." : "";
-    if (invalid) return;
+    if (invalid) {
+      displayScenario();
+      return;
+    }
 
     const [signups, onboarded, created, tested, published, paid, revenue] = summarize(rows);
     const [, , , , basePublished, basePaid, baseRevenue] = summarize(baseline[cut.value]);
@@ -105,19 +138,68 @@
       metrics.append(tile);
     }
     for (const [name, population, , , , publishers] of rows) {
-      const row = document.createElement("div");
-      row.className = "bar-row";
-      const label = document.createElement("span");
+      const row = document.createElement("tr");
+      const label = document.createElement("th");
+      label.scope = "row";
       label.textContent = name;
+      row.append(label);
+      for (const count of [population, publishers]) {
+        const cell = document.createElement("td");
+        cell.textContent = number.format(count);
+        row.append(cell);
+      }
+      const rate = document.createElement("td");
+      const indicator = document.createElement("div");
+      indicator.className = "rate";
       const meter = document.createElement("meter");
       meter.max = 100;
       meter.value = population ? 100 * publishers / population : 0;
       meter.setAttribute("aria-hidden", "true");
       const value = document.createElement("span");
       value.textContent = percent(publishers, population);
-      row.append(label, meter, value);
+      indicator.append(meter, value);
+      rate.append(indicator);
+      const remaining = document.createElement("td");
+      remaining.textContent = number.format(population - publishers);
+      row.append(rate, remaining);
       chart.append(row);
     }
+    displayScenario();
+  }
+
+  function displayScenario() {
+    const rows = edited[cut.value];
+    const row = rows[Number(segment.value)];
+    const rate = target.valueAsNumber;
+    if (error.textContent || !row || row[1] === 0 || !Number.isFinite(rate) || rate < 0 || rate > 100) {
+      outcome.textContent = error.textContent || "Choose a segment with signups and enter a rate between 0 and 100.";
+      return;
+    }
+    const [signups, , , , published] = summarize(rows);
+    const targetCount = Math.round(row[1] * rate / 100);
+    const extra = targetCount - row[5];
+    const projected = published + extra;
+    const change = extra >= 0 ? "+" + number.format(extra) : number.format(extra);
+    outcome.textContent = percent(row[5], row[1]) + " to " + percent(targetCount, row[1]) +
+      " in this segment · " + change + " first publishers · " + percent(published, signups) +
+      " to " + percent(projected, signups) + " overall";
+  }
+
+  function setTarget(lift = 0) {
+    const row = edited[cut.value][Number(segment.value)];
+    target.value = row[1] ? Math.min(100, 100 * row[5] / row[1] + lift).toFixed(4) : "";
+    displayScenario();
+  }
+
+  function showSegments() {
+    segment.replaceChildren();
+    edited[cut.value].forEach((row, index) => {
+      const option = document.createElement("option");
+      option.value = index;
+      option.textContent = row[0];
+      segment.append(option);
+    });
+    setTarget();
   }
 
   function showInputs() {
@@ -149,11 +231,19 @@
     display();
   }
 
-  cut.addEventListener("change", showInputs);
-  root.querySelector("[data-reset]").addEventListener("click", () => {
-    edited[cut.value] = structuredClone(baseline[cut.value]);
+  cut.addEventListener("change", () => {
+    showSegments();
     showInputs();
   });
+  segment.addEventListener("change", () => setTarget());
+  target.addEventListener("input", displayScenario);
+  example.addEventListener("click", () => setTarget(2));
+  root.querySelector("[data-reset]").addEventListener("click", () => {
+    edited[cut.value] = structuredClone(baseline[cut.value]);
+    setTarget();
+    showInputs();
+  });
+  showSegments();
   showInputs();
 })();
 </script>
