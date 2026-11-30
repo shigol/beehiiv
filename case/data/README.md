@@ -84,7 +84,11 @@ The creator split implies $42,358 in monthly cohort revenue and the product spli
 
 Earlier-stage revenue sensitivity uses a clearly labeled, editable proportional carry-through assumption, initially 100%. This is a scenario, not an identified causal effect. Revenue by publishing-status group requires an ARPU assumption because the case does not provide it. Those inputs are deliberately blank. Original case data remains in the source PDF. The percentage-gap matrices are differences between aggregate columns, not matched user transition rates.
 
-Recalculation was verified in Artifact Tool with paid-count changes, zero and missing ARPU, survey-size changes, a one-point paid conversion improvement, and zero versus full earlier-stage carry-through. Formula-error scan found no matches. All five sheets were rendered and visually reviewed. The XLSX contains six native charts with formula bindings and matching colors. Native Excel application behavior has not been separately tested. [Verification receipt](../../outputs/01a22b4f-77c6-76f1-a7de-2976a3ae5e50/verification.json).
+The publishing table has three separate groups. The grey “Did not publish” row combines the test-only and never-sent groups: 1,500 plus 6,600 gives 8,100 people, and 45 plus 105 gives 150 paying accounts. Its paid rate is 150 divided by 8,100, or 1.85%. The purple total counts only the three separate groups: 10,000 people and 447 paying accounts. The scenario table uses the same subtotal rule. “Paid” means a creator bought a beehiiv plan, not a reader subscription. Confidence: high. Source: original PDF pages 1 and 3.
+
+The second verification pass checked the exported file independently against the PDF with [387 numeric assertions](../../tools/audit/check_case_workbook.py). The builder also passed 72 scenario checks across all eight segments and all five selectable milestones, plus tests for missing values, zero revenue, invalid rates, negative estimates and subtotal edits. Missing revenue inputs no longer become zero, and blank assumptions no longer imply no effect. Explanatory text no longer retains stale percentages after edits. The assignment's preparation budget is correctly described as a maximum of three to four hours, not a minimum of three.
+
+Formula-error scans found no matches. The changed sheets were rendered and visually reviewed. The XLSX contains six native charts with formula bindings and matching colors. Native Excel application behavior has not been separately tested. [Verification receipt](../../outputs/01a22b4f-77c6-76f1-a7de-2976a3ae5e50/verification.json).
 
 ## Reproduction and presentation
 
@@ -94,4 +98,4 @@ Run `python3 case/data/calc.py` for the original models with corrected qualifica
 
 The case supplies coherent counts and an 8.44 paid-rate association. It identifies large populations worth investigating, including 1,500 test-only users and 1,562 beginner creators who did not publish. It does not identify the final-step bottleneck, a causal revenue return, or the number of device switchers.
 
-The editable workbook exposes the supplied data, calculated gaps and revenue sensitivity while keeping unsupported causal assumptions visible.
+The editable workbook exposes the supplied data, calculated gaps and revenue sensitivity while keeping unsupported causal assumptions visible. Non-publishers are a subtotal of two existing groups, so they are not added again to the 10,000-person total. Its saved values and editable scenarios have separate verification checks.

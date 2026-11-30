@@ -1,0 +1,148 @@
+"""Read-only audit of the exported case workbook's baseline cached values.
+
+Requires Python 3 and openpyxl. It never edits or saves a workbook and does not
+recalculate formulas. Recalculation and input-change tests live in the builder.
+Expected inputs were independently transcribed from Growth_PM_Case_study.pdf.
+
+Run with a Python environment containing openpyxl:
+    python3 tools/audit/check_case_workbook.py [path/to/workbook.xlsx]
+"""
+
+import json
+import math
+from pathlib import Path
+import sys
+import warnings
+
+import openpyxl
+
+
+ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_WORKBOOK = (
+    ROOT / "outputs/01a22b4f-77c6-76f1-a7de-2976a3ae5e50/beehiiv-case-study.xlsx"
+)
+CREATOR = [
+    [5300, 3380, 2302, 1452, 740, 106, 49],
+    [1400, 980, 758, 548, 350, 77, 82],
+    [1500, 1200, 1050, 900, 690, 250, 118],
+    [500, 300, 200, 140, 70, 8, 135],
+    [1300, 520, 260, 110, 50, 6, 45],
+]
+PRODUCT = [
+    [7800, 5150, 3900, 2750, 1700, 380, 91],
+    [900, 470, 290, 170, 95, 34, 112],
+    [1300, 760, 380, 230, 105, 33, 125],
+]
+
+
+def main():
+    path = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_WORKBOOK
+    # These warnings concern saving unsupported formatting extensions. This
+    # audit only reads values, never saves, and leaves the original file intact.
+    with warnings.catch_warnings():
+        warnings.filterwarnings("ignore", category=UserWarning,
+                                module="openpyxl.worksheet._reader")
+        workbook = openpyxl.load_workbook(path, data_only=True)
+
+    checks = 0
+
+    def eq(sheet, row, col, expected):
+        nonlocal checks
+        cell = sheet.cell(row, col)
+        actual = cell.value
+        assert isinstance(actual, (float, int)) and math.isclose(
+            actual, expected, rel_tol=1e-12, abs_tol=1e-10
+        ), f"{sheet.title}!{cell.coordinate}: {actual!r}, expected {expected!r}"
+        checks += 1
+
+    for name, data in [("By creator", CREATOR), ("By product", PRODUCT)]:
+        sheet = workbook[name]
+        totals = [sum(row[i] for row in data) for i in range(6)]
+        revenue = sum(row[5] * row[6] for row in data)
+        for i, values in enumerate(data):
+            row = 10 + i
+            for j, value in enumerate(values):
+                eq(sheet, row, 3 + j, value)
+            eq(sheet, row, 2, values[0] / 10000)
+            eq(sheet, row, 10, values[5] * values[6])
+            eq(sheet, row, 11, values[5] * values[6] / revenue)
+        for i, values in enumerate(data + [totals]):
+            for j in range(5):
+                eq(sheet, 20 + i, 2 + j, values[j + 1] / values[0])
+                eq(sheet, 30 + i, 2 + j, values[j] - values[j + 1])
+                eq(sheet, 40 + i, 2 + j,
+                   (values[j] - values[j + 1]) / values[j])
+        for j, value in enumerate(totals):
+            eq(sheet, 10 + len(data), 3 + j, value)
+        eq(sheet, 10 + len(data), 10, revenue)
+        eq(sheet, 10 + len(data), 9, revenue / 447)
+
+    sheet = workbook["Publishing and paid"]
+    for row, people, paid in [
+        (10, 1900, 297), (11, 1500, 45), (12, 6600, 105),
+        (13, 8100, 150), (14, 10000, 447),
+    ]:
+        for col, value in [
+            (2, people), (3, paid), (4, paid / people),
+            (5, people - paid), (6, (people - paid) / people), (7, paid / 447),
+        ]:
+            eq(sheet, row, col, value)
+    eq(sheet, 18, 4, (297 / 1900) / (150 / 8100))
+    eq(sheet, 19, 4, (297 / 1900 - 150 / 8100) * 100)
+    for row, people, rate in [
+        (24, 1500, 1500 / 3150), (25, 2670, 2670 / 4570),
+        (26, 1603, 1603 / 1900),
+    ]:
+        eq(sheet, row, 2, people)
+        eq(sheet, row, 3, rate)
+
+    sheet = workbook["What if"]
+    for first, data in [(11, CREATOR), (22, PRODUCT)]:
+        for i, values in enumerate(data):
+            row = first + i
+            for col, value in [
+                (2, values[0]), (3, values[5] / values[0]), (4, 0),
+                (5, values[5] / values[0]), (6, values[5]), (7, values[5]),
+                (8, values[5] * values[6]), (9, 0), (10, 0),
+            ]:
+                eq(sheet, row, col, value)
+        eq(sheet, first + len(data), 8, sum(row[5] * row[6] for row in data))
+        eq(sheet, first + len(data), 9, 0)
+    # This subtotal repeats the last two groups; the total counts each person once.
+    eq(sheet, 39, 2, 8100)
+    eq(sheet, 39, 6, 150)
+    eq(sheet, 40, 2, 10000)
+    eq(sheet, 40, 6, 447)
+
+    sheet = workbook["Other signals"]
+    for row, value in [
+        (8, .85), (9, 14), (10, .05), (11, 19), (12, 90), (25, .57),
+        (26, .84), (31, 1.6), (32, 1.3), (33, 3), (37, 1200),
+    ]:
+        eq(sheet, row, 2, value)
+    for row, share in [(40, .31), (41, .24), (42, .19), (43, .14), (44, .12)]:
+        eq(sheet, row, 2, share)
+        eq(sheet, row, 3, 1200 * share)
+    eq(sheet, 45, 2, 1)
+    eq(sheet, 45, 3, 1200)
+
+    errors = [(sheet.title, cell.coordinate, cell.value)
+              for sheet in workbook for row in sheet for cell in row
+              if cell.data_type == "e"]
+    assert not errors, f"Cached formula errors: {errors}"
+    workbook.close()
+    print(json.dumps({
+        "checks_passed": checks,
+        "all_baseline_cached_values_match": True,
+        "cached_formula_errors": 0,
+        "monthly_revenue_creator": 42358,
+        "monthly_revenue_product": 42513,
+        "revenue_difference": 155,
+        "publishing_subtotal_people": 8100,
+        "publishing_subtotal_paid": 150,
+        "scope": "Read-only exported values. Formula recalculation tested separately by builder.",
+    }, indent=2))
+
+
+if __name__ == "__main__":
+    main()

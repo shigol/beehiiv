@@ -6,7 +6,13 @@
   "onboardingLossRate": 0.362,
   "trueTestNonpublishRate": 0.47619047619047616,
   "paidAssociation": 8.441052631578948,
-  "inputEditTests": "Passed: paid account +1, zero ARPU, blank ARPU, survey size; restored source values",
-  "sheets": 5,
-  "scenarioChecks": "+1 percentage point in beginner paid conversion gives +$2,597 monthly and $44,955 total. Publishing sensitivity checked with 100% and 0% carry-through. Defaults restored."
+  "nonpublishers": {
+    "people": 8100,
+    "paid": 150,
+    "rate": 0.018518518518518517,
+    "subtotalOf": "Test only + never sent; excluded from total to avoid double counting"
+  },
+  "inputEditTests": "Passed: paid count, zero/missing/negative revenue, survey size, blank/out-of-range changes, blank/out-of-range assumption, subtotal edits, all status revenue scenarios; source values restored",
+  "scenarioChecks": 72,
+  "sheets": 5
 }
