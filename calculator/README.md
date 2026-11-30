@@ -45,6 +45,8 @@ Plan comparison checks modeled monetization constraints only. It does not check 
 
 The interface uses regular prices only, excluding temporary promotions. Plan and billing choices are visible branded radio buttons. Income rows expand individually. The results show creator proceeds, plan and other expenses, and a separate creator/beehiiv mapping. Sources, eligibility details and formulas remain available on demand.
 
+[Currency-input and fee-total correction](qa/currency-input-fix.md): a user-reported CSS overlap was missed in the initial QA. All 14 currency fields were checked after repair. Income sections now show named deductions, and the money table ends with an explicit total.
+
 ## Review rationale
 
 PM: choose Pro for the selected storefront, not merely for multiple channels. Design: put creator proceeds first and keep an auditable flow table nearby. Engineering: deterministic math and source-specific fee semantics. Finance/investor: known fees are neither complete recognized revenue nor profit. These are analytical lenses, not employee interviews.

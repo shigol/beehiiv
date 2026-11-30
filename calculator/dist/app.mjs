@@ -9,7 +9,7 @@ const esc = text => String(text).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;'
 const planMessage = text => String(text).replace(/Pro or Enterprise/g, 'Pro').replace(/Lite, Pro or Enterprise/g, 'Lite or Pro');
 const money = n => n === null || n === undefined || !Number.isFinite(n) ? 'Unknown' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(Math.abs(n)<0.000001?0:n);
 const shown = n => money(n == null ? null : n*(period==='annual'?12:1));
-const num = (name,label,help='',options={}) => `<div class="field"><label for="${name}">${label}</label><div class="number-wrap">${options.money?'<span aria-hidden="true">$</span>':''}<input id="${name}" name="${name}" type="number" min="0" ${options.max===undefined?'':`max="${options.max}"`} step="${options.money||options.percent?'0.01':'1'}" inputmode="${options.money||options.percent?'decimal':'numeric'}" ${help?`aria-describedby="${name}-help"`:''} ${options.optional?'placeholder="Use calculated cost"':''}></div>${help?`<p id="${name}-help" class="help">${help}</p>`:''}</div>`;
+const num = (name,label,help='',options={}) => `<div class="field"><label for="${name}">${label}</label><div class="number-wrap${options.money?' currency':''}">${options.money?'<span aria-hidden="true">$</span>':''}<input id="${name}" name="${name}" type="number" min="0" ${options.max===undefined?'':`max="${options.max}"`} step="${options.money||options.percent?'0.01':'1'}" inputmode="${options.money||options.percent?'decimal':'numeric'}" ${help?`aria-describedby="${name}-help"`:''} ${options.optional?'placeholder="Use calculated cost"':''}></div>${help?`<p id="${name}-help" class="help">${help}</p>`:''}</div>`;
 const dollars = (name,label,help='',options={})=>num(name,label,help,{...options,money:true});
 const check = (name,label,help='')=>`<label class="check"><input type="checkbox" name="${name}" id="${name}"><span>${label}${help?`<small>${help}</small>`:''}</span></label>`;
 const pair=(...fields)=>`<div class="fields">${fields.join('')}</div>`;
@@ -51,7 +51,7 @@ function load(values){
   render();
 }
 const costLine=(label,value,extra='')=>`<div class="money-line"><span>${label}${extra?`<small>${extra}</small>`:''}</span><b>${shown(value)}</b></div>`;
-const labels={subscriptions:'Monthly subscriptions',annualSubscriptions:'Yearly subscriptions',products:'Products',tips:'Tips',storefront:'Sponsors you find',newsletterAds:'Ads beehiiv finds',podcastAds:'Podcast ads',recommendations:'Newsletter referrals',externalPodcast:'Your podcast sponsors',partnerIncome:'beehiiv customer referrals'};
+const labels={subscriptions:'Monthly subscriptions',annualSubscriptions:'Yearly subscriptions',products:'Products',tips:'Tips',storefront:'Sponsors you find',newsletterAds:'Ads beehiiv finds',podcastAds:'Podcast ads',recommendations:'Newsletter referrals',externalPodcast:'Your podcast sponsors',partnerIncome:'Customer referral reward'};
 function render(){
   const input=read();result=calculate(input);
   const valid=result.valid;
@@ -84,10 +84,30 @@ function render(){
     const rows=result.rows.filter(r=>rowIds.includes(r.id));
     const amount=rows.reduce((sum,r)=>sum+r.creator,0);
     $('summary-'+key).textContent=valid?amount===0?(key==='podcastAds'&&input.podcastDownloads>0?`${input.podcastDownloads.toLocaleString('en-US')} downloads`:'Add income'):`${money(amount)} / month`:'Check inputs';
-    $('outcome-'+key).textContent=valid?`You receive ${money(amount)} a month after the fees in this example.`:'';
+    const total = field => rows.reduce((sum,r)=>sum+(r[field]??0),0);
+    let explanation='';
+    if(valid){
+      if(['membership','products','tips','storefront'].includes(key)){
+        const paymentName={membership:'reader payments',products:'product sales',tips:'tips',storefront:'sponsor payments'}[key];
+        const feeName=key==='storefront'?'beehiiv service fees':'beehiiv commission';
+        explanation=`${money(total('gross'))} ${paymentName} − ${money(total('processor'))} payment processing − ${money(total('beehiiv'))} ${feeName} = ${money(amount)} received per month. Your beehiiv plan is charged separately.`;
+        if(key==='membership'&&input.annualPaid>0)explanation=`Monthly average: ${explanation} Yearly reader payments and their processing fees are divided by 12 here.`;
+      }else if(key==='newsletterAds'){
+        explanation=`You entered a ${money(amount)} monthly payout. That is already what you receive, so no extra fee is subtracted. beehiiv’s share of advertiser spending is unknown.`;
+      }else if(key==='podcastAds'){
+        const matched=rows.find(r=>r.id==='podcastAds');
+        explanation=`${money(matched.gross)} in monthly ad revenue × ${Math.round(matched.creatorShare*100)}% creator share = ${money(matched.creator)} for you. The remaining ${money(matched.nonCreator)} may also pay ad partners; beehiiv’s exact share is unknown.`;
+        if(input.externalPodcastNet>0)explanation+=` Plus ${money(input.externalPodcastNet)} from sponsors you found, already after outside costs. Total received: ${money(amount)} per month.`;
+      }else if(key==='recommendations'){
+        explanation=`${money(total('gross'))} paid by other newsletters − ${money(total('beehiiv'))} beehiiv fee (20%) = ${money(amount)} received per month. No second processing fee is subtracted.`;
+      }else if(key==='partnerIncome'){
+        explanation=`beehiiv pays you ${money(amount)} per month in approved customer-referral rewards. This is income for you and a cost to beehiiv.`;
+      }
+    }
+    $('outcome-'+key).textContent=explanation;
   }
   const activeRows=result.rows.filter(r=>r.gross||r.creator||r.processor||r.beehiiv);
-  $('known-fee-lines').innerHTML=valid?`<div class="mapping-heading"><span>Income or cost</span><span>Creator</span><span>beehiiv</span></div>`+activeRows.filter(r=>r.id!=='partnerIncome').map(r=>`<div class="mapping-row"><span>${labels[r.id]||esc(r.label)}</span><span>${shown(r.creator)}</span><span>${r.id==='partnerIncome'?`−${shown(input.partnerIncome)}`:r.beehiiv===null?'Unknown':shown(r.beehiiv)}</span></div>`).join('')+`<div class="mapping-row cost"><span>beehiiv plan</span><span>−${shown(p.monthlyEquivalent)}</span><span>${shown(p.monthlyEquivalent)}</span></div>`+(p.overage?`<div class="mapping-row"><span>Extra downloads${p.overageEstimated?' (estimate)':''}</span><span>−${shown(p.overage)}</span><span>${shown(p.overage)}</span></div>`:'')+(input.growthSpend?`<div class="mapping-row"><span>Paid audience growth</span><span>−${shown(input.growthSpend)}</span><span>${shown(result.feeBreakdown.incomingRecommendations)}</span></div>`:'')+(input.enterpriseAddon?`<div class="mapping-row"><span>Contract extras</span><span>−${shown(input.enterpriseAddon)}</span><span>${shown(input.enterpriseAddon)}</span></div>`:'')+(input.otherCosts?`<div class="mapping-row"><span>Other business costs</span><span>−${shown(input.otherCosts)}</span><span>${shown(0)}</span></div>`:''):'<p class="help">The breakdown appears when the details above are complete.</p>';
+  $('known-fee-lines').innerHTML=valid?`<div class="mapping-heading"><span>Income or cost</span><span>Creator</span><span>beehiiv</span></div>`+activeRows.map(r=>`<div class="mapping-row"><span>${labels[r.id]||esc(r.label)}</span><span>${shown(r.creator)}</span><span>${r.id==='partnerIncome'?'—':r.beehiiv===null?'Unknown':shown(r.beehiiv)}</span></div>`).join('')+`<div class="mapping-row cost"><span>beehiiv plan</span><span>−${shown(p.monthlyEquivalent)}</span><span>${shown(p.monthlyEquivalent)}</span></div>`+(p.overage?`<div class="mapping-row"><span>Extra downloads${p.overageEstimated?' (estimate)':''}</span><span>−${shown(p.overage)}</span><span>${shown(p.overage)}</span></div>`:'')+(input.growthSpend?`<div class="mapping-row"><span>Paid audience growth</span><span>−${shown(input.growthSpend)}</span><span>${shown(result.feeBreakdown.incomingRecommendations)}</span></div>`:'')+(input.enterpriseAddon?`<div class="mapping-row"><span>Contract extras</span><span>−${shown(input.enterpriseAddon)}</span><span>${shown(input.enterpriseAddon)}</span></div>`:'')+(input.otherCosts?`<div class="mapping-row"><span>Other business costs</span><span>−${shown(input.otherCosts)}</span><span>${shown(0)}</span></div>`:'')+`<div class="mapping-row mapping-total"><span>Total shown</span><span><b>${shown(result.creatorNet)}</b><small>You keep</small></span><span><b>${shown(result.knownBeehiiv)}</b><small>Known fees</small></span></div>`:'<p class="help">The breakdown appears when the details above are complete.</p>';
   $('payment-fee-summary').textContent=valid?`${shown(result.processorTotal)} also goes to the payment provider. This is already taken out of the creator amounts above.`:'';
   $('ad-fee-note').textContent=!valid?'':input.podcastGross>0?`${shown(result.podcastOther)} of podcast ad revenue is left after paying you. Some may go to ad partners, so we can’t say how much beehiiv keeps.${input.newsletterPayout>0?' Its newsletter ad share is also unknown.':''}`:input.newsletterPayout>0?'beehiiv does not publish its share of newsletter ad revenue. The fee total excludes that unknown amount.':'These are platform fees, not beehiiv’s profit.';
   $('partner-summary').hidden=!(valid&&input.partnerIncome>0);

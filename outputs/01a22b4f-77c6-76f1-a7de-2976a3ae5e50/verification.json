@@ -1,0 +1,12 @@
+{
+  "creatorRevenue": 42358,
+  "productRevenue": 42513,
+  "weightedARPU": 94.76062639821029,
+  "onboardingLoss": 3620,
+  "onboardingLossRate": 0.362,
+  "trueTestNonpublishRate": 0.47619047619047616,
+  "paidAssociation": 8.441052631578948,
+  "inputEditTests": "Passed: paid account +1, zero ARPU, blank ARPU, survey size; restored source values",
+  "sheets": 5,
+  "scenarioChecks": "+1 percentage point in beginner paid conversion gives +$2,597 monthly and $44,955 total. Publishing sensitivity checked with 100% and 0% carry-through. Defaults restored."
+}

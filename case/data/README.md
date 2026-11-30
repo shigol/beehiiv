@@ -76,6 +76,16 @@ The survey reasons sum to 100%, but the PDF does not give the questionnaire, sam
 8. What was the survey instrument and who received it?
 9. Which events predict repeat publishing and retained payment in later cohorts?
 
+## Editable spreadsheet
+
+[Open the workbook](../../outputs/01a22b4f-77c6-76f1-a7de-2976a3ae5e50/beehiiv-case-study.xlsx). The first sheet models percentage changes and shows new revenue, the dollar increase and percentage increase. The remaining sheets contain both signup tables, the publishing-status table and all numerical signals. Yellow cells are editable. Completion rates, count gaps, percentage gaps and revenue shares calculate from the counts. Six native charts and conditional formatting respond to edits.
+
+The creator split implies $42,358 in monthly cohort revenue and the product split $42,513. The $155 difference comes from multiplying independently rounded segment ARPUs; do not add the two totals. A one-percentage-point increase in beginner paid conversion adds 53 expected paying accounts and $2,597 monthly at the supplied $49 ARPU. Confidence: high for arithmetic on illustrative inputs.
+
+Earlier-stage revenue sensitivity uses a clearly labeled, editable proportional carry-through assumption, initially 100%. This is a scenario, not an identified causal effect. Revenue by publishing-status group requires an ARPU assumption because the case does not provide it. Those inputs are deliberately blank. Original case data remains in the source PDF. The percentage-gap matrices are differences between aggregate columns, not matched user transition rates.
+
+Recalculation was verified in Artifact Tool with paid-count changes, zero and missing ARPU, survey-size changes, a one-point paid conversion improvement, and zero versus full earlier-stage carry-through. Formula-error scan found no matches. All five sheets were rendered and visually reviewed. The XLSX contains six native charts with formula bindings and matching colors. Native Excel application behavior has not been separately tested. [Verification receipt](../../outputs/01a22b4f-77c6-76f1-a7de-2976a3ae5e50/verification.json).
+
 ## Reproduction and presentation
 
 Run `python3 case/data/calc.py` for the original models with corrected qualifications. Run `python3 tools/audit/check_case.py` for independent arithmetic and counterexamples. [CALCULATIONS.md](CALCULATIONS.md) explains formulas. [case-numbers.html](case-numbers.html) and the [charts](charts/) are local presentation artifacts. The separately hosted Claude artifact does not automatically update when these files change.
@@ -83,3 +93,5 @@ Run `python3 case/data/calc.py` for the original models with corrected qualifica
 ## Bottom line
 
 The case supplies coherent counts and an 8.44 paid-rate association. It identifies large populations worth investigating, including 1,500 test-only users and 1,562 beginner creators who did not publish. It does not identify the final-step bottleneck, a causal revenue return, or the number of device switchers.
+
+The editable workbook exposes the supplied data, calculated gaps and revenue sensitivity while keeping unsupported causal assumptions visible.
