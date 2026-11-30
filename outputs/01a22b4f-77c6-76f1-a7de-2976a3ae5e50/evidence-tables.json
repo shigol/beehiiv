@@ -1,0 +1,798 @@
+[
+  {
+    "sheetName": "By creator",
+    "range": "A28:F49",
+    "values": [
+      [
+        "People who did not publish",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Segment",
+        "Signed up",
+        "Published",
+        "Did not publish",
+        "% of signups",
+        "Share of all\nwho did not\npublish"
+      ],
+      [
+        "No experience",
+        5300,
+        740,
+        4560,
+        0.8603773584905661,
+        0.562962962962963
+      ],
+      [
+        "Experienced",
+        1400,
+        350,
+        1050,
+        0.75,
+        0.12962962962962962
+      ],
+      [
+        "Migrating",
+        1500,
+        690,
+        810,
+        0.54,
+        0.1
+      ],
+      [
+        "Business / brand",
+        500,
+        70,
+        430,
+        0.86,
+        0.05308641975308642
+      ],
+      [
+        "Exploring / skipped",
+        1300,
+        50,
+        1250,
+        0.9615384615384616,
+        0.15432098765432098
+      ],
+      [
+        "Total",
+        10000,
+        1900,
+        8100,
+        0.81,
+        1
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Pink = largest number of non-publishers. Amber = highest percentage.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "All signups: measured gaps (not a sequence)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Known gap",
+        "People",
+        "Out of",
+        "Gap %",
+        "Among",
+        null
+      ],
+      [
+        "Did not complete onboarding",
+        3620,
+        10000,
+        0.362,
+        "All signups",
+        null
+      ],
+      [
+        "Tested but did not publish",
+        1500,
+        3150,
+        0.47619047619047616,
+        "Test senders",
+        null
+      ],
+      [
+        "Published but did not pay",
+        1603,
+        1900,
+        0.8436842105263158,
+        "Publishers",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "These groups can overlap. Do not add them or compare their percentages as one funnel.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "The case does not give test/publish/pay overlaps for each creator or product group. Those drop-offs are unknown.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Publishing without testing and paying without publishing are both possible. The matched counts above use the case’s status table.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "The case rounds revenue per paying account to $95 overall. The weighted average here keeps the revenue totals consistent.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "=A10",
+        "=IF(ISNUMBER(C10),C10,\"Missing input\")",
+        "=IF(ISNUMBER(G10),G10,\"Missing input\")",
+        "=IF(COUNT(B30:C30)=2,IF(C30<=B30,B30-C30,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D30),IF(B30=0,\"n.a.\",D30/B30),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D30),ISNUMBER(D$35)),IF(D$35=0,\"n.a.\",D30/D$35),\"Missing input\")"
+      ],
+      [
+        "=A11",
+        "=IF(ISNUMBER(C11),C11,\"Missing input\")",
+        "=IF(ISNUMBER(G11),G11,\"Missing input\")",
+        "=IF(COUNT(B31:C31)=2,IF(C31<=B31,B31-C31,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D31),IF(B31=0,\"n.a.\",D31/B31),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D31),ISNUMBER(D$35)),IF(D$35=0,\"n.a.\",D31/D$35),\"Missing input\")"
+      ],
+      [
+        "=A12",
+        "=IF(ISNUMBER(C12),C12,\"Missing input\")",
+        "=IF(ISNUMBER(G12),G12,\"Missing input\")",
+        "=IF(COUNT(B32:C32)=2,IF(C32<=B32,B32-C32,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D32),IF(B32=0,\"n.a.\",D32/B32),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D32),ISNUMBER(D$35)),IF(D$35=0,\"n.a.\",D32/D$35),\"Missing input\")"
+      ],
+      [
+        "=A13",
+        "=IF(ISNUMBER(C13),C13,\"Missing input\")",
+        "=IF(ISNUMBER(G13),G13,\"Missing input\")",
+        "=IF(COUNT(B33:C33)=2,IF(C33<=B33,B33-C33,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D33),IF(B33=0,\"n.a.\",D33/B33),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D33),ISNUMBER(D$35)),IF(D$35=0,\"n.a.\",D33/D$35),\"Missing input\")"
+      ],
+      [
+        "=A14",
+        "=IF(ISNUMBER(C14),C14,\"Missing input\")",
+        "=IF(ISNUMBER(G14),G14,\"Missing input\")",
+        "=IF(COUNT(B34:C34)=2,IF(C34<=B34,B34-C34,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D34),IF(B34=0,\"n.a.\",D34/B34),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D34),ISNUMBER(D$35)),IF(D$35=0,\"n.a.\",D34/D$35),\"Missing input\")"
+      ],
+      [
+        "=A15",
+        "=IF(ISNUMBER(C15),C15,\"Missing input\")",
+        "=IF(ISNUMBER(G15),G15,\"Missing input\")",
+        "=IF(COUNT(B35:C35)=2,IF(C35<=B35,B35-C35,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D35),IF(B35=0,\"n.a.\",D35/B35),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D35),ISNUMBER(D$35)),IF(D$35=0,\"n.a.\",D35/D$35),\"Missing input\")"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=IF(COUNT('By creator'!C15:D15)=2,'By creator'!C15-'By creator'!D15,\"Missing input\")",
+        "=IF(ISNUMBER('By creator'!C15),'By creator'!C15,\"Missing input\")",
+        "=IF(COUNT(B40:C40)=2,IF(C40=0,\"n.a.\",B40/C40),\"Missing input\")",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=IF(ISNUMBER('Publishing and paid'!B11),'Publishing and paid'!B11,\"Missing input\")",
+        "=IF(ISNUMBER('By creator'!F15),'By creator'!F15,\"Missing input\")",
+        "=IF(COUNT(B41:C41)=2,IF(C41=0,\"n.a.\",B41/C41),\"Missing input\")",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=IF(ISNUMBER('Publishing and paid'!E10),'Publishing and paid'!E10,\"Missing input\")",
+        "=IF(ISNUMBER('Publishing and paid'!B10),'Publishing and paid'!B10,\"Missing input\")",
+        "=IF(COUNT(B42:C42)=2,IF(C42=0,\"n.a.\",B42/C42),\"Missing input\")",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "labels": {
+      "A4": "Yellow = editable inputs. Purple = totals. Below: pink marks the largest count; amber marks the highest percentage.",
+      "A18": "Each rate uses all signups in that group. These milestones are not a step-by-step sequence."
+    },
+    "merges": [
+      "A18:F18",
+      "A28:F28",
+      "A37:F37",
+      "A38:F38",
+      "A44:F44",
+      "A45:F45",
+      "A48:F48",
+      "A49:F49"
+    ],
+    "rowHeightsPx": {
+      "18": 40,
+      "28": 40,
+      "37": 40,
+      "38": 40,
+      "40": 44,
+      "41": 44,
+      "42": 44,
+      "44": 40,
+      "45": 40,
+      "48": 40,
+      "49": 40
+    },
+    "highlights": {
+      "countRange": "D30:D34",
+      "percentageRange": "E30:E34",
+      "pink": "#F6B9B3",
+      "amber": "#FFE3A3"
+    },
+    "chart": {
+      "title": "People who did not publish",
+      "categoryRange": "A30:A34",
+      "valueRange": "D30:D34"
+    }
+  },
+  {
+    "sheetName": "By product",
+    "range": "A28:F49",
+    "values": [
+      [
+        "People who did not publish",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Segment",
+        "Signed up",
+        "Published",
+        "Did not publish",
+        "% of signups",
+        "Share of all\nwho did not\npublish"
+      ],
+      [
+        "Newsletter",
+        7800,
+        1700,
+        6100,
+        0.782051282051282,
+        0.7530864197530864
+      ],
+      [
+        "Podcast",
+        900,
+        95,
+        805,
+        0.8944444444444445,
+        0.09938271604938272
+      ],
+      [
+        "Digital products",
+        1300,
+        105,
+        1195,
+        0.9192307692307692,
+        0.14753086419753086
+      ],
+      [
+        "Total",
+        10000,
+        1900,
+        8100,
+        0.81,
+        1
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Pink = largest number of non-publishers. Amber = highest percentage.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "All signups: measured gaps (not a sequence)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Known gap",
+        "People",
+        "Out of",
+        "Gap %",
+        "Among",
+        null
+      ],
+      [
+        "Did not complete onboarding",
+        3620,
+        10000,
+        0.362,
+        "All signups",
+        null
+      ],
+      [
+        "Tested but did not publish",
+        1500,
+        3150,
+        0.47619047619047616,
+        "Test senders",
+        null
+      ],
+      [
+        "Published but did not pay",
+        1603,
+        1900,
+        0.8436842105263158,
+        "Publishers",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "These groups can overlap. Do not add them or compare their percentages as one funnel.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "The case does not give test/publish/pay overlaps for each creator or product group. Those drop-offs are unknown.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Publishing without testing and paying without publishing are both possible. The matched counts above use the case’s status table.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "The case rounds revenue per paying account to $95 overall. The weighted average here keeps the revenue totals consistent.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "formulas": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "=A10",
+        "=IF(ISNUMBER(C10),C10,\"Missing input\")",
+        "=IF(ISNUMBER(G10),G10,\"Missing input\")",
+        "=IF(COUNT(B30:C30)=2,IF(C30<=B30,B30-C30,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D30),IF(B30=0,\"n.a.\",D30/B30),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D30),ISNUMBER(D$33)),IF(D$33=0,\"n.a.\",D30/D$33),\"Missing input\")"
+      ],
+      [
+        "=A11",
+        "=IF(ISNUMBER(C11),C11,\"Missing input\")",
+        "=IF(ISNUMBER(G11),G11,\"Missing input\")",
+        "=IF(COUNT(B31:C31)=2,IF(C31<=B31,B31-C31,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D31),IF(B31=0,\"n.a.\",D31/B31),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D31),ISNUMBER(D$33)),IF(D$33=0,\"n.a.\",D31/D$33),\"Missing input\")"
+      ],
+      [
+        "=A12",
+        "=IF(ISNUMBER(C12),C12,\"Missing input\")",
+        "=IF(ISNUMBER(G12),G12,\"Missing input\")",
+        "=IF(COUNT(B32:C32)=2,IF(C32<=B32,B32-C32,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D32),IF(B32=0,\"n.a.\",D32/B32),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D32),ISNUMBER(D$33)),IF(D$33=0,\"n.a.\",D32/D$33),\"Missing input\")"
+      ],
+      [
+        "=A13",
+        "=IF(ISNUMBER(C13),C13,\"Missing input\")",
+        "=IF(ISNUMBER(G13),G13,\"Missing input\")",
+        "=IF(COUNT(B33:C33)=2,IF(C33<=B33,B33-C33,\"Check counts\"),\"Missing input\")",
+        "=IF(ISNUMBER(D33),IF(B33=0,\"n.a.\",D33/B33),\"Missing input\")",
+        "=IF(AND(ISNUMBER(D33),ISNUMBER(D$33)),IF(D$33=0,\"n.a.\",D33/D$33),\"Missing input\")"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=IF(COUNT('By creator'!C15:D15)=2,'By creator'!C15-'By creator'!D15,\"Missing input\")",
+        "=IF(ISNUMBER('By creator'!C15),'By creator'!C15,\"Missing input\")",
+        "=IF(COUNT(B40:C40)=2,IF(C40=0,\"n.a.\",B40/C40),\"Missing input\")",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=IF(ISNUMBER('Publishing and paid'!B11),'Publishing and paid'!B11,\"Missing input\")",
+        "=IF(ISNUMBER('By creator'!F15),'By creator'!F15,\"Missing input\")",
+        "=IF(COUNT(B41:C41)=2,IF(C41=0,\"n.a.\",B41/C41),\"Missing input\")",
+        "",
+        ""
+      ],
+      [
+        "",
+        "=IF(ISNUMBER('Publishing and paid'!E10),'Publishing and paid'!E10,\"Missing input\")",
+        "=IF(ISNUMBER('Publishing and paid'!B10),'Publishing and paid'!B10,\"Missing input\")",
+        "=IF(COUNT(B42:C42)=2,IF(C42=0,\"n.a.\",B42/C42),\"Missing input\")",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "labels": {
+      "A4": "Yellow = editable inputs. Purple = totals. Below: pink marks the largest count; amber marks the highest percentage.",
+      "A18": "Each rate uses all signups in that group. These milestones are not a step-by-step sequence."
+    },
+    "merges": [
+      "A18:F18",
+      "A28:F28",
+      "A37:F37",
+      "A38:F38",
+      "A44:F44",
+      "A45:F45",
+      "A48:F48",
+      "A49:F49"
+    ],
+    "rowHeightsPx": {
+      "18": 40,
+      "28": 40,
+      "37": 40,
+      "38": 40,
+      "40": 44,
+      "41": 44,
+      "42": 44,
+      "44": 40,
+      "45": 40,
+      "48": 40,
+      "49": 40
+    },
+    "highlights": {
+      "countRange": "D30:D32",
+      "percentageRange": "E30:E32",
+      "pink": "#F6B9B3",
+      "amber": "#FFE3A3"
+    },
+    "chart": {
+      "title": "People who did not publish",
+      "categoryRange": "A30:A32",
+      "valueRange": "D30:D32"
+    }
+  }
+]

@@ -12,7 +12,13 @@
     "rate": 0.018518518518518517,
     "subtotalOf": "Test only + never sent; excluded from total to avoid double counting"
   },
-  "inputEditTests": "Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits; source values restored",
+  "measuredGaps": {
+    "notOnboarded": 3620,
+    "testOnly": 1500,
+    "publishedNotPaid": 1603,
+    "warning": "Overlapping populations with different denominators, not a sequential funnel"
+  },
+  "inputEditTests": "Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits, non-publisher changes without inventing matched overlap changes; source values restored",
   "scenarioChecks": 195,
   "sheets": 5
 }

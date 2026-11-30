@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-30",
+  "spreadsheet_id": "16w2SN5NKFO0Qe5SIjg0rFngeXoBWOd5EgpN0CVOn8OM",
+  "checked_ranges": [
+    "'By creator'!A28:F49",
+    "'By product'!A28:F49"
+  ],
+  "native_numeric_comparisons": 28,
+  "gradients_remaining": 0,
+  "source_type": "Illustrative case counts; not production telemetry",
+  "removed": "Adjacent milestone subtraction tables and all gradient heatmaps",
+  "new_views": "Non-publishing counts and rates by group; separately sourced matched populations",
+  "matched_groups": [
+    {
+      "people": 3620,
+      "of": 10000,
+      "label": "Did not complete onboarding"
+    },
+    {
+      "people": 1500,
+      "of": 3150,
+      "label": "Tested but did not publish"
+    },
+    {
+      "people": 1603,
+      "of": 1900,
+      "label": "Published but did not pay"
+    }
+  ],
+  "highlights": {
+    "pink": "Largest number who did not publish, excluding total",
+    "amber": "Highest percentage who did not publish, excluding total"
+  },
+  "limitation": "No full sequential funnel or causal revenue lift can be recovered from supplied aggregate tables.",
+  "visual_review": {
+    "surface": "Native Google Sheets at 100% zoom",
+    "views": [
+      "Creator non-publishing comparison",
+      "Product non-publishing comparison",
+      "Known populations and denominators"
+    ],
+    "result": "Headers, numbers and sparse maximum highlights inspected; no broad heatmap retained"
+  }
+}

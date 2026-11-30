@@ -29,9 +29,10 @@ function chart(s,cats,values,start,end,title,color,fmt='#,##0'){
 }
 function buildMain(s,title,data){
  base(s,title,76);const n=data.length,end=9+n,t=end+1;
- text(s,'A4','Change yellow cells. White cells contain formulas. Red shading means a larger gap; green means a higher completion rate.');
+ [150,90,90,95,80,95].forEach((width,i)=>s.getRangeByIndexes(0,i,76,1).format.columnWidthPx=width);
+ text(s,'A4','Yellow = editable inputs. Purple = totals. Below: pink marks the largest count; amber marks the highest percentage.');
  val(s,'A6','Estimated monthly revenue');formula(s,'C6',`=J${t}`);money(s,'C6');s.getRange('C6').format.font={bold:true,size:17,color:C.purple};
- val(s,'E6','Paid accounts');formula(s,'F6',`=H${t}`);val(s,'H6','Publish rate');formula(s,'J6',`=IF(C${t}=0,"n.a.",G${t}/C${t})`);percent(s,'J6');
+ val(s,'E6','Paid creators');formula(s,'F6',`=H${t}`);val(s,'H6','Publish rate');formula(s,'J6',`=IF(C${t}=0,"n.a.",G${t}/C${t})`);percent(s,'J6');
  text(s,'A7','Revenue = paid accounts × monthly revenue per paid account. This is cohort revenue, not total company revenue or 90-day cash.');
  text(s,'A8',SOURCE);
  heading(s,9,['Segment','Signup share','Signups','Onboarded','Created a post','Sent a test','Published','Paid accounts','Revenue per paid account / month','Monthly revenue estimate','Revenue share']);
@@ -43,22 +44,38 @@ function buildMain(s,title,data){
  s.getRange(`C10:H${end}`).dataValidation={rule:{type:'whole',operator:'greaterThanOrEqual',formula1:0}};s.getRange(`I10:I${end}`).dataValidation={rule:{type:'decimal',operator:'greaterThanOrEqual',formula1:0}};
  s.getRange(`C10:I${end}`).conditionalFormats.addCustom('OR(NOT(ISNUMBER(C10)),C10<0)',{fill:'#FAD5D5',font:{color:'#9C182F'}});
  s.getRange(`D10:H${end}`).conditionalFormats.addCustom('D10>$C10',{fill:'#FAD5D5',font:{color:'#9C182F'}});
- text(s,'A18','Share of each segment reaching a milestone. Every percentage below uses that row’s signups as its denominator.');
+ text(s,'A18','Each rate uses all signups in that group. These milestones are not a step-by-step sequence.');s.mergeCells('A18:F18');s.getRange('A18:F18').format.wrapText=true;s.getRange('A18:F18').format.rowHeightPx=40;
  heading(s,19,['Segment','Onboarded','Created a post','Sent a test','Published','Paid']);
  for(let i=0;i<=n;i++){const r=20+i,src=10+i;formula(s,`A${r}`,`=A${src}`);for(let j=0;j<5;j++){const col=String.fromCharCode(66+j),source=String.fromCharCode(68+j);formula(s,`${col}${r}`,`=IF(ISNUMBER(${source}${src}),IF(C${src}=0,"n.a.",${source}${src}/C${src}),"Missing input")`);}}
- percent(s,`B20:F${20+n}`);scale(s,`B20:F${19+n}`,['#FFF0ED','#BDE3CD'],[0,1]);total(s,20+n,'F');
- text(s,'A28','Column gaps: count differences between adjacent milestones. They are not confirmed step-by-step drop-offs.');
- heading(s,29,['Segment','Signup to onboarding','Onboarding to created','Created to tested','Tested to published','Published to paid']);
- for(let i=0;i<=n;i++){const r=30+i,src=10+i;formula(s,`A${r}`,`=A${src}`);for(let j=0;j<5;j++){const col=String.fromCharCode(66+j),prev=String.fromCharCode(67+j),next=String.fromCharCode(68+j);formula(s,`${col}${r}`,`=IF(COUNT(${prev}${src}:${next}${src})<2,"Missing input",${prev}${src}-${next}${src})`);}}
- s.getRange(`B30:F${30+n}`).setNumberFormat('#,##0');scale(s,`B30:F${29+n}`,['#FFF8F7',C.red]);total(s,30+n,'F');
- text(s,'A38','Percentage gap = count gap ÷ previous column. Red highlights larger gaps. A negative value means the next count is higher.');
- heading(s,39,['Segment','Signup to onboarding','Onboarding to created','Created to tested','Tested to published','Published to paid']);
- for(let i=0;i<=n;i++){const r=40+i,src=10+i,gap=30+i;formula(s,`A${r}`,`=A${src}`);for(let j=0;j<5;j++){const col=String.fromCharCode(66+j),prev=String.fromCharCode(67+j);formula(s,`${col}${r}`,`=IF(ISNUMBER(${col}${gap}),IF(${prev}${src}=0,"n.a.",${col}${gap}/${prev}${src}),"Missing input")`);}}
- percent(s,`B40:F${40+n}`);scale(s,`B40:F${39+n}`,['#FFF8F7',C.red],[0,1]);total(s,40+n,'F');
- text(s,'A48','The case allows publishing without a test and paying without publishing. Use the Publishing and paid tab for matched groups.');
- text(s,'A49','The original total ARPU is rounded to $95. Here the total is weighted by paid accounts, so segment revenue adds up.');
+ percent(s,`B20:F${20+n}`);total(s,20+n,'F');
+ val(s,'A28','People who did not publish');s.getRange('A28').format.font.bold=true;
+ heading(s,29,['Segment','Signed up','Published','Did not publish','% of signups','Share of all\nwho did not\npublish']);
+ s.getRange('A29:F29').format.rowHeightPx=64;
+ for(let i=0;i<=n;i++){
+  const r=30+i,src=10+i;
+  formula(s,`A${r}`,`=A${src}`);formula(s,`B${r}`,`=IF(ISNUMBER(C${src}),C${src},"Missing input")`);formula(s,`C${r}`,`=IF(ISNUMBER(G${src}),G${src},"Missing input")`);
+  formula(s,`D${r}`,`=IF(COUNT(B${r}:C${r})=2,IF(C${r}<=B${r},B${r}-C${r},"Check counts"),"Missing input")`);
+  formula(s,`E${r}`,`=IF(ISNUMBER(D${r}),IF(B${r}=0,"n.a.",D${r}/B${r}),"Missing input")`);
+  formula(s,`F${r}`,`=IF(AND(ISNUMBER(D${r}),ISNUMBER(D$${30+n})),IF(D$${30+n}=0,"n.a.",D${r}/D$${30+n}),"Missing input")`);
+ }
+ s.getRange(`B30:D${30+n}`).setNumberFormat('#,##0');percent(s,`E30:F${30+n}`);total(s,30+n,'F');
+ s.getRange(`D30:D${29+n}`).conditionalFormats.addCustom(`AND(ISNUMBER(D30),D30=MAX($D$30:$D$${29+n}))`,{fill:'#F6B9B3',font:{bold:true}});
+ s.getRange(`E30:E${29+n}`).conditionalFormats.addCustom(`AND(ISNUMBER(E30),E30=MAX($E$30:$E$${29+n}))`,{fill:'#FFE3A3',font:{bold:true}});
+ text(s,'A37','Pink = largest number of non-publishers. Amber = highest percentage.');
+ val(s,'A38','All signups: measured gaps (not a sequence)');s.getRange('A38').format.font.bold=true;
+ heading(s,39,['Known gap','People','Out of','Gap %','Among']);
+ val(s,'A40','Did not complete onboarding');formula(s,'B40',`=IF(COUNT('By creator'!C15:D15)=2,'By creator'!C15-'By creator'!D15,"Missing input")`);formula(s,'C40',`=IF(ISNUMBER('By creator'!C15),'By creator'!C15,"Missing input")`);val(s,'E40','All signups');
+ val(s,'A41','Tested but did not publish');formula(s,'B41',`=IF(ISNUMBER('Publishing and paid'!B11),'Publishing and paid'!B11,"Missing input")`);formula(s,'C41',`=IF(ISNUMBER('By creator'!F15),'By creator'!F15,"Missing input")`);val(s,'E41','Test senders');
+ val(s,'A42','Published but did not pay');formula(s,'B42',`=IF(ISNUMBER('Publishing and paid'!E10),'Publishing and paid'!E10,"Missing input")`);formula(s,'C42',`=IF(ISNUMBER('Publishing and paid'!B10),'Publishing and paid'!B10,"Missing input")`);val(s,'E42','Publishers');
+ for(let r=40;r<=42;r++)formula(s,`D${r}`,`=IF(COUNT(B${r}:C${r})=2,IF(C${r}=0,"n.a.",B${r}/C${r}),"Missing input")`);
+ s.getRange('B40:C42').setNumberFormat('#,##0');percent(s,'D40:D42');s.getRange('A40:E42').format.wrapText=true;s.getRange('A40:E42').format.rowHeightPx=44;
+ text(s,'A44','These groups can overlap. Do not add them or compare their percentages as one funnel.');
+ text(s,'A45','The case does not give test/publish/pay overlaps for each creator or product group. Those drop-offs are unknown.');
+ text(s,'A48','Publishing without testing and paying without publishing are both possible. The matched counts above use the case’s status table.');
+ text(s,'A49','The case rounds revenue per paying account to $95 overall. The weighted average here keeps the revenue totals consistent.');
+ for(const r of [28,37,38,44,45,48,49]){s.mergeCells(`A${r}:F${r}`);s.getRange(`A${r}:F${r}`).format.wrapText=true;s.getRange(`A${r}:F${r}`).format.rowHeightPx=40;}
  chart(s,`A9:A${end}`,`J9:J${end}`,'G19','L31','Estimated monthly revenue ($)',C.purple,'$#,##0');
- chart(s,`A29:A${29+n}`,`B29:B${29+n}`,'G33','L45','Did not complete onboarding (people)',C.pink);
+ chart(s,`A29:A${29+n}`,`D29:D${29+n}`,'G33','L45','People who did not publish',C.pink);
  // Several separate tables share each sheet. Freezing nine introductory rows
  // consumes the viewport; freezing column A clips overflowing headings in Sheets.
  // Leave these short sections unfrozen so each scrolls normally.
@@ -79,7 +96,7 @@ val(paid,'A13','Did not publish\nSubtotal: the two rows above');formula(paid,'B1
 for(let r=10;r<=14;r++){formula(paid,`D${r}`,`=IF(COUNT(B${r}:C${r})=2,IF(B${r}=0,"n.a.",C${r}/B${r}),"Missing input")`);formula(paid,`E${r}`,`=IF(COUNT(B${r}:C${r})=2,B${r}-C${r},"Missing input")`);formula(paid,`F${r}`,`=IF(ISNUMBER(E${r}),IF(B${r}=0,"n.a.",E${r}/B${r}),"Missing input")`);formula(paid,`G${r}`,`=IF(AND(ISNUMBER(C${r}),ISNUMBER(C$14)),IF(C$14=0,"n.a.",C${r}/C$14),"Missing input")`);}
 paid.getRange('B10:C12').dataValidation={rule:{type:'whole',operator:'greaterThanOrEqual',formula1:0}};
 paid.getRange('B10:C12').conditionalFormats.addCustom('OR(NOT(ISNUMBER(B10)),B10<0)',{fill:C.red});paid.getRange('C10:C12').conditionalFormats.addCustom('C10>B10',{fill:C.red});
-percent(paid,'D10:D14');percent(paid,'F10:G14');paid.getRange('B10:C14').setNumberFormat('#,##0');paid.getRange('E10:E14').setNumberFormat('#,##0');total(paid,14,'G');scale(paid,'D10:D12',['#FFF0ED',C.green]);scale(paid,'F10:F12',['#FFF8F7',C.red]);
+percent(paid,'D10:D14');percent(paid,'F10:G14');paid.getRange('B10:C14').setNumberFormat('#,##0');paid.getRange('E10:E14').setNumberFormat('#,##0');total(paid,14,'G');
 paid.getRange('A13:G13').format.fill='#F3F3F6';paid.getRange('A13:G13').format.rowHeight=43;paid.getRange('A13').format.wrapText=true;paid.getRange('A13').format.font.bold=true;
 text(paid,'A16','Subtotal = test only + never sent. The total counts each person once. Paid share = paying people ÷ people in that row.');
 val(paid,'A18','Paid rate: publishers compared with non-publishers');paid.getRange('A18').format.wrapText=true;paid.getRange('A18:G18').format.rowHeight=40;formula(paid,'D18','=IF(AND(ISNUMBER(D10),ISNUMBER(D13)),IF(D13=0,"n.a.",D10/D13),"Check inputs")');paid.getRange('D18').setNumberFormat('0.00"x"');
@@ -110,7 +127,7 @@ text(signals,'A35','The case does not supply group sizes or exact comparison def
 val(signals,'A37','Non-publisher survey respondents');val(signals,'B37',1200);input(signals,'B37');signals.getRange('B37').setNumberFormat('#,##0');
 heading(signals,39,['Reason for not publishing','Share','Implied respondents']);
 signals.getRange('A40:B44').values=[['Do not know what to write',0.31],['Too few subscribers',0.24],['Just exploring',0.19],['Editor or design felt complex',0.14],['Still setting up website / branding',0.12]];input(signals,'B40:B44');
-for(let r=40;r<=44;r++)formula(signals,`C${r}`,`=B${r}*$B$37`);val(signals,'A45','Total');formula(signals,'B45','=SUM(B40:B44)');formula(signals,'C45','=SUM(C40:C44)');percent(signals,'B40:B45');signals.getRange('C40:C45').setNumberFormat('#,##0');total(signals,45,'C');scale(signals,'B40:B44',['#FFF5FC','#ECB8DE']);
+for(let r=40;r<=44;r++)formula(signals,`C${r}`,`=B${r}*$B$37`);val(signals,'A45','Total');formula(signals,'B45','=SUM(B40:B44)');formula(signals,'C45','=SUM(C40:C44)');percent(signals,'B40:B45');signals.getRange('C40:C45').setNumberFormat('#,##0');total(signals,45,'C');
 text(signals,'A47','Estimated counts = each rounded share × survey size above. The case does not supply exact response counts.');
 chart(signals,'A39:A44','B39:B44','E37','L51','Reported reasons for not publishing',C.purple,'0%');
 heading(signals,54,['Assignment requirement','Amount','Unit']);signals.getRange('A55:C60').values=[['Preparation budget: lower end',3,'Hours'],['Preparation budget: upper end',4,'Hours'],['Experiments to propose',3,'Experiments'],['Functional prototype',1,'Prototype'],['Panel session',60,'Minutes'],['Suggested presentation',30,'Minutes']];val(signals,'A61','Suggested discussion');val(signals,'B61',30);val(signals,'C61','Minutes');val(signals,'A62','Share solution in advance');val(signals,'B62',1);val(signals,'C62','Day before panel');
@@ -129,7 +146,7 @@ simulatorWidths.forEach((width,i)=>scenario.getRangeByIndexes(0,i,32,1).format.c
 for(const [row,height] of Object.entries(simulatorHeights))scenario.getRange(`A${row}:E${row}`).format.rowHeightPx=height;
 val(scenario,'A4','Choose a group');val(scenario,'C4','All creators');input(scenario,'C4:E4');scenario.getRange('C4').dataValidation={rule:{type:'list',values:simulatorGroups.map(g=>g[0])}};
 const selectedSource=(col)=>simulatorGroups.reduceRight((rest,[label,sheet,row])=>`IF($C$4="${label}",IF(ISNUMBER('${sheet.name}'!${col}${row}),'${sheet.name}'!${col}${row},"Missing source"),${rest})`,'"Choose a group"');
-val(scenario,'A6','Current beehiiv revenue per month: all signups');formula(scenario,'E6',`=IF(OR($C$4="Newsletter",$C$4="Podcast",$C$4="Digital products"),'By product'!J13,'By creator'!J15)`);
+val(scenario,'A6','Estimated monthly revenue from this signup cohort');formula(scenario,'E6',`=IF(OR($C$4="Newsletter",$C$4="Podcast",$C$4="Digital products"),'By product'!J13,'By creator'!J15)`);
 scenario.getRange('E6').setNumberFormat('$#,##0.00');scenario.getRange('E6').format.font={bold:true,size:14,color:C.purple};
 val(scenario,'A7','Of extra people, share who pay (your estimate)');val(scenario,'C7',null);input(scenario,'C7');percent(scenario,'C7');text(scenario,'D7','Needed only for the first four rows.');
 text(scenario,'A9','Enter a target in yellow, such as 3%. Leave it empty to keep the current rate.');
@@ -165,7 +182,13 @@ wb.recalculate();
 const get=(s,c)=>s.getRange(c).values[0][0];
 assert.equal(get(creators,'J15'),42358);assert.equal(get(products,'J13'),42513);assert.equal(get(paid,'B14'),10000);assert.equal(get(paid,'C14'),447);
 assert.ok(Math.abs(get(paid,'D18')-8.441052631578948)<1e-10);
-assert.equal(get(creators,'B35'),3620);assert.ok(Math.abs(get(paid,'C24')-1500/3150)<1e-10);
+assert.equal(get(creators,'B40'),3620);assert.equal(get(creators,'B41'),1500);assert.equal(get(creators,'B42'),1603);assert.ok(Math.abs(get(paid,'C24')-1500/3150)<1e-10);
+assert.equal(get(creators,'D30'),4560);assert.equal(get(creators,'D35'),8100);assert.ok(Math.abs(get(creators,'E34')-1250/1300)<1e-12);
+assert.equal(get(products,'D30'),6100);assert.equal(get(products,'D33'),8100);assert.ok(Math.abs(get(products,'E32')-1195/1300)<1e-12);
+// Publishing totals can change the non-publisher table. They cannot establish
+// segment-level test/publish/pay overlaps, so the independent matched counts stay put.
+val(creators,'G10',741);assert.equal(get(creators,'D30'),4559);assert.equal(get(creators,'D35'),8099);assert.equal(get(creators,'B41'),1500);assert.equal(get(creators,'B42'),1603);val(creators,'G10',740);
+val(creators,'G10',null);assert.equal(get(creators,'D30'),'Missing input');assert.equal(get(creators,'D35'),'Missing input');val(creators,'G10',740);
 val(creators,'H10',107);assert.equal(get(creators,'J15'),42407);val(creators,'H10',106);
 val(creators,'I10',0);assert.equal(get(creators,'J10'),0);val(creators,'I10',null);assert.equal(get(creators,'J15'),'Missing input');val(creators,'I10',49);
 val(signals,'B37',1000);assert.equal(get(signals,'C40'),310);val(signals,'B37',1200);
@@ -197,9 +220,11 @@ val(scenario,'C15',0);val(scenario,'C7',1);assert.equal(get(scenario,'C30'),'Che
 wb.recalculate();
 const checks=await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:30},summary:'Final formula error scan'});
 console.log(checks.ndjson);
-for(const [s,range,file] of [[scenario,'A1:E21','scenario'],[scenario,'A23:E32','scenario-details'],[creators,'A1:L31','creators'],[creators,'A28:L49','gaps'],[products,'A1:L31','products'],[paid,'A1:H29','paid'],[paid,'A32:H46','paid-chart'],[signals,'A1:H35','signals'],[signals,'A37:L66','survey']]){const img=await wb.render({sheetName:s.name,range,scale:1.5,format:'png'});await fs.writeFile(`${OUT}/${file}-preview.png`,new Uint8Array(await img.arrayBuffer()));}
+for(const [s,range,file] of [[scenario,'A1:E21','scenario'],[scenario,'A23:E32','scenario-details'],[creators,'A1:L31','creators'],[creators,'A28:F49','evidence-creators'],[products,'A28:F49','evidence-products'],[products,'A1:L31','products'],[paid,'A1:H29','paid'],[paid,'A32:H46','paid-chart'],[signals,'A1:H35','signals'],[signals,'A37:L66','survey']]){const img=await wb.render({sheetName:s.name,range,scale:1.5,format:'png'});await fs.writeFile(`${OUT}/${file}-preview.png`,new Uint8Array(await img.arrayBuffer()));}
 const xlsx=await SpreadsheetFile.exportXlsx(wb);await xlsx.save(`${OUT}/beehiiv-case-study.xlsx`);
 const simulatorManifest={sheetName:'What if',range:'A1:E32',values:scenario.getRange('A1:E32').values,formulas:scenario.getRange('A1:E32').formulas,groups:simulatorGroups.map(g=>g[0]),merges:simulatorMerges,columnWidthsPx:simulatorWidths,rowHeightsPx:simulatorHeights,inputRanges:['C4:E4','C7','C12:C16'],percentageRanges:['C7','B12:C16'],moneyRanges:['E6','E24','D12:E16'],countRanges:['B23','E23','B27:C31'],headerRanges:['A11:E11','A26:C26'],colors:C};
 await fs.writeFile(`${OUT}/simulator-cells.json`,JSON.stringify(simulatorManifest,null,2));
-const audit={creatorRevenue:get(creators,'J15'),productRevenue:get(products,'J13'),weightedARPU:get(creators,'I15'),onboardingLoss:get(creators,'B35'),onboardingLossRate:get(creators,'B45'),trueTestNonpublishRate:get(paid,'C24'),paidAssociation:get(paid,'D18'),nonpublishers:{people:get(paid,'B13'),paid:get(paid,'C13'),rate:get(paid,'D13'),subtotalOf:'Test only + never sent; excluded from total to avoid double counting'},inputEditTests:'Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits; source values restored',scenarioChecks,sheets:5};
+const evidenceManifest=[creators,products].map(s=>({sheetName:s.name,range:'A28:F49',values:s.getRange('A28:F49').values,formulas:s.getRange('A28:F49').formulas,labels:{A4:get(s,'A4'),A18:get(s,'A18')},merges:[18,28,37,38,44,45,48,49].map(r=>`A${r}:F${r}`),rowHeightsPx:{18:40,28:40,37:40,38:40,40:44,41:44,42:44,44:40,45:40,48:40,49:40},highlights:{countRange:s===creators?'D30:D34':'D30:D32',percentageRange:s===creators?'E30:E34':'E30:E32',pink:'#F6B9B3',amber:'#FFE3A3'},chart:{title:'People who did not publish',categoryRange:s===creators?'A30:A34':'A30:A32',valueRange:s===creators?'D30:D34':'D30:D32'}}));
+await fs.writeFile(`${OUT}/evidence-tables.json`,JSON.stringify(evidenceManifest,null,2));
+const audit={creatorRevenue:get(creators,'J15'),productRevenue:get(products,'J13'),weightedARPU:get(creators,'I15'),onboardingLoss:get(creators,'B40'),onboardingLossRate:get(creators,'D40'),trueTestNonpublishRate:get(paid,'C24'),paidAssociation:get(paid,'D18'),nonpublishers:{people:get(paid,'B13'),paid:get(paid,'C13'),rate:get(paid,'D13'),subtotalOf:'Test only + never sent; excluded from total to avoid double counting'},measuredGaps:{notOnboarded:get(creators,'B40'),testOnly:get(creators,'B41'),publishedNotPaid:get(creators,'B42'),warning:'Overlapping populations with different denominators, not a sequential funnel'},inputEditTests:'Passed: direct percentage targets across all nine groups and five milestones, unknown versus zero paying assumption, out-of-range targets, impossible paid totals, missing source values, subtotal edits, non-publisher changes without inventing matched overlap changes; source values restored',scenarioChecks,sheets:5};
 await fs.writeFile(`${OUT}/verification.json`,JSON.stringify(audit,null,2));console.log(JSON.stringify(audit));

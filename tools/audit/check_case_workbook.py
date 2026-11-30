@@ -69,9 +69,26 @@ def main():
         for i, values in enumerate(data + [totals]):
             for j in range(5):
                 eq(sheet, 20 + i, 2 + j, values[j + 1] / values[0])
-                eq(sheet, 30 + i, 2 + j, values[j] - values[j + 1])
-                eq(sheet, 40 + i, 2 + j,
-                   (values[j] - values[j + 1]) / values[j])
+            nonpublishers = values[0] - values[4]
+            for col, value in [
+                (2, values[0]), (3, values[4]), (4, nonpublishers),
+                (5, nonpublishers / values[0]), (6, nonpublishers / 8100),
+            ]:
+                eq(sheet, 30 + i, col, value)
+        # Matched populations supplied by the case. These rows do not form a
+        # sequence and their denominators differ; the groups can overlap.
+        for row, people, denominator in [
+            (40, 3620, 10000), (41, 1500, 3150), (42, 1603, 1900),
+        ]:
+            eq(sheet, row, 2, people)
+            eq(sheet, row, 3, denominator)
+            eq(sheet, row, 4, people / denominator)
+        for row in sheet.iter_rows(min_row=28, max_row=49, max_col=6):
+            for cell in row:
+                assert cell.value not in [
+                    'Tested to published', 'Published to paid',
+                    'Created to tested', 'Onboarding to created',
+                ], f"Misleading funnel label remains at {name}!{cell.coordinate}"
         for j, value in enumerate(totals):
             eq(sheet, 10 + len(data), 3 + j, value)
         eq(sheet, 10 + len(data), 10, revenue)
