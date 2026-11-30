@@ -2,6 +2,8 @@
 
 Reviewed 2026-11-30. Public evidence supports several revenue streams, but does not disclose audited revenue recognition, gross profit, plan mix or retention. Earlier numerical allocations are retained below as scenarios, not measurements. See the [strategy audit](../audit/strategy-audit.md) and [saved sources](../../archive/raw/revenue/README.md).
 
+For a concrete customer example, read [what one newsletter and podcast creator pays](CREATOR-ECONOMICS.md). It separates a $264 monthly plan-and-usage bill, $120 withheld service/recommendation fees, a $450 podcast non-creator allocation and payment processing. These are hypothetical activity levels with checked commercial terms, not measured average revenue per customer.
+
 ## What is supported
 
 | Stream | Published commercial terms | What remains unknown |
@@ -14,6 +16,7 @@ Reviewed 2026-11-30. Public evidence supports several revenue streams, but does 
 | Podcast programmatic advertising | Creator shares of gross programmatic revenue: Lite 50%, Pro 55%, Enterprise 60% | Ad supply costs, fill, realized margin and volume |
 | Podcast download overage | $1.25 per 1,000 additional downloads on Lite/Pro beyond plan allowance | Overage incidence and revenue |
 | Reader subscriptions and digital products | 0% beehiiv platform commission; payment-processing fees still apply | Any separate commercial relationship with payment providers |
+| Tip Jar | 0% beehiiv platform commission; connected Stripe processes one-time tips | Processing varies; no processor revenue-sharing assumption |
 
 Sources: [pricing](https://www.beehiiv.com/pricing), [dated price ladder](../../archive/raw/revenue/price-ladder-2026-11-27.md), [fee-source register](../../archive/raw/revenue/fees-quotes-2026-11-27.md), [source phrase checks](SOURCES-CHECK.md). Phrase checks establish that a phrase was present; they do not validate interpretations or prove accounting policy. Confidence: high for terms in the dated primary captures, lower for blended ad estimates.
 
@@ -51,4 +54,4 @@ These are analytical roles, not quotations from actual executives. The investor 
 
 ## Bottom line
 
-beehiiv earns subscription fees, advertising and recommendation fees, and smaller service or usage fees. Its 0% creator-commission promise is product-specific. Public disclosures suggest subscriptions are the larger stream, but do not identify the exact mix, gross-versus-net accounting or retention. The prior $40M retained-revenue and 37% churn claims are scenarios without enough evidence to treat as company facts.
+beehiiv earns subscription fees, advertising and recommendation fees, and smaller service or usage fees. Its 0% creator-commission promise covers specific products, including Tip Jar, rather than all monetization. A customer's invoice differs from fees withheld and advertiser-funded revenue sharing. Public disclosures suggest subscriptions are the larger company stream, but do not identify the exact mix, gross-versus-net accounting or retention.
