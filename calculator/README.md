@@ -25,7 +25,7 @@ The engine uses deterministic formulas. Activity volumes are editable assumption
 
 ## What the interface supports
 
-Free, Lite, Pro and custom Enterprise; subscriber tiers; monthly or annual billing; annual invoice override; monthly and annual paid readers; product sales and product eligibility; tips; newsletter storefront; newsletter Ad Network publisher payout; public programmatic podcast revenue; podcast downloads and usage override; paid recommendations and acquisition spending; actual direct podcast net proceeds; approved Partner Program income; Enterprise add-ons and other business costs.
+Free, Lite and Pro; subscriber tiers; monthly or annual billing; monthly and annual paid readers; product sales and product eligibility; tips; newsletter storefront; newsletter Ad Network publisher payout; public programmatic podcast revenue; podcast downloads and usage override; paid recommendations and acquisition spending; actual direct podcast net proceeds; approved Partner Program income; other business costs. Enterprise formulas remain in the research engine and tests, but Enterprise is excluded from the interface at the user’s request.
 
 The display period is independent of plan billing. Annual activity assumes 12 identical months, with annual memberships charged once. Annual invoices are shown upfront. It is an economics view, not a dated bank-cash projection. It does not forecast growth, churn, fill or demand.
 
@@ -39,9 +39,11 @@ Plan comparison checks modeled monetization constraints only. It does not check 
 
 ## Verification
 
-20 Node tests cover the worked example, all price tier boundaries, invalid inputs, per-payment rounding, plan gates, annual processing, podcast shares and allowance boundaries, unknowns, embedded recommendation fees, quotes and actual external flows. Independent review caught and fixed fractional-cent input acceptance and a misleading gross-export field.
+27 Node tests, including 1,000 independent decimal-oracle cases, cover the worked example, all price tier boundaries, invalid inputs, per-payment rounding, plan gates, annual processing, podcast shares and allowance boundaries, unknowns, embedded recommendation fees, quotes and actual external flows. Independent review caught and fixed fractional-cent input acceptance and a misleading gross-export field.
 
-Chrome checks: default $1,485.50 creator net; Lite storefront error; Lite without storefront $1,312.30; Pro annual list $2,388 upfront and $1,525.50 monthly net; annual display $18,306; annual confirmed invoice $1,910.40 gives $159.20 plan equivalent and $1,565.30 modeled net; paid count above audience rejected; empty Free scenario $0; fractional-cent price rejected. Responsive widths 390 and 320 had no document overflow after repair. Browser console had no errors or warnings. The browser-downloaded JSON was parsed and checked against the default scenario; both unknown gross and total beehiiv revenue remained null. [Desktop evidence](qa/desktop.jpg).
+[Desktop redesign and QA receipt](qa/UX-REVIEW-20261130.md). Thirty recorded browser assertions passed, covering plan changes, annual totals, invalid inputs, exact Enterprise quotes, and keyboard selection. The final desktop console had no warnings or errors. [Before and after](qa/before-after.html). Historical first-version checks remain in Git history.
+
+The interface uses regular prices only, excluding temporary promotions. Plan and billing choices are visible branded radio buttons. Income rows expand individually. The results show creator proceeds, plan and other expenses, and a separate creator/beehiiv mapping. Sources, eligibility details and formulas remain available on demand.
 
 ## Review rationale
 

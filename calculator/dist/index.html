@@ -1,75 +1,32 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Creator Economics · beehiiv research</title>
-  <meta name="description" content="Explore creator income, platform costs and published beehiiv fees with a source-backed calculator.">
-  <link rel="stylesheet" href="style.css">
-</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>beehiiv creator income calculator</title><meta name="description" content="See what a creator earns, what they pay, and what beehiiv receives."><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><a class="wordmark" href="#">beehiiv<span> / economics lab</span></a><span class="research-tag">Independent research · 30 Nov 2026</span></header>
+<header class="topbar"><a class="brand" href="#">beehiiv<span> / calculator</span></a><span>Independent research</span></header>
 <main>
-  <section class="hero">
-    <div><div class="eyebrow">THE BUSINESS BEHIND THE NEWSLETTER</div><h1>Your audience.<br><em>Your economics.</em></h1><p>Change the inputs. See what the creator keeps, what beehiiv charges, and what the public sources don’t disclose.</p></div>
-    <aside class="hero-note"><span class="mini-label">STARTING SCENARIO</span><strong>10,000 readers.<br>One creator business.</strong><p>Newsletter + public podcast + products + a sponsorship storefront.</p><span class="pill">Editable example, not an earnings forecast</span></aside>
-  </section>
-  <div class="toolbar"><p><b>Build your scenario</b><span>All money is USD. Activity inputs are monthly unless labelled annual.</span></p><div><button id="example" type="button">Load example</button><button id="clear" type="button" class="quiet">Start from zero</button><button id="export" type="button" class="quiet">Export scenario</button></div></div>
-  <div class="workspace">
+  <div class="page-title"><div><h1>What does a creator keep?</h1><p>Change the numbers to see income, costs and beehiiv’s fees.</p></div><div class="actions"><button type="button" id="example">Reset example</button><details class="more-actions"><summary>More options</summary><button type="button" id="clear">Start from zero</button></details></div></div>
+  <p class="example-note" id="scenario-note">Example numbers, not a forecast. All amounts are in US dollars.</p>
+  <div class="layout">
     <form id="inputs" novalidate>
-      <section class="input-card"><div class="section-heading"><span>01</span><h2>Audience & plan</h2><a href="https://www.beehiiv.com/pricing" target="_blank" rel="noreferrer">Source ↗</a></div>
-        <div class="fields">
-          <label>Total active email subscribers<input name="subscribers" type="number" min="0" step="1"><small>Includes paid readers. Use the workspace total across publications.</small></label>
-          <label>Plan<select name="plan"><option>Free</option><option>Lite</option><option>Pro</option><option>Enterprise</option></select><small>Pro unlocks the newsletter sponsorship storefront.</small></label>
-          <label>Plan billing<select name="billing"><option value="monthly">Monthly billing</option><option value="annual">Annual billing</option></select></label>
-          <div class="field-note"><span>Paid readers are a subset</span><b id="audience-note"></b><small>Podcast downloads are counted separately.</small></div>
-        </div>
-        <p id="invoice-note" class="inline-note"></p>
+      <section class="setup panel"><h2>Your setup</h2><label for="subscribers">How many email subscribers do you have?</label><input id="subscribers" name="subscribers" type="number" min="0" step="1" aria-describedby="subscribers-help"><p id="subscribers-help" class="help">Count free and paying subscribers together.</p>
+        <fieldset><legend>beehiiv plan</legend><div class="choices plans"><label><input type="radio" name="plan" value="Free"><span>Free</span></label><label><input type="radio" name="plan" value="Lite"><span>Lite</span></label><label><input type="radio" name="plan" value="Pro"><span>Pro</span></label></div></fieldset><fieldset><legend>Pay beehiiv</legend><div class="choices billing"><label><input type="radio" name="billing" value="monthly"><span>Monthly</span></label><label><input type="radio" name="billing" value="annual"><span>Yearly</span></label></div><small id="billing-free-note" hidden>Free has no plan payment.</small></fieldset>
+        <p id="invoice-note" class="invoice"></p><p id="price-note" class="help">Regular prices. Special offers not included. Before tax.</p>
       </section>
-      <section class="input-card"><div class="section-heading"><span>02</span><h2>Membership & commerce</h2><a href="#sources">Sources ↓</a></div><p class="section-intro">beehiiv’s commission is 0% on these payments. Processing is separate. Count a membership that includes audio or community only once.</p>
-        <div class="fields">
-          <label>Readers paying monthly<input name="monthlyPaid" type="number" min="0" step="1"></label><label>Monthly membership price ($)<input name="monthlyPrice" type="number" min="0" step="0.01"></label>
-          <label>Readers paying annually<input name="annualPaid" type="number" min="0" step="1"></label><label>Annual membership price ($)<input name="annualPrice" type="number" min="0" step="0.01"></label>
-          <label>Product sales per month<input name="productSales" type="number" min="0" step="1"></label><label>Average product price ($)<input name="productPrice" type="number" min="0" step="0.01"></label>
-          <label>Tips per month<input name="tipCount" type="number" min="0" step="1"></label><label>Average tip amount ($)<input name="tipAmount" type="number" min="0" step="0.01"></label>
-        </div>
-        <details><summary>Product eligibility</summary><div class="fields"><label>Distinct products offered<input name="productCount" type="number" min="0" step="1"><small>Free: 1 · Lite: 3 · Pro: unlimited. Units sold are different.</small></label><label class="check"><input name="advancedProducts" type="checkbox"> Includes coaching or webinars <small>Requires Pro or Enterprise.</small></label></div></details>
-      </section>
-      <section class="input-card"><div class="section-heading"><span>03</span><h2>Ads & recommendations</h2><a href="#sources">Sources ↓</a></div>
-        <h3>Newsletter sponsorship storefront</h3><p class="section-intro">Model separate, single-placement purchases. Pro or Enterprise; $10 service fee per purchase, plus processing.</p>
-        <div class="fields"><label>Storefront purchases per month<input name="storefrontDeals" type="number" min="0" step="1"></label><label>Price per placement ($)<input name="storefrontPrice" type="number" min="0" step="0.01"></label></div>
-        <h3>Newsletter Ad Network</h3><label>Creator payout from offers ($ / month)<input name="newsletterPayout" type="number" min="0" step="0.01"><small>Enter the creator’s payout. Advertiser spend and beehiiv’s margin are undisclosed; no second commission is deducted here.</small></label>
-        <h3>Programmatic podcast ads</h3><div class="fields"><label>Monthly podcast downloads<input name="podcastDownloads" type="number" min="0" step="1"><small>Total across your shows; downloads are not ad impressions.</small></label><label>Gross programmatic ad revenue ($)<input name="podcastGross" type="number" min="0" step="0.01"><small>Before the creator share: Lite 50%, Pro 55%, Enterprise 60%.</small></label></div><label class="check"><input name="podcastPublic" type="checkbox"> The monetized podcast feed is fully public</label>
-        <h3>Paid outgoing recommendations</h3><div class="fields"><label>Verified referrals per month<input name="referrals" type="number" min="0" step="1"></label><label>Buyer’s price per referral ($)<input name="referralCPA" type="number" min="0" step="0.01"><small>20% is embedded: a $2.50 buyer price gives the creator $2.</small></label></div>
-      </section>
-      <section class="input-card"><div class="section-heading"><span>04</span><h2>Costs & exact quotes</h2></div>
-        <div class="fields"><label>Paid recommendation growth spend ($)<input name="growthSpend" type="number" min="0" step="0.01"><small>Verified acquisitions only, not wallet deposits. 20% embedded fee.</small></label><label>Other business expenses ($ / month)<input name="otherCosts" type="number" min="0" step="0.01"><small>Production, contractors or tools. Not beehiiv revenue.</small></label></div>
-        <details><summary>Actual external & partner earnings</summary><div class="fields"><label>Direct podcast sponsor net proceeds ($ / month)<input name="externalPodcastNet" type="number" min="0" step="0.01"><small>Actual amount after external payment fees. A public feed on a paid plan is required for the native campaign tool.</small></label><label>Approved Partner Program income ($ / month)<input name="partnerIncome" type="number" min="0" step="0.01"><small>beehiiv pays you. No invented referral commission rate.</small></label></div></details>
-        <details><summary>Payment processing, promotions & Enterprise</summary><p class="section-intro">The starting rate is beehiiv’s published illustration, not a universal Stripe quote. Use the actual terms for the creator’s country and payment method. This model assumes the creator absorbs processing and each listed sale has the same price.</p><div class="fields">
-          <label>Processor percentage (%)<input name="processorPercent" type="number" min="0" max="100" step="0.01"></label><label>Processor fixed fee ($ / payment)<input name="processorFixed" type="number" min="0" step="0.01"></label>
-          <label>Confirmed annual plan invoice ($)<input name="annualPlanOverride" type="number" min="0" step="0.01" placeholder="Use published list price"><small>Optional annual-only override. Your screenshot’s Pro rate is $159.20 × 12 = $1,910.40 if confirmed for the full billed year. Renewal terms can differ.</small></label>
-          <label>Confirmed podcast usage invoice ($ / month)<input name="podcastOverageOverride" type="number" min="0" step="0.01" placeholder="Use published usage rate"><small>Overrides the usage calculation. Fractional-thousand billing rounding is not published.</small></label>
-          <label>Enterprise contract ($ / month equivalent)<input name="enterpriseMonthly" type="number" min="0" step="0.01" placeholder="Custom quote required"></label>
-          <label>Enterprise podcast usage ($ / month)<input name="enterprisePodcastOverage" type="number" min="0" step="0.01" placeholder="Custom quote required"></label>
-          <label>Enterprise add-on quote ($ / month equivalent)<input name="enterpriseAddon" type="number" min="0" step="0.01"><small>For example, contracted S3 export. Enter a confirmed price, including zero if unused.</small></label>
-        </div></details>
-      </section>
+      <section class="income panel"><div class="section-title"><h2>Your income</h2><span>Open a row to edit</span></div><div id="income-fields"></div></section>
+      <details class="panel options" id="cost-options"><summary>Other costs & payment fees <span id="extra-cost-summary"></span></summary><div class="detail-body"><div id="cost-fields"></div></div></details>
     </form>
-    <section class="results" aria-label="Calculation results">
-      <div class="result-heading"><h2>The money picture</h2><div class="segmented" role="group" aria-label="Display period"><button type="button" id="monthly-view" aria-pressed="true">Monthly</button><button type="button" id="annual-view" aria-pressed="false">Annual</button></div></div>
-      <p class="period-note" id="period-note">Monthly equivalents · steady activity · before tax</p>
+    <aside class="results" id="results" aria-label="Your results">
+      <div class="result-title"><h2>Your results</h2><div class="period" role="group" aria-label="Show results"><button id="monthly-view" type="button" aria-pressed="true">Per month</button><button id="annual-view" type="button" aria-pressed="false">Per year</button></div></div>
       <div id="errors" role="alert"></div>
-      <div class="net-card"><span>CREATOR KEEPS</span><strong id="creator-net">—</strong><p id="net-description">After modeled fees, plan and entered expenses. Before tax.</p><div class="net-foot"><span>Available before plan & expenses</span><b id="creator-proceeds">—</b></div></div>
-      <div class="metric-pair"><article><span>KNOWN BEEHIIV FEES</span><strong id="beehiiv-known">—</strong><p>Plan, usage, storefront and recommendations.</p></article><article><span>PROCESSOR FEES</span><strong id="processor-total">—</strong><p>Paid to the processor. Not counted as beehiiv revenue.</p></article></div>
-      <div class="result-card"><div class="card-heading"><h3>Follow each dollar</h3><span id="table-period">per month</span></div><div class="table-scroll"><table><thead><tr><th>Income stream</th><th>Payment / gross¹</th><th>beehiiv fee</th><th>Processing</th><th>Creator gets</th></tr></thead><tbody id="flows"></tbody></table></div><p class="table-note">¹ Newsletter Ad Network uses creator payout because advertiser spend is undisclosed. Direct podcast proceeds are net of external fees; gross is unknown. Annual memberships are spread over 12 months. Podcast residual is shown below.</p><div class="cost-rows" id="cost-rows"></div></div>
-      <div class="unknown-card"><span class="mini-label">WHAT WE CAN’T CALL BEEHIIV EARNINGS</span><p><b id="podcast-other">—</b> is the podcast allocation outside the creator’s share. It can cover partners and costs.</p><p>Newsletter advertising margin is <b id="ad-unknown">not disclosed</b>. Total recognized beehiiv revenue and profit cannot be calculated from these public terms.</p></div>
-      <div id="warnings" class="warnings"></div>
-      <div class="result-card"><div class="card-heading"><h3>Does a cheaper plan fit?</h3></div><p class="section-intro">Same activity and published list prices. A custom annual override applies only to your selected plan.</p><div id="plan-comparison"></div></div>
-      <p class="timing-note">Economics, not bank cash: annual plans charge upfront; annual memberships renew on their own dates. Podcast programmatic payouts arrive three months after the earning month closes, on the 20th. Refunds, taxes, currency conversion and unentered fees are excluded.</p>
-    </section>
+      <section class="take-home" aria-label="Money you keep"><span id="net-label">You keep each month</span><strong id="creator-net">—</strong><p>After the costs below. Before tax.</p><div class="equation"><div><span>Money you receive <small>After sales fees and ad revenue splits</small></span><b id="creator-proceeds">—</b></div><div><span>Plan & other expenses</span><b id="expenses-total">—</b></div></div></section>
+      <p id="annual-note" class="help" hidden>A yearly view assumes the same activity each month. It is not a forecast of when money reaches your bank.</p>
+      <section class="beehiiv-card panel"><div class="fee-heading"><h3>beehiiv receives</h3><strong id="beehiiv-known">—</strong></div><p id="beehiiv-period">In known fees per month.</p><div id="known-fee-lines"></div><p id="payment-fee-summary" class="help"></p><p id="ad-fee-note" class="unknown-note"></p><p id="partner-summary" class="help" hidden></p></section>
+      <div id="important-notes"></div>
+      <details class="panel breakdown" id="calculation-details"><summary>How this is calculated</summary><div class="detail-body"><h3>What each income source pays you</h3><div id="flows"></div><h3>Your expenses</h3><div id="cost-rows"></div><p class="help" id="processor-note"></p><p class="help" id="podcast-note"></p><p class="help" id="partner-note" hidden></p><div id="warnings"></div><p class="help">Taxes, refunds and fees you haven’t entered are not included. Annual reader payments are spread across 12 months here. Podcast ad earnings are paid on the 20th, three months after the earning month ends.</p></div></details>
+      <details class="panel comparison"><summary>Compare plans</summary><div class="detail-body"><p class="help">Using the same income sources. We check the limits covered by this calculator.</p><div id="plan-comparison"></div></div></details>
+      <div class="bottom-actions"><button id="export" type="button">Download these numbers</button><span id="export-status" role="status"></span></div>
+    </aside>
   </div>
-  <section id="sources" class="sources"><div><div class="eyebrow">THE RULES BEHIND THE NUMBERS</div><h2>Published terms.<br>Visible assumptions.</h2><p>Inputs describe your scenario. The rules below come from beehiiv’s pricing and support pages, reviewed 30 November 2026. They do not establish typical earnings or guaranteed ad demand.</p></div><div id="source-list"></div></section>
-  <section class="notes"><details><summary>What creates value without a separate fee?</summary><p>Websites, newsletters, communities, analytics, automation and AI can make the plan more useful. They do not imply a fee for every channel or action. A paid membership may bundle newsletter, audio and community access: count the reader payment once. Premium podcast access is available on Lite; the sponsorship storefront is what requires Pro in this example.</p><p>Direct podcast sponsor payments are arranged outside beehiiv. The newsletter storefront’s $10 fee must not be applied to those campaigns. Enterprise S3 export is a paid add-on with no published price. Partner Program payouts are creator income and beehiiv acquisition cost, not a platform fee. Optional fields accept confirmed external proceeds, partner income and Enterprise add-on quotes. No rates for these flows are invented.</p></details></section>
-</main>
-<footer><span>Independent beehiiv research calculator. Not affiliated with beehiiv.</span><a href="https://github.com/shigol/beehiiv/tree/main/calculator" target="_blank" rel="noreferrer">Source code & evidence ↗</a></footer>
-<script type="module" src="app.mjs"></script>
-</body></html>
+  <details class="sources panel" id="sources"><summary>Sources & assumptions</summary><div class="detail-body"><p>Fees checked against beehiiv’s pricing and help pages on 30 November 2026. Your sales numbers are assumptions you can change.</p><div id="source-list"></div><h3>More than one newsletter?</h3><p>Add the subscriber counts shown for each newsletter in the same beehiiv account. Do not include people who unsubscribed. Podcast downloads are counted separately.</p><h3>What this calculator leaves out</h3><p>It checks the income sources shown here, not every plan limit. Team size, number of newsletters, podcast shows and other features may affect your plan choice. A membership that includes your newsletter, podcast and community is one reader payment, not three.</p><p>Newsletter sponsor sales assume one ad per purchase. More complex bookings and refunds can have different fees. Card charges depend on country and payment method. You can change the example rate under “Other costs & payment fees.”</p><p>Websites, communities, analytics and publishing tools are included in plans with different limits. They are not separate income streams by themselves.</p><a href="https://github.com/shigol/beehiiv/tree/main/calculator" target="_blank" rel="noreferrer">Source code and research ↗</a></div></details>
+</main><footer>Independent calculator. Not affiliated with beehiiv.</footer>
+<a class="mobile-result" href="#results" aria-label="See the creator and beehiiv breakdown"><span>You keep <small id="mobile-period">per month</small><b id="mobile-net">—</b></span><span>beehiiv fees<b id="mobile-beehiiv">—</b></span><span class="mobile-details">Details ↑</span></a>
+<script type="module" src="app.mjs"></script></body></html>
