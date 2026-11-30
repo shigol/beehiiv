@@ -2,7 +2,7 @@
 
 Reviewed 2026-11-30. Public evidence supports several revenue streams, but does not disclose audited revenue recognition, gross profit, plan mix or retention. Earlier numerical allocations are retained below as scenarios, not measurements. See the [strategy audit](../audit/strategy-audit.md) and [saved sources](../../archive/raw/revenue/README.md).
 
-For a concrete customer example, read [what one newsletter and podcast creator pays](CREATOR-ECONOMICS.md). It separates a $264 monthly plan-and-usage bill, $120 withheld service/recommendation fees, a $450 podcast non-creator allocation and payment processing. These are hypothetical activity levels with checked commercial terms, not measured average revenue per customer.
+For the current source-backed tool, open the [creator calculator](../../calculator/README.md), [official fee/value map](OFFICIAL-FEE-MAP.md), [plan eligibility map](PLAN-VALUE-MAP.md) and [simple worked example](CREATOR-ECONOMICS.md). The example has a $239 monthly Pro bill, $83 modeled processing, $1,485.50 creator net before tax and other costs, and $284 known beehiiv fees. The $22.50 podcast non-creator allocation and unknown newsletter ad margin stay separate. Activity is hypothetical; fees come from pricing/support sources. The historical company-wide analysis below uses additional founder sources and is excluded from the calculator's rules.
 
 ## What is supported
 
@@ -55,3 +55,5 @@ These are analytical roles, not quotations from actual executives. The investor 
 ## Bottom line
 
 beehiiv earns subscription fees, advertising and recommendation fees, and smaller service or usage fees. Its 0% creator-commission promise covers specific products, including Tip Jar, rather than all monetization. A customer's invoice differs from fees withheld and advertiser-funded revenue sharing. Public disclosures suggest subscriptions are the larger company stream, but do not identify the exact mix, gross-versus-net accounting or retention.
+
+The calculator separates known fees, creator proceeds and unknown advertising economics for an editable customer scenario.

@@ -18,6 +18,10 @@ All original Markdown files and saved images now have full-text or individual-vi
 
 The passes had different purposes: understand the material, search for contradictions, then assess decision implications. The targeted second and third passes are not three complete rereads of the archive. The receipts preserve that distinction.
 
+## Monetization follow-up completed
+
+The November 30 [calculator](../../calculator/README.md) and [official fee map](../revenue/OFFICIAL-FEE-MAP.md) add 18 current pricing/support source receipts and live verification of 22 tier/billing states. Twenty arithmetic and eligibility tests plus desktop/mobile browser checks validate the modeled scenario, not undisclosed advertising margins or individual account invoices. The next material economics check would reconcile anonymized actual statements, if available; public-source research cannot resolve private terms.
+
 ## Next evidence, in order of decision value
 
 | Work | Why it could change the project | Completion evidence | Dependency |
@@ -48,3 +52,5 @@ The eventual deliverable should follow the actual assignment: three experiments 
 ## Bottom line
 
 The captured text and image pass is complete with documented limits. The largest remaining evidence gaps concern firsthand task behavior and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.
+
+The completed pricing and fee calculator adds tested scenario arithmetic; actual invoice reconciliation remains a distinct evidence step.

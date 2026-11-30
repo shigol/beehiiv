@@ -76,6 +76,8 @@ Darren emphasizes financial outcomes, durable habits, acquisition quality, and t
 
 ## Business model, segments, and competition
 
+The [creator calculator](calculator/README.md) now applies a verified monthly/yearly price ladder and documented monetization rules. Its [fee map](knowledge/revenue/OFFICIAL-FEE-MAP.md) distinguishes known fees from advertising margins and partner costs that public pricing/support pages do not disclose. Pro is necessary for the chosen newsletter sponsorship storefront; Lite can cover the remaining basic creator scenario. Confidence: high for documented eligibility, conditional for actual account charges.
+
 Plan fees and advertising or paid-recommendation economics are distinct revenue streams. Creator subscription income, creator earnings, marketplace volume, company annualized revenue, recurring revenue, and cash billing are different measures. Public statements do not establish the accounting basis of every figure. The repository's gross-to-net bridge and churn residual are scenarios, not verified financial disclosures. Sources: [revenue](knowledge/revenue/README.md), strategy audit.
 
 beehiiv serves creators, newsletter businesses, media companies, and businesses using content to support other products. The 799-account enterprise report describes a selected population. Its industry mix does not reveal the entire customer base, and industry is not a reliable substitute for business model. Estimated segment shares in the repository remain explicitly low-confidence assumptions. Source: [segments](knowledge/segments/README.md).
@@ -101,3 +103,5 @@ The priorities are the current authenticated first-post journey, actual publish-
 ## Bottom line
 
 beehiiv's hiring case connects first publishing with paid conversion, but its illustrative data does not identify the causal mechanism. The completed captured-content pass strengthens the evidence base while preserving its limits. The research is broad; the project should be focused, and every important conclusion should remain distinguishable from its assumptions.
+
+The creator calculator now makes documented plan and fee rules testable while preserving undisclosed advertising economics.
