@@ -104,7 +104,7 @@ The earlier numeric and scenario checks above still cover the preserved tabs. Th
 
 ## Reproduction and presentation
 
-The [interactive PDF dashboard](dashboard-source/README.md) retains four evidence views for creator segments, product intent, publishing and payment, and survey and other signals. Two additional views explore group sizes and adjustable revenue scenarios, with exact target inputs, a slider and a percentage-change comparison table. Baseline numbers come only from the case study; targets and upstream paid-conversion shares are explicitly hypothetical. It raises questions and competing hypotheses without recommending which experiment to run. Its group selector changes the milestone section while retaining the full comparison above. Source rows and definitions are inspectable in each chart. The reproducible source and browser-check receipt are saved together; the generated local preview is not a published site. Confidence: high for transcription and checked arithmetic, with the PDF's evidence limits preserved.
+The [interactive PDF dashboard](dashboard-source/README.md) now uses the original case tables as its primary interface. Click a milestone percentage to enter a hypothetical new value and see a prominent monthly revenue change. Show gaps highlights the highest not-reached percentages in each milestone column. These are shares of signups, not sequential drop-offs. Explore groups retains the count comparison, and Supporting data retains the prior charts. Baseline numbers come only from the case; earlier milestones need an explicit paid-conversion assumption. Confidence: high for checked arithmetic, with the PDF's causal limits preserved.
 
 Run `python3 case/data/calc.py` for the original models with corrected qualifications. Run `python3 tools/audit/check_case.py` for independent arithmetic and counterexamples. [CALCULATIONS.md](CALCULATIONS.md) explains formulas. [case-numbers.html](case-numbers.html) and the [charts](charts/) are local presentation artifacts. The separately hosted Claude artifact does not automatically update when these files change.
 
@@ -114,4 +114,4 @@ The case supplies coherent counts and an 8.44 paid-rate association. It identifi
 
 The first tab lets Eugene enter a target percentage and read the revenue impact beside it. Earlier milestones need an explicit estimate of how many extra people would pay. Non-publishers remain a subtotal of two existing groups, so they are not added again to the 10,000-person total.
 
-The separate PDF dashboard preserves these population boundaries across six views. Its revenue calculator separates case-study baselines from editable assumptions and shows each scenario independently.
+The separate dashboard makes the original case percentages interactive and highlights not-reached percentages. Revenue changes remain individual scenarios, with source facts separate from assumptions.

@@ -44,7 +44,7 @@ The live account observation is new evidence, but it is not a clean first-user w
 
 ## Dashboard revision receipt · 30 November 2026
 
-The [dashboard validation receipt](../../case/data/dashboard-source/validation.json) records this focused revision separately from the full captured-content audit above. The dashboard uses only the original case PDF for baseline numbers. Its source counts are unchanged; adjustable scenarios are hypothetical arithmetic, not new research evidence. This revision did not reread the entire GitHub archive.
+The [dashboard validation receipt](../../case/data/dashboard-source/validation.json) records this focused revision separately from the full captured-content audit above. The dashboard uses only the original case PDF for baseline numbers. Its source counts are unchanged; adjustable scenarios are hypothetical arithmetic, not new research evidence. The subsequent usability revision visually rechecked PDF page 2, restored interactive case tables and added signup-denominator gap highlighting. It did not reread the entire GitHub archive.
 
 ## Bottom line
 

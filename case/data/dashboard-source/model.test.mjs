@@ -28,4 +28,6 @@ for(const rows of [creators,products]) {
   }
 }
 near(scenario(products,'Newsletter','paid',.06).baselineRevenue,42513);
+r=scenario(creators,beginner.segment,'published',1-.8,.1);
+near(r.extraMilestone,320);near(r.extraRevenue,1568);
 console.log('Passed revenue examples, exact baselines, missing/zero assumptions, validation, capacity, fractional accounts, segment changes and both cohort reconciliations.');

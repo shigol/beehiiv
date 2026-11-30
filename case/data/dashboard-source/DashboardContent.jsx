@@ -1,8 +1,9 @@
 import React from "react";
 import {Investigate, Revenue} from "./DecisionViews.jsx";
 import { EvidenceChart, DataComponent, DataTable, Filters, MetricCard, Section,
- SortableItem, SortableRegion, useDataApp, useDashboardTabs, useSectionFilters } from "../../data-app-public.jsx";
-const tabs=[{id:'investigate',label:'Explore groups',filterIds:[],focusFields:['cut','metric']},{id:'revenue',label:'Revenue scenarios',filterIds:[],focusFields:['cut','segment','metric','target','share','assume']},{id:'creators',label:'Creator segments',filterIds:[]},{id:'products',label:'Product intent',filterIds:[]},{id:'publishing',label:'Publishing & payment',filterIds:[]},{id:'signals',label:'Survey & signals',filterIds:[]}];
+ Dropdown, SortableItem, SortableRegion, useDataApp, useDashboardTabs, useSectionFilters } from "../../data-app-public.jsx";
+const scenarioFocus=['cut','segment','metric','target','share','mode','active','direction'];
+const tabs=[{id:'revenue',label:'Case tables',previousLabels:['Revenue scenarios','Revenue calculator'],filterIds:[],focusFields:scenarioFocus},{id:'investigate',label:'Explore groups',filterIds:[],focusFields:['cut','metric']},{id:'evidence',label:'Supporting data',previousLabels:['Case data'],aliases:['creators','products','publishing','signals'],filterIds:[],focusFields:['evidence']}];
 const num=n=>new Intl.NumberFormat('en-US').format(n);
 const pct=n=>`${(n*100).toFixed(1)}%`;
 const milestones=[['onboarded','Completed onboarding'],['created','Created a post'],['tested','Sent a test'],['published','Published'],['paid','Paid within 90 days']];
@@ -52,7 +53,12 @@ function Signals(){
  <Section id="signals-heading" title="Additional signals" columns={2}><Plot id="feature-associations" queryId="feature" title="Feature associations with publishing (×)" description="Associations, not experiment lifts. Comparator groups and sample sizes are unspecified." rows={feature} x="feature" y="ratio" height={280}/>
  <DataComponent id="timing-device-signals" queryId="signals" title="Timing and device context" kind="table" sourceRows={signals} displayRows={signals} description="Mobile signups and desktop first posts have different denominators; they do not establish device switching."><DataTable rows={signals} rowKey="signal" searchable={false} columns={[{field:'signal',label:'Signal'},{field:'value',label:'Value',renderCell:(v,r)=>r.unit.startsWith('share')?pct(v):r.signal==='Publishing chance after day 14'?'<5%':`${v} days`},{field:'unit',label:'Population / unit'}]}/></DataComponent></Section></>;
 }
+function Evidence(){
+ const {viewFocus,setDashboardFocus}=useDataApp();
+ const selected=['creators','products','publishing','signals'].includes(viewFocus.evidence)?viewFocus.evidence:'creators';
+ return <><Section id="evidence-choice" title="Case data" spacing="none" filters={<Dropdown label="Show" showLabel value={selected} choices={['creators','products','publishing','signals']} choiceLabels={{creators:'Creator segments',products:'Product intent',publishing:'Publishing and payment',signals:'Survey and signals'}} onChange={evidence=>setDashboardFocus({evidence})}/>}/>{selected==='creators'||selected==='products'?<Segments key={selected} queryId={selected}/>:selected==='publishing'?<Publishing/>:<Signals/>}</>;
+}
 export function DashboardContent(){
- const {activeTabId}=useDashboardTabs(tabs),tab=tabs.some(t=>t.id===activeTabId)?activeTabId:'investigate';
- return <div className="beehiiv-dashboard"><p data-editable-id="case-scope" data-editable-narrative="true" style={{margin:'0 0 24px',color:'var(--muted-foreground)'}}>Illustrative weekly cohort from the supplied case PDF. Milestones overlap; no calendar trend or sequential funnel is supplied.</p>{tab==='investigate'?<Investigate/>:tab==='revenue'?<Revenue/>:tab==='creators'||tab==='products'?<Segments key={tab} queryId={tab}/>:tab==='publishing'?<Publishing/>:<Signals/>}</div>;
+ const {activeTabId}=useDashboardTabs(tabs),tab=tabs.some(t=>t.id===activeTabId)?activeTabId:'revenue';
+ return <div className="beehiiv-dashboard"><p className="case-caption">Case-study numbers only · illustrative weekly signup cohort</p>{tab==='investigate'?<Investigate/>:tab==='evidence'?<Evidence/>:<Revenue/>}</div>;
 }
