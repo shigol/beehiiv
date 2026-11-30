@@ -1,6 +1,6 @@
 # Founder: Tyler Denk (CEO and cofounder)
 
-We read all 51 issues of his newsletter Big Desk Energy (2025-11-25 to 2026-11-17). The archive contains 372 X post excerpts (each capped at 300 characters) with 40 or more likes (2025-11-24 to 2026-11-24). We read 4 talks in full, 6 more through their show notes, and 5 interviews. All quotes are word for word, and we checked all 206 of them. Confidence is high when it is his own words. It is medium when it is our summary of several sources.
+We read all 51 issues of his newsletter Big Desk Energy (2025-11-25 to 2026-11-17). The archive contains 372 X post excerpts (each capped at 300 characters) with 40 or more likes (2025-11-24 to 2026-11-24). We read 4 talks in full, 6 more through their show notes, and 5 interviews. The original research reported checks on 206 quotations. That is a historical process claim, not a guarantee of verbatim fidelity: the automated checks normalize text and accept separated fragments, and transcript matching does not verify the recording. See [quote-check limitations](../../archive/tools/README.md) and the [strategy audit](../audit/strategy-audit.md). Confidence is higher for attributable source statements than for synthesis; attribution still does not establish that every underlying business claim is independently verified.
 
 ## Findings that are not obvious
 
@@ -22,11 +22,11 @@ We read all 51 issues of his newsletter Big Desk Energy (2025-11-25 to 2026-11-1
 
 9. **He called the old editor "pretty mid" and hired someone to own it.** The Visual Editor shipped in July and August 2026 ([10-lessons-from-30m-arr](https://mail.bigdeskenergy.com/p/10-lessons-from-30m-arr)). From October 19 to late November 2026 he ran a public 6-week sprint to "crush the backlog" on core email and the editor. It shipped 40 fixes in about 2 weeks. _Confidence: high._
 
-10. **Turning things on by default is his growth pattern.** The referral program is on for every new account. He says: "if you sign up for Beehiiv, you have the Morning Brew referral program". He builds for "the most enterprise users" first, then simplifies. Beginners get the same product, not a lighter one. _Confidence: high._
+10. **Turning things on by default is his growth pattern.** The referral program is on for every new account. He says: "if you sign up for Beehiiv, you have the Morning Brew referral program". He builds for "the most enterprise users" first, then simplifies. This suggests a preference for making powerful workflows accessible, not identical access for every user. Plan entitlements, trial status and usage limits differ; default availability must be checked in the current product. _Confidence: medium for the strategic interpretation._
 
 11. **He says the Ad Network is his big bet.** "The ad network is going to be the story over the next two years. That's our big bet." (August 2026). The Ad Network pays creators more than $1M a month. _Confidence: high._
 
-12. **He keeps repeating proof that small lists can earn.** One example is "a $1m ARR agency in 10 months off a list of 920 subscribers". Another is a farming newsletter with 2,500 subscribers making $15K a month. These help answer the "too few subscribers" reason in the exit survey. _Confidence: high._
+12. **He keeps repeating proof that small lists can earn.** One example is "a $1m ARR agency in 10 months off a list of 920 subscribers". Another is a farming newsletter with 2,500 subscribers making $15K a month. The agency figure is agency revenue associated with a newsletter, not newsletter subscription or advertising revenue. These selected examples can motivate a hypothesis about showing business-model-specific value to small-list publishers. They do not establish typical earnings, causality or that such messaging would address the exit-survey respondents' actual constraints. _Confidence: high for the reported examples; low for the proposed conversion effect._
 
 13. **Mobile absence is a coverage gap, not evidence of what he knows.** The earlier newsletter/talk synthesis did not identify a mobile creation discussion, but the October release explicitly announces the mobile editor. Public silence cannot show that the case’s device split would be new to him. Confidence: high on this limitation. See [releases](../releases/README.md).
 

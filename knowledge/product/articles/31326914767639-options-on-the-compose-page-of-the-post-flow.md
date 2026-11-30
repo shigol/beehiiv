@@ -44,6 +44,6 @@
 - Dashboard shown in img17 includes a nudge toward a first post.
 
 ## Insight lines
-- New workspaces created from Aug 3, 2026 land in the Visual Editor, which opens on Compose and has a 5-tab flow (Compose, Audience, Email, Web, Review) before publishing | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/31326914767639-Options-on-the-Compose-page-of-the-post-flow | high
+- New workspaces created from Aug 3, 2026 land in the Visual Editor, which opens on Compose and offers five tabs (Compose, Audience, Email, Web, Review), with direct Review navigation | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/31326914767639-Options-on-the-Compose-page-of-the-post-flow | high
 - Title and subtitle default to email subject line and preview text, author is auto-filled, thumbnail defaults to logo, tags optional, so Compose requires few forced decisions | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/31326914767639-Options-on-the-Compose-page-of-the-post-flow | med
 - Command palette offers Create new post (C then P) and Create new post from template as quick starts | create | experienced | https://beehiivhelp.zendesk.com/hc/en-us/articles/31326914767639-Options-on-the-Compose-page-of-the-post-flow | med

@@ -15,6 +15,9 @@
 - No import of historical analytics from previous host; tracking starts when RSS feed went live on beehiiv.
 - Changelog lists frequent bot/user-agent classification updates from June to Nov 9, 2026.
 
+## Audit qualification (2026-11-30)
+- The guide loosely equates downloads with plays; methodology41525805853847 instead requires sufficient audio transfer and deduplication. Unique listeners are estimates, not identified people. Filtering changes and a new import baseline can change metrics without behavior changing. Claims about other platforms' compliance need independent verification.
+
 ## First-post relevance
 - None directly (post-publish podcast analytics). Migration note: counts may drop vs previous host.
 

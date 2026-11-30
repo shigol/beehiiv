@@ -6,7 +6,7 @@
 
 ## Key facts
 - Paid-plans article.
-- Every subscriber acquired via a paid recommendation is checked as a genuine, high-quality reader; the outcome is recorded via subscriber tags and custom fields.
+- Every paid-recommendation subscriber is classified by beehiiv verification; outcomes appear in tags/custom fields. Passing is not independent proof of sustained reader quality or intent.
 - Tags: Rec: Pending Verification (in progress), Rec: Verified (passed), Rec: Failed Verification (did not pass).
 - Tags are reserved for the beehiiv system: filterable and usable, but not editable or deletable.
 - The former auto-clean setting (auto-remove failed subscribers) has been removed; failed subscribers stay on the list by default.

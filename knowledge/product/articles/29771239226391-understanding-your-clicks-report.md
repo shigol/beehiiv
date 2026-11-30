@@ -12,7 +12,7 @@
 - Key metrics: URL Contains Link Verified Clicks; % URL Contains of Total Clicks (example 1,797 clicks = 15%).
 - Table columns: URL w/First UTM, Verified Total Clicks, Verified Unique Clicks, Total Web Clicks, Total Unique Web Clicks, Full URL; sortable.
 - Per-post click map in post analytics dashboard.
-- beehiiv Clicks Report is positioned as source of truth; advertiser differences from load delays, definitions, ad blockers; Ad Network uses native tracking.
+- beehiiv Clicks Report is positioned as source of truth; advertiser differences from load delays, definitions, ad blockers; Ad Network uses native tracking. This is vendor positioning, not independently established comparative accuracy. A counted click, advertiser page load and purchase are different outcomes; reconcile their definitions and attribution windows.
 
 ## First-post relevance
 - None directly (post-publish analytics, paid plans).

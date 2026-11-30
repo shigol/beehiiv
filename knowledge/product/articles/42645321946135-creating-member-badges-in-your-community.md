@@ -14,7 +14,7 @@
 - 3 dots menu per badge: Edit badge (name, description, style; applies everywhere), Edit members (check/uncheck, footer shows count e.g. "1 member added, 1 removed", Save changes), Delete badge (removes from all, cannot be undone).
 - Unchecking on a segment-based badge excludes permanently.
 - Display: desktop up to 2 in-line, mobile 1, profile all; most recent first; Admin/Moderator label takes priority in-line.
-- Members are not notified of new badges.
+- **Unresolved documentation conflict (2026-11-30):** this badge guide says recipients are not notified, but [email notification settings](43563452813207-setting-up-email-notifications-for-your-community.md) lists Badges earned subject to owner/member toggles. Check both settings and an actual assignment before assuming either universal behavior.
 
 ## First-post relevance
 - None directly (community feature; not part of post creation).

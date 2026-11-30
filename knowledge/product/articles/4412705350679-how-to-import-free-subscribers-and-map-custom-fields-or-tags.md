@@ -43,7 +43,7 @@
 
 ## First-post relevance
 - None directly; import is a migration/audience step, not required to publish a first post.
-- For migrating users it is a multi-step wizard with several forced decisions (field types, overwrite toggle default ON, consent agreement), which can delay reaching the editor.
+- CSV import requires valid email mapping and consent; custom-field mapping exposes overwrite ON by default. Onboarding choices are optional, and pasted emails skip mapping. Delay to editing is a hypothesis to measure, not established by the control count.
 - Imported subscribers' onboarding automation (Welcome email) ships as Draft and paid-gated, so it will not send by default.
 - Subscriber limit on the plan (example 1,000) can place an import On hold, blocking audience for a first send.
 

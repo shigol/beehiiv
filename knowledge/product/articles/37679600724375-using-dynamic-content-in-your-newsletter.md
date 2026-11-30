@@ -37,9 +37,9 @@
 
 ## First-post relevance
 - None directly; this is an optional, paid-plan personalization feature, not on the path to a first post.
-- Shows the editor's complexity surface (block menu with Visibility/Anchor/Custom styles) and the 5-step post flow Compose > Audience > Email > Web > Review.
+- Shows optional block controls (Visibility/Anchor/Custom styles) and five named post tabs: Compose, Audience, Email, Web, Review. Users can jump directly to Review; option count does not establish mandatory effort.
 - Default visibility toggles are all on, so a new user publishing without touching this has no hidden blocks.
 
 ## Insight lines
-- Post flow is five tabs (Compose, Audience, Email, Web, Review) with a separate Preview, so publishing involves multiple stages beyond writing | create | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/37679600724375-Using-dynamic-content-in-your-newsletter | med
+- Post flow offers five named tabs (Compose, Audience, Email, Web, Review) and optional Preview; users can jump directly to Review and use defaults | create | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/37679600724375-Using-dynamic-content-in-your-newsletter | med
 - Dynamic content is paid-plan gated and optional; unrelated to first publish | create | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/37679600724375-Using-dynamic-content-in-your-newsletter | high

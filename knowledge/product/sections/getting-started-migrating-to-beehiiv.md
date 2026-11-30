@@ -44,7 +44,7 @@ Steps to export subscribers from Kit as CSV, import into beehiiv, handle paid su
 
 First-post relevance:
 - Migrating users must complete subscriber import, optionally content import and template set-up before publishing; this is a multi-part, multi-platform workflow.
-- Default post style/template should be set before content import (decision forced on migrators).
+- Setting a default post style before import is recommended to avoid later per-post restyling; the source does not establish it as a hard import prerequisite.
 - Paid subscriber migration from Kit Stripe Express is not possible; requires manual re-subscription plan.
 - Content import is a path by which a migrating user may have posts without writing a new one.
 
@@ -111,7 +111,7 @@ Steps to export a Campaign Monitor list as CSV and import it into beehiiv with c
 First-post relevance:
 - Targeted at migrating users, who must complete a multi-step subscriber import (export, clean CSV, upload, consent confirmation, field mapping) before any list exists in beehiiv.
 - Content is not imported; migrating users must recreate prior posts manually, which is separate from publishing a new post.
-- Several forced decisions on import: welcome email, email validation, automation, column mapping, data types.
+- The illustrated import offers optional welcome email, validation and automation choices, plus field mapping. This legacy UI guide warns it may be outdated; use current import guide 4412705350679 before estimating required effort.
 - Instructions cover two products and a CSV edited outside the app; screenshots may not match the current UI per the banner.
 
 ## How to import free subscribers and map custom fields or tags
@@ -121,7 +121,7 @@ A four-step wizard (Upload, Map fields, Onboard, Review & confirm) imports free 
 
 First-post relevance:
 - None directly; import is a migration/audience step, not required to publish a first post.
-- For migrating users it is a multi-step wizard with several forced decisions (field types, overwrite toggle default ON, consent agreement), which can delay reaching the editor.
+- CSV import requires valid email mapping and consent; custom-field mapping exposes overwrite ON by default. Onboarding choices are optional, and pasted emails skip mapping. Delay to editing is a hypothesis to measure, not established by the control count.
 - Imported subscribers' onboarding automation (Welcome email) ships as Draft and paid-gated, so it will not send by default.
 - Subscriber limit on the plan (example 1,000) can place an import On hold, blocking audience for a first send.
 

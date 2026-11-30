@@ -19,7 +19,7 @@
 - Synced data blocks: Post, Authors, Tags, Socials, Recommendations, Testimonials, Pricing Cards, Products. Post thumbnails are edited in the Post Builder (Add thumbnail above title, or Web tab) and sync to site automatically.
 - Integration blocks: YouTube (playlist/channel feed), external podcast.
 - Widgets: Image, Button, Icon, Accordion, HTML (Pro and Enterprise plans only).
-- Dynamic pages: Post, Tag, Author (authors must be team members assigned to at least one web-published post), Survey, Product. Powered by a block; style via design panel. Empty content usually means underlying data (published posts, tags, authors) missing.
+- Dynamic pages: Post, Tag, Author (the source says team members, but the dedicated author guide also allows guest authors; require the appropriate published content rather than inferring a mandatory team-seat purchase), Survey, Product. Powered by a block; style via design panel. Empty content usually means underlying data (published posts, tags, authors) missing.
 - One live website design at a time; publishing Advanced design makes the other builder's design an unpublished draft. Site settings (e.g., domain) are site-wide; edits don't carry between builders.
 - Preview (bottom toolbar) may not reflect final appearance if placeholder data is enabled. Publish button top-right: current page only or all pages. Changes are not live until published.
 - Template placeholder text (e.g., "The Atlas Collective", "We are a community of wanderers...") is not auto-replaced and goes live if not edited.

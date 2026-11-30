@@ -32,7 +32,7 @@
 
 ## First-post relevance
 - Migrating users must complete subscriber import, optionally content import and template set-up before publishing; this is a multi-part, multi-platform workflow.
-- Default post style/template should be set before content import (decision forced on migrators).
+- Setting a default post style before import is recommended to avoid later per-post restyling; the source does not establish it as a hard import prerequisite.
 - Paid subscriber migration from Kit Stripe Express is not possible; requires manual re-subscription plan.
 - Content import is a path by which a migrating user may have posts without writing a new one.
 

@@ -5,15 +5,15 @@
 - One-line summary: Step-by-step for verifying a beehiiv site in Google Search Console via HTML tag and submitting sitemap.xml for indexing.
 
 ## Key facts
-- Purpose: Google must index web publication posts to appear in search results; verify ownership in GSC first.
+- Indexing is needed for search visibility. GSC verification grants access to management tools; it is not a prerequisite for Google to discover or index a public site.
 - Copy publication URL: Dashboard > Resources (right side) > Home page link.
-- In GSC click Start now; choose property type: URL prefix for beehiiv-provided domain, Domain for custom domain.
-- In Verify ownership modal, skip recommended method; scroll to Other verification methods > HTML tag > COPY.
+- Correction (2026-11-30): for the HTML-tag method below, choose a URL-prefix property, including when using a custom domain. A Domain property requires DNS verification; the beehiiv guide incorrectly combines Domain selection with HTML-tag instructions. [Google verification methods](https://support.google.com/webmasters/answer/9008080?hl=en).
+- For a URL-prefix property, select HTML tag under Other verification methods and copy it. This option is not available for a Domain property.
 - From tag `<meta name="google-site-verification" content="...">` copy only the content value.
 - In beehiiv: Website Builder > Settings tab > Pixels (app.beehiiv.com/website_builder/settings/pixels) > bottom field "Google Search Console Verification Code"; autosaves.
 - Return to GSC, click Verify under HTML tag; success message; Go to property or Done.
 - Indexing: GSC dashboard > pick property > Sitemaps > enter "sitemap.xml" in Add a new sitemap > Submit.
-- Google reports submission date, last crawl, status. Within a few days Google indexes or reports issues; Performance tab shows ranking, CTR, impressions.
+- Google reports sitemap submission and crawl status. A crawl request does not guarantee indexing or a deadline; crawling can take days to weeks. Performance reports show search impressions and clicks. [Google recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
 - Multi-step flow across two products; keep both tabs open.
 
 ## What the images add

@@ -14,7 +14,7 @@ First-post relevance:
 ## How to create automation workflows for your subscribers
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/18743686099991-How-to-create-automation-workflows-for-your-subscribers) · [note](../articles/18743686099991-how-to-create-automation-workflows-for-your-subscribers.md) · updated 2026-10-02 · 15 images, text only
 
-How to build, publish and manage automation workflows (trigger, actions, delays, branches) from scratch or Quick start templates.
+How to build, publish and manage automation workflows (trigger, actions, delays, branches) from scratch or Quick start templates. November27 capture adds: trigger deactivation stops new entries while existing journeys continue by default; an explicit checkbox removes that trigger's in-progress entrants. Deactivating the only trigger deactivates the automation. See the corrected article note.
 
 First-post relevance:
 - None directly; welcome-email template relates to new-subscriber experience, not publishing.

@@ -39,7 +39,7 @@
 ## First-post relevance
 - Social links are optional; defaults (sharing icons on, footer links empty) mean no step is required before publishing.
 - The Socials settings page is unavailable until Website Builder onboarding (template and theme colors) is complete, which can be an unexpected blocker.
-- The post builder has five steps (Compose, Audience, Email, Web, Review); sharing to social is offered at Review after publish.
+- The post builder offers five named tabs (Compose, Audience, Email, Web, Review), with direct navigation to Review; social sharing is offered after publication.
 - Terminology overlap: "social sharing links" vs "social media links" are different things in different places.
 
 ## Insight lines

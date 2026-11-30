@@ -11,7 +11,7 @@ First-post relevance:
 - Which editor a new user sees depends on workspace setting and date: new workspaces created from Aug 3, 2026 get the Visual Editor; older/joined workspaces may get the legacy Write/Style editor.
 - In legacy editor, Style changes are invisible on the Write tab; user must click Preview to see the result, adding a step before publishing.
 - Style panel exposes many options (Basic and Advanced) with defaults already set; none required for a first post.
-- Post flow includes five tabs (Compose, Audience, Email, Web, Review), so publishing goes beyond writing in Compose.
+- Post flow offers five tabs (Compose, Audience, Email, Web, Review). Review finalizes publication, but users can jump directly there and use defaults; five tabs do not establish five required visits.
 - Premium blocks appear in the slash menu for all, but are text-described as paid-only.
 
 ## Introducing the Visual Editor for posts

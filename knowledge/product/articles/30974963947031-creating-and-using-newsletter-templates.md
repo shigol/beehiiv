@@ -39,13 +39,13 @@
 - img17: new template thumbnail appears under My templates as a bare "New post" layout with footer and social icons.
 - img18: My templates menu in that example (Use, Edit template, Preview, Rename, Set as default post style, Duplicate, Delete).
 - img21/img23: Posts list 3-dots menu: View post details >, Edit post >, Duplicate post, Save post as template, Delete.
-- img24: in a post editor the stepper shows five steps **Compose — Audience — Email — Web — Review**; "Save as template" is a floppy-disk icon with tooltip in the toolbar.
+- img24: the post editor shows five tab labels **Compose — Audience — Email — Web — Review** (not evidence of five mandatory visits); "Save as template" is a floppy-disk icon with tooltip in the toolbar.
 
 ## First-post relevance
 - Templates are optional; Blank draft and Template post are offered. The navigation guide (39454763210903) also documents clicking the main + New button directly to start a post; menu availability is not proof of a mandatory template choice.
 - Empty Posts state copy ("Write your first post... Start from scratch or pick a template") and the library's "Create your first template" state both surface templates before any post exists.
 - Quick start templates (e.g., Classic Editorial, Featured Interview, Tech Roundup, Community Pulse) open directly in the editor on click (one click to a pre-populated draft).
-- Post creation flow (per img24) has five steps Compose, Audience, Email, Web, Review; template builder has only Compose and Audience.
+- The post editor in img24 shows five named tabs: Compose, Audience, Email, Web, Review; the template builder shows Compose and Audience. Tab counts do not establish required visits; direct Review navigation exists.
 - Template audience defaults are not locked per post; terms like "default post style", "My templates", "Template post" vs "Blank draft post" are separate concepts a new user must distinguish.
 - The "Save as template" feature and default audience are aimed at recurring sends; not required for a first publish.
 

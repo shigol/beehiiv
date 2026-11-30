@@ -32,7 +32,7 @@
 ## First-post relevance
 - Targeted at migrating users, who must complete a multi-step subscriber import (export, clean CSV, upload, consent confirmation, field mapping) before any list exists in beehiiv.
 - Content is not imported; migrating users must recreate prior posts manually, which is separate from publishing a new post.
-- Several forced decisions on import: welcome email, email validation, automation, column mapping, data types.
+- The illustrated import offers optional welcome email, validation and automation choices, plus field mapping. This legacy UI guide warns it may be outdated; use current import guide 4412705350679 before estimating required effort.
 - Instructions cover two products and a CSV edited outside the app; screenshots may not match the current UI per the banner.
 
 ## Insight lines

@@ -32,7 +32,7 @@
 - Scheduling uses the browser timezone, not the publication timezone.
 - A new publication with no active subscribers can cause a scheduled post to revert to draft without notification.
 - Web visibility depends on the Post dynamic page being enabled and published in the Website Builder (separate surface).
-- Post flow has five steps (Compose, Audience, Email, Web, Review).
+- Post flow offers five named tabs (Compose, Audience, Email, Web, Review); direct tab navigation allows jumping to Review without visiting each tab.
 
 ## Insight lines
 - Scheduled post reverts to draft silently if audience has no active subscribers at send time | publish | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/41483954973207-Troubleshooting-post-publishing-scheduling-and-delivery-issues | high

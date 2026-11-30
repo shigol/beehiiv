@@ -1,0 +1,779 @@
+{
+  "source": "archive/raw/revenue/sitemap-urls-2026-11-27.txt",
+  "sha256": "48f356b2dc725f5b41faf4087374aacef981e7350c300404c4e922bc5f0232f0",
+  "read_original_lines": [
+    1,
+    563
+  ],
+  "remaining_unique_lines": [
+    {
+      "first_line": 6235,
+      "url": "https://www.beehiiv.com/partners/david-utke"
+    },
+    {
+      "first_line": 6236,
+      "url": "https://www.beehiiv.com/partners/important-not-important"
+    },
+    {
+      "first_line": 6237,
+      "url": "https://www.beehiiv.com/partners/storyarb"
+    },
+    {
+      "first_line": 6238,
+      "url": "https://www.beehiiv.com/partners/agent-impact-group"
+    },
+    {
+      "first_line": 6239,
+      "url": "https://www.beehiiv.com/partners/noseyaf"
+    },
+    {
+      "first_line": 6240,
+      "url": "https://www.beehiiv.com/partners/323-media-group"
+    },
+    {
+      "first_line": 6241,
+      "url": "https://www.beehiiv.com/partners/creator-logic"
+    },
+    {
+      "first_line": 6242,
+      "url": "https://www.beehiiv.com/partners/incognito"
+    },
+    {
+      "first_line": 6243,
+      "url": "https://www.beehiiv.com/partners/videonest"
+    },
+    {
+      "first_line": 6244,
+      "url": "https://www.beehiiv.com/partners/professional-helpers"
+    },
+    {
+      "first_line": 6245,
+      "url": "https://www.beehiiv.com/partners/creator-science"
+    },
+    {
+      "first_line": 6246,
+      "url": "https://www.beehiiv.com/partners/affordihome"
+    },
+    {
+      "first_line": 6247,
+      "url": "https://www.beehiiv.com/partners/the-profit-zone"
+    },
+    {
+      "first_line": 6248,
+      "url": "https://www.beehiiv.com/partners/grow-newsie"
+    },
+    {
+      "first_line": 6249,
+      "url": "https://www.beehiiv.com/partners/inspire.co"
+    },
+    {
+      "first_line": 6250,
+      "url": "https://www.beehiiv.com/partners/creator-suite"
+    },
+    {
+      "first_line": 6251,
+      "url": "https://www.beehiiv.com/partners/toolfolio"
+    },
+    {
+      "first_line": 6252,
+      "url": "https://www.beehiiv.com/partners/paris-love-affair"
+    },
+    {
+      "first_line": 6253,
+      "url": "https://www.beehiiv.com/partners/austin-perlmutter-md"
+    },
+    {
+      "first_line": 6254,
+      "url": "https://www.beehiiv.com/partners/bring-your-worth"
+    },
+    {
+      "first_line": 6255,
+      "url": "https://www.beehiiv.com/partners/content-banks"
+    },
+    {
+      "first_line": 6256,
+      "url": "https://www.beehiiv.com/partners/for-the-long-run"
+    },
+    {
+      "first_line": 6257,
+      "url": "https://www.beehiiv.com/partners/boardbit"
+    },
+    {
+      "first_line": 6258,
+      "url": "https://www.beehiiv.com/partners/samera-global"
+    },
+    {
+      "first_line": 6259,
+      "url": "https://www.beehiiv.com/partners/alex--books"
+    },
+    {
+      "first_line": 6260,
+      "url": "https://www.beehiiv.com/partners/the-mens-hope"
+    },
+    {
+      "first_line": 6261,
+      "url": "https://www.beehiiv.com/partners/wit-and-wire"
+    },
+    {
+      "first_line": 6262,
+      "url": "https://www.beehiiv.com/partners/the-newsletter-club"
+    },
+    {
+      "first_line": 6263,
+      "url": "https://www.beehiiv.com/partners/espresso-matutino"
+    },
+    {
+      "first_line": 6264,
+      "url": "https://www.beehiiv.com/partners/chatgpt-central"
+    },
+    {
+      "first_line": 6265,
+      "url": "https://www.beehiiv.com/partners/atozaitools"
+    },
+    {
+      "first_line": 6266,
+      "url": "https://www.beehiiv.com/partners/muritala-atoyebi"
+    },
+    {
+      "first_line": 6267,
+      "url": "https://www.beehiiv.com/partners/dan-koe"
+    },
+    {
+      "first_line": 6268,
+      "url": "https://www.beehiiv.com/partners/the-j-curve"
+    },
+    {
+      "first_line": 6269,
+      "url": "https://www.beehiiv.com/partners/thumb-financial-services"
+    },
+    {
+      "first_line": 6270,
+      "url": "https://www.beehiiv.com/partners/git-cute"
+    },
+    {
+      "first_line": 6271,
+      "url": "https://www.beehiiv.com/partners/thriveletter"
+    },
+    {
+      "first_line": 6272,
+      "url": "https://www.beehiiv.com/partners/amitsarda"
+    },
+    {
+      "first_line": 6273,
+      "url": "https://www.beehiiv.com/partners/inbox-income"
+    },
+    {
+      "first_line": 6274,
+      "url": "https://www.beehiiv.com/partners/guernsey-consulting-llc"
+    },
+    {
+      "first_line": 6275,
+      "url": "https://www.beehiiv.com/partners/dlvr-logistics"
+    },
+    {
+      "first_line": 6276,
+      "url": "https://www.beehiiv.com/partners/netter-news"
+    },
+    {
+      "first_line": 6277,
+      "url": "https://www.beehiiv.com/partners/inbox-collective"
+    },
+    {
+      "first_line": 6278,
+      "url": "https://www.beehiiv.com/partners/kristi-digital"
+    },
+    {
+      "first_line": 6279,
+      "url": "https://www.beehiiv.com/partners/alquimia-da-mente"
+    },
+    {
+      "first_line": 6280,
+      "url": "https://www.beehiiv.com/partners/ai-growth-hackerz"
+    },
+    {
+      "first_line": 6281,
+      "url": "https://www.beehiiv.com/partners/twister-hub-ai"
+    },
+    {
+      "first_line": 6282,
+      "url": "https://www.beehiiv.com/partners/digital-surfer"
+    },
+    {
+      "first_line": 6283,
+      "url": "https://www.beehiiv.com/partners/inagiffy"
+    },
+    {
+      "first_line": 6284,
+      "url": "https://www.beehiiv.com/partners/return-on-security"
+    },
+    {
+      "first_line": 6285,
+      "url": "https://www.beehiiv.com/partners/tailwind"
+    },
+    {
+      "first_line": 6286,
+      "url": "https://www.beehiiv.com/partners/digital-asset-investor"
+    },
+    {
+      "first_line": 6287,
+      "url": "https://www.beehiiv.com/partners/rankster"
+    },
+    {
+      "first_line": 6288,
+      "url": "https://www.beehiiv.com/partners/n8-ventures"
+    },
+    {
+      "first_line": 6289,
+      "url": "https://www.beehiiv.com/partners/female-startup-club"
+    },
+    {
+      "first_line": 6290,
+      "url": "https://www.beehiiv.com/partners/ms-beehiiv"
+    },
+    {
+      "first_line": 6291,
+      "url": "https://www.beehiiv.com/partners/gary-club"
+    },
+    {
+      "first_line": 6292,
+      "url": "https://www.beehiiv.com/partners/jidoka-pixels"
+    },
+    {
+      "first_line": 6293,
+      "url": "https://www.beehiiv.com/partners/brief"
+    },
+    {
+      "first_line": 6294,
+      "url": "https://www.beehiiv.com/partners/superpower-daily"
+    },
+    {
+      "first_line": 6295,
+      "url": "https://www.beehiiv.com/partners/finance-focus"
+    },
+    {
+      "first_line": 6296,
+      "url": "https://www.beehiiv.com/partners/marketing-max"
+    },
+    {
+      "first_line": 6297,
+      "url": "https://www.beehiiv.com/partners/marketing-island"
+    },
+    {
+      "first_line": 6298,
+      "url": "https://www.beehiiv.com/partners/nw-consultancy"
+    },
+    {
+      "first_line": 6299,
+      "url": "https://www.beehiiv.com/partners/evernomic"
+    },
+    {
+      "first_line": 6300,
+      "url": "https://www.beehiiv.com/partners/the-runway-ventures"
+    },
+    {
+      "first_line": 6301,
+      "url": "https://www.beehiiv.com/partners/kea-marketing-llc"
+    },
+    {
+      "first_line": 6302,
+      "url": "https://www.beehiiv.com/partners/hustlers-outpost"
+    },
+    {
+      "first_line": 6303,
+      "url": "https://www.beehiiv.com/partners/tinker-solution"
+    },
+    {
+      "first_line": 6304,
+      "url": "https://www.beehiiv.com/partners/got-sheet"
+    },
+    {
+      "first_line": 6305,
+      "url": "https://www.beehiiv.com/partners/squeeze-growth"
+    },
+    {
+      "first_line": 6306,
+      "url": "https://www.beehiiv.com/partners/bright-leads-media-inc"
+    },
+    {
+      "first_line": 6307,
+      "url": "https://www.beehiiv.com/partners/founderpass"
+    },
+    {
+      "first_line": 6308,
+      "url": "https://www.beehiiv.com/partners/marketer-milk"
+    },
+    {
+      "first_line": 6309,
+      "url": "https://www.beehiiv.com/partners/amply-insights"
+    },
+    {
+      "first_line": 6310,
+      "url": "https://www.beehiiv.com/partners/mago-das-newsletters"
+    },
+    {
+      "first_line": 6311,
+      "url": "https://www.beehiiv.com/partners/email-tool-tester"
+    },
+    {
+      "first_line": 6312,
+      "url": "https://www.beehiiv.com/partners/half-baked"
+    },
+    {
+      "first_line": 6313,
+      "url": "https://www.beehiiv.com/partners/tg"
+    },
+    {
+      "first_line": 6314,
+      "url": "https://www.beehiiv.com/partners/bootstrapped-giants"
+    },
+    {
+      "first_line": 6315,
+      "url": "https://www.beehiiv.com/features/webhooks"
+    },
+    {
+      "first_line": 6316,
+      "url": "https://www.beehiiv.com/features/social-integrations"
+    },
+    {
+      "first_line": 6317,
+      "url": "https://www.beehiiv.com/features/multi-pub-support"
+    },
+    {
+      "first_line": 6318,
+      "url": "https://www.beehiiv.com/features/rss-to-send"
+    },
+    {
+      "first_line": 6319,
+      "url": "https://www.beehiiv.com/features/collaboration"
+    },
+    {
+      "first_line": 6320,
+      "url": "https://www.beehiiv.com/features/newsletter-templates"
+    },
+    {
+      "first_line": 6321,
+      "url": "https://www.beehiiv.com/features/direct-sponsorships"
+    },
+    {
+      "first_line": 6322,
+      "url": "https://www.beehiiv.com/features/survey-forms"
+    },
+    {
+      "first_line": 6323,
+      "url": "https://www.beehiiv.com/features/segmentation"
+    },
+    {
+      "first_line": 6324,
+      "url": "https://www.beehiiv.com/features/api-and-integrations"
+    },
+    {
+      "first_line": 6325,
+      "url": "https://www.beehiiv.com/features/verified-clicks"
+    },
+    {
+      "first_line": 6326,
+      "url": "https://www.beehiiv.com/features/pop-ups-gating"
+    },
+    {
+      "first_line": 6327,
+      "url": "https://www.beehiiv.com/features/subscribe-forms"
+    },
+    {
+      "first_line": 6328,
+      "url": "https://www.beehiiv.com/features/audio-newsletter"
+    },
+    {
+      "first_line": 6329,
+      "url": "https://www.beehiiv.com/features/customization"
+    },
+    {
+      "first_line": 6330,
+      "url": "https://www.beehiiv.com/features/ab-testing"
+    },
+    {
+      "first_line": 6331,
+      "url": "https://www.beehiiv.com/features/analytics"
+    },
+    {
+      "first_line": 6332,
+      "url": "https://www.beehiiv.com/features/paid-subscriptions"
+    },
+    {
+      "first_line": 6333,
+      "url": "https://www.beehiiv.com/features/referral-program"
+    },
+    {
+      "first_line": 6334,
+      "url": "https://www.beehiiv.com/features/magic-links"
+    },
+    {
+      "first_line": 6335,
+      "url": "https://www.beehiiv.com/features/automations"
+    },
+    {
+      "first_line": 6336,
+      "url": "https://www.beehiiv.com/features/editor"
+    },
+    {
+      "first_line": 6337,
+      "url": "https://www.beehiiv.com/i-am-a/writer"
+    },
+    {
+      "first_line": 6338,
+      "url": "https://www.beehiiv.com/i-am-a/independent-journalist"
+    },
+    {
+      "first_line": 6339,
+      "url": "https://www.beehiiv.com/i-am-a/influencer"
+    },
+    {
+      "first_line": 6340,
+      "url": "https://www.beehiiv.com/i-am-a/founder"
+    },
+    {
+      "first_line": 6341,
+      "url": "https://www.beehiiv.com/i-am-a/publisher"
+    },
+    {
+      "first_line": 6342,
+      "url": "https://www.beehiiv.com/i-am-a/startup"
+    },
+    {
+      "first_line": 6343,
+      "url": "https://www.beehiiv.com/i-am-a/small-business"
+    },
+    {
+      "first_line": 6344,
+      "url": "https://www.beehiiv.com/i-am-a/newsroom"
+    },
+    {
+      "first_line": 6345,
+      "url": "https://www.beehiiv.com/i-want-to/engage-my-audience"
+    },
+    {
+      "first_line": 6346,
+      "url": "https://www.beehiiv.com/i-want-to/reach-more-customers"
+    },
+    {
+      "first_line": 6347,
+      "url": "https://www.beehiiv.com/i-want-to/connect-my-local-community"
+    },
+    {
+      "first_line": 6348,
+      "url": "https://www.beehiiv.com/i-want-to/influence-public-opinion"
+    },
+    {
+      "first_line": 6349,
+      "url": "https://www.beehiiv.com/i-want-to/build-a-media-brand"
+    },
+    {
+      "first_line": 6350,
+      "url": "https://www.beehiiv.com/case-studies/techcrunch"
+    },
+    {
+      "first_line": 6351,
+      "url": "https://www.beehiiv.com/case-studies/time"
+    },
+    {
+      "first_line": 6352,
+      "url": "https://www.beehiiv.com/case-studies/the-pivot"
+    },
+    {
+      "first_line": 6353,
+      "url": "https://www.beehiiv.com/case-studies/bagel-bots"
+    },
+    {
+      "first_line": 6354,
+      "url": "https://www.beehiiv.com/case-studies/resume-worded"
+    },
+    {
+      "first_line": 6355,
+      "url": "https://www.beehiiv.com/case-studies/inverse-cramer-"
+    },
+    {
+      "first_line": 6356,
+      "url": "https://www.beehiiv.com/case-studies/geekout-newsletter"
+    },
+    {
+      "first_line": 6357,
+      "url": "https://www.beehiiv.com/case-studies/milk-road"
+    },
+    {
+      "first_line": 6358,
+      "url": "https://www.beehiiv.com/case-studies/techpresso"
+    },
+    {
+      "first_line": 6359,
+      "url": "https://www.beehiiv.com/case-studies/cyber-corsairs-"
+    },
+    {
+      "first_line": 6360,
+      "url": "https://www.beehiiv.com/case-studies/la-raver"
+    },
+    {
+      "first_line": 6361,
+      "url": "https://www.beehiiv.com/case-studies/theres-an-ai-for-that"
+    },
+    {
+      "first_line": 6362,
+      "url": "https://www.beehiiv.com/case-studies/cyber-corsairs"
+    },
+    {
+      "first_line": 6363,
+      "url": "https://www.beehiiv.com/case-studies/saas-elite-academy"
+    },
+    {
+      "first_line": 6364,
+      "url": "https://www.beehiiv.com/case-studies/etf-focus"
+    },
+    {
+      "first_line": 6365,
+      "url": "https://www.beehiiv.com/case-studies/intercom"
+    },
+    {
+      "first_line": 6366,
+      "url": "https://www.beehiiv.com/case-studies/growth-daily"
+    },
+    {
+      "first_line": 6367,
+      "url": "https://www.beehiiv.com/case-studies/xembly"
+    },
+    {
+      "first_line": 6368,
+      "url": "https://www.beehiiv.com/case-studies/black-crow"
+    },
+    {
+      "first_line": 6369,
+      "url": "https://www.beehiiv.com/case-studies/joker-mag"
+    },
+    {
+      "first_line": 6370,
+      "url": "https://www.beehiiv.com/case-studies/last-money-in"
+    },
+    {
+      "first_line": 6371,
+      "url": "https://www.beehiiv.com/case-studies/niks-piks"
+    },
+    {
+      "first_line": 6372,
+      "url": "https://www.beehiiv.com/case-studies/office-chair-sports-"
+    },
+    {
+      "first_line": 6373,
+      "url": "https://www.beehiiv.com/case-studies/coastal-recruiting"
+    },
+    {
+      "first_line": 6374,
+      "url": "https://www.beehiiv.com/case-studies/the-pourover-"
+    },
+    {
+      "first_line": 6375,
+      "url": "https://www.beehiiv.com/case-studies/the-defi-report"
+    },
+    {
+      "first_line": 6376,
+      "url": "https://www.beehiiv.com/case-studies/artisan-ai"
+    },
+    {
+      "first_line": 6377,
+      "url": "https://www.beehiiv.com/case-studies/stack-influence"
+    },
+    {
+      "first_line": 6378,
+      "url": "https://www.beehiiv.com/case-studies/confluence-vc"
+    },
+    {
+      "first_line": 6379,
+      "url": "https://www.beehiiv.com/case-studies/extra-points"
+    },
+    {
+      "first_line": 6380,
+      "url": "https://www.beehiiv.com/case-studies/los-angeles-magazine"
+    },
+    {
+      "first_line": 6381,
+      "url": "https://www.beehiiv.com/case-studies/catskill-crew"
+    },
+    {
+      "first_line": 6382,
+      "url": "https://www.beehiiv.com/case-studies/vegan-tech-nomad"
+    },
+    {
+      "first_line": 6383,
+      "url": "https://www.beehiiv.com/case-studies/memelord-tech"
+    },
+    {
+      "first_line": 6384,
+      "url": "https://www.beehiiv.com/case-studies/product-monk"
+    },
+    {
+      "first_line": 6385,
+      "url": "https://www.beehiiv.com/case-studies/dan-koe"
+    },
+    {
+      "first_line": 6386,
+      "url": "https://www.beehiiv.com/case-studies/bogey-bois"
+    },
+    {
+      "first_line": 6387,
+      "url": "https://www.beehiiv.com/case-studies/pure-procurement"
+    },
+    {
+      "first_line": 6388,
+      "url": "https://www.beehiiv.com/case-studies/growth-catalyst-club"
+    },
+    {
+      "first_line": 6389,
+      "url": "https://www.beehiiv.com/case-studies/system-sunday"
+    },
+    {
+      "first_line": 6390,
+      "url": "https://www.beehiiv.com/case-studies/you-got-a-minute"
+    },
+    {
+      "first_line": 6391,
+      "url": "https://www.beehiiv.com/case-studies/martech-record"
+    },
+    {
+      "first_line": 6392,
+      "url": "https://www.beehiiv.com/case-studies/handmade-seller-magazine"
+    },
+    {
+      "first_line": 6393,
+      "url": "https://www.beehiiv.com/case-studies/girlboss"
+    },
+    {
+      "first_line": 6394,
+      "url": "https://www.beehiiv.com/case-studies/blockworks"
+    },
+    {
+      "first_line": 6395,
+      "url": "https://www.beehiiv.com/case-studies/adquick"
+    },
+    {
+      "first_line": 6396,
+      "url": "https://www.beehiiv.com/case-studies/agree"
+    },
+    {
+      "first_line": 6397,
+      "url": "https://www.beehiiv.com/case-studies/grit"
+    },
+    {
+      "first_line": 6398,
+      "url": "https://www.beehiiv.com/case-studies/soiree-by-pepper"
+    },
+    {
+      "first_line": 6399,
+      "url": "https://www.beehiiv.com/case-studies/mindstream"
+    },
+    {
+      "first_line": 6400,
+      "url": "https://www.beehiiv.com/case-studies/the-neuron"
+    },
+    {
+      "first_line": 6401,
+      "url": "https://www.beehiiv.com/case-studies/status-news"
+    },
+    {
+      "first_line": 6402,
+      "url": "https://www.beehiiv.com/experts/money-marketers"
+    },
+    {
+      "first_line": 6403,
+      "url": "https://www.beehiiv.com/experts/pistachio"
+    },
+    {
+      "first_line": 6404,
+      "url": "https://www.beehiiv.com/experts/matt-navarra-media"
+    },
+    {
+      "first_line": 6405,
+      "url": "https://www.beehiiv.com/experts/hmm-media"
+    },
+    {
+      "first_line": 6406,
+      "url": "https://www.beehiiv.com/experts/huntrs"
+    },
+    {
+      "first_line": 6407,
+      "url": "https://www.beehiiv.com/experts/adsora"
+    },
+    {
+      "first_line": 6408,
+      "url": "https://www.beehiiv.com/experts/maxs-team"
+    },
+    {
+      "first_line": 6409,
+      "url": "https://www.beehiiv.com/experts/thunderclap"
+    },
+    {
+      "first_line": 6410,
+      "url": "https://www.beehiiv.com/experts/amply-insights"
+    },
+    {
+      "first_line": 6411,
+      "url": "https://www.beehiiv.com/experts/kristi-digital"
+    },
+    {
+      "first_line": 6412,
+      "url": "https://www.beehiiv.com/experts/boardbit"
+    },
+    {
+      "first_line": 6413,
+      "url": "https://www.beehiiv.com/experts/news-makers"
+    },
+    {
+      "first_line": 6414,
+      "url": "https://www.beehiiv.com/experts/betterletter"
+    },
+    {
+      "first_line": 6415,
+      "url": "https://www.beehiiv.com/experts/growjoy"
+    },
+    {
+      "first_line": 6416,
+      "url": "https://www.beehiiv.com/experts/letter-operators"
+    },
+    {
+      "first_line": 6417,
+      "url": "https://www.beehiiv.com/experts/rare-days"
+    },
+    {
+      "first_line": 6418,
+      "url": "https://www.beehiiv.com/experts/athletiverse"
+    },
+    {
+      "first_line": 6419,
+      "url": "https://www.beehiiv.com/experts/boletin-growth"
+    },
+    {
+      "first_line": 6420,
+      "url": "https://www.beehiiv.com/experts/the-feed-media"
+    },
+    {
+      "first_line": 6421,
+      "url": "https://www.beehiiv.com/experts/tinker-solution"
+    },
+    {
+      "first_line": 6422,
+      "url": "https://www.beehiiv.com/experts/orbit-marketing"
+    },
+    {
+      "first_line": 6423,
+      "url": "https://www.beehiiv.com/experts/growletter"
+    },
+    {
+      "first_line": 6424,
+      "url": "https://www.beehiiv.com/experts/pixels"
+    },
+    {
+      "first_line": 6425,
+      "url": "https://www.beehiiv.com/tools/dmarc-report-analyzer"
+    }
+  ],
+  "counts": {
+    "total": 6425,
+    "unique": 545,
+    "remaining_unique": 191
+  }
+}

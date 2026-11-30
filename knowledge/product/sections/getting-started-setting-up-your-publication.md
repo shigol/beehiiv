@@ -205,7 +205,7 @@ First-post relevance:
 ## Google Search Console: Ownership verification and indexing setup for SEO
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/14493016904983-Google-Search-Console-Ownership-verification-and-indexing-setup-for-SEO) · [note](../articles/14493016904983-google-search-console-ownership-verification-and-indexing-setup-f.md) · updated 2026-10-26 · 7 images, images read
 
-Step-by-step for verifying a beehiiv site in Google Search Console via HTML tag and submitting sitemap.xml for indexing.
+Step-by-step for verifying a beehiiv site in Google Search Console via HTML tag and submitting sitemap.xml for indexing. Audit correction: HTML-tag verification requires a URL-prefix property; Domain properties require DNS. Submitting a sitemap does not guarantee indexing or a deadline. See the corrected note and its Google primary sources.
 
 First-post relevance:
 - None directly: optional SEO setup for web publications, relevant after posts exist.
@@ -219,7 +219,7 @@ Paid-plan feature that auto-sends a post on a daily/weekly/monthly cadence from 
 
 First-post relevance:
 - Paid-only and aimed at established cadence; not part of a first-post path.
-- Shows the standard publish path: five-step builder (Compose > Audience > Email > Web > Review) ending in a Schedule dialog where "Publish now" sits beside scheduling options.
+- Shows an example through the five named post tabs, ending at Review and a Schedule dialog with Publish now. The tabs can be selected directly; the example does not establish five required visits (Review guide 31813557023255).
 - Dialog surfaces a send-time suggestion (9:00 AM most engaged) in the schedule step.
 
 ## Changing the name, email username, or web URL of your publications

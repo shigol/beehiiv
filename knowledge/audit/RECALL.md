@@ -12,6 +12,8 @@ Updated 30 November 2026. This is a retrieval and reasoning checklist, not a sco
 | Does a beginner median of twelve explain non-publishers? | It describes eventual first senders, not those who never sent. | [Case audit](case-audit.md) |
 | Are five post tabs five mandatory steps? | No; direct Review navigation and destination-dependent tabs exist. | [Product audit](product-audit.md) |
 | Can Free users send a welcome email? | A standalone welcome email is different from paid multi-step automation. | [Product audit](product-audit.md) |
+| Does a completed and accepted import establish send readiness? | No. An archived row is both Completed and On hold. Check eligibility and the internal event definition. | [Visual findings](VISUAL-FINDINGS.md) |
+| Does a visible Schedule button establish that immediate publication is unavailable? | No. The documented next dialog offers Publish now. Current comprehension and behavior still need observation. | [Visual findings](VISUAL-FINDINGS.md) |
 | Is the trial unrestricted Pro? | No; it includes temporary capabilities with explicit exceptions. Actual entitlement at the case event is unknown. | [Product audit](product-audit.md) |
 | Did we observe the current empty-audience error? | No. It is documented; the live visit covered an existing dashboard and draft overview, not that error. | [Live observation](../product/onboarding/live-account-observation-20261130.md) |
 | Is no value possible before first newsletter publication? | No; a site, reader acquisition, lead magnet, import or commerce may provide value. | [Product audit](product-audit.md) |

@@ -7,7 +7,7 @@
 ## Key facts
 - Banner: holiday season (Oct-Jan) can lower opens/engagement even with unchanged practices; expected to normalize after.
 - Industry context: open-rate declines in 2025-2026; Gmail changed Promotions tab default sort to relevance in Sept 2025; Gmail open rates declining since early 2026 (hypothesis: less image prefetching, unconfirmed by Google); Apple MPP since Sept 2021 with prefetch changes from April 2024; Yahoo free storage cut from 1 TB to 20 GB in Aug 2025 (over-quota bounces); Microsoft rate-limiting event late Feb 2026; Gmail AI Inbox in beta (early April 2026, US only).
-- Article says opens are no longer a reliable engagement measure; click-to-open rate (CTOR) is a better signal; opens down with CTOR stable suggests engaged audience is fine.
+- Opens are noisy. The article overstates what CTOR proves: because its denominator is opens, stable CTOR with falling opens can accompany falling clicks. Compare absolute counts, verified clicks per delivered recipient and downstream outcomes; stable CTOR alone does not establish healthy engagement.
 - Check trend: Newsletter > Posts report > date scope > "Email Performance by Date" chart; look at last 60-90 days. Pattern A = sudden/one send; Pattern B = gradual.
 - Provider diagnosis: Newsletter > open a published post > Performance tab > "Mailbox Visibility" table (per provider). Single send is a concern if 10+ points below 90-day average.
 - Pattern A causes (8): subject line/preview text; segment/list composition; spam placement; link reputation; authentication/domain setup; spike in bounces/complaints/unsubscribes; send timing; internal beehiiv infrastructure.
@@ -19,7 +19,7 @@
 - Timing: effect is typically a few percentage points; avoid exact hour/half-hour sends; time zone-based delivery option exists; status page and "Ask beehiiv" (left panel) / Help page for support tickets.
 - Pattern B causes (5): audience aging; acquisition sources; content/frequency drift (daily sending speeds fatigue); inactive subscribers accumulating; per-subscriber inbox personalization.
 - Subscribers report: Subscribers > Subscribers report > Performance tab (Opens by Acquisition Source) and Cohort Analysis tab. Co-registration/partner lists are "not allowed on beehiiv".
-- Suppression: hard bounces, spam complaints, unsubscribes are suppressed automatically, repeated soft bounces suppressed if persistent; merely inactive subscribers are not suppressed automatically.
+- Suppression qualification: the dedicated guide39295580451095 separates subscription Inactive status from send-time suppression. Unsubscribes become Inactive; suppression can retain an Active status. Spam complaints trigger both. Mere non-engagement does not automatically suppress an address.
 - Recommended list health: Automations re-engagement flow for ~90 days inactivity (no opens or clicks), suppress/remove non-responders after 7-14 days.
 
 ## What the images add
@@ -31,6 +31,9 @@
 - img06: Subscribers report tabs (Overview, Performance, Performance by Source Table, Cohort Analysis, CTR Cohort Analysis), filters Channel/Source/Medium and UTM Campaign; Open Rate gauge and Opens by Acquisition Source donut.
 - img07 / img09: Cohort Analysis heatmap "% Active Over Time" by monthly cohort (months 0-16); "Active" = at least one open or click without unsubscribing in the month; example cohorts peak at month 1 (about 54-60%) and decay to about 25-30% by month 12-16.
 - img11: Automations "Quick start templates" gallery (e.g., Complete survey reminder 3 nodes, Lead magnet automation, Paid subscription reminder automation, Partner moneymaker, Re-engagement automation flow (90 day inactivity) 10+ nodes).
+
+## Audit qualification (2026-11-30)
+- Gmail prefetch-change explanation is expressly unconfirmed. Provider-domain reporting does not identify every Apple Mail client: an Apple Mail user can have a Gmail address. Holiday recovery, minute-offset sending advantages and threshold recommendations are advice without causal evidence here. Seed inboxes do not represent all recipients. Source: [full archived diagnostic](../../../archive/raw/product/articles/38340775067415/article.md).
 
 ## First-post relevance
 - None directly; this is a post-send diagnostic for existing senders.

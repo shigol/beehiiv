@@ -21,6 +21,9 @@
 - Step tooltip may show "X completed this step and Y completed a previous version".
 - Branches (True/false, Multi-split, Random cohort) reconnect at shared exit; Exit automation node ends a path.
 
+## Audit qualification (2026-11-30)
+- **Newer captured source (2026-11-27):** Deactivate on a trigger stops new entry. By default existing journeys continue; checking “Remove subscribers who entered this flow through this trigger” removes those entrants immediately. Deactivating the only trigger deactivates the automation; reactivation is supported. This added section qualifies any broad statement that deactivation automatically halts every active journey. The November25 raw article is preserved; evidence is article18743686099991 in [November27 API capture](../../../archive/raw/product/zendesk-api/articles-2026-11-27.json), full body read in this audit.
+
 ## First-post relevance
 - None directly; welcome-email template relates to new-subscriber experience, not publishing.
 - Paid-plan gated and plan-limited live automation count.

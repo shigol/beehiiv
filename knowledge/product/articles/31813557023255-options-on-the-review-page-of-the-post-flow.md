@@ -40,7 +40,7 @@
 ## First-post relevance
 - Publishing requires valid settings for the selected destination, not a visit to every tab. This article explicitly permits jumping directly to Review; it does not establish that every validation message appears only at publish time.
 - Schedule modal defaults to "Schedule for later" with a prefilled future time (about a day out in the example), so immediate publish requires switching to "Publish now" tab; the primary button is labeled "Schedule", not "Publish".
-- A brand-new publication with no active subscribers cannot publish with an email audience (blocked with error); user must add subscribers or uncheck all email audience options to publish web-only. A new user's own subscriber state is a likely trigger.
+- A brand-new publication with no active subscribers cannot publish with an email audience (blocked with error); user must add subscribers or uncheck all email audience options to publish web-only. A new user's own subscriber state is an untested possible trigger, not observed prevalence.
 - Test email is optional and framed as best practice; separate from publishing.
 - Many optional controls exist (A/B test, SEO, gating, audio, style template); defaults can avoid deliberate decisions. Their presence does not establish mandatory effort. Desktop-oriented UI is shown; mobile is not addressed.
 - Posts can silently revert to draft (email-only, scheduled, empty audience at send time) or be published web-only.

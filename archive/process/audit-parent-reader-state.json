@@ -1,0 +1,1728 @@
+{
+  "scope": "Parent owns numeric positions226\u2013400, excluding original product-agent full reads; exact files below. Product agent owns first225. No images implied.",
+  "files": [
+    {
+      "path": "archive/raw/product/articles/41831000051735/article.md",
+      "sha256": "bbc31916c630d10a64e6dbb72b8c559e58ca8528f1ed6891540f35fb6bbad8a5",
+      "chars": 8480,
+      "read_chars": 8480
+    },
+    {
+      "path": "archive/raw/product/articles/42003886926615/article.md",
+      "sha256": "86a502d06bd5d50ae85fee5f52c9bea535f33d99507fcd3bc526f2ee9c8ede53",
+      "chars": 2443,
+      "read_chars": 2443
+    },
+    {
+      "path": "archive/raw/product/articles/42004040641047/article.md",
+      "sha256": "3ea61ca4a8cb3b19a14f671cd8a9d8efe47fcfd35cfbea54663e92f9819ebd61",
+      "chars": 2801,
+      "read_chars": 2801
+    },
+    {
+      "path": "archive/raw/product/articles/42004182494103/article.md",
+      "sha256": "f9f74c107edf57f6ac4b1a88a3380efa05af5c6e9f22cfd8cbf2218498edbaab",
+      "chars": 3784,
+      "read_chars": 3784
+    },
+    {
+      "path": "archive/raw/product/articles/42004299269655/article.md",
+      "sha256": "27df46338930dbfebeff40662f1974a032f7311f1f5798f956f997d96e0c596e",
+      "chars": 4682,
+      "read_chars": 4682
+    },
+    {
+      "path": "archive/raw/product/articles/42004420712599/article.md",
+      "sha256": "678114ccfa8bc13303bf8876c15bdfcd86b34c5e7aec2f11a4a2efd88f3740cd",
+      "chars": 2392,
+      "read_chars": 2392
+    },
+    {
+      "path": "archive/raw/product/articles/42004510561559/article.md",
+      "sha256": "9386fd500dfb8982d71d4686e261bc33c65bb282390a7249d4e83941bb61fcaf",
+      "chars": 4010,
+      "read_chars": 4010
+    },
+    {
+      "path": "archive/raw/product/articles/42004606759063/article.md",
+      "sha256": "03b1bfa06f5e968235296297f56b354d512e0bdf972b2e3fa34e51eec7aebeba",
+      "chars": 2201,
+      "read_chars": 2201
+    },
+    {
+      "path": "archive/raw/product/articles/42004691583895/article.md",
+      "sha256": "6011d0678d1ad2e390b8bd6a10b5c1ab50883be06eabe908fd4848b3c40f4f64",
+      "chars": 3302,
+      "read_chars": 3302
+    },
+    {
+      "path": "archive/raw/product/articles/42004871280151/article.md",
+      "sha256": "187e080308c799ab69397235b6d185f334ea0ecb38cb49b37630e1996bd956d3",
+      "chars": 6415,
+      "read_chars": 6415
+    },
+    {
+      "path": "archive/raw/product/articles/42005010539671/article.md",
+      "sha256": "b0207e7c157edeb3459f48ac1f38aa69982f967acb7c7e65cd12085d8e46896b",
+      "chars": 4387,
+      "read_chars": 4387
+    },
+    {
+      "path": "archive/raw/product/articles/42005029467415/article.md",
+      "sha256": "43693082d424e615e2018c3be6f5a22b2e0a7f19b4c5f5732b2005497ed2c903",
+      "chars": 1340,
+      "read_chars": 1340
+    },
+    {
+      "path": "archive/raw/product/articles/42005182999959/article.md",
+      "sha256": "9a02d94e6db8130ceff19dc6a7c7d96b24bc6e9de3bb9565ca565de6d7980612",
+      "chars": 2975,
+      "read_chars": 2975
+    },
+    {
+      "path": "archive/raw/product/articles/42005224287511/article.md",
+      "sha256": "ebb547e0ba654efaeff00c32e288fb0e89052b0565dc8977ed4b5ff37bb88cc1",
+      "chars": 3152,
+      "read_chars": 3152
+    },
+    {
+      "path": "archive/raw/product/articles/42005346689175/article.md",
+      "sha256": "edadc6be666fa6b41fe5a705822cb92a337e0d83a9292b3dd248bfd48ae1b2c0",
+      "chars": 5937,
+      "read_chars": 5937
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/article.md",
+      "sha256": "209959f5fdcadbdecce7dfa4c871b56d550e5bd369a46073e54f1f14503aabb1",
+      "chars": 4375,
+      "read_chars": 4375
+    },
+    {
+      "path": "archive/raw/product/articles/42005816196375/article.md",
+      "sha256": "cc63bb17d2d9d01b5dba2c3da56ec1df2e2f4a542b1d74c3cdc765404a241691",
+      "chars": 5233,
+      "read_chars": 5233
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/article.md",
+      "sha256": "7fab44b93759bc0fd83b05044a9658edb990576f64ae0b3fcc51fe8c12d1a9d2",
+      "chars": 4073,
+      "read_chars": 4073
+    },
+    {
+      "path": "archive/raw/product/articles/42006151112983/article.md",
+      "sha256": "a92941088440f69af7925cff4b304c722ae52e04b60aa9bac3893c4257b9930b",
+      "chars": 4831,
+      "read_chars": 4831
+    },
+    {
+      "path": "archive/raw/product/articles/42006422726423/article.md",
+      "sha256": "2e287ef2e549cd8dc70f4d3d9fc6a0796d9cc4039b251c66a414e000405bcb3e",
+      "chars": 3799,
+      "read_chars": 3799
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/article.md",
+      "sha256": "9157ec11fdbafd825e6b64bef00482091f19ee59cab2ec122a7e7c4605ac7699",
+      "chars": 3863,
+      "read_chars": 3863
+    },
+    {
+      "path": "archive/raw/product/articles/42007397825687/article.md",
+      "sha256": "8944109db29400ecdcc209e975d01017ccf5be348c20407c8bc4ee18497af738",
+      "chars": 4482,
+      "read_chars": 4482
+    },
+    {
+      "path": "archive/raw/product/articles/42007435101847/article.md",
+      "sha256": "5d1d09b9b138a2079b1a402ab61ff7e808ee9debdb483d82e7357bed468a0bd8",
+      "chars": 4048,
+      "read_chars": 4048
+    },
+    {
+      "path": "archive/raw/product/articles/42007566162455/article.md",
+      "sha256": "4e60cae573a2f4f2e3661dca32e767d6ebb51f2079c7076d12980927b36a2c6e",
+      "chars": 6747,
+      "read_chars": 6747
+    },
+    {
+      "path": "archive/raw/product/articles/42007648642711/article.md",
+      "sha256": "f7512915917958e03bd816e0d64bc1f3197b20fc5906fb95a0ee5579ee445282",
+      "chars": 3715,
+      "read_chars": 3715
+    },
+    {
+      "path": "archive/raw/product/articles/42122854137623/article.md",
+      "sha256": "0fcb85a3caaea5fc5d81d8d599487e123262df684bf10ce3ece7867c0be986cf",
+      "chars": 1501,
+      "read_chars": 1501
+    },
+    {
+      "path": "archive/raw/product/articles/42124191055767/article.md",
+      "sha256": "aee94db301ea34d054f3c5fbf5afecaabd04e3b724fd030ade3bef0d98322c5e",
+      "chars": 7563,
+      "read_chars": 7563
+    },
+    {
+      "path": "archive/raw/product/articles/42149280990487/article.md",
+      "sha256": "305cca76ec58b4508f5b7509770c21a39e955e23d6958856f92894b6fd587c7e",
+      "chars": 5059,
+      "read_chars": 5059
+    },
+    {
+      "path": "archive/raw/product/articles/42173459757335/article.md",
+      "sha256": "301c5f8c8905728d4300c4a5ad078f89d4bd2eb2763ee3f18113c1d113d329b3",
+      "chars": 3807,
+      "read_chars": 3807
+    },
+    {
+      "path": "archive/raw/product/articles/42180160539031/article.md",
+      "sha256": "85a1f2c85149856de84449f924ace21124833b1dde5877c04f547b79f4cb3ad7",
+      "chars": 10807,
+      "read_chars": 10807
+    },
+    {
+      "path": "archive/raw/product/articles/42195302110999/article.md",
+      "sha256": "3a6f3d2f03ecfcc1906ad0fa219ee6bb4f469c691bb24fb2ab0790d7e7502fcb",
+      "chars": 11485,
+      "read_chars": 11485
+    },
+    {
+      "path": "archive/raw/product/articles/42204535962903/article.md",
+      "sha256": "eed8cf6652113da7f45fd542ed94d79e6e39a2e0def31fccc5e9fa84ba284670",
+      "chars": 1679,
+      "read_chars": 1679
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/article.md",
+      "sha256": "cab1417f4e412c687c0d4726a33635c2d12a546c070f560e812ffaef4d4da89d",
+      "chars": 7849,
+      "read_chars": 7849
+    },
+    {
+      "path": "archive/raw/product/articles/42344117081879/article.md",
+      "sha256": "d8bf642d6576020030a18a2c8252d3fe2f086d30c7240e3ad88ebf70ce660c79",
+      "chars": 2560,
+      "read_chars": 2560
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/article.md",
+      "sha256": "5d929b61345209aed339ac39f8bddd0d31524b7c8a6aa487ff43cb7ebf6f3b14",
+      "chars": 22693,
+      "read_chars": 22693
+    },
+    {
+      "path": "archive/raw/product/articles/42467939217431/article.md",
+      "sha256": "2cc6090a8dfb5230c489f6f27244cbacb4a739168978964a216bbea31ad82b90",
+      "chars": 7042,
+      "read_chars": 7042
+    },
+    {
+      "path": "archive/raw/product/articles/42474558039063/article.md",
+      "sha256": "7b19b02da531567eacddae55def6f82404c07b32532a534c0466271d612755b4",
+      "chars": 5620,
+      "read_chars": 5620
+    },
+    {
+      "path": "archive/raw/product/articles/42502679884055/article.md",
+      "sha256": "ea4f2ee4e9c1b9dd12075aa410960a3671943d388f5050acd31a78c5d6edef8b",
+      "chars": 3170,
+      "read_chars": 3170
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/article.md",
+      "sha256": "cfc160fff19a5d06affadddcab26ceb7008ce0859cd247e47b5ff661f8e5caca",
+      "chars": 13361,
+      "read_chars": 13361
+    },
+    {
+      "path": "archive/raw/product/articles/42558549114391/article.md",
+      "sha256": "acd39f2a444bc02f2de78ec39521770275f7a8ef6177128bd046251275906f26",
+      "chars": 3869,
+      "read_chars": 3869
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/article.md",
+      "sha256": "e05bd2e64d8830b103fa563291d820e876c2d778293391f69dadd2a079c1cdf8",
+      "chars": 7831,
+      "read_chars": 7831
+    },
+    {
+      "path": "archive/raw/product/articles/42646485452439/article.md",
+      "sha256": "51b8ec58d28409d3b12a876ced6e2923aba1ad4febf0e45634edcbc416e1c6b6",
+      "chars": 1849,
+      "read_chars": 1849
+    },
+    {
+      "path": "archive/raw/product/articles/42647731208087/article.md",
+      "sha256": "e7cf73ab4112b06b0206723907f074e3943a058b8b7663aeefa5f75db2b8f657",
+      "chars": 5277,
+      "read_chars": 5277
+    },
+    {
+      "path": "archive/raw/product/articles/42663280520727/article.md",
+      "sha256": "1f494e035e0aead9397d61d9a7cfcbd90a09af885c4ad5bd424f8e527ae13865",
+      "chars": 7881,
+      "read_chars": 7881
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/article.md",
+      "sha256": "371ef98c2b57a9aa35a29fdf92a92c3f376e04c64b451d6daaa9eceab6fcf80a",
+      "chars": 13713,
+      "read_chars": 13713
+    },
+    {
+      "path": "archive/raw/product/articles/42678979487895/article.md",
+      "sha256": "0beb86887b54b63517a6e33b9f04a3d609302aeb98d8a81ea26ab8243f04daa8",
+      "chars": 6416,
+      "read_chars": 6416
+    },
+    {
+      "path": "archive/raw/product/articles/42697106347927/article.md",
+      "sha256": "fa0d6a8e7e8413c2c5581ea49e8a80ae42272e3aff0c57a9b727b50e057cba20",
+      "chars": 11557,
+      "read_chars": 11557
+    },
+    {
+      "path": "archive/raw/product/articles/42699429776279/article.md",
+      "sha256": "24f5f1cc557194e25e328076a57856cb7497fb4b8cb673052d5eb8e3aff1a97f",
+      "chars": 8740,
+      "read_chars": 8740
+    },
+    {
+      "path": "archive/raw/product/articles/42701649665559/article.md",
+      "sha256": "b98c9877994f53166fb92a487d9befbf662a39c62a6810c614e427d30fecf7d1",
+      "chars": 3829,
+      "read_chars": 3829
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/article.md",
+      "sha256": "167b769c7590f2a34e65e5c0d7f4f07aabbc19f8d03e54a4b66253b540dcd998",
+      "chars": 3327,
+      "read_chars": 3327
+    },
+    {
+      "path": "archive/raw/product/articles/42790920097175/article.md",
+      "sha256": "c6065369458c386b976f4dc63d3c173cf1ebfd7ac7df1f3bb05d9ec5713741f1",
+      "chars": 1657,
+      "read_chars": 1657
+    },
+    {
+      "path": "archive/raw/product/articles/42869197607703/article.md",
+      "sha256": "3fcee02bbf9bd4780fd421e73607d28e7c9e6e92411162eb546d0438974a8c4d",
+      "chars": 9712,
+      "read_chars": 9712
+    },
+    {
+      "path": "archive/raw/product/articles/42878216886295/article.md",
+      "sha256": "5f8e1a0fae9cfc3e768215d074a45e216c72ffc9565911dff9efbbfe2a4858c0",
+      "chars": 5929,
+      "read_chars": 5929
+    },
+    {
+      "path": "archive/raw/product/articles/42878545567767/article.md",
+      "sha256": "6a7b2a58e60bf7df8b048e29ff976d8dd2ea7fc93a34dd822e6b4e90234453c1",
+      "chars": 3358,
+      "read_chars": 3358
+    },
+    {
+      "path": "archive/raw/product/articles/43020992553367/article.md",
+      "sha256": "16a3666bec63b415a48f67188519211e4d0ea86fd7d77e6d01c3b392e6a1bf40",
+      "chars": 2035,
+      "read_chars": 2035
+    },
+    {
+      "path": "archive/raw/product/articles/43022010674967/article.md",
+      "sha256": "78227b19682182ca82bc71ba0e2c80e4aa4ec4707f7da6ab11cc9e28c97ffa35",
+      "chars": 2215,
+      "read_chars": 2215
+    },
+    {
+      "path": "archive/raw/product/articles/43027088988311/article.md",
+      "sha256": "541d2eef83c5ccf4bc21e3bdba329f897472f9f2f3affeb30210eda1534a71d9",
+      "chars": 4720,
+      "read_chars": 4720
+    },
+    {
+      "path": "archive/raw/product/articles/43027355475095/article.md",
+      "sha256": "34c74bc94cdd8fbb3787b3b56a828dad8a36e6ba6d5dba1e5992680aa0ea1e21",
+      "chars": 4115,
+      "read_chars": 4115
+    },
+    {
+      "path": "archive/raw/product/articles/43128969835543/article.md",
+      "sha256": "dc8bbc70615dfebd385e28881ff28011f430c68ee1d76ffdefedb0d13727f384",
+      "chars": 9189,
+      "read_chars": 9189
+    },
+    {
+      "path": "archive/raw/product/articles/43134706882583/article.md",
+      "sha256": "83d6edae20d2e1010c2de48e346129122a93662b54638e67ce4d80bbede38bdd",
+      "chars": 3096,
+      "read_chars": 3096
+    },
+    {
+      "path": "archive/raw/product/articles/43563061266199/article.md",
+      "sha256": "decda443ca0122d3dfeb318b01dad989b7b6dce4bd70a205aedcd734bc237c7d",
+      "chars": 2920,
+      "read_chars": 2920
+    },
+    {
+      "path": "archive/raw/product/articles/43563179507991/article.md",
+      "sha256": "4988f3a2cc4f7522a04004e3ee2c2c0a358219e3db23debdfc2f2963d8cc1ce9",
+      "chars": 2094,
+      "read_chars": 2094
+    },
+    {
+      "path": "archive/raw/product/articles/43563294633751/article.md",
+      "sha256": "2e8aeb6ea297041b40d148969f8cce57c8bf3d988cc2b2268699da5886be9e19",
+      "chars": 3673,
+      "read_chars": 3673
+    },
+    {
+      "path": "archive/raw/product/articles/43563452813207/article.md",
+      "sha256": "7d3074823b77f534274e933b0acdf9cb3f11cc5f5ad371f945061791f29a8119",
+      "chars": 3878,
+      "read_chars": 3878
+    },
+    {
+      "path": "archive/raw/product/articles/43660494817431/article.md",
+      "sha256": "634d4275ea1baa30e58d19ec5f6b93aead0c2e94373529b0d43e2fda8f7c62ad",
+      "chars": 3096,
+      "read_chars": 3096
+    },
+    {
+      "path": "archive/raw/product/articles/43660586677911/article.md",
+      "sha256": "defb72d696d9fc5b37fc02d0520845289ea624da2c5ff805f550697cea901bf8",
+      "chars": 2215,
+      "read_chars": 2215
+    },
+    {
+      "path": "archive/raw/product/articles/43660674586007/article.md",
+      "sha256": "8fb76f9c86da7bf014124594db3d3ec14b15eadb0792e0e1f7490cc05d2c18a7",
+      "chars": 3066,
+      "read_chars": 3066
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/article.md",
+      "sha256": "1fd9cec2ad1eb89e08a3c9401b1e715e69be08968022320f14733478a4ed9b78",
+      "chars": 3725,
+      "read_chars": 3725
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/article.md",
+      "sha256": "669a961b7f8f4b1dd5eaaaf42521000f68c6ecc31c1c66e9bf1bd724a9bdd2b2",
+      "chars": 6427,
+      "read_chars": 6427
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/article.md",
+      "sha256": "934aa351550213b71d47de5a2c37cfb0b38c5a97725ad91845b2a0bd437ea450",
+      "chars": 5016,
+      "read_chars": 5016
+    },
+    {
+      "path": "archive/raw/product/articles/43688287176727/article.md",
+      "sha256": "041932f86c68d1cd1e1d1c61dbd3bef5e97c09b2f34b7cf5f26918f54cc18bb3",
+      "chars": 4545,
+      "read_chars": 4545
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/article.md",
+      "sha256": "ed3c0a1eaacc7d6ccf54fc334d08976ead09fc520acbd33a1591b3c7fb3875d6",
+      "chars": 5436,
+      "read_chars": 5436
+    },
+    {
+      "path": "archive/raw/product/articles/43764493955991/article.md",
+      "sha256": "bc8ec63e9317b4416aeb62f0184bc8b7e7aca00d435e8e80d7bf2773f1dbc4a6",
+      "chars": 5085,
+      "read_chars": 5085
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/article.md",
+      "sha256": "e2be162cf25285b0164a6e50d2fe130b1e46c100c82d3e7fab2246772c0564d9",
+      "chars": 9399,
+      "read_chars": 9399
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/article.md",
+      "sha256": "3cad116dcc9919f9138c84ba57f0702b3da8fbe688997197bcdd897f399b6ec0",
+      "chars": 4982,
+      "read_chars": 4982
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/article.md",
+      "sha256": "74aea4b2096cdeb910916905a3cd16fe39b3bb64018e5e5890d307cafa26dcf6",
+      "chars": 5585,
+      "read_chars": 5585
+    },
+    {
+      "path": "archive/raw/product/articles/44453212205207/article.md",
+      "sha256": "d51b21f5ec39526050221e6f7d960313ff7e259621086762863dea7e2a19ce03",
+      "chars": 4936,
+      "read_chars": 4936
+    },
+    {
+      "path": "archive/raw/product/articles/44462073512471/article.md",
+      "sha256": "6955b8011101e2b3e34483bd130005fee46385ea1a7e660471966297bef3a01a",
+      "chars": 7611,
+      "read_chars": 7611
+    },
+    {
+      "path": "archive/raw/product/articles/44462426905879/article.md",
+      "sha256": "d6df983c3c701a3304cb0660acaefcb2c9e5dfc2584d7045d88f8f51f09dbc1d",
+      "chars": 5451,
+      "read_chars": 5451
+    },
+    {
+      "path": "archive/raw/product/articles/44473069442455/article.md",
+      "sha256": "853bf01d36e9b3cc60398b9fe7276e6b0c46429031f6cbab784d204fb992d626",
+      "chars": 3055,
+      "read_chars": 3055
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/article.md",
+      "sha256": "f6cc70b79520b3954c9c2ad011c9822f80c20f09a343bf4589f1f46ff66fe92f",
+      "chars": 4278,
+      "read_chars": 4278
+    },
+    {
+      "path": "archive/raw/product/articles/44479745846295/article.md",
+      "sha256": "a5a2a15b2aa4381e3c4ab24470527c3555f25074395acf609a8bbde210cb83bc",
+      "chars": 2868,
+      "read_chars": 2868
+    },
+    {
+      "path": "archive/raw/product/articles/44480287118103/article.md",
+      "sha256": "ae2ac2527dae9f8428529caa598a13bb7c404993ad582f030d2f03bff0eed2dc",
+      "chars": 12111,
+      "read_chars": 12111
+    },
+    {
+      "path": "archive/raw/product/articles/44480731320983/article.md",
+      "sha256": "9afae5a2afd746ad505db6d57d7a84b94094e7bb90ae540c1affd8092c3ecd33",
+      "chars": 2341,
+      "read_chars": 2341
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/article.md",
+      "sha256": "843e903644ab0a5490f6c5f8d057a568b2214669796ef0d287f778d766f96d39",
+      "chars": 5214,
+      "read_chars": 5214
+    },
+    {
+      "path": "archive/raw/product/articles/44481899429783/article.md",
+      "sha256": "eec28211f8b5ce076ba26fe12698a30617c88016aea81d28124646b42a93fa4c",
+      "chars": 1987,
+      "read_chars": 1987
+    },
+    {
+      "path": "archive/raw/product/articles/44483722019735/article.md",
+      "sha256": "e0e590d34e85b0fa27c9d6d0d13d706810ab3db4ac6c65b1199958bfdc88af60",
+      "chars": 5379,
+      "read_chars": 5379
+    },
+    {
+      "path": "archive/raw/product/articles/44483858408599/article.md",
+      "sha256": "e7c66006dc8a4505d8ceb6943622a893b50ed0a68a5867f67435a6ec35f49824",
+      "chars": 2319,
+      "read_chars": 2319
+    },
+    {
+      "path": "archive/raw/product/articles/44557610680343/article.md",
+      "sha256": "59e354febe133a4980e90c64f849e5526f94b50d161720b9083ccca0fd114a6e",
+      "chars": 4639,
+      "read_chars": 4639
+    },
+    {
+      "path": "archive/raw/product/articles/44558344200983/article.md",
+      "sha256": "e89e0e54ca7a4c22a45f94dcd9e58f55c69d459fb6b4df0ec175f61e13cb636f",
+      "chars": 4573,
+      "read_chars": 4573
+    },
+    {
+      "path": "archive/raw/product/articles/44558783432087/article.md",
+      "sha256": "17994743c6bd178533a6cee84142d5bc1b137c1570f5a29468168629aeb09ad2",
+      "chars": 4232,
+      "read_chars": 4232
+    },
+    {
+      "path": "archive/raw/product/articles/44561589880599/article.md",
+      "sha256": "5b35a3cbdddb84bae7b0105983a31344928529aef57f6188d97ac7e0433f7159",
+      "chars": 3584,
+      "read_chars": 3584
+    },
+    {
+      "path": "archive/raw/product/articles/44563882345239/article.md",
+      "sha256": "bcd8bfceb4b0c877e95702b8dfd4901312d78d1fd7d9d0769ae75baa5e22dc91",
+      "chars": 2929,
+      "read_chars": 2929
+    },
+    {
+      "path": "archive/raw/product/articles/44618634272535/article.md",
+      "sha256": "33d47adbc93ae8a1b92145422a8687fa2e11e04efee04ee43283877c4830086d",
+      "chars": 6251,
+      "read_chars": 6251
+    },
+    {
+      "path": "archive/raw/product/articles/44959370234519/article.md",
+      "sha256": "c48c9b83c6c1a533ece6d99e8ed37cda963fae624b444212a5b4ef9e5a67924d",
+      "chars": 3011,
+      "read_chars": 3011
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/article.md",
+      "sha256": "3482f226b00f4c197f13dd1061e9476f382de01de602812782faada20b0bcc30",
+      "chars": 10413,
+      "read_chars": 10413
+    },
+    {
+      "path": "archive/raw/product/articles/44993555085719/article.md",
+      "sha256": "7d90998f84ddf6e06fe93b4a772b64b8e002b5b9cd5d481f0515be3fca060280",
+      "chars": 4922,
+      "read_chars": 4922
+    },
+    {
+      "path": "archive/raw/product/articles/45016256127383/article.md",
+      "sha256": "d3f012d3d6b30e951d4cdb686e45b4bfe4fb03d609072a9799d8c9aa01274038",
+      "chars": 7269,
+      "read_chars": 7269
+    },
+    {
+      "path": "archive/raw/product/articles/45125402323735/article.md",
+      "sha256": "c53db5b4b5e5effae0b96aeb84d9bdf4ad2831f05c1c4d20aa523b6649d92310",
+      "chars": 6835,
+      "read_chars": 6835
+    },
+    {
+      "path": "archive/raw/product/articles/36314026489239/article.md",
+      "sha256": "49b072e483f7dabee4ed95e59365e9bc32dbd36c1d0f403de708b9dbc0a4be42",
+      "chars": 8829,
+      "read_chars": 8829
+    },
+    {
+      "path": "archive/raw/product/articles/36315392222615/article.md",
+      "sha256": "df615443a503dbf7c772c9409baa6a764eb63b9a8cf0870e1ae9ec50230a8181",
+      "chars": 11657,
+      "read_chars": 11657
+    },
+    {
+      "path": "archive/raw/product/articles/36316069641495/article.md",
+      "sha256": "b11db580c568e655385465e49fdcc30da70f5d0a263f90996bcdd1d07703581f",
+      "chars": 6256,
+      "read_chars": 6256,
+      "acknowledged_ranges": [
+        {
+          "start": 3514,
+          "end": 6256,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/36348686700183/article.md",
+      "sha256": "ed977d6a76476ea660b7ad0a1af988a8d25b856770e495f0d501ecc0c68fdbe7",
+      "chars": 7502,
+      "read_chars": 7502,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7502,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/36458339256727/article.md",
+      "sha256": "c30a776bbc6af20b58aacc34a5bda91631661daded4b763c12b9cfd274f52a0b",
+      "chars": 20203,
+      "read_chars": 20203,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 13756,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 13756,
+          "end": 20203,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/36476805216535/article.md",
+      "sha256": "b4b1e90e069c70e84082a0a412c8e3bbd65bb9029c3b87e8e7cc8eb8a3897c33",
+      "chars": 7055,
+      "read_chars": 7055,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7055,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/36793440111127/article.md",
+      "sha256": "ed96b1b7ee96e80e0b5920b0d6c87fa98c1a5c799059cb49a2cbf737f9bce250",
+      "chars": 3838,
+      "read_chars": 3838,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3838,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/36944615232279/article.md",
+      "sha256": "028c0c98aa063eb44bbf4eb7da0121f2c4475192a8caa0817931b39ed66519ca",
+      "chars": 2053,
+      "read_chars": 2053,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 2053,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37100791400727/article.md",
+      "sha256": "a1cb3b3f74e85a3162e351a9fed916f618a39d1a6cac4b3bb8efc462aa9560e0",
+      "chars": 10513,
+      "read_chars": 10513,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4607,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 4607,
+          "end": 10513,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37117281443351/article.md",
+      "sha256": "3aec93e852c8d47f44146e37f86804dcefd76a70706b9c76a49075be8375e51a",
+      "chars": 9593,
+      "read_chars": 9593,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 9593,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37128366705815/article.md",
+      "sha256": "5677e3c7ef35c727bd84ed4d2942470ba6924b2a623054ab8d36bcbf5844d39e",
+      "chars": 10400,
+      "read_chars": 10400,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 8501,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 8501,
+          "end": 10400,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37679600724375/article.md",
+      "sha256": "4f83195b9ee85fce304341f563665e05fa33f55671976ad03130c5177ee7df43",
+      "chars": 10991,
+      "read_chars": 10991,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 10991,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37870894736663/article.md",
+      "sha256": "0e90d4785ce14e7a2b1904b0a7d3b37aa61550a5ddfd14ace20d3938a02f0441",
+      "chars": 7919,
+      "read_chars": 7919,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7919,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37899364248983/article.md",
+      "sha256": "c8a43cda945c0c6d17c579153249299dc2bcdc027fddb7dbf5836c909fbc5b76",
+      "chars": 4139,
+      "read_chars": 4139,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3191,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 3191,
+          "end": 4139,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37979559670551/article.md",
+      "sha256": "fa433d0cead39cd56dfd4cce6d58e5ed0875784287debdc6ecd23b57678b2094",
+      "chars": 5246,
+      "read_chars": 5246,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5246,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37992518472215/article.md",
+      "sha256": "ac00ae1f4b4e789851366060b19e7e693d9a8b7c3edae151de94fd122e8f12ef",
+      "chars": 9992,
+      "read_chars": 9992,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 9992,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/37996891074071/article.md",
+      "sha256": "47eef88565c82891aeafe7127db1e73010036d23f79d91a486dc4ad7ff3a7bde",
+      "chars": 5557,
+      "read_chars": 5557,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5557,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/38052008886935/article.md",
+      "sha256": "47fe3bbd1c263f99754fecf44e761efbb40035b311f3d25484eb319e1f32a79b",
+      "chars": 4087,
+      "read_chars": 4087,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 2257,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 2257,
+          "end": 4087,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/38217744316823/article.md",
+      "sha256": "1f8b2d4a974eb8fda5e9e5fcdd68b587e1e279fe5f66cdda0d920cecaab76712",
+      "chars": 15068,
+      "read_chars": 15068,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 15068,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/38340775067415/article.md",
+      "sha256": "1ad0ade2a8c166ae87961652b34864942cd1b909a57496859c22472435a90567",
+      "chars": 54698,
+      "read_chars": 54698,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7102,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 7102,
+          "end": 31102,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 31102,
+          "end": 54698,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/38353759606295/article.md",
+      "sha256": "1f2dc0548d05098919fbc827f15c910235e27d5d2d7324647251773976fb214d",
+      "chars": 8073,
+      "read_chars": 8073,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 404,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 404,
+          "end": 8073,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/38837333313559/article.md",
+      "sha256": "a2205cc0c56c156418463d054c147e600428427516b1f049a0372a04b0cfef94",
+      "chars": 11064,
+      "read_chars": 11064,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 11064,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39017499075351/article.md",
+      "sha256": "e5f150820e1aef79a50abfbac4d18f8ec6a54954ccc2e3368130b74bfd64523a",
+      "chars": 2606,
+      "read_chars": 2606,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 2606,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39024852575767/article.md",
+      "sha256": "43cf1963a37ecf99c8b2da94719b77342ac740655be84316e05a391688018c8f",
+      "chars": 8139,
+      "read_chars": 8139,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 2661,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 2661,
+          "end": 8139,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39165102555927/article.md",
+      "sha256": "b18f47f94c7aab0e3c4e35013c7fea2aa08448183e85e0124fbe128c8bbb1620",
+      "chars": 14864,
+      "read_chars": 14864,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 14864,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39255979546263/article.md",
+      "sha256": "a96ca6fd494e0549f9cafb2add10c408daa04d6e4f21ddbedd58827a2b13f186",
+      "chars": 13324,
+      "read_chars": 13324,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3658,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 3658,
+          "end": 13324,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39272606231575/article.md",
+      "sha256": "8c1712f317c0ba003c1896d5c8d61566dd36424cbb43591b086de0d63d0e3ec2",
+      "chars": 5123,
+      "read_chars": 5123,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5123,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39295580451095/article.md",
+      "sha256": "3a301f9dba8265ab755393ed5b72f4b74fd2b93b05657e3f992613fd8fce57db",
+      "chars": 14720,
+      "read_chars": 14720,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 9211,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 9211,
+          "end": 14720,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39319369945367/article.md",
+      "sha256": "e42789d9bd448521b9245dc72862dd601534ae489cbfdb8283f5da4cca0d0eae",
+      "chars": 7218,
+      "read_chars": 7218,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7218,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39459323549591/article.md",
+      "sha256": "bc019b0db532db838264e012ec68bd3b556880bd73f877ae36043f88533fa55f",
+      "chars": 12406,
+      "read_chars": 12406,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 11273,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 11273,
+          "end": 12406,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39460221594647/article.md",
+      "sha256": "4a0793ce8410e76e8af9171970dd972ae6e27b7d803f7e65f989c5e015ed9700",
+      "chars": 12288,
+      "read_chars": 12288,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 12288,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39642263350935/article.md",
+      "sha256": "bfb4c8788116677ee6f2736b864e0dd47c8a1a7c0eff572764da587446c24b95",
+      "chars": 4736,
+      "read_chars": 4736,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4736,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39970827643159/article.md",
+      "sha256": "e1d91ee7c1dc336e72e52a1871cf130b6863bb5f41438cf00ba7d3e9cd5a8a53",
+      "chars": 10355,
+      "read_chars": 10355,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5843,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 5843,
+          "end": 10355,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/39972846379927/article.md",
+      "sha256": "02ee4dd4b35ae19e082c5ffc507f25517ec843ae8cd08daaaf85dd9c5e9d54d2",
+      "chars": 11814,
+      "read_chars": 11814,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 11814,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40104102312855/article.md",
+      "sha256": "e792b8d6872b47a50a3566a654c790f1a46808df085b04b65ad4a691b3053774",
+      "chars": 9360,
+      "read_chars": 9360,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7674,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 7674,
+          "end": 9360,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40444576905111/article.md",
+      "sha256": "18267e6a75afe56650ad531382d2da306ce63f584daa12f8bfa48cfbc5f3b0a1",
+      "chars": 8184,
+      "read_chars": 8184,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 8184,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40597463551127/article.md",
+      "sha256": "0dd7d848f2e58e15681e53cc495a2e03f987c22d8284c269deaca51e944babc3",
+      "chars": 4995,
+      "read_chars": 4995,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4995,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40639483362711/article.md",
+      "sha256": "6c2983cc6fef24794a92cf16be75fd7bf152d248906a8992c197794207c9c637",
+      "chars": 5138,
+      "read_chars": 5138,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5138,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40640674836887/article.md",
+      "sha256": "c7b4e8d90d6a9b277a1e1515f3ef448d8503ea9f40535ebad0435539477ffb59",
+      "chars": 7177,
+      "read_chars": 7177,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3997,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 3997,
+          "end": 7177,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40646746553879/article.md",
+      "sha256": "6422a07d19c40f776f14e675944540dd745a8e00e1c5ca0e3a16adbbf931262a",
+      "chars": 10323,
+      "read_chars": 10323,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 10323,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40783416502807/article.md",
+      "sha256": "c266d0fcbe725f1c6df40a0f2af07ddda743f8678a6d5995b9b980b567637c05",
+      "chars": 10041,
+      "read_chars": 10041,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 10041,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40914732202903/article.md",
+      "sha256": "b510e2add72c834db3b92cfda9304cb8f7067c8aa138fa73f7af8ff27bd78fe5",
+      "chars": 2617,
+      "read_chars": 2617,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 456,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 456,
+          "end": 2617,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/40916852168855/article.md",
+      "sha256": "0dd4e2273b4c41ad374b127e3bd1292c2e2fd033d9db45aaa6e3f11cb68a2c12",
+      "chars": 5589,
+      "read_chars": 5589,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5589,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41015662430999/article.md",
+      "sha256": "e4cf67f5b140880b4ea652feacf529f0aa274aaefb30e2932bebb8fb60a96cba",
+      "chars": 7804,
+      "read_chars": 7804,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7804,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41093688623639/article.md",
+      "sha256": "da31a991ed75fb6255eef3b2e5ea52f03e736d986428248b134ab605c3d8360b",
+      "chars": 9900,
+      "read_chars": 9900,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 8446,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 8446,
+          "end": 9900,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41095181880855/article.md",
+      "sha256": "43cfb1386b59b4318cf417526a608a8ad5b539bfaf9192210443fe42002d6922",
+      "chars": 1962,
+      "read_chars": 1962,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 1962,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41120088684439/article.md",
+      "sha256": "e3d6a526a52f23ce0203ffe4531a3c2bdb4203da103a704a9212cd043ae7369e",
+      "chars": 5122,
+      "read_chars": 5122,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5122,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41123293800471/article.md",
+      "sha256": "d0ba54960e1aecbaf9af7fe345b755e448c1ab392d2256b9adeb9e142880872f",
+      "chars": 3635,
+      "read_chars": 3635,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3635,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41155221993367/article.md",
+      "sha256": "f8d16323e5298cec358e9415234f253142ea6d0bb0d0a1dc52e677caa42072cd",
+      "chars": 3730,
+      "read_chars": 3730,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3730,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41261850462487/article.md",
+      "sha256": "4d418f910bf30622fae0ec75d4f2020c76bf452d572bf89e4976b4e86fbdf175",
+      "chars": 4645,
+      "read_chars": 4645,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4645,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41262491804439/article.md",
+      "sha256": "79699a30d9b8a59f9ad72ffe20f6d76fbedf4d3f391aa7bb35bb9b9c13b4be8a",
+      "chars": 7755,
+      "read_chars": 7755,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3452,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 3452,
+          "end": 7755,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41298215895319/article.md",
+      "sha256": "4a0717fddaa449b778d4e337458794a45ced4a75de0855479747506683fd73ed",
+      "chars": 7289,
+      "read_chars": 7289,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 7289,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41299965806103/article.md",
+      "sha256": "5f2471e9d0314bfd6d52814b007706731f78ce1f61dc86002c17d34b9f694725",
+      "chars": 11865,
+      "read_chars": 11865,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 11865,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41323776364823/article.md",
+      "sha256": "267d2455ab5cb36d3061e920c630c5ecb6ea20ab385b623aab93de44c7517e08",
+      "chars": 5997,
+      "read_chars": 5997,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 543,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 543,
+          "end": 5997,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41416948596119/article.md",
+      "sha256": "63e1b1cc47fbf72f1bca9dbccbfc2c98871665aa1aacbb948811f487c071fb8a",
+      "chars": 17244,
+      "read_chars": 17244,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 17244,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41454831643799/article.md",
+      "sha256": "011095e6205b8278fe211cf53122ebb59922442a321d6469560389c9893f6003",
+      "chars": 10054,
+      "read_chars": 10054,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 1302,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 1302,
+          "end": 10054,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41479263368087/article.md",
+      "sha256": "9979389265bb985ea32ea149d7e8639aec8773c456e87178a7c5c7e3b6a79f42",
+      "chars": 10563,
+      "read_chars": 10563,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 10563,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41479441846423/article.md",
+      "sha256": "ef7e5d3c6b60ebfb7ad9e7fcd3b77645070d638c765310503d4f9d359b91cb2e",
+      "chars": 9319,
+      "read_chars": 9319,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4685,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 4685,
+          "end": 9319,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41479806239383/article.md",
+      "sha256": "c3ed4dbb0a4e3d98cf989d6e4ff989e4621d8812cfc215309532650ba04cf357",
+      "chars": 5964,
+      "read_chars": 5964,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5964,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41480001792535/article.md",
+      "sha256": "11d05a656c12eb01b0c4a7283d31c122d8a752998bbc0d350a6b91e16b46db6f",
+      "chars": 3006,
+      "read_chars": 3006,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3006,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41525805853847/article.md",
+      "sha256": "4b1eea3ea801bfe45803310e263f1c32ef7f3d50711fd1cd3463ac26ffa40d94",
+      "chars": 5644,
+      "read_chars": 5644,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5644,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41630118694551/article.md",
+      "sha256": "ff687a5e2777f5a1d9e20b91249b6ec81e37a6f21929907eaf70b82b2b8afe85",
+      "chars": 9506,
+      "read_chars": 9506,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4752,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 4752,
+          "end": 9506,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41636170334231/article.md",
+      "sha256": "af0e90d1eab49c424c26f6cb020e107c4b7809d45b5503423e2c7cf16674aed0",
+      "chars": 6994,
+      "read_chars": 6994,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 6994,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41644312406807/article.md",
+      "sha256": "11a4ff7c4a8fd509347bdb307e6df646cb55de3167e7828ba9286b6161766afa",
+      "chars": 8792,
+      "read_chars": 8792,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 8792,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41662013195415/article.md",
+      "sha256": "467ee8a2b5f5509903f91e2fdccd9c0ea8759d68b47fb82815da96b5895df7d5",
+      "chars": 5179,
+      "read_chars": 5179,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 3460,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 3460,
+          "end": 5179,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41724902743063/article.md",
+      "sha256": "a400368b8884071ede88522fe8b554e1b5fa4a70d809e6ad2a1f49aeb2d370d7",
+      "chars": 9654,
+      "read_chars": 9654,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 9654,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41789708266135/article.md",
+      "sha256": "4e15486d7b9202c3b9ae76bb6283a2655a7d34c58aa604c9691a876a492ba7c3",
+      "chars": 4240,
+      "read_chars": 4240,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4240,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41790356251159/article.md",
+      "sha256": "afff527535b10be9236aee062b52b2905a51e80a6421ead5441d2c44fd225132",
+      "chars": 5871,
+      "read_chars": 5871,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 5871,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41827440725783/article.md",
+      "sha256": "51050358ba9a5fd9fe4ae5e06de4041be8448e2a1e752b41a0ec1562675dc4c4",
+      "chars": 20502,
+      "read_chars": 20502,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 2516,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 2516,
+          "end": 20502,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41828787276951/article.md",
+      "sha256": "1b46c14138d1462b600540b7e11bb9e8703d4a15189ab72ae6a96aa3165b3671",
+      "chars": 4598,
+      "read_chars": 4598,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 4598,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    },
+    {
+      "path": "archive/raw/product/articles/41830646352535/article.md",
+      "sha256": "9445b452632a506ce425c4f44a14866f81ec61a1d77971ce9951e19021b9dc68",
+      "chars": 2312,
+      "read_chars": 2312,
+      "acknowledged_ranges": [
+        {
+          "start": 0,
+          "end": 1416,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        },
+        {
+          "start": 1416,
+          "end": 2312,
+          "reviewer": "/root/product_risks_evidence",
+          "depth": "full_range_read"
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

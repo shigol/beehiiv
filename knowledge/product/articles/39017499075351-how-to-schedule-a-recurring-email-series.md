@@ -20,9 +20,9 @@
 
 ## First-post relevance
 - Paid-only and aimed at established cadence; not part of a first-post path.
-- Shows the standard publish path: five-step builder (Compose > Audience > Email > Web > Review) ending in a Schedule dialog where "Publish now" sits beside scheduling options.
+- Shows an example through the five named post tabs, ending at Review and a Schedule dialog with Publish now. The tabs can be selected directly; the example does not establish five required visits (Review guide 31813557023255).
 - Dialog surfaces a send-time suggestion (9:00 AM most engaged) in the schedule step.
 
 ## Insight lines
-- Publishing runs through a five-tab builder ending at Review and a Schedule dialog offering Schedule for later, recurring series, or Publish now | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/39017499075351-How-to-schedule-a-recurring-email-series | med
+- Publishing is completed from Review and its Schedule dialog offering Schedule for later, recurring series, or Publish now; users can jump to Review without visiting all five named tabs | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/39017499075351-How-to-schedule-a-recurring-email-series | med
 - Recurring series is gated to paid plans and depends on RSS block setup | paid | experienced | https://beehiivhelp.zendesk.com/hc/en-us/articles/39017499075351-How-to-schedule-a-recurring-email-series | high

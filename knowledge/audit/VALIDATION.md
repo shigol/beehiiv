@@ -24,6 +24,14 @@ Checked changed/new Markdown’s local file targets with [check_links.py](../../
 
 The revenue source-search tool’s description was corrected: matching a phrase is a retrieval smoke check, not verification of every number or its interpretation. That network script was not rerun as part of this check; selected source verification is recorded in the dated evidence memos instead.
 
+## Source capture and second review pass
+
+Ran [check_product_capture.py](../../tools/audit/check_product_capture.py) with markdownify 1.2.4. All 400 November 25 article bodies reproduce their saved Markdown exactly. Four paginated API captures contain the same article objects except absent versus empty user-segment metadata. The November 27 capture has 394 unchanged objects, four voting/updated-time changes and two body additions; both additions were read and integrated into canonical notes. This verifies capture equivalence, not correctness of the source claims. The [receipt](../../archive/process/audit-product-capture-equivalence.json) records the checks.
+
+Parsed all regular members of the compressed sitemap archive in memory, preserving the original archive. Read all 359 news records and four redirect bodies. Ordinary URL entries were counted and structurally inspected, not all read individually or visited. The archive remains explicitly partial in coverage.
+
+The second pass completed original Markdown reading and corrected additional source interpretation errors. Individual image review continues with per-file hashes and explicit acknowledgment only after display. New visual findings distinguish documented interface states from current production behavior.
+
 ## Bottom line
 
 The case arithmetic, corrected visuals and selected interactive controls have concrete verification. Source interpretation remains open to challenge, and incomplete archive review is explicitly tracked in [COVERAGE.md](COVERAGE.md).

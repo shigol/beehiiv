@@ -113,7 +113,7 @@ First-post relevance:
 ## Getting started with the hiiv community
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/19440777274647-Getting-started-with-the-hiiv-community) · [note](../articles/19440777274647-getting-started-with-the-hiiv-community.md) · updated 2026-10-07 · 6 images, images read
 
-How paid-plan users join the hiiv Slack community and set up a profile.
+Historical Slack joining procedure. The November27 API capture adds a migration notice: the hiiv is moving to beehiiv's native community and is temporarily not immediately accessible; access is expected in coming weeks. Do not promise immediate paid-plan Slack access. See the corrected article note.
 
 First-post relevance:
 - None directly; community is optional and gated to paid plans, so free new users cannot access it.

@@ -2,7 +2,7 @@
   "agent": "growth_role_evidence",
   "date": "2026-11-30",
   "source_commit": "f30e250ea430087094600d7b811bf5cfe925e0e9",
-  "status": "curated_read_complete_archive_expansion_in_progress",
+  "status": "assigned_curated_and_saved_archive_human_text_review_complete",
   "curated_count": 121,
   "coverage_rule": "Full text means output was actually read. Targeted excerpts, image views and HTML source are explicitly separate. No claim of repeated full rereads. Historical UX inspected for completeness is not current evidence.",
   "files": [
@@ -2102,7 +2102,9 @@
       "depth": "full_human_text_read_machine_payload_structurally_inspected",
       "visible_text_characters": 10851,
       "excluded": "Mintlify docsConfig and compiled page JSON payload; duplicate article and syntax styling, metadata/nav. Parsed top-level keys and verified full human-visible article read before JSON. Raw bytes not all semantically reread.",
-      "parent_authorized": "2026-11-30 human-visible/source text target; explicit machine-payload exclusion allowed"
+      "parent_authorized": "2026-11-30 human-visible/source text target; explicit machine-payload exclusion allowed",
+      "exclusion_reason": true,
+      "excluded_machine_characters": 81204
     },
     {
       "path": "archive/raw/competitors/ghost-first-post.md",
@@ -2139,7 +2141,8 @@
       "passes": [
         "comprehension",
         "targeted contradiction check while reading"
-      ]
+      ],
+      "exclusion_reason": true
     },
     {
       "path": "archive/raw/competitors/ghost-importing.md",
@@ -3699,7 +3702,9 @@
       "passes": [
         "comprehension",
         "targeted contradiction check while reading"
-      ]
+      ],
+      "exclusion_reason": "Repeated identical Cloudflare blocker text (258 occurrences) and JSON formatting whitespace excluded; all record values otherwise retained",
+      "read_projection": "archive/process/audit-market-extractions/beehiiv-crawl-sample-human.txt"
     },
     {
       "path": "archive/raw/sentiment/first-posts-2026-11-25/comments_1v0qf50.json",
@@ -4152,6 +4157,1975 @@
         "comprehension",
         "targeted contradiction check while reading"
       ]
+    },
+    {
+      "path": "archive/raw/sentiment/reddit-candidates.csv",
+      "sha256": "79d9f98c489e538c16dac48fb10549dd4db6b798d863e072e2c94ca112b931d4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/review-capterra2.md",
+      "sha256": "f367bce7cb1008b9453ba8d22513b92cd25363097116d3d8a82c9e8234401b50",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/review-mailcon.md",
+      "sha256": "871f68062de536843d776cc7c0530ff79a48cb3896d0123b8f05f09367ae508b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/review-saasworthy.md",
+      "sha256": "edbe0b33db87b38450547633b4fcefa6d463a9c242bc7373b907d5229ddb287e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/searches.md",
+      "sha256": "d54554e50b16e1c8eb423e21d096c0036c40f7873bb344951ee94eca6a5a238a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-recency-p1.md",
+      "sha256": "8859cb42c0e8c1c342bb00588fa60a601742b48e04360fa340fc4aecc5a9f4fe",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-recency-p2.md",
+      "sha256": "a5f6b38cbbb01df59a4d3d755dd98b3ef816f4a65e48d79b67921df3f60c2d17",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-recency-p3.md",
+      "sha256": "4b05aeecb4431f24c48039dab74c6bd950128482cdec97828b84a0a7778bd384",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-stars2-p1.md",
+      "sha256": "b1fee25ef050c3c766afad59a5abe129b9023e80057144aa3264c18084d7d2ff",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/trustpilot-stars3-p1.md",
+      "sha256": "88547e85929dddcca6ed172671c5f69313d69c05946440e4cb66f3e52e820f6f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/x-colin.md",
+      "sha256": "bf2830f68d72156fe83243091ef867964e9d937c9b713d7a4024ee9e1569cf6c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/sentiment/x-mcgarry.md",
+      "sha256": "a7caed2b710f5bc0dd72d636614cb80a71a37ac7fe62f61f410c967b01bcedf2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/INDEX-companies-ai.md",
+      "sha256": "793a213699b63979743dd7603fba8cacdf98c3d16b81eaf70b406fa6e9da4322",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/INDEX-companies-creator.md",
+      "sha256": "c020247c52c82ef6c4044c432be423220f71e68a72415f1df384d0a66969f854",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/INDEX-practitioners.md",
+      "sha256": "6e081582b8336feb3bab734eaff7e6c0f6c09f7129f15613338c81f3bfa60937",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/a16z-freemium-or-paid.md",
+      "sha256": "aec93dbf9e507878348cda7db2e7a285bdf4c244142b638ed8adbb5de49c438b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/a16z-optimize-free-tier.md",
+      "sha256": "4b19c05f9adc119f703421e85f4a0e7b5378ba4d85262706b76c3716c9a41fd0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/a16z-podcast-pricing-free.md",
+      "sha256": "3b3d38175e41645c3a36d49d026e2d5890491ca535a416ca0c6de09a68c61ea5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/balfour-chargebee-ai-monetization.md",
+      "sha256": "b95f55380e427605e44c30753bd2ba678078eb9b4b710509d8506c6007148d11",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/balfour-free-trial-vs-freemium.md",
+      "sha256": "380459bf183534c4f972b840ca3a2805e196475b7e27a943adafeb0bd5b67d22",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/balfour-freemium-formula-misled.md",
+      "sha256": "166c0346269ebccd3d4d7542c9134edb0fed237c0b851e89924e1b8324143099",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/beehiiv-blog-state-paid-newsletters-2026.md",
+      "sha256": "1998e3b048842151855df3578b8d424f33a8e361ee9057d5879fbb19b8b0f584",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/calendly-chargebee.md",
+      "sha256": "14833fb8551d52d5cbc32bda69edde4b5031341e98067186b30bbffbe1a4b82b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/calendly-darren-chait-virality.md",
+      "sha256": "707148bd995d6bc4431b9e2b95a417d669d2b7cfe8843cd2ee76551611912f17",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/calendly-growthunhinged-overhaul.md",
+      "sha256": "f788c59b18b4738e5c7fb4e9cf7e94e7ba99d3d7b3e9e2d702ee7b6b8712e662",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/calendly-pricing-live.md",
+      "sha256": "2655fb4bd03e0450372584972571d3a42b8e5e721e1acd61d98b6861aef839ae",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/calendly-saastr-tope.md",
+      "sha256": "6b8a1251e4086b263b18a4a948a12ce71971c22c33f176684e6beb8ebfcb5e77",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/canva-firstround-cameron.md",
+      "sha256": "b955e01bd347a00cdef4d0d4768805f9f597dd9a43c13656b0e5b7e6b78710d5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/canva-firstround-zach.md",
+      "sha256": "c413007b01e76939923686bbfa9ccabb4d896b0fab4dc5dd7ca1ce82db3671d3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/canva-pricing-live.md",
+      "sha256": "7cde5170b794d97ad2a9d28fc838893e4e1c66e03f72b56def965f65d23e9ab4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/canva-sacra.md",
+      "sha256": "22ab91c845e14a87bcec5491cbfdf0db3dc3126dbf93bbb66f8eaa45c1dff742",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/canva-tc-4b.md",
+      "sha256": "eb6f8128e48be453f8a7375c5bb6a69f13f3962e5d51be6305f417d4e2eded29",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/capcut-pricing-live.md",
+      "sha256": "b034150b5c5c565b4dc06a896d7266a09db09b88925aab157e2def391c52a0dd",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/captions-pricing-live.md",
+      "sha256": "2d8bdde53cc92037c848f1d0d902510ea128890bf5c8cb3401bbe8eb53d988d6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/chartmogul-conversion-report.md",
+      "sha256": "07534c64e5980229feb198a4b15edf0d801edeb0b393a07107f85edcc00cbf11",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/chatgpt-pricing-live.md",
+      "sha256": "22e27903597d4c5811584caf70d98206121f7c81ef24de68a16f39dc107e7ee2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/chen-freemium-dinner.md",
+      "sha256": "aefeca13f2a0f42c0d90b6990fab7c11cae49da662da8b7141ad93889dcf4110",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/chen-yousendit-freemium.md",
+      "sha256": "9a37372de3e81d411895b34782762cc5ac7d21a7521cfdfd85b1313335b0f892",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/claude-pricing-live.md",
+      "sha256": "9b71132af356d98e0ed25f05de26df2ef0fcfa63042bd8606c64726ea04f3b33",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/cursor-june-2025-pricing.md",
+      "sha256": "55fe5d7d2869561b4917530d6f3d185ddcd1f399ccaef276aeafe0d59612e33a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/cursor-pricing-live.md",
+      "sha256": "b3fb8d1582e91c01e8b64814e9af301ac0467c6c77c0c39c826be19e711c922b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/cursor-tc-apology.md",
+      "sha256": "91ed64c65c74347ca9608d20427ade8b90b3f5416014f2c703c27255ae32d321",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/deng-lambrecht-liu-paywall-pdf.md",
+      "sha256": "36e43ab54e649acf2f724a4b03df031daeb192003c874094821af65324fe527e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-aakash-burkhauser.md",
+      "sha256": "0cb048f0ca6e569a1ae9fb51f7191d552c9ec392e5c9e4dc2d52bf5a452d436f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-changelog.md",
+      "sha256": "4a35a4972befa648750f633519bad6d637be71520dd4bd723830940674f87248",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-cogrev-mason.md",
+      "sha256": "76c2c19c125bdedf6ad31df9d80357e9af0a3043cf6c895a4ef3e1ce743ceeae",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-help-concerns.md",
+      "sha256": "650dfbc068cb3c95bb93e2fb1a2f56f0c06b5e9461d70a69cebc4e69d1da2026",
+      "depth": "full_human_text_read_machine_payload_structurally_inspected",
+      "excluded_machine_characters": 92274,
+      "exclusion_reason": true,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-logrocket-burkhauser.md",
+      "sha256": "456703599f85854535f6c34245711885e8935972ada477896e347edd3f0b2732",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-pricing-live.md",
+      "sha256": "591e0e59ee03182bb2de230336ff05768e6a324211fbd21899b1a8c74f940ec2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/descript-sacra-research.md",
+      "sha256": "fe756f7e71cb513ed2276965cd1369189891bc1f22603026d272f57b3afb1ef0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-lenny-reignited-growth.md",
+      "sha256": "67451fdd2b462dd55cc733051c170aa0c0530eb0f6098a135b9c27f4fce5150c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-pricing-live.md",
+      "sha256": "870916ea679ecab27ef827dd6f55ff46c2de10cf6926058e814469ad3e98524e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-q2-2026-call-fool.md",
+      "sha256": "1ef2c56b960394f4dc583c1fb53a6d342f3540a6af7d727a6bd4322584f04dbf",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-q3-2026-call-tradingkey.md",
+      "sha256": "a204e9d9e98f3efbd6bbf07af5750b7b01256680ebf89970aa659f11242a1f59",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-q3-2026-finviz-paid-subs.md",
+      "sha256": "8ea7b89c74fa5c05d9a35d0bd148c0d5788af103ed138831f3e656d5ae1a8dd7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-q3-2026-release.md",
+      "sha256": "4e795d13816e7c9bdd15e8e394c9f1d344de807a8a5c780e14008ac307b6698d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-revenuecat-cem-kansu.md",
+      "sha256": "1d59daaf8aede8b9952d9f5396b2e81fe7e8cca6355839accf977bb66fe837c3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/duolingo-transcript-transistor.md",
+      "sha256": "cbf84fb1622cedf75661e811878a6b53a0697afe2bbf36ee8fa81df5d4df6361",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/elevenlabs-pricing-live.md",
+      "sha256": "03e486ce2e1899c473d653216852a40d995b0b70c8345648a951301fbfea67a9",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/elevenlabs-revenuecat-subclub-2026.md",
+      "sha256": "d36297fac538386e9664e81bc407bc3841e48c7e9f6bc40841608ec72e763fb3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/elevenlabs-stripe-story.md",
+      "sha256": "e86d51c8a4f9238d43272a245ff5f940c9b48b7a61d155d683a505d7c9b2e1ea",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/figma-cjgustafson-s1.md",
+      "sha256": "90e189d609ce0e7d3d878ec02d305e134f399b8256a13e45a831b50826bd9da2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/figma-lenny-dylan.md",
+      "sha256": "c65072ff80cfe5ba653879b75abc810f00589bb0bf8d1652ac78a6d201fcd779",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/figma-pricing-live.md",
+      "sha256": "36dfaed186dde8de9b7288746775e9bb35fafb4fc9edcbc7aeef14d496e80967",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/figma-q3-2025-results.md",
+      "sha256": "a2a02c1c66a38ff084831de07f7dc5ff040cf207f866edc867d4b46f90cb6d9a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/figma-q4-2025-results.md",
+      "sha256": "fe29d0c581d5a0b9294416953afb23ff516d6230652aa109a8018c65cb92b7f1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/figma-s1a2-extract.md",
+      "sha256": "60cf93402657d984e05975e8857d81f37e6a624e5bee16e625cbcf127ab70b59",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/firstround-freemium-glossary.md",
+      "sha256": "ce7063acd2d3f74d4a473302242f55d957621c3dffb673a4378b1ee57a554213",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-a16z-grant-lee.md",
+      "sha256": "55faa502023f5cb0566323abba8702276ee540a846a1b9f7e2bb4519e915623d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-help-pricing.md",
+      "sha256": "a64322f69ad9d1d319b03db389648ff6cadacc22b0fa3745701f2666ffad4a56",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-lenny.md",
+      "sha256": "7f041e5864a0aa7a4c15116568298a66d74b41ae3dd85517b947598f43825ec0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-orb-pricing.md",
+      "sha256": "77dc5ebba14b7ad847fbe1b9a1305e57863f6f67d6a57375d0ce3328ce1e8c7a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-pricing-live.md",
+      "sha256": "f51bbad286759b0a3a5db8e733626fc31f643530710b4fd577c75be89f56141f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-saastr-4lessons.md",
+      "sha256": "130f855515a68e89dd0b2e50a28c82193c581ea3eb3fd3b43a61cfbdd3d54c86",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gamma-saastr-mistake.md",
+      "sha256": "8a2740e48a47a71665a94629ae2c7f4ae6820f4e29b22ea6b81eac7336914696",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/ghost-chartmogul-story.md",
+      "sha256": "a8fade28f8c890de1b9792452fd85d4886489d1652e47118714c9923e242f5ba",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/ghost-pricing-live.md",
+      "sha256": "c3092aba563629d23f188b29a77bca6d41f2cadee868a87426bd37cc1a1473ee",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/goal-gradient-chicagobooth.md",
+      "sha256": "9174f1462baed51e6fd4b17ecac80d1a267285acee35cc4804d880a4164b403b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gu-ama-freemium-premium.md",
+      "sha256": "63b5ea87edcda867acf5c5b5262185645ffcea5049a84ca43ddd7156694c9adf",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gu-umd-getting-you-to-pay.md",
+      "sha256": "7691432ff42f1e086b049aa8e0546246742f755c8da567d3dee11b7fe0168ee5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gumroad-bootstrapped-founder-pricing-disaster.md",
+      "sha256": "aa1e88b766d653ba38fba3c3d21f01ce7c833cafde6e382478fbd08aa90494ef",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/gumroad-sacra.md",
+      "sha256": "0cedac3fe0f047af8c8d81453c98bb259a4c4fcba4dfed1082b5ec9de10982e3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/heygen-pricing-live.md",
+      "sha256": "3a1ecc0c954540e4228104bfdf87489b50a7876f6a0c0b15f0c6ff882e7e1750",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-help-free-plan.md",
+      "sha256": "10b120e174003ce0b3dab3cc4dbe1a499a60edc957fc2cf0d3be1f57dbdad7d6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-nathanbarry-free.md",
+      "sha256": "9292d7027d3000b9847302edf25ddebbcc342f34cdd99fc9dac4273128744ce0",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-nathanbarry-paid-newsletters.md",
+      "sha256": "7b7c7bb8b56cf649c33d9243ca69d3fc7158041ad2b5aca188b925171a24f54c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-passivekit-price-history.md",
+      "sha256": "9cb463a7e8e30a57854dc79854e915604cdb21d5ecb75133d445b1e15ecc8339",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-pricing-live.md",
+      "sha256": "a3870e5e71826241e8d4f90bfebb95a70f7c2f7b27019022b435042171b39b11",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-productled-freemium.md",
+      "sha256": "e3d0e8d0fe60119e4f8324f39512e902e45777e70b0cdf56267960a2877e9528",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-sacra-nathan.md",
+      "sha256": "216bd5871e830cc80a404180857b603ff423a587d265f72fd2af4b8df2806046",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kit-sacra.md",
+      "sha256": "d5073e91c61db9744c573c3378668761ba5eca830fbf6b41c98a0463d8606781",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kivetz-goal-gradient-pdf.md",
+      "sha256": "025744752452752adaa8154f364534d910e1057e4cf7378fe50d08fe6844199e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/kumar-ama-freemium-sales-model.md",
+      "sha256": "99c40281cab6de0dc165c4116a12f4de972932e4699332fe8f00c4b4360052d1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lee-kumar-gupta-designing-freemium-abstract.md",
+      "sha256": "249a5a9637b552d4d86f29bcc852dea7498746baacb8205c6ab0fd4819c10531",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-freemium-trials-free.md",
+      "sha256": "acf1298d73d23e344455c58f7fee9881294ea06b942d1ffa616c8bb8236b472e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-good-activation-rate.md",
+      "sha256": "72c4c1c0e8c4ca57de02263a222d019d2a7d68a50d50a6901f5a83cf348fa692",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-good-free-to-paid.md",
+      "sha256": "1ed3c1ae0bf8709fa4b2279f82d6368a1ef44dbebdc47081b7902afb4efb9e9f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-lessons-going-freemium.md",
+      "sha256": "8a0b189f4c3d5cfd92a99365d69e6650bca02087a6aede4dce176260c4356d38",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-onboarding-isford.md",
+      "sha256": "3176e4a2a6347ef53e54207b848c4db4a30ff21ff78bef12cecb6b694bf7651d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-podcast-verna-ai-growth-playbook.md",
+      "sha256": "0f806bd3302e24ac501fc967cd8fb96aa7f90fd909c34aaa2b9f52aa11c30210",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lenny-verna-why-every-company.md",
+      "sha256": "fa77847b7e4da3ce8b43ab9ddf47f332c17ba8031c8784c2ac3d92dbccdf4f6f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/linktree-pricing-live.md",
+      "sha256": "8632a0d72084f6a6cba4957a497369b17e8dc4d37355a7d5ed1cc09f5fbe3e6f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/linktree-sacra.md",
+      "sha256": "cbab54f996a80e103c7389b72503ae88991ce0a60183fbf02106b72a537e212c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/linktree-smartcompany-box-strategy.md",
+      "sha256": "870aea4c02a9c3c175bd3be95d6ff1191498f0a87461503470e2a90a34f1da68",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-docs-plans-credits.md",
+      "sha256": "fbb2700050dc149c8a1fb670434ff705b34d37d957e196a0172f8ab7640f765f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-growthunhinged.md",
+      "sha256": "2874699791aee2a4e8e7b81136e4e0dee42f9e53cb630c47c3db94c79a50efc3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-indiehackers.md",
+      "sha256": "c1310eb9f43039a5f742abf5abb3db69c38b784683615e2beaeb76ef3903d8fd",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-lenny-elena-verna-2026.md",
+      "sha256": "a2e7194a5a0fb8ffaf2fcec799372a0c86d5eef3374ab272a42a88bd4f5a286c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-pricing-live.md",
+      "sha256": "a72995a017d8474ba5494a1522e9dce143d934db7d9fe7ea0bdcfad475597484",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-simplifying-billing.md",
+      "sha256": "9009ef3139ab8d3485f60143c7d5476f0a480e40793d0a7353a49d56875d8064",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-stripe-sessions-2026.md",
+      "sha256": "703e8a09f3cbc23531c59a67b32af110e052985ac4f4706b21dc83b6f1e33269",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-stripe.md",
+      "sha256": "ab266e43cfb1304f92a0a59d64e0cf42656e57d9b0e38ba179f84f98759b00df",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/lovable-tc.md",
+      "sha256": "ef2478aeb635650b0847161a7409ec63ffe8d2c1f2768d554d158bea66021e83",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/medium-member-only-approach-webfetch.md",
+      "sha256": "5d8fb4e5ee06c06cab511e2b2e2538a2c6b7b78c7edced7990ebfd91af4340b2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/medium-nieman-ceo-2022.md",
+      "sha256": "87e5e065ee90023b45b96c4f65183655188b0422048aec428c04baa5e9111ab3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/medium-pricing-live.md",
+      "sha256": "2deed87bc96cbf03fbc830e0ab7c64abe5b871a7cea7a71dfe965398e850cb7f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/midjourney-pcworld-free-trial.md",
+      "sha256": "dd1153cd7aaff27a75f1a0dd9b89763aa9b2b3442696e21432827dd2030b3305",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/midjourney-techradar-free-trial.md",
+      "sha256": "1570e3753c2ac371ecc06875a2d9295577b90bb02834dcd5a47f0c37cfdf0092",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-carly-ai-pricing-change.md",
+      "sha256": "f88a94a035bbc0c00c8b6ea5ceb815637468ec49d5063a28bd4888fd7edcb0d4",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-engadget-ai-cost.md",
+      "sha256": "2dec999772823fc09b1478b858d4f1c51cc41ca9c4cea484fd6692e7d2c42a74",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-firstround.md",
+      "sha256": "0b76f7955ab3b8e10399bd050db22bb82a7675e081826e656f1fae00f0aa36c6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-hightouch.md",
+      "sha256": "d736f88b067f808caa7867310d7660706af6b14de0efb2905a2c4580720cd228",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-pricing-live.md",
+      "sha256": "62c8be66ce170cdbb35b6b3f471d17ebce9c7a3fc290c9d29cd769208a49302d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-sacra.md",
+      "sha256": "1231b151f15b17320b4b8df95c848f46f05c0c8a3b5f0a813c332a809d3720c7",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/notion-tc-free.md",
+      "sha256": "5df65c0b0e3281500197671fa89ed7e22b0e9b41bb136884edcdce476038d919",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/openai-ads-access.md",
+      "sha256": "d742774ac0c843531552f77045eefc57c10ab4211a5b13926be5c867bafd4104",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/openai-chatgpt-go.md",
+      "sha256": "20007f1124d9f8d1bac376bc560a73673e7a710641f468b28dd3e2d00777ce73",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/opusclip-pricing-live.md",
+      "sha256": "918fef61fd9adbb6563ab9f32c28c2e873db71af61946aa90466ce2a7124d6f6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/patreon-contrary.md",
+      "sha256": "58f6c38578cd9c370a32899d3b422ae337654338d670060bf9df9e4646319abc",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/patreon-free-membership-help-webfetch.md",
+      "sha256": "545d1cf2a0129488889055ee01beac861ae8074ed77eb3744aa6407454943a91",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/perplexity-pricing-live.md",
+      "sha256": "d0d6a19dc35fc965eba3f7884d4327e2d2ed240e181a6bc54f9b75a35d654af6",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/podcast-verna-productschool.md",
+      "sha256": "37edd1112876382c709818bf2709846f7206f518c0e1b62ebe89fdc423e2ce05",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/podcastle-pricing-live.md",
+      "sha256": "a82080745b12864083c1d6ada82e39020295fc523c0f37b867eb95774d81d30a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/poyar-free-to-paid-conversion-report.md",
+      "sha256": "24104982323f7e0f06287409c0d23b22c1edb1d268fc6c74a8e684533d5f8c34",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/poyar-guide-reverse-trials.md",
+      "sha256": "f1905d1036e352bbd48805e945ead38ff0737893be14c2a1af9e2509c220952e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/poyar-saas-product-metrics.md",
+      "sha256": "2055407a05b8ff49c52601d337f055aaf324be33b831414f72975784d6265462",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/productled-improve-trial-conversion.md",
+      "sha256": "692ef2858b000412c81a5d5f366f5344795bf7e61950135b79aeb65d6a45c19a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/productled-plg-benchmarks.md",
+      "sha256": "efec2f8dee39a7692e55d9079a0d0f8b46611ea90dcf29a33cb92f5d6373a42e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/productled-trial-vs-freemium.md",
+      "sha256": "2b92a0a04a605cbf692d08b592b6ca95db509ac2e20942af32851dcea35184a9",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-free-trials-dont-make-sense.md",
+      "sha256": "47656159ac922face7c24afb0adf75f5432753685ae38f577a07441072e2a900",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-freemium-tier-design.md",
+      "sha256": "baaed69a3133e1eb40a1f85690c5259dc4d0e612874aafccda35bd22307c893d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-hard-paywall-vs-freemium.md",
+      "sha256": "062203413788feef3c18184e18659aefa900a628953f45576cf2fe4a33cc036b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-paywall-tests.md",
+      "sha256": "b225cb6c8c9e70b6c1cb70a1d5b859f0fcb980863cb919cab51bfe5450b59d0c",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-state-of-subscription-apps.md",
+      "sha256": "e807215271ef4f7cf2acc357c0d3a2591ad70da8276d47ce12f711942d163177",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-stop-free-trials.md",
+      "sha256": "4a3321485adfc67382ca36adfadd19fca4f2b7e8b63f57ed70ca21eea1daae2f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-subclub-cem-kansu-duolingo.md",
+      "sha256": "676914cfcefb8e4c6421c01ebc06b1f08d830d0aa85a974c5cceb4ad4c2131c5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-subclub-headspace.md",
+      "sha256": "5bfdf1b36d5a53d75d81b55a3c402edf8aaff3370910a964cc499c95c5c3254b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-subclub-phil-carter.md",
+      "sha256": "e726f4f475af098e60536f4f01ff8ba399fbae91127099ea680d107356e1d587",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-top-apps-paywalls.md",
+      "sha256": "239ccd1ae4f702bc32dafb9754ffee5502aa1ef58229aec95c76e1dd6fb064ca",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/revenuecat-trends-benchmarks-2026.md",
+      "sha256": "a2b6a6e79055bb8a3d76e90a1ed3fc8b54c11cf8d2a47ff34562c7e2a491d03b",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/riverside-pricing-live.md",
+      "sha256": "b8407ea1e4ba08ffb179b96310e25c88fe13ea119b2ea049db651a0377c878b3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/rug-when-freemium-succeeds.md",
+      "sha256": "d37e5438bbfdeabab7bac316b9f7523a095c48d486367497734487334c6f1fab",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/runway-pricing-live.md",
+      "sha256": "421dc6b28bda7118bab8ba5aafeb2d0355e3e625f96505d7d02ef3472e09a3b5",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/saastr-freemium-ai-edition.md",
+      "sha256": "acad459c30f482af6f8fc1b8d45c055ba7b83222b89e8b1a0bf746c4aa426c3f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/springer-electronic-markets.md",
+      "sha256": "15255fd23d24012883855d0674fd19fd8dd96cdde5508b45eeebdf2fe2438459",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/subclub-transcript-5335178f.md",
+      "sha256": "106ce4fd113eb2dd65fd4d3ab52c68646c45f42f3db24b0de14963d63ac75840",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/subclub-transcript-e1ae1cc6.md",
+      "sha256": "15c66175ca3e19858410f9a2d7290b168dc4c152a565eb8fabed50378a86ae9d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-5-million.md",
+      "sha256": "fd5a76e0cc12012a8a260bffef33f322aec3dd9a70c2d31561821514dc57fb88",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-bear-cave.md",
+      "sha256": "57fb29543cd9b078492b247c387a94aff5ec483543876a6802ad3bb257ac558d",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-free-vs-paid.md",
+      "sha256": "740c0c99ad7ecebef443101f841b2faca59cccb6b9a453520e4e6823988362b2",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-going-paid-guide.md",
+      "sha256": "9320865dca27fa721174d6e956b021832238983c7b7004d72c86418f4e8b2127",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-grow-6.md",
+      "sha256": "f1ce87875bfdc891f10453bd1efe9bb210e811bfc64be89f7b9ec03c59e1cc83",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-pricing-live.md",
+      "sha256": "f0425e365709a5982e6504e666f59361dbcc8baa18e444a1e97a201af7ec3200",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-rgbi-conversion.md",
+      "sha256": "af0c54758d97cf19ad3f6a89b2202a39f86df3846bb1c37622da10594224061a",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-sacra.md",
+      "sha256": "910dd62252ddde63d697e4673637b0526af5645acc646428e9a2a5fcbd01d046",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/substack-why-free-posts-pay.md",
+      "sha256": "66151eebfdde4ad39e003e0650bfb03a1d2fafd3ed55a2925a55a3d8aface778",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/suno-contrary.md",
+      "sha256": "b1c1f3e05b94fbe707704fce77a77d5936a1ce9b435aed40904e99ab55d084ff",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/suno-pricing-live.md",
+      "sha256": "85124c886bf9e18ac056f4a4936d50d91f8cce6851c1b50fd8ec7877d5caddc3",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/superwall-3-experiments.md",
+      "sha256": "88e067c8e048b7f48b0e535270418aaa2494230c78aa0472ee48e470e2468f15",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/superwall-ab-test-paywall.md",
+      "sha256": "55bc3605ed7bcdb2dc089f4d1adb72859df6d0b171cacf4912789251c8844d12",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/superwall-growth-lever.md",
+      "sha256": "723ab176ce1f9946b08f5cd6916a7269d8d600549b57bf5bd224e7cde040ddea",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/superwall-how-we-test.md",
+      "sha256": "d89bad91be56175e54e896d8234d65b4bdea7a221e19de17bd89844377b75613",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/veed-pricing-live.md",
+      "sha256": "42e6d14fc97202a3b764052ab56de747ed84f8dfd79d0a33b4982dad1bd68224",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/verna-10-pricing-packaging.md",
+      "sha256": "d95c3aa2b9c84580204ede08ad775f56106e37eb271ed8ae5707707b02a6a308",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/verna-amplitude-reverse-trial.md",
+      "sha256": "485070fe6d69cd91b15a3c591e8003b82a666b98be9e4c6d0783a78ebff53aab",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/verna-reverse-trials-examples.md",
+      "sha256": "a4180d9c5497fc56322e49b98e5aa8e847450aac416f2f8fc6e04b620641a15f",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/verna-techcrunch-freemium-trials.md",
+      "sha256": "75db2aa4c5d10eea5077f7bcc5fb26715b5966d8e2a9d930c58bcdf78a02b4a1",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/verna-trial-configurations.md",
+      "sha256": "288a13d1b750b4e52dca3b16d92def2c6fee1bd81df99b56ab1b1e4155f132ae",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
+    },
+    {
+      "path": "archive/raw/conversion/raw/wing-openview-2023.md",
+      "sha256": "7ad2b1a05a6fd5f20bdf0d71622ae2a2d4da0a28801548b6560c84927c9f180e",
+      "depth": "full_text_read",
+      "excluded_machine_characters": 0,
+      "exclusion_reason": null,
+      "passes": [
+        "comprehension",
+        "targeted contradiction check while reading"
+      ]
     }
   ],
   "power_rerun": {
@@ -4162,22 +6136,12 @@
     "serial_tests_per_52weeks_10pct_wholeweek": 13,
     "serial_tests_per_52weeks_5pct_wholeweek": 6
   },
-  "pending_archive_roots": [
-    "archive/raw/sentiment",
-    "archive/raw/conversion"
-  ],
+  "pending_archive_roots": [],
   "archive_progress": {
-    "complete_files": 275,
+    "complete_files": 454,
     "total_files": 454,
-    "read_characters": 3075826,
+    "read_characters": 6411598,
     "total_characters": 6411598,
-    "partial_files": [
-      {
-        "path": "archive/raw/sentiment/reddit-candidates.csv",
-        "sha256": "79d9f98c489e538c16dac48fb10549dd4db6b798d863e072e2c94ca112b931d4",
-        "chars": 85155,
-        "read_chars": 3746
-      }
-    ]
+    "partial_files": []
   }
 }

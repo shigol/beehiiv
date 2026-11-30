@@ -25,7 +25,7 @@ Written 2026-11-24 (CP1, synthesis agent) from the 55 rows in [ideas/POOL.md](id
 
 ## 5. AI that produces the first result
 **Works when** the AI output *is* the deliverable and its quality is obvious in seconds (a deck, an app, an edit), so the user skips learning the tool and shares what they made. **Fails when** the value also needs something AI cannot supply (an audience, the writer's own voice, a cadence), when output quality varies or looks same-y, or when the AI sits behind a paid gate before the aha.
-- Supporting: A05 (Gamma: 5,000 to 50,000 signups a day after the rebuild, B, measures signups not paid), A15 (Descript agent as activation, C), P22 (instant aha lets products ungate, B), C04 (AI moved to the plan people actually buy, B).
+- Supporting: A05 (Gamma: rising post-launch signups after rebuild plus viral distribution, B, not an isolated activation or paid effect), A15 (Descript agent as activation, C), P22 (instant aha lets products ungate, B), C04 (AI moved to the plan people actually buy, B).
 - Counter: A05 counter (Descript: users "can't get over the hump" from a draft alone), C12 (readers pay for a voice, C), A13 copy trap (gating AI before an aha), `case/insights.md` cluster 1 (Darren: good publishers mostly don't write with LLMs; 1.3x correlation only).
 
 ## 6. Paying for output (credits, meters, top-ups)

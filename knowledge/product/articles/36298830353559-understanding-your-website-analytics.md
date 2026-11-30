@@ -17,6 +17,6 @@
 - Related reports: Clicks, Subscribers, Posts Report, Posts Analytics dashboard.
 
 ## First-post relevance
-- None directly; analytics matter only after publishing. Free plan sees reduced analytics.
+- Website analytics can matter before the first newsletter post, once the website is published and receives traffic. Free plan sees reduced analytics.
 
 ## Insight lines

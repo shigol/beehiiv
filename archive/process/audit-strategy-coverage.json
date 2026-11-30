@@ -1627,17 +1627,21 @@
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img30.png",
-      "level": "image_viewed",
+      "level": "full_image_view",
       "note": "Full image inspected; June animation represented by existing six-frame preview, not all original GIF frames.",
       "sha256": "4b9a81b7efb93305d8ca985fd55c7bb1cdfb0601bbee09fdfd30efad9a00e344",
-      "contact_sheet_overview": true
+      "contact_sheet_overview": true,
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview.",
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img22.png",
-      "level": "image_viewed",
+      "level": "full_image_view",
       "note": "Full image inspected; June animation represented by existing six-frame preview, not all original GIF frames.",
       "sha256": "c1763ec24656a55fc1e569169d8be16b75403d806930c22ac73e01d21393e143",
-      "contact_sheet_overview": true
+      "contact_sheet_overview": true,
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview.",
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior."
     },
     {
       "path": "archive/raw/releases/image-previews/write-access-is-here/03_write-mcp.jpg",
@@ -2247,69 +2251,80 @@
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/hero.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "7e8b8d1a359b0ac9d46293a4f3af946b99ab3ef1a72d4b4d4f7b297965fe5c1e",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Report cover, State of AI Content2026; no additional metrics."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img01.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "6a33268a29cabe4b4256642545a6400533f247615d21efcb3f0cfe10e924440b",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img02.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "19d313acaf5bbc4767da7f0aea171b38191ce7b9b33a3040c5214bb63809d5de",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img03.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "de58291ad481158d232252d3be0b4a554428b983afa032b203fc1caab7095e91",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img04.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "1ba47fc560480c33ffb2e6705aeac78bda98fe1327a093f62b0e4a6db510fb09",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img05.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "705d22631fc4feca01d4296e7d2fa45126fcd328a0089215f7434959922a06ea",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img06.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "ce5669d1ca10702973da5c36d280ebc2c92df5766b461f2f70580a3a19169618",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img07.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "0620d48290d692b1a1f8452ef4393f541b0b1c28075942d893d0479313a044fc",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img08.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "81215e52322233d539ec103e354e3ef419ff34b4a134f9fba73b6e684f32eec5",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img09.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "b68a486464b370a4c3629dafa4e5d478bcb79f640328591e7f6820f4faf58aaa",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img10.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "1d6184f0da3bfff66631c9b726b64efa09666e5ad4af7ceac7ac80cbaa5b2599",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img11.png",
@@ -2321,177 +2336,206 @@
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img12.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "2e13d14a2f0e45fffeec9ced43c51c25ecb4a4236ae64bbf8b6593fcef1d0098",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img13.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "1d4f6826c89ad81b1b56ebb23b42896ad2253cd29225afaa2ba78363e8668968",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "No causal or representative interpretation inferred from promotional graphic.",
+      "review_note": "Individual original PNG opened; all visible text and graphic meaning read after contact-sheet overview. Image assertions are not independently validated outcomes."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img14.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "fd8416f48cdeed3f6e4078609e27c105d3bea214ae32b52d7153f1915ccbaafb",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Assertions in images not independently validated; depicted third-party headlines are contextual screenshot content, not verified facts.",
+      "review_note": "Individual original PNG opened and visible chart labels, main text and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img15.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "893e0ca2b0623dde58566d4f7d8a9c34d6b06f96b630f7cadc8e5b41b5a4dc16",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Static screenshot only; partly occluded or blurred microtext in illustrative UI was not deciphered. No causal or representative interpretation inferred from graphic.",
+      "review_note": "Individual original PNG opened and visible chart labels, main text and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img16.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "d83ba8ed3e93046e3638503633f2b5860a4e3c111f1be92371b38dc336057d87",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Static screenshot only; partly occluded or blurred microtext in illustrative UI was not deciphered. No causal or representative interpretation inferred from graphic.",
+      "review_note": "Individual original PNG opened and visible chart labels, main text and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img17.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "3e0d949e6a2fe72be007d9f0a6f471ca51fb0ebab20f30dac5c54288c4190505",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Assertions in images not independently validated; depicted third-party headlines are contextual screenshot content, not verified facts.",
+      "review_note": "Individual original PNG opened and visible chart labels, main text and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img18.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "87affcfd15bb5fe9539776d0718e26d562ef13340067197b232cc45ebcf9c230",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Assertions in images not independently validated; depicted third-party headlines are contextual screenshot content, not verified facts.",
+      "review_note": "Individual original PNG opened and visible chart labels, main text and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img19.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "fa80c9f6bf4976494135e1fe0718923521b476aa2823fa674cef449e997dc8e4",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Assertions in images not independently validated; depicted third-party headlines are contextual screenshot content, not verified facts.",
+      "review_note": "Individual original PNG opened and visible chart labels, main text and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img20.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "0eed290e3fb2a6633f3148c04465a4f6b97e6465f1246e27b33a4bc6e013f237",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img21.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "8f66786184cfcab4e22d149444b5680faf03f20a1e645655207bd046aef36818",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img23.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "6c4e5173f1fdfa64651a6d14748438f84a8158a1f1ae0a5be837a93b7576fe7a",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img24.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "f20f9886c034e42cd87e9a23fbf0b518a4c2d58df0d15ac6ee50fc75bc02b2d8",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img25.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "04eba722eddb5e7193873e7f96adc9ef4a13d40e7ebcb7be6e011f208d756d0d",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img26.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "3ab8b157bb6022966bae7e636eeb18fc5b95aec2248778ceeefeef6d77a0a649",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img27.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "0251f783105d0f9d802517172defb5b132650ef7fd0cf70cf47133c4caa23c57",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img28.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "c7a3e2dca5de5bdf63fb0f031d4820cab3ea622889c3837ccb71cbb8cd464dc9",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img29.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "4f37c7a294a9cafe14e56a2b4387f7be456372a050e925a5114dc5c5c792462a",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img31.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "36d5716cfabe421eb3993c43e35d33f1c91846e5124cf1f32267f4df0dba3033",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img32.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "83d3d062170c2f8a8535098fa37bb0d815a8fecfe9676aa99192f79edd419f02",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img33.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "11bf89c51f9efbe17ead852da9d0cdc6501830138d67ba58c9e068defa28e0df",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img34.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "cb594b939d3eb85dcd55d7826d8afb18c6281be7b6b39c830190ecc3ecb5ddbf",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img35.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "a90868fcff1bb7e67dfe765b7703b70fb67ca1b2f050c0fed862ccb769a41373",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img36.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "ae6faf83db17e0193fdd99edf42f9140aa941ce72d367e9b035f4893529f9d21",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Image assertions not independently validated. Static UI images do not establish interaction or output behavior.",
+      "review_note": "Individual original PNG opened; all visible text, chart labels and design inspected after contact-sheet overview."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img37.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "f67a06e99537d62b915c5fb6083acf384c9b20de7d7620b61885612851741fb1",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Four-step prepublication workflow illustration; not measured outcome."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img38.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "29d476e36090b8d5d84131f0e33b9911a50e4ebeaf647c77b988eb86e4dce99d",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Varun Khanna attributed unsubscribe diagnosis to audience acquisition source; customer anecdote, not independent causal test."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img39.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "dd0645f05f374d7e69cfe057873e48cbf091a1840bcf946065ab8e0643c1355b",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Newsletter Nexus custom performance dashboard screenshot; daily pageviews/open/CTOR/unsubscribe/time metrics, not native beehiiv UI proof or causal attribution."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img40.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "4aa340c8d1c0544524da7b9b4973d8f5dc12de14acecfe2e5b31c5f0455239ff",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Subscriber management, automations and segments as post-signup tasks; descriptive categories."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img41.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "0f413e9b16b1f4c19a8ce4c1284030be1b41bd10c5123a17a7b50c88da490009",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Claude drafting, timing, automation and saved drafts workflow illustration; no send shown."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img42.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "cd197fabeb6aebbc4301444579cbc021fd7ed20efdad0209df225d8f041a2a9c",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Darren Chait on AI sponsor prospecting/media kits/pricing; vendor opinion, not observed population result."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img43.png",
@@ -2499,145 +2543,185 @@
       "sha256": "dc6592cdce1fd3a629dcbb2c6a1c9502d1c306d3dc00e085d0509f165c9fd5ec",
       "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
       "contact_sheet_overview": true,
-      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked."
+      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked.",
+      "visual_note": "Publishing cycle explicitly includes publisher approval/send; conceptual workflow, not proof of enforced permission controls."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img44.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "63bc0ba90a4ae96d1cf0e1e64e3831aa5ccfd5dbf27b58af849d39d29b1fd06f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Catskill Crew homepage advertises40K+ members and free signup with premium navigation; screenshot claim, not verified paid-member count."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img45.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "a32f432efdc65add18881c067d754596f8df3c3ab941117886fa3ee38f159e36",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Michael Kauffman opinion on audience participation."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img46.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "b4f1842288de25f0e6d99b5553838121391707f4a23b9a28725d4fea9cc5b8fb",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Approx1500-post archive refresh diagram; internal workflow scale, not adoption count."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img47.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "01571906652fd9325087968cf26e1bc92484eb6be5f724915405b4447cf9ea22",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Kanishka Kulmawat describes biweekly archive review; employee practice, not universally native scheduled product behavior."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img48.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "e4e2ec67f3380be85164e8f4359995a3601058ff909be66c37663b0f87c1de5f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Archive maintenance recommendations: facts, links, related stories, titles and next action."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img49.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "3416f600c815340261f9872f4d0a30b2f30dbdce934fdcf04705b60c3735261a",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "Eleven possible recurring workflows; no quantitative prevalence supplied."
     },
     {
       "path": "archive/raw/reports/ai-in-content-2026/images/img50.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "f64ee8e879e78f1153ca91b031fdcfe3677e22070f0f298f2d8d1c28213cd0b8",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "visual_note": "AI efficiency/human expertise positioning diagram; not measured division of labor."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img01.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "23ac55172f8f62095850cab38edcaaad4ea2de0de165c00bd832ff47dc87ccd4",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img02.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "38acd7493160a96370a6c170880a3c0bbd283ebf166100e45c49b974c4b48b42",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "200M subscribers stock,60B lifetime sends,$23M publisher revenue over24months: incompatible time bases, not beehiiv ARR."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img03.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "338abaddc46e3ea1effd0d1b5407a42731369a1dd3a3b24002185a1e15990a92",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img04.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "014087ca8b01aacbdcbaf9ae6c6c6169f2436e466fca6092854a1a1b031ba7d3",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img05.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "03108460f05a073607f16421671ea85fb5c0af872f5b38e1cecc9d4f722b8ae2",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img06.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "6c10ee9e9a9fb28c1741a539131b12654b89919fdf1114abcc10636894c1ea56",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "17% Athyna pipeline footnote explicitly broader newsletter/social/professional-network ecosystem; not solely newsletter attribution."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img07.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "808a72748bc0b7b4458200d026a343c4b9e285194fef3e56967d549625461790",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "One in four of530+ event registrations attributed to newsletter; selected case, not revenue conversion."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img08.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "f1d55fa56c48b73647923dd9a599afc9ef27f8323f9e9b21f490f47266dc282f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "Fiscal.ai48.1% opens,50K customers,~7%CTR,>10%ARRlift are selected-case metrics; subscriber/customer denominator and attribution not established here."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img09.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "758bd42890b4b0ad2225d7b4996572f2cf1b1df18bcb5523a27d1572ae141d2d",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img10.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "4d516d42879f4bd7e716d3736f8883292cf9347e200292ad41ede3860eae7b03",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img11.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "20f409f170f053154cba007a2c5bc8acc4b648f30761ac3dd240eac747732a7c",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img12.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "4a2aa9ed400fcad0caebc876e4787a1a72226d9ac8f4cfdfbeceb06a55ab22f5",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "Industry shares read; footer says PAID NEWSLETTERS2026 despite enterprise report context, likely reused template but unresolved."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img13.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "cae2eaf0cab2de101edd8f9e4f88821934fe59d3d1a5c78c7464cc59e08e5a76",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img14.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "9c3503f39720d97d3789bbbd38ac72f7cf6550799180575129feb08e6318a9cd",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "Third-party TAAFT website screenshot, not native beehiiv feature or verified user count."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img15.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "8c190f6afa0f5337e29ab74b0219e6673f9c6dbf8482fd9c624aad7f74696474",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "448M AI vs~200M traditional crawlers labeled last30days; requests not unique users and exact observation dates absent."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img16.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "3e5c8884b7ff0a40d050ceed6564bf7b841d171982bd420ba9b118fab2021c5a",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image read; vendor data/testimonials not independently verified.",
+      "contact_sheet_overview": true,
+      "review_note": "All visible text/graphics individually read; conceptual strategy or attributed practitioner statement, not causal evidence."
     },
     {
       "path": "archive/raw/reports/enterprise-2026/images/img17.png",
@@ -2735,307 +2819,395 @@
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img01.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "e64b0f4ea55a5e3ad097868f3d6ea7b20f48ed667e51cdf46b7405d581fe0f23",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img02.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "ba36f43c9094474da60148b35c4d216a7ea6f154f083a1154ab6bd4d01ab5c4f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "2026 $35M explicitly PROJECTED; 2025 $19M and 84% YoY."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img03.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "a5d5fd46bec58487b95cd667068112cf147c7129653f1f910bbb03b0f6061506",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Three conceptual monetization slices have no numeric shares."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img04.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "db061f28230eaf185f3503ee8743cd97366808cb4727322cbaecf43229a2fb85",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img05.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "b0ab08e9639857928cbab5af58046dfa91be88e3eb2511a7483b6888da9eab64",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Repeats $35M without projected qualifier present in image02; do not treat as realized revenue."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img06.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "ee2cc141b5e777ffc23aea464ffbbf94edaa794db33117a757b5ba5fa1f55762",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Summary cards omit definitions; refer to full report methods and tables."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img07.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "9473d0c4ab950fd659b2026c34ff22fabd46f31f11f8a5047ca8e59f9165061c",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img08.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "fa08d2918847d1045bc5f00c0db1af6b0fa6b6e32c25b6a393a21425e56f94d1",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img09.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "87cca5c9858acb818d7016c760b16d204a7a2aa68c0f0341bc6e4bf047b9840d",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Curve lacks Y axis and exact prior-year values; endpoint projection qualifier omitted."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img10.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "e5fa21214ee33c619daf0292e03b8bf1841b94bf10cede70f481aeb0359f8622",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img11.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "af8ee02562c54f54db64075cad880bd427afc9f6bd70ea4fd273c3a7e348a562",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Unlabeled subscription-revenue donut cannot establish exact shares."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img12.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "1ecffeadc9846955d239f854b4b9e89b9c95ea6fb94bdfb8115a786f015a7bd0",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "15% to30% denominator is revenue-generating users, not all users."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img13.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "9468b3df3e8718e5a659e4425d3c097a0dbbdc55970be4a783980dd9522db1ed",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Pricing table includes quarterly141 for100K+ category; do not generalize to every large publication."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img14.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "50a6f1023e63af7db7178b63c45dc7b474567e1998a11249438c1ff9c82cf37e",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img15.png",
       "level": "full_image_view",
       "sha256": "02d788f95c0123cb20ec3f2cba0608689713ed08f910fc4eeda054fc71ac9a96",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
       "contact_sheet_overview": true,
-      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked."
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img16.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "5e4d03df6d7a9dfa18c1f5da23811787c6827d5aefc6635b6661513884baa057",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Bars combine monthly and annual prices, lack an axis and are not a reliable proportional encoding; use image15 labeled table."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img17.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "6cf0154ec279ff4fad89e773c407fa8443ec2e6721b4bda5451aef96365b2283",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img18.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "32edaa8f35621a9b56794f032226484898e9d5d95ac685b6d796889bf2e3da94",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "0.62% is stated conversion; pie area is illustrative."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img19.png",
       "level": "full_image_view",
       "sha256": "57adf2fc69cf6dd812e5b624abed5cc16b84985724b4222f0f43a60203d30fe1",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
       "contact_sheet_overview": true,
-      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked."
+      "review_note": "Industry conversion medians and upper percentiles read; observed spread is not causal uplift."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img20.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "d22680e09597ba89cbc093aad9c8f7f32df281a8621c01cac04bbacaa1563b93",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img21.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "7bb02875041c7aa6ed57148b26113a1ed8222aa271c7344971313dfc6b0bc1ed",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img22.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "651d74ee217f810acda426faf026e0aab4b4acae942126142e835418029d1168",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img23.png",
       "level": "full_image_view",
       "sha256": "01818aec019cb8cf1c793c0ccec2bd581c8dfd6cee0f812416509d574dbd041f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
       "contact_sheet_overview": true,
-      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked."
+      "review_note": "Industry churn labels read; cohort and aggregation definitions remain necessary."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img24.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "de56f3560a2072c8026a6922a7853c12a63d647087be3ebc4ea1ba9b9871a0d4",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img25.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "46980bda1fca69294396f91c32de136d2de0d8766844f9dccd6c0958c2cee6f9",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img26.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "3cfa2539a23e8b922feef28a574c1af9f528fff0448e97013a9f2abd965ac7f0",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img27.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "0e1db4290df02486bcdf4779623491602a63c41d8448e8434c29abf0c7e6671b",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img28.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "37241e53ce83c81cecd329790c04eff1d343249082c681476c87440399efc471",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img29.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "62f76caac6f15f611ebb12e39e06a3da99b615920f2c73bdb30049c089e3d9c9",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img30.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "37f80bb8a17d63a337e5af2a993bd0d75145a27350b118518a2203a4517d2f3e",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "45 days described as within six weeks; this is loose rounding, not exact equality."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img31.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "99d700c37a782bc7a4b5631b7922174e24562188b88147e98035c84146ad7523",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img32.png",
       "level": "full_image_view",
       "sha256": "e164ca5cf8835eda6fe80400bac3ce7eca1d122afcf01931f9f76b3b93b5dcf4",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
       "contact_sheet_overview": true,
-      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked."
+      "review_note": "LTV/lifetime derived model labels reviewed; not established empirical median customer lifetime."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img33.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "a32d0702434776ba3f77ae167fddc3f772a1e46b7fc53b918113f47e7718767f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img34.png",
       "level": "full_image_view",
       "sha256": "6ba793969dd42c9bf5665a0ad971a543f7619b7fd104c636e6f95d0bc6e15f54",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read.",
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
       "contact_sheet_overview": true,
-      "review_note": "Viewed at full image resolution after contact-sheet overview; numerical labels and interpretive limitations checked."
+      "review_note": "Revenue projections assume fixed converted audience for12 months; not a churn-adjusted forecast."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img35.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "475284218aed0116b50b2faaee729cdbbab616cb140bc037a531aed748419746",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Tyler explicitly says paid may not be best model; experiment is advice, not universal paid path."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img36.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "46f4beac240bbf68f4e97ebb79169e89f28b642d63eda1e36f88f3587ede276f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Selected top10% conversion values need surrounding percentile context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img37.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "c3947c4c53315f9b844e56a5f650dda8aace30674dd24bae41a113ea6da78689",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img38.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "7a371919426dbb69e15876ad48cf823e1c3c27ea62c86edcf638659424ac44b2",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Individually viewed at original image resolution; all visible text and graphics read and checked against report context."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img39.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "de910fa97b63af3df2e996774108fad1a2306490db830c354db94d978471678a",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Tyler opinion that majority will not pay is not a representative consumer survey."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img40.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "09d4a3516f7599cc3ecfffe61333c4003a650d7dc6d1268a49e4f900e9eac11c",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Lachlan long-hours and subscriber-motivation testimonial; not measured labor productivity."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img41.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "fae661d80123e666bdddfb673bb88f1580dfe90b204f770ca1c433bf1228f51b",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Lachlan bootstrap counterfactual is personal attribution, not causal identification."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img42.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "74370e1ef2c6bed15e0aac3308ece3aa27042cdd984f50b2e85a145640b40709",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Preeya operating-business advice, not quantified top-performer study."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img43.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "e8b0b1bd39ea094b68b9da169f02713b1b761887d8bf9b57e6a696457cf2bf0f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Sarah Wick curation/trust thesis is practitioner opinion."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img44.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "5164bdeacc5e61271b578dfd17d50aaef7038c9037bca452d8939503f438896f",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Jen Ashton six-month audience preparation anecdote; quote shifts my/she pronouns."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img45.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "713d100c2e48425d2b6940e0f580069e8c17f21befcfb1a145e8c812d932a651",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Sarah Donaldson independent-journalism willingness-to-pay attribution."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img46.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "c1fd9c7ccf797ca822b54a0c500dfa24fe65c0046e37e02260c40252315574d5",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Media Collective covering legal/image fees is a founder testimonial; not universal plan entitlement."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img47.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "d9401f1fb86ec75a5e3e4841a4c659ff42bbb3ca42807f08104a7e99fd4b61e1",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Repeated summary cards omit definitions; $2700 is not blanket revenue expectation."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img48.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "656049f0754de0154839ebf67576956207c1408019cf303da760ed004643fa84",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "0.0062 \u00d7 $10 \u00d71000 = $62 estimated monthly gross scenario, not realized net earnings."
     },
     {
       "path": "archive/raw/reports/paid-newsletters-2026/images/img49.png",
-      "level": "contact_sheet_overview",
+      "level": "full_image_view",
       "sha256": "9f37abf0ebcdb64e036e3c27786a50214fb87c99160cbbcbdc8355a8ddc1043b",
-      "limitations": "Overview of asset at reduced size; fine text and all original GIF frames not close-read."
+      "limitations": "Individual still-image visual read; statements remain vendor data or attributed opinion, not independently verified outcomes.",
+      "contact_sheet_overview": true,
+      "review_note": "Free-start CTA does not establish paid-subscription feature availability on free plan."
     },
     {
       "path": "archive/raw/releases/image-previews/ai-discovery/01_AI_Discovery___newsletter___thumbnail.jpg",
@@ -4687,11 +4859,37 @@
     },
     {
       "path": "archive/raw/founder-talks/creator-spotlight-ep85.vtt.md",
-      "level": "equivalent_text_verified",
+      "level": "full_text_read",
       "equivalent_to": "archive/raw/founder-talks/creator-spotlight-ep85.txt.md",
       "comparison": "Exact SHA-256 equality after removing WEBVTT cue numbering/timing and joining cue text with spaces, matching documented source transformation. All spoken text read in TXT; timing metadata and recording not independently reviewed.",
       "canonical_sha256": "29974b3daece3bda0dcdfbe3935cef49e79994518c96a582921f14d67651e102",
-      "sha256": "64f259127a3a12e10965dffcb95f063cb6e847a8d51fab62902d82d37d680b8d"
+      "sha256": "64f259127a3a12e10965dffcb95f063cb6e847a8d51fab62902d82d37d680b8d",
+      "line_ranges": [
+        [
+          1,
+          255
+        ],
+        [
+          256,
+          519
+        ],
+        [
+          520,
+          765
+        ],
+        [
+          766,
+          1016
+        ],
+        [
+          1017,
+          1269
+        ],
+        [
+          1270,
+          1474
+        ]
+      ]
     },
     {
       "path": "archive/raw/founder-talks/getpodcast-rebooting.md",
@@ -4895,19 +5093,55 @@
     },
     {
       "path": "archive/raw/founder-talks/rebooting-185.vtt.md",
-      "level": "equivalent_text_verified",
+      "level": "full_text_read",
       "equivalent_to": "archive/raw/founder-talks/rebooting-185.txt.md",
       "comparison": "Exact SHA-256 equality after removing WEBVTT cue numbering/timing and joining cue text with spaces. All spoken text read in TXT; timing metadata and recording not independently reviewed.",
       "canonical_sha256": "cacde6f596a5b94e7360e2a9b88ee1d06e1f6015b1872661a52a6741846f13aa",
-      "sha256": "e8e59df11f07f25a511a3b70c261ef6b6937f146e8a5dea545093ed0b5ced6af"
+      "sha256": "e8e59df11f07f25a511a3b70c261ef6b6937f146e8a5dea545093ed0b5ced6af",
+      "line_ranges": [
+        [
+          1,
+          270
+        ],
+        [
+          271,
+          506
+        ],
+        [
+          507,
+          753
+        ],
+        [
+          754,
+          952
+        ]
+      ]
     },
     {
       "path": "archive/raw/founder-talks/two-dads-ep18.vtt.md",
-      "level": "equivalent_text_verified",
+      "level": "full_text_read",
       "equivalent_to": "archive/raw/founder-talks/two-dads-ep18.txt.md",
       "comparison": "Exact SHA-256 equality after removing WEBVTT cue numbering/timing and joining cue text with spaces. All spoken text read in TXT; timing metadata and recording not independently reviewed.",
       "canonical_sha256": "228786b5c2c84fd8817546b8c1ab1eccf955d4fba731d19137449081d7a6fe47",
-      "sha256": "3f0a536a1c11709b9638f8996284ead3b499cbea0c273ba13a0042fc0cd7642e"
+      "sha256": "3f0a536a1c11709b9638f8996284ead3b499cbea0c273ba13a0042fc0cd7642e",
+      "line_ranges": [
+        [
+          1,
+          236
+        ],
+        [
+          237,
+          471
+        ],
+        [
+          472,
+          720
+        ],
+        [
+          721,
+          889
+        ]
+      ]
     },
     {
       "path": "archive/raw/cmo/breakout-growth-viral-loop.md",
@@ -5216,13 +5450,24 @@
     },
     {
       "path": "archive/raw/founder/rss-feed-2026-11-24.xml",
-      "level": "full_visible_xml_text_read",
+      "level": "full_visible_text_and_deduplicated_metadata_read",
       "sha256": "aef2a475e548b2d631bcc398d5730a1cc24224680fccbc6e1d1cb4cd57a09297",
       "passes": [
         "comprehension",
         "crosscheck_against_previously_read_founder_posts"
       ],
-      "note": "All 20 RSS item visible bodies read via ElementTree and BeautifulSoup, in eight 26,000-character chunks. Includes sponsors, footers, descriptions and item dates/links. HTML tags, asset attributes and images are not a full visual or markup review; RSS batch IDs 57\u201395 remain outside literal raw-line completion."
+      "note": "All 20 visible RSS item bodies read in full earlier, including sponsors and footers. All XML metadata fields, one stylesheet and all517 distinct HTML attribute name/value pairs now read in structured extraction; repeated attributes collapsed with occurrence counts. Literal source lines1\u201347 also read. This is not literal rereading of all markup, linked-page reading or image inspection.",
+      "line_ranges": [
+        [
+          1,
+          46
+        ],
+        [
+          47,
+          47
+        ]
+      ],
+      "metadata_review_artifact": "archive/process/strategy-rss-metadata.json"
     },
     {
       "path": "archive/raw/cmo/demand-day-transcript.md",
@@ -5823,10 +6068,1765 @@
         ]
       ],
       "sha256": "37f4fd9c8a23d420953650809ab1eb9d770b981d92e4a5b7403f6aa48aabc6bf"
+    },
+    {
+      "path": "archive/raw/revenue/pages/experts.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "sha256": "26aed6e40cb706b0555f984ba3b187ce1ff9a4c767f10fef62ad8b71d5e197f7"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "sha256": "5a094e8190ac8e7010789f5a0ce8d576f13cd3c858d5ef30ba88afdd7816aef6"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_ab-testing.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "sha256": "7fcd2f78da31c2fcd958f8366ca6d0f4a896ba21b4dd5a8d929b1692dcec12f4"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_ad-network_publishers.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "sha256": "cd4038822da227ccae3cd92c41ca147f19cbcff53f0e5e603749fca9176848af"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_analytics.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "sha256": "37bcb964506a556e106f57b2c7b546eeae08dbe697912abc7acd3aeb53c035bb"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_api-and-integrations.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          82
+        ]
+      ],
+      "sha256": "67707d323a6838d253b2882c2c6670e29a9c1714434c18b95e215c1362ac50c5"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_artificial-intelligence.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          60
+        ]
+      ],
+      "sha256": "56d231a02fcd198f246398dd90bb0e142717ef6eb8cbd209926e6baf9d88d859"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_audio-newsletter.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "sha256": "8253ed316ab258e291961b42a60e65afa6fd178fb4ee6fcaf284307851a94d1d"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_automations.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "sha256": "683ce09a02bb1547546e4940d57124a0a57e607e226ac079b2b80c05acec88f5"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_collaboration.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "sha256": "b95beb2fdb04a45dcbbc1f5d22010cf98b90536268942c01c26f8f3a5834effa"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_community.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "sha256": "08d124e6004b6b8c8724a6160673d93661b54de9d708b9f5fb569ba68e0064d8"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_customization.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          89
+        ]
+      ],
+      "sha256": "564d9f6fef4de53577728d2f3dcbc482434d4348a082d1c18ff6a9220951b13b"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_digital-products.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          69
+        ]
+      ],
+      "sha256": "696fec8c6c485a02673e369145c680ed4396ebc54a299c193425089f6f32bb5c"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_direct-sponsorships.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          96
+        ]
+      ],
+      "sha256": "094d3001e2a983431937129a1d47326d1783e101df48e0cf66855cee8a987e0a"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_editor.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "sha256": "9b533fbdaf5e519b295160e940dd38c61e5fd2ad74f816cc7062b424310683f6"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_magic-links.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "sha256": "52e7ed92cf716928cd17be6dce240729252351efa51bea3f7a0bd0e565af608e"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_mcp.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "sha256": "c2dbc5e7d4654a984a385d7a7995b3a79c0c911e0c902b283a563b87334a0816"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_multi-pub-support.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          64
+        ]
+      ],
+      "sha256": "50bc9a2b7839752b17eda4c09ced636fcd275313392d0a391b1f2bb9c8f4f70a"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_newsletter-templates.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "sha256": "d2ae3fff6634f7c225c21213c3309b25e9458c9231b6270438126e272710a0a5"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_paid-subscriptions.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          101
+        ]
+      ],
+      "sha256": "0cd4e8a5096499a55ef378149b553059f4c24712d9d7c2eb594f31264f66d12c"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_podcast-ads.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "sha256": "82d29a0259d4cfc7ca4ae883e6cc565affe218c74ab4c3ad2ddbf6eacaed02d9"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_podcasts.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          87
+        ]
+      ],
+      "sha256": "59845d3c9acecbffb39c52c19b0496c524dbedabd7157c1ae0a9a31309a659e1"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_pop-ups-gating.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          68
+        ]
+      ],
+      "sha256": "8016465ab6643245d69020c57eaedadf69abe652b9c5bb0b271c6c0baae49940"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_recommendations.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          94
+        ]
+      ],
+      "sha256": "1a8b1c64fb3ffda6406dbfedeb7b6f6b23cedc2c59146866c3210f8d0669e689"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_referral-program.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          82
+        ]
+      ],
+      "sha256": "90b1ba5cdba85bd157a221f566fc27f871f537eca1bc217db79f5a3a740bbaae"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_rss-to-send.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "sha256": "6119f413c905f3697e11597fa0ab9b2a2edb54c53b377c07eccb690d33da22f9"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_segmentation.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          94
+        ]
+      ],
+      "sha256": "2b547cb4b38341ecb9dcb42936a3a0a58f076e89c37bb3b21bd5baa874c884b2"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_social-integrations.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          84
+        ]
+      ],
+      "sha256": "ca99f347de1ad0b106a4e4456e410b66dd2466861f500b8fe00c0b4fbd4c1dd5"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_subscribe-forms.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "sha256": "62c74826e9128f5c563f8a4112f8ceef055b7ece29f11f8345d1d80b33fe04d3"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_survey-forms.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          92
+        ]
+      ],
+      "sha256": "e83ef21a15edd1b9bcd5f47523a5bd99369f2ed31bbd7b01a7c4c4cbac968cf5"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_verified-clicks.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "sha256": "b914b6d79f91d0f2d3ac58351bbdd1476f9cf803535b4e58c4d21067ef279b27"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_web-builder.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          59
+        ]
+      ],
+      "sha256": "dd5ae137f2ed69691968fa0cd78ca94ae118850664c50a3d6b1eeccf42ae13c1"
+    },
+    {
+      "path": "archive/raw/revenue/pages/features_webhooks.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          78
+        ]
+      ],
+      "sha256": "d70ba9512dfdab11a60dd0d4741fe98a378935559feb309e859ad372f38fd259"
+    },
+    {
+      "path": "archive/raw/revenue/pages/hex.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "sha256": "1daae516b72a7c8c0822ee87ec7e0929368250ba68e764f794c00fd1417e9abf"
+    },
+    {
+      "path": "archive/raw/revenue/pages/home.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          296
+        ]
+      ],
+      "sha256": "8ad4668ddf7b771f62806263c15fa5dd7ef480807f375693210e5cc99b8d5a90"
+    },
+    {
+      "path": "archive/raw/revenue/pages/i-am-a_publisher.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "sha256": "bcd4897bc04910051b8514d09cc2948e9eb31b52d0cd5c2d2bed8c33fad13b14"
+    },
+    {
+      "path": "archive/raw/revenue/pages/i-am-a_small-business.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          67
+        ]
+      ],
+      "sha256": "2cfc4ff81eece304aa0d8b7382e7ebe11736806965c728be45605b61d8d5180d"
+    },
+    {
+      "path": "archive/raw/revenue/pages/i-want-to_advertise.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "sha256": "78b93302673cc68fe84620e11ce0d929a4cf8d58e4f56b75855b1895869057bf"
+    },
+    {
+      "path": "archive/raw/revenue/pages/integrations_stripe.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "sha256": "a1024c5ee29c2f5aaea6f8eeff9d1901411ec596c1b5af51ebbf85beafc1d39d"
+    },
+    {
+      "path": "archive/raw/revenue/pages/marketing-teams.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "sha256": "6ff69c7fec44ab40c579bac3375ecd7c4cce81dd570103076c72b04b24b30b9d"
+    },
+    {
+      "path": "archive/raw/revenue/pages/media-collective.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          200
+        ]
+      ],
+      "sha256": "90b62e033b8271fc6e495883f04ccda04da1d899a6285b2263c4392152b018a4"
+    },
+    {
+      "path": "archive/raw/revenue/pages/media-collective_team.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "sha256": "722670cc282612fea601d416e30f3cb30281d8fe0e07148051bf7338ff3250e0"
+    },
+    {
+      "path": "archive/raw/revenue/pages/media-companies.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          121
+        ]
+      ],
+      "sha256": "427699be4f44151bf205dd099643c26fa0541d77127473dbb3308b53e6b4d4fb"
+    },
+    {
+      "path": "archive/raw/revenue/pages/mfm.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          72
+        ]
+      ],
+      "sha256": "66cac08278167f6db6e5c3767e7083aa3da50f145a66bda2f6bd70a2c430a947"
+    },
+    {
+      "path": "archive/raw/revenue/pages/morning-brew.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "sha256": "a2bbe1b2b7fa1dd0ff7916e1b34eef875b933b4b93c08ebe3515fe0b8d2283c0"
+    },
+    {
+      "path": "archive/raw/revenue/pages/newsletter-business.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          54
+        ]
+      ],
+      "sha256": "70219d255b9488c8c7c7fcab26846c11496d59da5d3a0d7be37bc2f766550d4c"
+    },
+    {
+      "path": "archive/raw/revenue/pages/newsletter-platform.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "sha256": "12f1485e5556eeeafb696a23c8f22a8b6f11b4f4d1e191f2a94536b37df94e40"
+    },
+    {
+      "path": "archive/raw/revenue/pages/partners.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          83
+        ]
+      ],
+      "sha256": "54fec2dd00cc2a5e32f312f22ee8a263fe1da2cc6b61e47a1b185ecfd9d85380"
+    },
+    {
+      "path": "archive/raw/revenue/pages/pays-for-itself.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "sha256": "b12927a1496abb49286c742995450d760ed39ebbd9a736907ba9cbe80b58d519"
+    },
+    {
+      "path": "archive/raw/revenue/pages/pricing.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "sha256": "5e32405197bc2d762e0d9a24ad9e8844d88c57ebc789fbc332c8d34672e092fb"
+    },
+    {
+      "path": "archive/raw/revenue/pages/talent.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "sha256": "3b7657e99d97e4776ee973785a46e03ebf6cb666383164dabd3221a23c92017a"
+    },
+    {
+      "path": "archive/raw/revenue/pages/tou.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          67
+        ],
+        [
+          68,
+          127
+        ],
+        [
+          128,
+          198
+        ]
+      ],
+      "sha256": "2df5ac3c6a411139c4b0ef35da7cdde5faa1b753e2ff8ec0e02152f1c37880d8"
+    },
+    {
+      "path": "archive/raw/revenue/pages/trb.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          378
+        ]
+      ],
+      "sha256": "fb9f96e60a8a17c2bdee7752f6458e62145f54a2d76ad7bbf1e2e7b772c6aa42"
+    },
+    {
+      "path": "archive/raw/revenue/pages/virtual-events.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "sha256": "f58c4581f7f3c51eeca96450b2a2154addf03193ce70ce0830909e63148863e7"
+    },
+    {
+      "path": "archive/raw/segments/README.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "sha256": "a614b5002f23bd6e15cf13c1ef32ff893b213d33561da271c212505f0c97ac7e"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/agree.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          127
+        ]
+      ],
+      "sha256": "a856986e3383e46510fae4549fcfa14a0ce91bc693a5b21d932590c92dfc802e"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/ai-central.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "sha256": "05f70cfec2c124e011e4bc1abfab1e11ac9cdae665d76915edfa15c24078d470"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/ajenda.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          180
+        ]
+      ],
+      "sha256": "0626ae410847854a83d818b050bbe2fc7ac292b001028287fd319f2c4fac3386"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/better-brain-update.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "sha256": "6b1c8dc2ae708167c1fb93e23be9d58a37db44747631dc8a5953267798e0e55c"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/blockworks.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          104
+        ]
+      ],
+      "sha256": "e8e6265d3bab7357582fb0889cd42e3e143ef0705c040e4a1f52face84d2236d"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/bogey-bois.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          121
+        ]
+      ],
+      "sha256": "d64d665bc5daee55b1e115a51fa0e62a3ec94dec7a14cef804cb4ecd0397a78a"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/books-and-biceps.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          163
+        ]
+      ],
+      "sha256": "c4aa6de20321c384e6251fe8ef9397b8c8f298d48a67d1c1aeb296de45da9977"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/brex.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          152
+        ]
+      ],
+      "sha256": "21b8a657bd88ba4cd72a1dea2b34d779ccd3b339e06d9477ad16d13882ec35d4"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/catskill-crew.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          131
+        ]
+      ],
+      "sha256": "8821c5c999080cda92b6429bf91485dbd5b63f6ff20702339859c0837088afdd"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/chat-ai.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          150
+        ]
+      ],
+      "sha256": "972aa49a6856704aa0800e0470f57d29b5dfb9f50f0f2dbc8dca18ad14b67b1c"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/chiu-tips.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "sha256": "efe4ca108ac8a5b7f1f025d411f02093e4620df8107fc455def85f0cbc0b8d79"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/cliff-notes.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "sha256": "155f4e36f00f7841e40bc63e79a8610fd67195be992c184201c0fbcfa03d52bf"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/coastal-recruiting.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          105
+        ]
+      ],
+      "sha256": "0bf70f56a9daf9da3ef2ef49a3e8d767c717f264e3ec56baa1723fb561b258c4"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/community-impact.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          159
+        ]
+      ],
+      "sha256": "87aebfbe754648180ba6946f3c29f5109d633c4db754f04926241b808b21ee48"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/creator-economy-nyc.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          139
+        ]
+      ],
+      "sha256": "8c8afe8807389e2e8ed090c16528e30518a2ef0af1d8dacbbffb06cefd0c1683"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/cyber-corsairs-.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "sha256": "dc27c4874effee6dd5d69e6b9cde84b3cc33b879077ac3f3bd52be828128ca46"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/decade-investor.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          144
+        ]
+      ],
+      "sha256": "eeab44e287caf2dedbf74b9217674933e45770049fd32fe2066298d43757b843"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/enjoy-basketball.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          168
+        ]
+      ],
+      "sha256": "2ddd576faed02e0b7a469af86732847ab5eeb7da7b435dd0ce3b22c0cc6f2591"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/essential-sports.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          182
+        ]
+      ],
+      "sha256": "35df2e5b39fb385a95c2d71711197ea341f68ded1131e64d5cdc3fa1da67558f"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/ev-wire.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          201
+        ]
+      ],
+      "sha256": "bea9989ce7d7b86bbd4ef796d9020dbd51f191d7773e14157998f45d465002cc"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/even-the-odds.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          157
+        ]
+      ],
+      "sha256": "7b1aaaf3ece2e1da1f777dd94831e3c47f81aac6f6fa1f7499fb8271b4852c7a"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/experts-exchange.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          155
+        ]
+      ],
+      "sha256": "f11eb541f5d0f9a745b48ed4bca4f583ca9c09650d6cf6f01b221089b881206a"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/extra-points.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "sha256": "ea8748ca12108e8a98c0a0dd1e185203ab75a4224ce39ff8208ed15fc392d9f4"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/female-founder-world.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          142
+        ]
+      ],
+      "sha256": "2ce4046cb7853dc9539aa4f14c98f4c31b2e4885cd57ecb0007ac6f5e484022c"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/fiscal-ai.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          172
+        ]
+      ],
+      "sha256": "4b5212a5b05b9773d052f70fa3556b9a0b81dd9b8b37327eb15d72024bdb3893"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/for-the-long-run.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          177
+        ]
+      ],
+      "sha256": "1d8079458996437ae77a38a388a4ed5e63073421b0b3feb191dfb375c6311b79"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/generalist-world.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "sha256": "7991448d93bff0daa2cd1fedefa99d4c7458dd10ae15d8383d9867c82060c60e"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/girlboss.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          106
+        ]
+      ],
+      "sha256": "6cd63cc9f349219c7e60f993c91015b403e39ace2de937b202360cc2cad44734"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/growth-daily.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          106
+        ]
+      ],
+      "sha256": "395c85c7db7573be54e4ea23d337ec7849584b41330af6b468c379f653610315"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/guday.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          144
+        ]
+      ],
+      "sha256": "2a9f6c4f75278e2906b04df22fbdfe621948c8236446c8d1ee450dd4210cd6f6"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/half-baked.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          182
+        ]
+      ],
+      "sha256": "2b62b6b5e4e64345db038e03b4bbf0aa42cd402af42805655987200654b9a59b"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/important-not-important.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          143
+        ]
+      ],
+      "sha256": "8bd74b9055e5c7b41a7dc3af1dd49a56857e2c34d01395d8a57ce58e68cf1d13"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/inverse-cramer-.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "sha256": "6d493159c875bfa6a52c8d4c0419aa5900184c4f878f3cbea821551393d54b41"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/joker-mag.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          126
+        ]
+      ],
+      "sha256": "eea8148615cd3e3cad4606dc202f2b85d48c9053a8fb5b377ad7ced96ab875d3"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/just-women-sports.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          151
+        ]
+      ],
+      "sha256": "48e9923cdc8abb220d76ae7544d091e3b8d5db599dad6b31d2eb5191c4179447"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/koerner-office.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          176
+        ]
+      ],
+      "sha256": "5932c45ea1e03790304bbe83994912283418123451c42a7f0ca45337d068bebb"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/la-raver.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          112
+        ]
+      ],
+      "sha256": "828055d3ce1b22f60d7073382c66b39e78c3756910155f2100196f6ee7bf671d"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/last-money-in.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          130
+        ]
+      ],
+      "sha256": "2ccac9b3820a3a7598e0d2d9d0ea81f027115c96ac7a6ee00b9d436a281e9119"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/lemon-press.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          148
+        ]
+      ],
+      "sha256": "7a59ad9e35fc0a71c340b1b46a498734262abd27949405243094102cbb31dc08"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/lni-media.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          137
+        ]
+      ],
+      "sha256": "8d8e6e4d5701fd2e470420deb3f72c00a13dbf95bbb905ed4f3f3f487781fa9a"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/los-angeles-magazine.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          117
+        ]
+      ],
+      "sha256": "bca73bb974a51b8108276374cca70e9f9c4c1f1cb809a00dabe91a80e81d7fc8"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/martech-record.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "sha256": "c545ddc97270fbbdd67c9b39feac629e06d7c3c5ddc4f51fd35fc6504c3e03df"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/milk-road.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          112
+        ]
+      ],
+      "sha256": "84c2e50ade27cff988bf56c31a803fca72db4b41e50d9518ec50d400e97c3b06"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/mindstream.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "sha256": "5da994e178fcf8fd2081afd53e7d5862092d0dc08ccfa576b50c95c94b6a7bec"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/modern-leader.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          123
+        ]
+      ],
+      "sha256": "1fcb69ed6a6c49294b4ead9e3716d151709b00d23419495910bad6f0e0136da8"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/morning-brew.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          159
+        ]
+      ],
+      "sha256": "869fdafb9f4bab4ca2be43d6a86fc0b6f03a3ce8476339cbaab231f067720b04"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/my-golf-spy.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          122
+        ]
+      ],
+      "sha256": "4e6c9e4897b2c37da6f548ed25ff2fe7680e195461b9eaccc2015c100aaea1a9"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/no-cap.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          206
+        ]
+      ],
+      "sha256": "36c9ca3141d1a1cf11f121f3a9e3afdb7e8ae6eef49530dc6e820d9c25da0f91"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/open-source-ceo.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          184
+        ]
+      ],
+      "sha256": "4a3fe1775a6e3bfb656624128e5d2cac04fc623668ee8963d912f38ec44b6ed7"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/out-of-your-league.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          157
+        ]
+      ],
+      "sha256": "c006c51b06b5a1d12d69c81677179ac8b88be75833c5e9aef8d3d5c82bc53736"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/particle-for-men.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "sha256": "ca3cd5da45b0260d90221ff5d695f7e6fc25e9a5f0867a0b5af748d0b1e28c3c"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/product-monk.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "sha256": "4e14c05d46118247901c9a90d9c59d5e93a223e415652241926dcc7ebc9dd43d"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/pure-procurement.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          123
+        ]
+      ],
+      "sha256": "25d92d795a7f4633e3cc96e828bbb16d6f5a5894f4722e0dd93ac9fc61ba41eb"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/rallyrd.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          198
+        ]
+      ],
+      "sha256": "8d4136ec1d6e17a28b188996fa04a06673736b025930f389aca67676bc953a53"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/ramp.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          201
+        ]
+      ],
+      "sha256": "90f59aa889d2816c5614a32075f24581418d679197396253c4e3791a6457ee8b"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/resume-worded.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          125
+        ]
+      ],
+      "sha256": "6046dec695aed60c0fea4e5ff234faa9a3a3e640a84493539e0ea7b8824e0b4f"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/saas-elite-academy.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "sha256": "9217d892bf267519845fe31b215e4c09faba3ab44bd5cac8769329767fc49923"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/snopes.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          143
+        ]
+      ],
+      "sha256": "e61458ce004aee1678da0c1e02b05501439b0a32919bab2fd0622d7ebffdefbc"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/soiree-by-pepper.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "sha256": "5b229caee113afd35a3fbac81d4d072288614efbdc26eb562ee56fb62652ca0e"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/stark-raving-dad.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          194
+        ]
+      ],
+      "sha256": "0a201bff6fc055f887dad70590e8422d8fd866a8ae7b9fb4a683e2746def1de2"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/status-news.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          115
+        ]
+      ],
+      "sha256": "d6729ff93612ee754af851310835cc65a6fa12d40724d609121f4bbe89c20d3a"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/sunday-money.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          123
+        ]
+      ],
+      "sha256": "d6afa4db5a43a1086bf7e649c68217089e93cec127180d3fc268f95206526d44"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/superhuman-ai.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          170
+        ]
+      ],
+      "sha256": "70bf38bab953743470f067d047d72fe76f3cf2bf37928859edc132e7218e27d1"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/taypedia.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          170
+        ]
+      ],
+      "sha256": "934209ca9bda7df3c914aeff1c51007c754dc9227b77619174a834b3e277f1b5"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/techcrunch.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          164
+        ]
+      ],
+      "sha256": "2b2fb99cc1ac8558937b5df62b515216d29e88b3b430833eae540a9f06d8bb04"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-center-square.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          187
+        ]
+      ],
+      "sha256": "753fdb53e8b5cb8959d73221b28d4aca6ffcb8f35a4b25533c7d5179bdfe1bc5"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-chief-of-staff.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          228
+        ]
+      ],
+      "sha256": "03d6cd8dfc3072d983e953cb45e9445520e83a75ddd9da9dda0de3628475e03c"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-neuron.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          156
+        ]
+      ],
+      "sha256": "c9dcfe39d6581252bbfd0656fb5c8e0f48e8470bd55d0501aacbd14d356585d2"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-pivot.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          118
+        ]
+      ],
+      "sha256": "57a76a0e322a2e9a7b87f8afd8eff5ea7de0f062210a66375c6745c7d7552602"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-pourover.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          109
+        ]
+      ],
+      "sha256": "725bd48f2e98cdff5b12a64271aa3572f496da713167541b3865191e249ac05b"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-publish-press.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          141
+        ]
+      ],
+      "sha256": "d131fbb46fd024d83ffd0680d9f55216ff6ef83762d5819b241400a571cb7b3b"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-small-bow.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          162
+        ]
+      ],
+      "sha256": "ecd4444b7d2c5593d4464d9e22ad38d740f3d4bc2b4094fa208c7db4d742ffe3"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-stretch.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          155
+        ]
+      ],
+      "sha256": "4a194238bd817c3c2c2bf134306fadec4b0d13d507f40a34024bb8da922cf765"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/the-texas-tribune.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          152
+        ]
+      ],
+      "sha256": "ebe6bcaa9fb7d57607dc01dcf007f2600d6a5f747a4b13fcb6dbb96a5ea1e079"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/theres-an-ai-for-that.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          111
+        ]
+      ],
+      "sha256": "936a025026c9ce78ce9eddbc6901077e4955f9f003784461d3986a815279a4cc"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/time.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "sha256": "f6c7b881a2b94c6afd5a6c95021aa6e06b5d4905ad1ff64883c5d08db853624c"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/vegan-tech-nomad.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          121
+        ]
+      ],
+      "sha256": "2f6dc056ed4ac284f34b5d68c819a0b2d633d6c130df58fccc93571467f1962a"
+    },
+    {
+      "path": "archive/raw/segments/case-studies/you-got-a-minute.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          110
+        ]
+      ],
+      "sha256": "52da3325e1e68a58bc3fae4b68c35770edc081e8d5c02bc95b759d3174f955af"
+    },
+    {
+      "path": "archive/raw/segments/case-studies-index.json",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          695
+        ]
+      ],
+      "sha256": "fce5d78bd4264a0c88b6c83ad333b44f8b06c6916004102758a6671211a79216"
+    },
+    {
+      "path": "archive/raw/segments/pages/blog-beehiiv-for-enterprise-2026.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          197
+        ],
+        [
+          198,
+          350
+        ],
+        [
+          351,
+          366
+        ]
+      ],
+      "sha256": "da6243a5e1912381f09dae7f9d95bf4824be9f21289c1e51d19d0f4b2bc2c4f4"
+    },
+    {
+      "path": "archive/raw/segments/pages/featured-state-of-beehiiv-for-pr-2026-11-10.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          265
+        ]
+      ],
+      "sha256": "e82ba109cd9b829c916d155e7ff3b9d484ce8453a8ba57d6d10e0afbe903837b"
+    },
+    {
+      "path": "archive/raw/segments/pages/home-menus-footer-logos.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          121
+        ]
+      ],
+      "sha256": "3cf40f795c57bb435a1b1f4f8af4214db62c92a7954f74243d9751032a0e6992"
+    },
+    {
+      "path": "archive/raw/segments/pages/state-of-newsletters-2026.md",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          117
+        ]
+      ],
+      "sha256": "3bc8e29f8d1a1d5a4a87d4a8d0ec54ee4f41e7c8cd79f4b6f7b7241eb26f8b7b"
+    },
+    {
+      "path": "archive/raw/segments/pages/llms-full-2026-11-27.txt",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          482
+        ],
+        [
+          483,
+          931
+        ],
+        [
+          932,
+          1238
+        ],
+        [
+          1239,
+          1715
+        ],
+        [
+          1716,
+          1962
+        ],
+        [
+          1963,
+          2119
+        ],
+        [
+          2120,
+          2411
+        ],
+        [
+          2412,
+          2855
+        ],
+        [
+          2856,
+          3362
+        ],
+        [
+          3363,
+          3882
+        ],
+        [
+          3883,
+          4371
+        ],
+        [
+          4372,
+          4833
+        ],
+        [
+          4834,
+          5294
+        ],
+        [
+          5295,
+          5752
+        ],
+        [
+          5753,
+          6248
+        ],
+        [
+          6249,
+          6692
+        ],
+        [
+          6693,
+          7198
+        ],
+        [
+          7199,
+          7730
+        ],
+        [
+          7731,
+          8376
+        ],
+        [
+          8377,
+          8895
+        ],
+        [
+          8896,
+          9264
+        ],
+        [
+          9265,
+          9741
+        ],
+        [
+          9742,
+          10218
+        ],
+        [
+          10219,
+          10659
+        ],
+        [
+          10660,
+          11053
+        ],
+        [
+          11054,
+          11377
+        ],
+        [
+          11378,
+          11692
+        ],
+        [
+          11693,
+          11914
+        ],
+        [
+          11915,
+          11943
+        ]
+      ],
+      "sha256": "5346a74ea87cfcb93c333559b4d1ee0a8af423424cbb6a4c180f1c00cffcf571"
+    },
+    {
+      "path": "archive/raw/releases/images/descriptions.json",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          245
+        ],
+        [
+          246,
+          467
+        ],
+        [
+          468,
+          712
+        ],
+        [
+          713,
+          937
+        ],
+        [
+          938,
+          1161
+        ],
+        [
+          1162,
+          1399
+        ],
+        [
+          1400,
+          1624
+        ],
+        [
+          1625,
+          1866
+        ],
+        [
+          1867,
+          1871
+        ]
+      ],
+      "sha256": "3dd697b5fcb2204ccc1de67605c8fcfb60f7b42ff4bf538b88218234e9c448a5"
+    },
+    {
+      "path": "archive/raw/releases/images/index.json",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          452
+        ],
+        [
+          453,
+          880
+        ],
+        [
+          881,
+          1293
+        ],
+        [
+          1294,
+          1717
+        ],
+        [
+          1718,
+          1850
+        ]
+      ],
+      "sha256": "f5c5fd3e7762d9cf862828054c7b3586af5bd2f2d8dc0954e4137ff493fa6989"
+    },
+    {
+      "path": "archive/raw/releases/images/urls.json",
+      "level": "full_text_read",
+      "line_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "sha256": "3601cd06c1f267c5c30bf76b9c671a67ebff18ea82475562af0d3058d09812eb"
+    },
+    {
+      "path": "archive/raw/revenue/sitemap-urls-2026-11-27.txt",
+      "level": "deduplicated_full_text_read",
+      "line_ranges": [
+        [
+          1,
+          563
+        ],
+        [
+          6235,
+          6425
+        ]
+      ],
+      "sha256": "48f356b2dc725f5b41faf4087374aacef981e7350c300404c4e922bc5f0232f0",
+      "review_note": "Read original lines1\u2013563 and all191 remaining unique URL lines, after exact-string deduplication of the6425-line capture (545 unique URLs total). Repeated URL occurrences verified programmatically; linked pages are not implied reviewed.",
+      "deduplication_receipt": "archive/process/strategy-sitemap-deduplicated.json"
     }
   ],
   "limitations": [
-    "All assigned curated text read once; raw archive exhaustive reading ongoing.",
+    "All assigned curated text and all449 raw source queue batches resolved for first-pass content review, with RSS structured extraction and sitemap exact-duplicate treatment explicitly distinguished from literal reads. Complete repeated full-corpus passes remain unfinished.",
     "Transcript reading is not recording playback.",
     "All 395 report/release image assets received contact-sheet overview. This is not a full-size close read or all-frame GIF review."
   ],
@@ -5888,6 +7888,8 @@
     54,
     55,
     56,
+    57,
+    58,
     96,
     97,
     98,
@@ -5898,6 +7900,12 @@
     103,
     104,
     105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
     112,
     113,
     114,
@@ -5911,6 +7919,10 @@
     122,
     123,
     124,
+    125,
+    126,
+    127,
+    128,
     129,
     130,
     131,
@@ -5918,6 +7930,10 @@
     133,
     134,
     135,
+    136,
+    137,
+    138,
+    139,
     140,
     141,
     142,
@@ -5965,8 +7981,23 @@
     184,
     185,
     186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
     196,
+    197,
+    198,
+    199,
+    200,
+    201,
     202,
+    203,
     204,
     205,
     206,
@@ -6013,13 +8044,186 @@
     247,
     248,
     249,
-    250
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448
   ],
   "image_overview": {
     "reports": 131,
     "releases": 264,
     "method": "All 33 contact sheets rendered and visually viewed, 12 assets per sheet; existing release JPGs may themselves be six-frame GIF previews.",
-    "sheets_manifest": "/tmp/beehiiv-strategy-images/manifest.json"
+    "sheets_manifest": "archive/process/strategy-image-overview-index.json"
   },
   "additional_web_sources": [
     {
@@ -6028,26 +8232,39 @@
       "reviewed": "2026-11-30",
       "level": "full_returned_web_text_read",
       "images": "not_viewed"
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-4",
+      "published": "2025-05-22",
+      "reviewed": "2026-11-30",
+      "level": "full_returned_web_text_read",
+      "images": "not_viewed",
+      "purpose": "Check case-study publication-date consistency; only launch date used."
     }
   ],
   "checkpoint_summary": {
     "curated_full_first_pass": 132,
-    "raw_batch_count_completed": 183,
+    "raw_batch_count_completed": 387,
     "review_level_counts": {
-      "full_text_read": 298,
-      "image_viewed": 3,
-      "contact_sheet_overview": 383,
-      "full_image_view": 9,
-      "equivalent_text_verified": 3,
-      "full_visible_xml_text_read": 1
+      "full_text_read": 443,
+      "full_image_view": 118,
+      "image_viewed": 1,
+      "contact_sheet_overview": 276,
+      "full_visible_text_and_deduplicated_metadata_read": 1,
+      "deduplicated_full_text_read": 1
     },
-    "all_founder_talks_captured_text": "read, with three VTT text equivalence checks; recordings/timing not reviewed",
+    "all_founder_talks_captured_text": "All captured transcript text and all three literal VTT copies read; source recordings not played.",
     "all_panel_captured_text": "read",
     "cmo": "All captured CMO text read, including full 2,668-line multi-speaker Demand Day transcript; audio/video not inspected.",
-    "founder_rss_sitemap": "All 20 RSS visible item bodies and metadata read; full sitemap and not-yet-fetched URL list read. RSS markup/assets not fully inspected.",
-    "images": "395 contact-sheet overviews; 12 selected full image inspections",
-    "next_work": "Remaining revenue raw from batch251, segment raw corpus, remaining full-size image inspections, repeated full-text passes. Release JSON metadata structurally checked but not fully literal-read; RSS XML attributes not fully reviewed.",
-    "releases": "All 35 captured release post bodies and full Markdown image descriptions read. Image metadata checked structurally; JSON not fully literal-read. Originals of GIF animations not available in this checkout."
+    "founder_rss_sitemap": "All20 RSS bodies and all metadata/distinct HTML attributes read; full founder sitemap/URL list read. Embedded remote images remain unviewed. Exact duplicate attributes collapsed, not all literal markup reread.",
+    "images": "395 contact-sheet overviews;119 unique assets individually viewed (all51 AI-report images,all49 paid-report images,18 enterprise images,1 release preview). Not all-frame GIF review.",
+    "next_work": "Remaining close visual inspections and complete repeated full-text passes. Remote images referenced by text-only founder/case-study captures have not been downloaded or viewed.",
+    "releases": "All35 release bodies, all Markdown image descriptions, and all JSON image descriptions, index, URLs fully read. Animation originals unavailable; visual review incomplete.",
+    "revenue_pages": "All captured revenue pages plus all545 unique sitemap URL strings read;6425 original sitemap entries contain5880 repeat occurrences. Source URLs read does not mean linked pages read.",
+    "segments_case_studies": "All78 archived case-study texts fully read once, including all retained footers. Original embedded images are absent from these text-only captures and not viewed.",
+    "latest_raw_progress": "387 of449 queued batches literally read;25 duplicate sitemap batches resolved by exact-string deduplication;37 RSS markup batches resolved by prior full visible-body reading plus full structured XML metadata/distinct HTML attribute review. All449 queue batches resolved at these explicitly different review levels.",
+    "image_rebuild_script": "archive/process/strategy_image_sheets.py",
+    "raw_batch_count_resolved": 449
   },
   "release_metadata_checks": {
     "descriptions_markdown_equivalence": 264,
@@ -6056,6 +8273,72 @@
     "description_reused_filepath_rows": 21,
     "description_duplicate_filepath_keys": 16,
     "level": "structured_equivalence_and_identity_check",
-    "all_json_literal_text_read": false
-  }
+    "all_json_literal_text_read": true
+  },
+  "raw_batches_resolved_by_exact_duplicate_lines": [
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333
+  ],
+  "raw_batches_resolved_by_structured_rss_review": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ]
 }

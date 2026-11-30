@@ -1,6 +1,6 @@
 # Tyler Denk: core beliefs (with quotes)
 
-Built 2026-11-24 from 51 Big Desk Energy issues (2025-11-25 to 2026-11-17) and 5 interviews. Every quote is verbatim from the linked source. "BDE" = https://mail.bigdeskenergy.com/p/<slug>.
+Built 2026-11-24 from 51 Big Desk Energy issues (2025-11-25 to 2026-11-17) and 5 interviews. Quotations are transcribed from linked captures and transcripts; they are not a recording-level verbatim certification. Historical automated checks normalize text and do not prove exact wording; see [tool limitations](../../archive/tools/README.md). "BDE" = https://mail.bigdeskenergy.com/p/<slug>.
 
 ## 1. Product velocity is beehiiv's identity and moat
 - "Product velocity became a core competency out of necessity." [startup-revenue-playbook](https://mail.bigdeskenergy.com/p/startup-revenue-playbook)
@@ -19,6 +19,8 @@ Built 2026-11-24 from 51 Big Desk Energy issues (2025-11-25 to 2026-11-17) and 5
 - "I love product work and am damn good at it – it's my zone of genius." [zone-of-genius](https://mail.bigdeskenergy.com/p/zone-of-genius)
 
 ## 3. Creators should own their audience; take rates and lock-in are the enemy
+
+These are attributed positioning statements. Zero platform commission applies to specified products such as reader subscriptions and digital products; advertising and paid recommendations have separate economics, and public evidence does not establish their full retained margin. See [revenue map](../revenue/README.md) and [audit](../audit/strategy-audit.md).
 - "Email is the most powerful distribution channel on the internet. It's also the one that every "creator-first" platform is trying to kill." [creator-first](https://mail.bigdeskenergy.com/p/creator-first)
 - "The take-rate model is predatory." / "Take rates don't go down, only up." / "We don't take a cut of revenue from our users. Ever." [creator-first](https://mail.bigdeskenergy.com/p/creator-first)
 - "Put simply, it's the difference between renting your audience and owning it." [some-quips](https://mail.bigdeskenergy.com/p/some-quips)
@@ -75,4 +77,4 @@ Built 2026-11-24 from 51 Big Desk Energy issues (2025-11-25 to 2026-11-17) and 5
 
 ## Bottom line
 
-Tyler's beliefs come back to speed, staying close to users and creators owning their audience with no take rate. He sees beehiiv as invisible infrastructure, "the Shopify of the creator economy", with AI clients as "the new dashboard". He also names the tension that matters for a first post: "the complaint is that we do too much."
+Tyler's stated beliefs emphasize speed, proximity to users and creator ownership. His broad no-take-rate rhetoric should be distinguished from product-specific economics. He sees beehiiv as invisible infrastructure, "the Shopify of the creator economy", with AI clients as "the new dashboard". He also names the tension that matters for a first post: "the complaint is that we do too much."

@@ -10,7 +10,7 @@ The three addresses come from the accounts connected to our Claude session on 20
 
 The columns follow beehiiv's help article on importing subscribers ([source](https://www.beehiiv.com/support/article/4412705350679-how-to-import-free-subscribers-and-map-custom-fields-or-tags), updated 2026-10-01). The email column must be called "email", "email address" or "emailaddress". First and last name are mapped to custom fields in the "Map fields" step.
 
-One thing to watch: letstalk@eugenesegal.com is also the publication owner's login. If beehiiv rejects that row, this is the likely reason.
+The list includes the publication owner's login address. This alone does not establish that beehiiv will reject it. If an import fails, inspect the actual row-level error, existing subscription status and validation rules before diagnosing the cause.
 
 ## Bottom line
 

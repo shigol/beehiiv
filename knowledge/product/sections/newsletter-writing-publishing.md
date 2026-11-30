@@ -30,7 +30,7 @@ Paid-plan feature on the post builder Audience page to cap an email send to a ra
 First-post relevance:
 - None directly; an advanced, paid-plan send control on the Audience tab, which users may skip visiting when defaults suffice.
 - Audience page defaults for a new publication: Email and web, all free subscribers selected, segment/exclude/limit toggles off, so a first post needs no decisions there.
-- Post flow is five steps (Compose, Audience, Email, Web, Review); publishing happens from Review.
+- Post flow offers five named tabs (Compose, Audience, Email, Web, Review); users can jump directly to Review, where publication is completed.
 - Exclude list is empty for a new user (no published posts to pick).
 
 ## How to create and publish a post
@@ -62,7 +62,7 @@ First-post relevance:
 ## Options on the Email page of the post flow
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/30466984678679-Options-on-the-Email-page-of-the-post-flow) · [note](../articles/30466984678679-options-on-the-email-page-of-the-post-flow.md) · updated 2026-09-22 · 9 images, images read
 
-Describes the Email step (3rd of 5 tabs) of the post flow: subject line/preview text, A/B test toggle (paid), header buttons, and custom Read Online URL.
+Describes the Email tab (third named tab; a visit is not mandatory when defaults suffice) of the post flow: subject line/preview text, A/B test toggle (paid), header buttons, and custom Read Online URL.
 
 First-post relevance:
 - The Email tab is available for email posts, with subject prefilled from title. Users can jump directly to Review; valid email settings do not require visiting every tab (Review article 31813557023255).
@@ -85,7 +85,7 @@ First-post relevance:
 ## Options on the Audience page of the post flow
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/13064033042199-Options-on-the-Audience-page-of-the-post-flow) · [note](../articles/13064033042199-options-on-the-audience-page-of-the-post-flow.md) · updated 2026-09-22 · 12 images, images read
 
-The Audience tab is step 2 of the 5-tab post builder, where the user picks email/web/both and which subscriber tiers and segments receive the post.
+Audience is the second named tab of the post builder (direct navigation can skip tab visits), where the user picks email/web/both and which subscriber tiers and segments receive the post.
 
 First-post relevance:
 - Audience settings have defaults (Email and web, All Free Subscribers); the tab is not a forced stop because users can jump directly to Review (Review article 31813557023255).
@@ -102,7 +102,7 @@ Describes the final Review step of the 5-tab Post Builder (summary panels, optio
 First-post relevance:
 - Publishing requires valid settings for the selected destination, not a visit to every tab. This article explicitly permits jumping directly to Review; it does not establish that every validation message appears only at publish time.
 - Schedule modal defaults to "Schedule for later" with a prefilled future time (about a day out in the example), so immediate publish requires switching to "Publish now" tab; the primary button is labeled "Schedule", not "Publish".
-- A brand-new publication with no active subscribers cannot publish with an email audience (blocked with error); user must add subscribers or uncheck all email audience options to publish web-only. A new user's own subscriber state is a likely trigger.
+- A brand-new publication with no active subscribers cannot publish with an email audience (blocked with error); user must add subscribers or uncheck all email audience options to publish web-only. A new user's own subscriber state is an untested possible trigger, not observed prevalence.
 - Test email is optional and framed as best practice; separate from publishing.
 - Many optional controls exist (A/B test, SEO, gating, audio, style template); defaults can avoid deliberate decisions. Their presence does not establish mandatory effort. Desktop-oriented UI is shown; mobile is not addressed.
 - Posts can silently revert to draft (email-only, scheduled, empty audience at send time) or be published web-only.
@@ -116,7 +116,7 @@ First-post relevance:
 - Templates are optional; Blank draft and Template post are offered. The navigation guide (39454763210903) also documents clicking the main + New button directly to start a post; menu availability is not proof of a mandatory template choice.
 - Empty Posts state copy ("Write your first post... Start from scratch or pick a template") and the library's "Create your first template" state both surface templates before any post exists.
 - Quick start templates (e.g., Classic Editorial, Featured Interview, Tech Roundup, Community Pulse) open directly in the editor on click (one click to a pre-populated draft).
-- Post creation flow (per img24) has five steps Compose, Audience, Email, Web, Review; template builder has only Compose and Audience.
+- The post editor in img24 shows five named tabs: Compose, Audience, Email, Web, Review; the template builder shows Compose and Audience. Tab counts do not establish required visits; direct Review navigation exists.
 - Template audience defaults are not locked per post; terms like "default post style", "My templates", "Template post" vs "Blank draft post" are separate concepts a new user must distinguish.
 - The "Save as template" feature and default audience are aimed at recurring sends; not required for a first publish.
 
@@ -154,7 +154,7 @@ First-post relevance:
 - Scheduling uses the browser timezone, not the publication timezone.
 - A new publication with no active subscribers can cause a scheduled post to revert to draft without notification.
 - Web visibility depends on the Post dynamic page being enabled and published in the Website Builder (separate surface).
-- Post flow has five steps (Compose, Audience, Email, Web, Review).
+- Post flow offers five named tabs (Compose, Audience, Email, Web, Review); direct tab navigation allows jumping to Review without visiting each tab.
 
 ## Frequently asked questions about posts
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/35503449029399-Frequently-asked-questions-about-posts) · [note](../articles/35503449029399-frequently-asked-questions-about-posts.md) · updated 2026-11-02 · 7 images, images read

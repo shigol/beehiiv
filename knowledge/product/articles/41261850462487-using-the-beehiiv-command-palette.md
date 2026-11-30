@@ -31,4 +31,4 @@
 
 ## Insight lines
 - Keyboard palette offers C+P and "Create new post" as a fast path to a new post for desktop users | create | experienced; desktop | https://beehiivhelp.zendesk.com/hc/en-us/articles/41261850462487-Using-the-beehiiv-command-palette | med
-- Post builder is a 5-step flow (Compose, Audience, Email, Web, Review) with a Next button | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/41261850462487-Using-the-beehiiv-command-palette | med
+- Post builder offers five tabs (Compose, Audience, Email, Web, Review) and a Next button; direct tab navigation allows jumping to Review, so this is not five required visits | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/41261850462487-Using-the-beehiiv-command-palette | med

@@ -2,7 +2,7 @@
 - URL: https://beehiivhelp.zendesk.com/hc/en-us/articles/13064033042199-Options-on-the-Audience-page-of-the-post-flow
 - Section: Newsletter > Writing & Publishing
 - Updated: 2026-09-22 | Images: 12 (12 read) | Video: no
-- One-line summary: The Audience tab is step 2 of the 5-tab post builder, where the user picks email/web/both and which subscriber tiers and segments receive the post.
+- One-line summary: Audience is the second named tab of the post builder (direct navigation can skip tab visits), where the user picks email/web/both and which subscriber tiers and segments receive the post.
 
 ## Key facts
 - Post Builder has 5 tabs at top: Compose, Audience, Email, Web, Review; the Next button moves between them; tabs can be clicked out of order.

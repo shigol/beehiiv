@@ -13,7 +13,7 @@ First-post relevance:
 ## Understanding beehiiv website performance
 [article](https://beehiivhelp.zendesk.com/hc/en-us/articles/42195302110999-Understanding-beehiiv-website-performance) · [note](../articles/42195302110999-understanding-beehiiv-website-performance.md) · updated 2026-10-01 · 1 images, text only
 
-Explains what beehiiv optimizes automatically for Core Web Vitals and SEO, what publishers control, and platform constraints.
+Explains what beehiiv optimizes automatically for Core Web Vitals and SEO, what publishers control, and platform constraints. Audit: the source incorrectly recommends Archive post as pagination; archiving removes public availability. Keep lab tests separate from real-user field reports.
 
 First-post relevance:
 - None directly. Posts default to being public on the publication site, with SEO metadata auto-generated.

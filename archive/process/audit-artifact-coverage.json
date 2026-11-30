@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-11-30",
+  "reviewer": "parent",
+  "files": [
+    {
+      "path": "archive/raw/product/scripts/index.py",
+      "sha256": "c90880408dd05f8cdc80320d67e2ffbecd3e214e381d954740a9890e86ee243e",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/scripts/prep_md.py",
+      "sha256": "b025f61207cff04e312cf05166ca38f6b2078aee22c1fd1babe20a95b13e1e90",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/scripts/prep.py",
+      "sha256": "f42ddb4477bb0e06e9d3ee3f33d364b41d25baad6e44d19352abf49be9a3b192",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/scripts/publish.py",
+      "sha256": "6bc924ecbd16f6aa3c62ab0b25257579369dba58ed098de56116a04ff8270308",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/categories.json",
+      "sha256": "ef2afce1181af86446a1519ae2f94a9293e1445a91551b316737040f2a1e565b",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/sections.json",
+      "sha256": "58dc71f3bd9a0498780fd6d35c989910a7e3105dd197a27a591b86ba81e2195e",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/a5.json",
+      "sha256": "f316561e3a128b1ffd09539f7cccd0be64f515dc283d74c0eb604bb3d4bb45bb",
+      "depth": "full_text_read",
+      "note": "Complete source code or JSON text read. Sections middle rows reread after output truncation."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/a1.json",
+      "sha256": "f18df6c0562e6ca5874063db12847567e54fd0e349839ccc8add6893f5064abd",
+      "depth": "equivalent_text_verified",
+      "note": "400 source bodies exactly regenerate fully read article Markdown; page objects only differ by absent versus empty user_segment_ids. November27 two added passages separately read, other changes voting metadata. Machine metadata structurally compared, not every repeated field literally read. See audit-product-capture-equivalence.json."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/a2.json",
+      "sha256": "b01b986c72061a9f28629bd4cb615b84d68b9f5c91ca0825743f740e8b4d8e9e",
+      "depth": "equivalent_text_verified",
+      "note": "400 source bodies exactly regenerate fully read article Markdown; page objects only differ by absent versus empty user_segment_ids. November27 two added passages separately read, other changes voting metadata. Machine metadata structurally compared, not every repeated field literally read. See audit-product-capture-equivalence.json."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/a3.json",
+      "sha256": "e062984c9f0568d7253e42e87808e80ad130fcd07c07d3257b01d61252f502b8",
+      "depth": "equivalent_text_verified",
+      "note": "400 source bodies exactly regenerate fully read article Markdown; page objects only differ by absent versus empty user_segment_ids. November27 two added passages separately read, other changes voting metadata. Machine metadata structurally compared, not every repeated field literally read. See audit-product-capture-equivalence.json."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/a4.json",
+      "sha256": "33a15aa4c730d350e450e0564baf4fe463bead4b90fd4d0133d558b8c431adf9",
+      "depth": "equivalent_text_verified",
+      "note": "400 source bodies exactly regenerate fully read article Markdown; page objects only differ by absent versus empty user_segment_ids. November27 two added passages separately read, other changes voting metadata. Machine metadata structurally compared, not every repeated field literally read. See audit-product-capture-equivalence.json."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/articles-2026-11-25.json",
+      "sha256": "4998623be1ce7b851393d99685124957ad6f9dc581d1e1287737aa8126dc5f74",
+      "depth": "equivalent_text_verified",
+      "note": "400 source bodies exactly regenerate fully read article Markdown; page objects only differ by absent versus empty user_segment_ids. November27 two added passages separately read, other changes voting metadata. Machine metadata structurally compared, not every repeated field literally read. See audit-product-capture-equivalence.json."
+    },
+    {
+      "path": "archive/raw/product/zendesk-api/articles-2026-11-27.json",
+      "sha256": "990bca966548207f1104faf78f498f46b3866f0585aefbe51b2be4bf876b77d5",
+      "depth": "equivalent_text_verified",
+      "note": "400 source bodies exactly regenerate fully read article Markdown; page objects only differ by absent versus empty user_segment_ids. November27 two added passages separately read, other changes voting metadata. Machine metadata structurally compared, not every repeated field literally read. See audit-product-capture-equivalence.json."
+    },
+    {
+      "path": "archive/raw/product/scripts/BRIEF.md",
+      "sha256": "4481a472070941dc0d3445b33584bef2d04ec2f813861ba3999bb80566a4b6f1",
+      "depth": "full_text_read",
+      "note": "Complete historical collection instructions/source read; not adopted as current instructions."
+    },
+    {
+      "path": "archive/raw/product/scripts/BRIEF_TEXT.md",
+      "sha256": "4a997e46a1b5e26de3208e6af67332be893df60ef4c442238cb1ed16a99eecfa",
+      "depth": "full_text_read",
+      "note": "Complete historical collection instructions/source read; not adopted as current instructions."
+    },
+    {
+      "path": "archive/raw/releases/images/.gitignore",
+      "sha256": "5c70f8dafa1975a97a18a03429cebd15010f99851fb48e5bd4ed2120e308593f",
+      "depth": "full_text_read",
+      "note": "Complete historical collection instructions/source read; not adopted as current instructions."
+    },
+    {
+      "path": "archive/raw/sentiment/crawl-2026-11-27/sitemaps.tgz",
+      "sha256": "a44dad8ce4096954c6adaeedae6b89190cde623e5955b2ad1f0088d912b0db87",
+      "depth": "structure_and_news_titles_read",
+      "note": "All2872regularmembers parsed/hashed. 2868sitemaps,4redirectresponses;341413URLentries not literallyread/fetched. All359newsmetadatarecords and4redirecttexts read, including rereread83\u201396 aftertruncation. Not full literal archive read."
+    }
+  ]
+}

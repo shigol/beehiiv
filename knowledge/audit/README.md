@@ -2,7 +2,7 @@
 
 This audit began on 30 November 2026 to make the repository dependable for Eugene’s beehiiv Growth PM hiring project. It challenges earlier research, checks important claims against their sources, and records what remains unknown. GitHub is the shared source of truth. [AGENTS.md](../../AGENTS.md) and [CLAUDE.md](../../CLAUDE.md) make these corrections part of project startup for future work.
 
-Start with [BRIEF.md](../../BRIEF.md). Use the audit below when a claim affects prioritization, a business case or the interview story. [COVERAGE.md](COVERAGE.md) is the authority on review depth: inventory is complete, while exhaustive raw-source and image review is still in progress. No claim is made that every file or image has been read several times.
+Start with [BRIEF.md](../../BRIEF.md). Use the audit below when a claim affects prioritization, a business case or the interview story. [COVERAGE.md](COVERAGE.md) is the authority on review depth: inventory and original Markdown reading are complete, while individual image inspection and remaining machine-artifact review are still in progress. No claim is made that every file or image has been read several times.
 
 ## Findings that change decisions
 
@@ -19,6 +19,10 @@ Start with [BRIEF.md](../../BRIEF.md). Use the audit below when a claim affects 
 | Comparison pages contain adversarial and stale claims | Verify capabilities with the competitor’s current documentation and actual task behavior. | [Market audit](market-methods-audit.md) |
 | Experiment capacity includes outcome maturation | Enrollment alone overstates the number of serial experiments a team can complete. | [Methods](../methods/SIZING.md), [market audit](market-methods-audit.md) |
 | Report charts can contradict their own labels | Use explicit values and populations; visual polish is not validation. | [Strategy audit](strategy-audit.md), [product audit](product-audit.md) |
+
+The [decision model](DECISION-MODEL.md) connects these corrections to growth mechanisms, customer outcomes and questions for the hiring project.
+
+The [visual findings](VISUAL-FINDINGS.md) add concrete interface evidence: immediate publication behind a Schedule action, imports that are completed but held, zero-dollar orders marked paid, conflicting rate labels, and existing inline setup controls. These are dated-source observations and questions for current testing, not measured usability failures.
 
 ## The working strategic model
 

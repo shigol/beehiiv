@@ -44,7 +44,7 @@ Each finding has a grade for its evidence. A is a controlled test. B is a number
 
 ## 3. Numbers that change the picture
 
-18. **Gamma went from 5,000 to 50,000 signups a day after a 3-month onboarding rebuild.** A team of 12 worked only on "the first 30 seconds". The evidence is about signups and word of mouth, not about payment. Gamma has 600,000 paying users out of 50 million users, which is 1.2%. But that counts everyone ever, so it is not a conversion rate. _Grade B, claimed in an a16z piece on 2025-11-11._
+18. **Gamma reported a post-launch sequence of 5,000, 10,000, 20,000 and 50,000 daily signups.** SaaStr recounts a 12-person, three-month onboarding rebuild followed by a viral launch. This is acquisition volume after a combined product and distribution change, not an isolated onboarding effect or a 5,000-signup pre-treatment baseline. Its reported 600,000 payers / 50 million cumulative users is 1.2%, not a cohort conversion rate. _Grade B for the founder account summarized by SaaStr; the saved a16z page is episode description, not a full transcript._
 
 19. **At Figma, 70% of new Organization and Enterprise customers already had someone on a Professional plan.** This is from Figma's 2025 IPO filing. Paid seats spread through a company, while viewers stay free. _Grade B._
 
@@ -84,4 +84,4 @@ The full list of 11 is in [critique.md](critique.md), section f.
 
 ## Bottom line
 
-Across 22 tools, beehiiv draws its free line unusually early. Kit's free plan sells paid newsletters up to 10,000 subscribers, and 6 of 8 video tools let you remove their branding on the first paid plan, while beehiiv needs Pro at $95. The best evidence on what works is thin: the 92-card pool contains one randomized bookseller field experiment and one observational iOS-game difference-in-differences study. The strongest real example is Gamma, which went from 5,000 to 50,000 signups a day after 12 people spent 3 months on "the first 30 seconds", though that measured signups, not payments.
+Across 22 tools, beehiiv draws its free line unusually early. Kit's free plan sells paid newsletters up to 10,000 subscribers, and 6 of 8 video tools let you remove their branding on the first paid plan, while beehiiv needs Pro at $95. The best evidence on what works is thin: the 92-card pool contains one randomized bookseller field experiment and one observational iOS-game difference-in-differences study. Gamma is a useful analogy: a rebuild and viral launch preceded rising daily signups, but the evidence does not isolate onboarding, retention or paid conversion.

@@ -22,6 +22,9 @@
 - img05: Slack profile menu with Profile highlighted (also Update your status, Pause notifications, Preferences, Downloads, Sign out of hiiv).
 - img06: "Edit About me" dialog with Display Text and URL fields (example "Creator's Toolbox"), Save Changes.
 
+## Audit qualification (2026-11-30)
+- **Availability correction from November27 capture:** beehiiv added a notice that the hiiv Slack community is migrating to its native community, is not immediately accessible during migration, and access is expected in coming weeks. The remaining Slack join steps are historical procedure, not evidence access currently works. Do not promise immediate paid-plan Slack access. Evidence: article19440777274647 in [November27 API capture](../../../archive/raw/product/zendesk-api/articles-2026-11-27.json), full body read. Older raw text remains unchanged.
+
 ## First-post relevance
 - None directly; community is optional and gated to paid plans, so free new users cannot access it.
 

@@ -10,10 +10,10 @@ The starting Git tree `f30e250ea430087094600d7b811bf5cfe925e0e9` contains **5,37
 
 | Original file kind | Inventory | Full text / full human text | Individual visual inspection | Contact-sheet overview only | Equivalent text verified |
 |---|---:|---:|---:|---:|---:|
-| markdown | 1,899 | 1,239 | 0 | 0 | 3 |
-| image | 3,419 | 0 | 66 | 2,612 | 0 |
+| markdown | 1,899 | 1,899 | 0 | 0 | 0 |
+| image | 3,419 | 0 | 842 | 2,577 | 0 |
 | pdf | 1 | 1 | 1 | 0 | 0 |
-| other | 56 | 24 | 0 | 0 | 0 |
+| other | 56 | 49 | 0 | 0 | 6 |
 
 Columns can overlap: the PDF has both text and visual review. “Other” includes scripts, structured data, transcripts, HTML and compressed archives. Lack of a full-read receipt does not mean a file was never consulted; it means full reading is not established here. Reduced image overviews cannot be counted as reading every screenshot’s text. Current counts can be regenerated as receipts advance.
 
@@ -21,7 +21,7 @@ Columns can overlap: the PDF has both text and visual review. “Other” includ
 
 The three area reviewers completed comprehension reads of the original **460 product Markdown files**, **132 strategy/founder/CMO/panel/release/revenue/segment/report files**, and **121 market/conversion/methods files**. That is 713 assigned curated files, separate from the parent’s root, case and process review. The strategy count includes its assigned file types; the per-file receipt is authoritative. The parent read the four-page original case as text and rendered pages, the case analysis and code, the root brief/index/instructions, selected process records, and the original seven case charts.
 
-The subsequent passes check contradictions and decision implications across documents and selected primary evidence. **They are not three complete rereads of every raw text or image.** Raw review continues from the exact queues and per-file records below.
+The subsequent passes check contradictions and decision implications across documents and selected primary evidence. **They are not three complete rereads of every raw text or image.** All 1,899 original Markdown files now have full-text receipts. Individual image inspection and the remaining structured-artifact limits are tracked below.
 
 ## Receipts and continuation
 
@@ -29,16 +29,18 @@ The subsequent passes check contradictions and decision implications across docu
 - [Product](../../archive/process/audit-product-coverage.json): all original curated text; separate 400-article raw inventory and 2,979-image depth records.
 - [Strategy](../../archive/process/audit-strategy-coverage.json): curated material, raw text, overview/close-image receipts and explicitly verified transcript-format equivalence.
 - [Market and methods](../../archive/process/audit-market-coverage.json): curated material, raw archive offsets, individual Mobbin images, and human-text versus machine-payload distinctions.
+- [Additional close image review](../../archive/process/audit-visual-coverage.json): individual screenshots examined after the overview pass; separate from source-text reading.
+- [Source artifacts](../../archive/process/audit-artifact-coverage.json): collection scripts, API metadata and exact HTML-to-Markdown body equivalence. Repeated machine fields are not claimed as literal comprehension reads.
 - [Machine-readable summary](../../archive/process/audit-coverage-summary.json): this checkpoint’s counts.
 
 Hashes or Git blobs identify reviewed versions. A canonical file changed after the initial read may differ from that receipt; the receipt is not a cryptographic claim that every subsequent revision has been reread. Historical Claude coverage remains in [the process archive](../../archive/process/README.md) and is not attributed to this audit.
 
 ## Outstanding scope
 
-Uncompleted raw-text ranges, images without a legible close inspection, older historical summaries, remaining process/tool artifacts and uninspected structured payloads remain outstanding according to the receipts. Archived GIFs represented as montages do not preserve proof of every original animation frame. We have not watched every linked video, opened every outbound link or recovered content blocked in the original captures; repository review cannot imply those broader claims.
+Images without a legible close inspection and uninspected structured payloads remain outstanding according to the receipts. The compressed sitemap archive was structurally parsed and all 359 news records plus four redirect bodies were read, but its 341,413 ordinary URL entries were not literally read one by one. Repeated API metadata fields were compared structurally; their human article bodies were matched exactly to read Markdown, with two later body changes separately read. Archived GIFs represented as montages do not preserve proof of every original animation frame. We have not watched every linked video, opened every outbound link or recovered content blocked in the original captures; repository review cannot imply those broader claims.
 
 The live account observation is new evidence, but it is not a clean first-user walkthrough, and the current publishing error was not observed. User interviews and internal telemetry are not available in the repository. See [NEXT.md](NEXT.md) for concrete follow-up work.
 
 ## Bottom line
 
-The repository is fully indexed and its assigned curated knowledge has been read and challenged. The exhaustive raw-source and image requirement is not complete. This explicit boundary is part of making the knowledge base trustworthy.
+The repository is fully indexed, all original Markdown has full-text receipts, and the curated knowledge has been challenged against its sources. Individual inspection of every image and exhaustive literal reading of machine artifacts are not complete. This explicit boundary is part of making the knowledge base trustworthy.

@@ -1,6 +1,6 @@
 [
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-00.jpg",
+    "sheet": "reports-00.jpg",
     "files": [
       "archive/raw/reports/ai-in-content-2026/images/hero.png",
       "archive/raw/reports/ai-in-content-2026/images/img01.png",
@@ -17,7 +17,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-01.jpg",
+    "sheet": "reports-01.jpg",
     "files": [
       "archive/raw/reports/ai-in-content-2026/images/img12.png",
       "archive/raw/reports/ai-in-content-2026/images/img13.png",
@@ -34,7 +34,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-02.jpg",
+    "sheet": "reports-02.jpg",
     "files": [
       "archive/raw/reports/ai-in-content-2026/images/img24.png",
       "archive/raw/reports/ai-in-content-2026/images/img25.png",
@@ -51,7 +51,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-03.jpg",
+    "sheet": "reports-03.jpg",
     "files": [
       "archive/raw/reports/ai-in-content-2026/images/img36.png",
       "archive/raw/reports/ai-in-content-2026/images/img37.png",
@@ -68,7 +68,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-04.jpg",
+    "sheet": "reports-04.jpg",
     "files": [
       "archive/raw/reports/ai-in-content-2026/images/img48.png",
       "archive/raw/reports/ai-in-content-2026/images/img49.png",
@@ -85,7 +85,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-05.jpg",
+    "sheet": "reports-05.jpg",
     "files": [
       "archive/raw/reports/enterprise-2026/images/img10.png",
       "archive/raw/reports/enterprise-2026/images/img11.png",
@@ -102,7 +102,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-06.jpg",
+    "sheet": "reports-06.jpg",
     "files": [
       "archive/raw/reports/enterprise-2026/images/img22.png",
       "archive/raw/reports/enterprise-2026/images/img23.png",
@@ -119,7 +119,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-07.jpg",
+    "sheet": "reports-07.jpg",
     "files": [
       "archive/raw/reports/paid-newsletters-2026/images/img03.png",
       "archive/raw/reports/paid-newsletters-2026/images/img04.png",
@@ -136,7 +136,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-08.jpg",
+    "sheet": "reports-08.jpg",
     "files": [
       "archive/raw/reports/paid-newsletters-2026/images/img15.png",
       "archive/raw/reports/paid-newsletters-2026/images/img16.png",
@@ -153,7 +153,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-09.jpg",
+    "sheet": "reports-09.jpg",
     "files": [
       "archive/raw/reports/paid-newsletters-2026/images/img27.png",
       "archive/raw/reports/paid-newsletters-2026/images/img28.png",
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/reports-10.jpg",
+    "sheet": "reports-10.jpg",
     "files": [
       "archive/raw/reports/paid-newsletters-2026/images/img39.png",
       "archive/raw/reports/paid-newsletters-2026/images/img40.png",
@@ -186,7 +186,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-00.jpg",
+    "sheet": "releases-00.jpg",
     "files": [
       "archive/raw/releases/image-previews/ai-discovery/01_AI_Discovery___newsletter___thumbnail.jpg",
       "archive/raw/releases/image-previews/ai-discovery/02_AEO.jpg",
@@ -203,7 +203,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-01.jpg",
+    "sheet": "releases-01.jpg",
     "files": [
       "archive/raw/releases/image-previews/automations-v3/05_image.jpg",
       "archive/raw/releases/image-previews/automations-v3/06_digital_discounts.jpg",
@@ -220,7 +220,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-02.jpg",
+    "sheet": "releases-02.jpg",
     "files": [
       "archive/raw/releases/image-previews/automations-v3/17_topboosts_16dec1.jpg",
       "archive/raw/releases/image-previews/automations-v3/18_topboosts_16dec2.jpg",
@@ -237,7 +237,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-03.jpg",
+    "sheet": "releases-03.jpg",
     "files": [
       "archive/raw/releases/image-previews/automations-v4/10_image.jpg",
       "archive/raw/releases/image-previews/automations-v4/11_RSS-Feed.jpg",
@@ -254,7 +254,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-04.jpg",
+    "sheet": "releases-04.jpg",
     "files": [
       "archive/raw/releases/image-previews/beehiiv-mcp-v2/03_claude.jpg",
       "archive/raw/releases/image-previews/beehiiv-mcp-v2/04_image__565_.jpg",
@@ -271,7 +271,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-05.jpg",
+    "sheet": "releases-05.jpg",
     "files": [
       "archive/raw/releases/image-previews/click-triggers-send-api-and-more/02_Link_Trigger.jpg",
       "archive/raw/releases/image-previews/click-triggers-send-api-and-more/03_Screenshot_2026-08-03_at_7.23.37_PM.jpg",
@@ -288,7 +288,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-06.jpg",
+    "sheet": "releases-06.jpg",
     "files": [
       "archive/raw/releases/image-previews/community/06_image.jpg",
       "archive/raw/releases/image-previews/community/07_image.jpg",
@@ -305,7 +305,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-07.jpg",
+    "sheet": "releases-07.jpg",
     "files": [
       "archive/raw/releases/image-previews/community/18_image.jpg",
       "archive/raw/releases/image-previews/community/19_Screenshot_2026-07-14_at_1.06.47_PM.jpg",
@@ -322,7 +322,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-08.jpg",
+    "sheet": "releases-08.jpg",
     "files": [
       "archive/raw/releases/image-previews/connect-your-whole-stack/10_unifiedsender.jpg",
       "archive/raw/releases/image-previews/connect-your-whole-stack/11_APIKey.jpg",
@@ -339,7 +339,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-09.jpg",
+    "sheet": "releases-09.jpg",
     "files": [
       "archive/raw/releases/image-previews/dynamic-content/01_dynamic_content.jpg",
       "archive/raw/releases/image-previews/dynamic-content/02_dynamic-content.jpg",
@@ -356,7 +356,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-10.jpg",
+    "sheet": "releases-10.jpg",
     "files": [
       "archive/raw/releases/image-previews/group-subscriptions/04_paid-subs-tiers-group-subs.jpg",
       "archive/raw/releases/image-previews/group-subscriptions/05_3-step-again.jpg",
@@ -373,7 +373,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-11.jpg",
+    "sheet": "releases-11.jpg",
     "files": [
       "archive/raw/releases/image-previews/insert-from-layers/01_insert_from_layers.jpg",
       "archive/raw/releases/image-previews/introducing-tip-jar/01_94307e15-9350-47a8-a62b-1ca81ec559db.jpg",
@@ -390,7 +390,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-12.jpg",
+    "sheet": "releases-12.jpg",
     "files": [
       "archive/raw/releases/image-previews/media-library/02_Media-Library-Multi-Publications.jpg",
       "archive/raw/releases/image-previews/media-library/03_Media-Library-Folders.jpg",
@@ -407,7 +407,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-13.jpg",
+    "sheet": "releases-13.jpg",
     "files": [
       "archive/raw/releases/image-previews/meet-beehiiv-hex/04_image.jpg",
       "archive/raw/releases/image-previews/meet-beehiiv-hex/05_c19c182f-99b9-4be2-a2f2-bbf9922c6940.jpg",
@@ -424,7 +424,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-14.jpg",
+    "sheet": "releases-14.jpg",
     "files": [
       "archive/raw/releases/image-previews/on-demand-ads/01_image__17_.jpg",
       "archive/raw/releases/image-previews/on-demand-ads/02_adnetwork.jpg",
@@ -441,7 +441,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-15.jpg",
+    "sheet": "releases-15.jpg",
     "files": [
       "archive/raw/releases/image-previews/paid-recs-beehiiv-ai-and-more/07_image.jpg",
       "archive/raw/releases/image-previews/paid-recs-beehiiv-ai-and-more/08_image__619_.jpg",
@@ -458,7 +458,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-16.jpg",
+    "sheet": "releases-16.jpg",
     "files": [
       "archive/raw/releases/image-previews/podcasts/07_image__555_.jpg",
       "archive/raw/releases/image-previews/podcasts/08_PU___showcase__1_.jpg",
@@ -475,7 +475,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-17.jpg",
+    "sheet": "releases-17.jpg",
     "files": [
       "archive/raw/releases/image-previews/podcasts-that-pay/09_f0b35627-9e1a-4329-b12a-0d127b4d6db5.jpg",
       "archive/raw/releases/image-previews/podcasts-that-pay/10_pods_on_beehiiv.jpg",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-18.jpg",
+    "sheet": "releases-18.jpg",
     "files": [
       "archive/raw/releases/image-previews/product-roundup-week-of-october-19-2026/10_HVQrTzqXEAAUSK0.jpg",
       "archive/raw/releases/image-previews/recommendations-reimagined/01_Recommendation_Network___newsletter___thumbnail.jpg",
@@ -509,7 +509,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-19.jpg",
+    "sheet": "releases-19.jpg",
     "files": [
       "archive/raw/releases/image-previews/recommendations-reimagined/12_sre_2.jpg",
       "archive/raw/releases/image-previews/recommendations-reimagined/13_PU_Prefix_image_V2__1_.jpg",
@@ -526,7 +526,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-20.jpg",
+    "sheet": "releases-20.jpg",
     "files": [
       "archive/raw/releases/image-previews/webinars/03_image.jpg",
       "archive/raw/releases/image-previews/webinars/04_webinar.jpg",
@@ -543,7 +543,7 @@
     ]
   },
   {
-    "sheet": "/tmp/beehiiv-strategy-images/releases-21.jpg",
+    "sheet": "releases-21.jpg",
     "files": [
       "archive/raw/releases/image-previews/write-access-is-here/01_PU___beehiivmcpv3.jpg",
       "archive/raw/releases/image-previews/write-access-is-here/02_Screenshot_2026-06-10_at_6.26.05_PM.jpg",

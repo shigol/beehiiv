@@ -14,7 +14,7 @@
 - Build redirect tab: old path + new path > "Build redirect".
 - Wildcards: * matches a path segment, becomes $1, $2... e.g. /blog/* to /articles/$1; /*/*/*/*/ to /p/$1-$2-$3-$4.
 - Test patterns tab: enter test path > Test; shows matched rule, destination, captured values, or confirms a 404.
-- Unsubscribe link 404 is usually a domain/publication URL misconfiguration; check domain connection and published pages; "Ask beehiiv" agent for ticket.
+- Unsubscribe link 404 is usually a domain/publication URL misconfiguration; check domain connection and published pages; "Ask beehiiv" agent for ticket. A homepage 404 fallback does not itself unsubscribe anyone or repair the preference action; validate the actual subscriber state change, not merely a page load.
 
 ## First-post relevance
 - None directly; mentions that 404s can stem from unpublished pages.

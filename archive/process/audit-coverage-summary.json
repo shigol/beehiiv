@@ -6,17 +6,17 @@
     {
       "kind": "markdown",
       "baseline_files": 1899,
-      "full_text_or_human_text_read": 1239,
+      "full_text_or_human_text_read": 1899,
       "close_visual": 0,
       "overview_only": 0,
-      "equivalent_format_verified": 3
+      "equivalent_format_verified": 0
     },
     {
       "kind": "image",
       "baseline_files": 3419,
       "full_text_or_human_text_read": 0,
-      "close_visual": 66,
-      "overview_only": 2612,
+      "close_visual": 842,
+      "overview_only": 2577,
       "equivalent_format_verified": 0
     },
     {
@@ -30,14 +30,14 @@
     {
       "kind": "other",
       "baseline_files": 56,
-      "full_text_or_human_text_read": 24,
+      "full_text_or_human_text_read": 49,
       "close_visual": 0,
       "overview_only": 0,
-      "equivalent_format_verified": 0
+      "equivalent_format_verified": 6
     }
   ],
   "definitions": {
-    "full_text": "Actual complete text read; explicit machine-payload exceptions remain in source receipts.",
+    "full_text": "Actual complete text read; explicit machine-payload exceptions remain in source receipts. Exact-string deduplicated URL lists count after all distinct strings were read; no linked page reading is implied.",
     "close_visual": "Individual image or all PDF pages inspected; does not promise every tiny word or original video frame was legible.",
     "overview_only": "Reduced contact-sheet overview; not text-complete close reading.",
     "equivalent_format_verified": "Canonical content matched a read representation; timing/format metadata may remain unread."
@@ -46,6 +46,9 @@
     "audit-parent-coverage.json",
     "audit-product-coverage.json",
     "audit-strategy-coverage.json",
-    "audit-market-coverage.json"
+    "audit-market-coverage.json",
+    "audit-visual-coverage.json",
+    "audit-artifact-coverage.json",
+    "audit-market-product-images.json"
   ]
 }

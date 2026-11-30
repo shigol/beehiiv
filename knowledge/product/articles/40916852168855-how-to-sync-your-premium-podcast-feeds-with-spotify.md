@@ -17,6 +17,9 @@
 - Step 3: Main podcast > Settings > Sync your feeds > Learn more > Get started; set premium as Paid feed (main pre-selected as Main feed); define member benefits (editable later); review episode pairings. Optional banner to promote premium.
 - Troubleshooting: check URL copied correctly, episodes published not draft, Spotify validation can take up to 24 hours. Public feed does not need reconnecting.
 
+## Audit qualification (2026-11-30)
+- Internal procedural conflict: the source says no public premium RSS URL is available, then instructs pasting that URL into Spotify. Resolve against the current Distribution > Spotify Open Access prompts before following or promising that exact sequence; do not substitute a subscriber's private RSS link. [Full source](../../../archive/raw/product/articles/40916852168855/article.md).
+
 ## First-post relevance
 - None directly. Podcast, premium-tier distribution; needs a published premium episode first.
 

@@ -1,0 +1,2016 @@
+{
+  "date": "2026-11-30",
+  "scope": "Individually opened archived product images; historical capture, not live runtime verification.",
+  "files": [
+    {
+      "path": "archive/raw/product/articles/41831000051735/img01.png",
+      "sha256": "6b64bc51cd6bb570b5d7c248ec36b2d2068c332bded8cf6be6877df23d22bd97",
+      "depth": "close_view",
+      "note": "Marketplace offers paid/free actions with search and eligibility filters."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img02.png",
+      "sha256": "d5c6c2e3c342ecb4e426f99d2a6643339e7c5da2fdcea61810b54a8a8cd654b9",
+      "depth": "close_view",
+      "note": "Join network screen claims ~32\u00d7 recommendation likelihood for recommending four others; no causal specification."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img03.png",
+      "sha256": "a6826e5497cd46c44924ed3ff158c2b037eadb93e3c97302dedca23bef34b87a",
+      "depth": "close_view",
+      "note": "Search and best-match sort with eligibility filter controls."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img04.png",
+      "sha256": "11955360233c4d5cd270b528a1cc3cb583ff9ff7b3a4601b4c519a2dac010d44",
+      "depth": "close_view",
+      "note": "Auto-accept and no-geo-limit filters visibly selected."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img05.png",
+      "sha256": "e531424f92079f5e5fe384ce855e0d94a6c950a1fd58d3464f9043b42c824c09",
+      "depth": "close_view",
+      "note": "Extended filters include category, language, size, last posted, audience geography, restrictions, type and CPA."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img06.png",
+      "sha256": "15ba30aa2fd32ba8daaabdaf491e5e73f9e23c7228be2ed211075fbde477e49e",
+      "depth": "close_view",
+      "note": "Publication card shows paid apply and free recommendation alternatives."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img07.png",
+      "sha256": "eb65efd12d18782d02dba050d24907904092c1abf171ab9cb048880739e4c3d3",
+      "depth": "close_view",
+      "note": "Detail modal shows audience geography, size and activity plus paid/free actions."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img08.png",
+      "sha256": "3c2143e0e65ec91ce05cfc9ba8cf4fd769420ce21ca47fc106733f7a4c9940f1",
+      "depth": "close_view",
+      "note": "Warning says accepted paid application replaces existing free recommendation."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img09.png",
+      "sha256": "472d8c23c7da6e81640f3532438949bff15843a5d0b4ca4fd484502a426ba62e",
+      "depth": "close_view",
+      "note": "Bulk action explicitly prioritizes paid offers."
+    },
+    {
+      "path": "archive/raw/product/articles/41831000051735/img10.png",
+      "sha256": "af90ccd6dba5efc94d4b5e662b103e8d63b7e5eba645dfd5fb69fd1aff81d1f5",
+      "depth": "close_view",
+      "note": "Outgoing recommendations table permits sorting by earnings or subscribers driven."
+    },
+    {
+      "path": "archive/raw/product/articles/43660494817431/img01.png",
+      "note": "Website creation entry point.",
+      "sha256": "666600b367f6e22a017775490017d8e121e85a1e3cee0782c6585291f8a4b08b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660494817431/img02.png",
+      "note": "Four-stage setup: template, palette, typography, review.",
+      "sha256": "6fb402e7e8c45e753635eb3cb1548e96445f3ef30e4367853945ecddf8de8c70",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660494817431/img03.png",
+      "note": "Palette presets, AI generation and reuse current theme.",
+      "sha256": "5afc5d18cc529948fd54fa4c48c988ecf48654906bb90f7b2cfab75dc54136a9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660494817431/img04.png",
+      "note": "Typography presets, AI generation and reuse current theme.",
+      "sha256": "aab61823b0e26819fb6d171f9fa5bffd86b6b1f56e9e78bba7249bcfd1f06623",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660494817431/img05.png",
+      "note": "Review precedes Start building.",
+      "sha256": "2c1f36613f8d7a525f1a60803c3d9a178ca391ac13f80d276bf614593ae27237",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660586677911/img01.png",
+      "note": "Preview button alongside publish.",
+      "sha256": "807b8760d8ddb51b5f2be157f481695fdf7667d65ec34734e0a15f8440ec8941",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660586677911/img02.png",
+      "note": "Draft preview explicitly private and only visible to owner.",
+      "sha256": "77431c51647be9d05fe73cd11e78ed80b1b9da2f04ab7836427c35cc5f56fcc9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660586677911/img03.png",
+      "note": "Desktop/mobile preview controls.",
+      "sha256": "e7cfeb069d748ee4d43ffc0ad3c382c37ba8c354ac3ec58d2e366b269ba9f167",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660674586007/img01.png",
+      "note": "Publish menu distinguishes save from publish.",
+      "sha256": "35eb8dbfee3277f3190f40816810201b5c3ed8cd5effe22e1f6172d386dc68cf",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660674586007/img02.png",
+      "note": "Confirmation shows unpublished changes and last-published timestamp.",
+      "sha256": "18b103fae9bbc1a78be09a20e16481aa90740f453794eb18046341c2de511105",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660674586007/img03.png",
+      "note": "Unpublished-change status is explicit.",
+      "sha256": "74dccec1e42d3ae01529c5616bd2ddd9bf5a3b33d6995360deb33a3efdaf51a7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660795215255/img01.png",
+      "note": "Pages list marks Subscribe live; Home/Archive/Post require a published post.",
+      "sha256": "318c8239b5f6277f34c1dd4d75805800b983a5d4ff8c8a7799b4a92871a52561",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img01.png",
+      "note": "Desktop form-template chooser preserves placeholder and button copy.",
+      "sha256": "cfa603c908d0d143b8f64ea18a41bb2472bab59290b5e97ea7a20d7f1e4463c8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img02.png",
+      "note": "Phone-sized Globals bottom sheet, Publish and placeholder-post banner.",
+      "sha256": "064c1787312085461571c0c433aa13cced689e16b79854224a1fea5760a61325",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img03.png",
+      "note": "Phone-sized subscribe-form editor shows email placeholder tab.",
+      "sha256": "51f293b62b975d5793600d96f0a9102fc7b8d016e1509c305350b514e1c16c73",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img04.png",
+      "note": "Phone template chooser preserves existing text.",
+      "sha256": "1463bb7d720d1f0522c87d923f05e23305b80db4d67a28612fac1ddf0adb8950",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img05.png",
+      "note": "Desktop email-placeholder field linked to rendered form.",
+      "sha256": "ec7604754b107a4cace47c23cd4bccc5ec9637df75a4f884d9a072c8215bfccc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img06.png",
+      "note": "Desktop button-label field linked to rendered form.",
+      "sha256": "1f79b585059110adbb04cb9ec25a6c31992749ef46e0e6e2ff28e813270ed489",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img07.png",
+      "note": "Phone-sized global form editor with email field.",
+      "sha256": "51f293b62b975d5793600d96f0a9102fc7b8d016e1509c305350b514e1c16c73",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img08.png",
+      "note": "Phone-sized button-label edit.",
+      "sha256": "5ec465dfb11ace03996b1dd43d90aa0ea29cab131c006d94e34bc8ecec0d8093",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43660927400343/img09.png",
+      "note": "Optional subscribe flow can inherit publication default; empty-state create link.",
+      "sha256": "57c9c160d62ebd459a5535933d79f8863ae485018fcd4db7270a9ed5be347883",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img01.png",
+      "note": "Desktop recommended font packs.",
+      "sha256": "69a243e1332a33771a8267da5abc4c24ca929feb804a09a944cfbbba5ff45cf5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img02.png",
+      "note": "Desktop edit-font entry.",
+      "sha256": "b3f1c9d858e795f6950e71cc9466225fcd1169bd7504bd834cf8181910a1b083",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img03.png",
+      "note": "Individual heading font searchable dropdown.",
+      "sha256": "dd1c86d9c934adb2b7694150c3acb08ac7f6e869eaa2170f803298f3047502fe",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img04.png",
+      "note": "Phone theme bottom sheet includes fonts, colors and switch template.",
+      "sha256": "fde3e3670b92617d0c7d97215029cc51291ed47afc508e9741e12be1d2880cdc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img05.png",
+      "note": "Phone recommended-font packs.",
+      "sha256": "8865c14bb373de7dd077e58594667a393be0d5839b9c330c78149a7b8a39bf8a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img06.png",
+      "note": "Phone individual heading/body/button font controls.",
+      "sha256": "0167f17c1ec5eb858b023da214a3457388e68de0663803e78f9133daf1282386",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img07.png",
+      "note": "Phone font menu includes upload custom fonts.",
+      "sha256": "12bf22557cfb553ec20036c528b6310a6e2634eb177541df350f78f25ef5c79f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img08.png",
+      "note": "Desktop palette presets.",
+      "sha256": "3f573045579eb1a0235d24409272908bc32f79dcd35ecc8ce57de98dfd88a20d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img09.png",
+      "note": "Desktop edit-colors entry.",
+      "sha256": "6ab24610283d74510adcacd98dbf4e0bfccf39ac268494f13e329e44d434b434",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img10.png",
+      "note": "Color roles and hex/color picker.",
+      "sha256": "803484b8ee51b975372538a23731def8743bc47899127b7d14b734c7d6fb642a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img11.png",
+      "note": "Phone theme sheet.",
+      "sha256": "fde3e3670b92617d0c7d97215029cc51291ed47afc508e9741e12be1d2880cdc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img12.png",
+      "note": "Phone palette presets.",
+      "sha256": "fd78eff2ff14cf63a4c3be8ea1d72767c915b9bceb7cd754396533d22eb8f282",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img13.png",
+      "note": "Phone color roles with information icons.",
+      "sha256": "a651afca6f5ffc81740fae458b4a89efe552b6721327b991f1142cf934dc264f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img14.png",
+      "note": "Phone hex/color picker and Apply.",
+      "sha256": "657abf8935d9b8cad50ff9dbf83993b0fdb0291125cd5c9a5980488d639a4e7a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43681892025367/img15.png",
+      "note": "Desktop theme library and save icon.",
+      "sha256": "271b3f947f65a0a3fd0e6e5cc2da118402f3a59104195d25f4fc93646658dd8b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img01.png",
+      "note": "Home redirects to Subscribe until first post; Write a post CTA.",
+      "sha256": "dce3f97f2a52ef9359de40c73e93fca9df344c1b53ee8894c92ba5438beab553",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img02.png",
+      "note": "Desktop theme selector.",
+      "sha256": "e9068c52ae0bf0cad513188f8bea30967139e45bdc953b070d36059ae898c385",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img03.png",
+      "note": "Library categories Minimal/Bold/Playful.",
+      "sha256": "236c86617735b5b362bb085a18ae6319c69d238e88ffb6e07192751a82adb1c6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img04.png",
+      "note": "Phone theme sheet.",
+      "sha256": "d089bba1f920251eee07594d3a1bcf363e56e21cc0e7889690c18d26a0e0914f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img05.png",
+      "note": "Phone named-theme picker.",
+      "sha256": "994af4fce780e914ee2f42b008dcff0edcf6fa672851012ccec6bae70242252d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img06.png",
+      "note": "Desktop Swap template entry.",
+      "sha256": "fa713aefac4d55cd0b2531b487730bc1b7b4c90b89eb11708b4c890da919d3d1",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img07.png",
+      "note": "Swap replaces pages/layout while retaining colors/fonts.",
+      "sha256": "d73e5dbbfe07f0b355fdcdd24455bac5ef64010a382211008e97117e8e97ae61",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img08.png",
+      "note": "Phone Switch template entry.",
+      "sha256": "d089bba1f920251eee07594d3a1bcf363e56e21cc0e7889690c18d26a0e0914f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img09.png",
+      "note": "Phone recommendations explicitly designed for fewer than five posts.",
+      "sha256": "a81ded36c52197a6bf8e61db6ab1ffdded176d3ea1a9f728828375437769b734",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43682091623319/img10.png",
+      "note": "Saved theme tab.",
+      "sha256": "f820df82e00f9da660fd0c7744bf8719eb558d88dcf84280106b0579969d50f1",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688287176727/img01.png",
+      "note": "Custom HTML page editor and draft preview.",
+      "sha256": "9fb29eb34a33731267ab7f4d4a0d67230f64a59f3b73bbcc723daecee8165008",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688287176727/img02.png",
+      "note": "New page button.",
+      "sha256": "8edd5c682711071047e76162baccaa217318589a691d10a5ee675559b6290137",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688287176727/img03.png",
+      "note": "Feature pages and Custom HTML; Upgrade needs paid tier to go live.",
+      "sha256": "1562c50d4ce10efc4ef7afc82e688d0fe4b6a392c6a7d17c7f5122bc613bace8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688287176727/img04.png",
+      "note": "HTML input requires title/path.",
+      "sha256": "48348b07855b16150a0b9952c0a02663bc966c30383e940b2829a58fa8198adb",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img01.png",
+      "note": "Desktop navbar global settings.",
+      "sha256": "3bf5f6711d5ae706b92391dcc37e61791cebfa7bfdf3548d9c458b737e93d804",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img02.png",
+      "note": "Phone Globals sheet.",
+      "sha256": "630456c3fd70aeb3b266aea6f8fa7d0b8c6be9f1a1e9fd6515c209be279be4be",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img03.png",
+      "note": "Phone navbar editing jumps to Home; hidden links visible with edit/delete.",
+      "sha256": "6c554780f227abece0b5ae192431a23346e52b3cce5d1f7982162d102f49e866",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img04.png",
+      "note": "Phone navbar template chooser explains desktop previews adapt automatically.",
+      "sha256": "22e03bc1d772e1ee72a63fbbba13da78655bbf888eb9945645c7823ecb934cf3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img05.png",
+      "note": "Desktop logo text/image, upload/library/generate choices.",
+      "sha256": "91a9324c5d4745b07091776c5a5c1d6a8b4945f25c7e390576625b537fdb4a29",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img06.png",
+      "note": "Phone logo editor with upload/library/generate.",
+      "sha256": "f86e3a0324f703d91bbc66385417c51e5494470e7c40358fd140f6d06931cbf7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img07.png",
+      "note": "Desktop navigation links marked Hidden.",
+      "sha256": "0cb3e24af915c7a64a1ef70edc1a55827da8c85d0f46ac2a14df8fb15d007dee",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img08.png",
+      "note": "Desktop label, target page and new-tab controls.",
+      "sha256": "e43c35248b6b17e95380928ff3ff3c0bbf3969021ec955e80749f4eca1e8b0c6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img09.png",
+      "note": "Navigation drag handle.",
+      "sha256": "29c16946aa69091c4fca196393da93c28385c90662b93c5a6fd1e9a0bffcf8ce",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img10.png",
+      "note": "Phone navigation links with hidden state.",
+      "sha256": "6c554780f227abece0b5ae192431a23346e52b3cce5d1f7982162d102f49e866",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img11.png",
+      "note": "Phone edit link.",
+      "sha256": "6edee312a43894d2b10f77788ef91a2cb4899c8e3c24c7501538061a292eb3f8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img12.png",
+      "note": "Phone create link.",
+      "sha256": "99d819ca1d2ec39be952fdf8286f23a52039992217b589ecfe2ad046e35d9a1d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img13.png",
+      "note": "Phone create dropdown and nested link.",
+      "sha256": "aabc78d4de5f927f6668c5783050966fec6203bd81c65e3c1ba44c324fecc0bf",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img14.png",
+      "note": "Desktop login label edit.",
+      "sha256": "0433490839cd79eb2bbee554d9e596affe2af202e87511631f614c1a19560d1c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43688476040087/img15.png",
+      "note": "Phone subscribe label edit.",
+      "sha256": "7437b5669bce2201bd22418065056b8b5d216f3f3c273f00bf768ef22f348307",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004040641047/img01.png",
+      "note": "Community analytics shows member participation, posts/comments, top posts/channels; demo counts not benchmark.",
+      "sha256": "0e8a7bb421f133245cd2bd860e998d223a2af4338576abe08ab71796bfeae244",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004182494103/img01.png",
+      "note": "Auto-publish newsletter into chosen channel and import past posts.",
+      "sha256": "792012e8c531b21e2324cce639eff3acffd2eef25a800759d2c5f9ca31d2a9e0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004510561559/img01.png",
+      "note": "Four access models: free, mixed, pay-to-join, pay plus higher channels.",
+      "sha256": "1526bb0b0c7babc15d51a4ccbbb3b2c78df9a615518405527f11fb3d6e4e89a8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004510561559/img02.png",
+      "note": "Paywall requires Stripe connection; direct-messages toggle.",
+      "sha256": "308e63c71e1ab4c93c7e3fda89a7c704f93e6b6045184c21f37e86694f7ee383",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004510561559/img03.png",
+      "note": "Channel list with access and default state.",
+      "sha256": "a70e1782f7cdbb49373d7625725765877ff4211456964311705ad39de1d3b501",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004691583895/img01.png",
+      "note": "Member community feed For you/Following plus interactions.",
+      "sha256": "cdc5e384b3cce0c2f88435853011b1e246c0ffb80c6e177a018fb1d12ecd96aa",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004691583895/img02.png",
+      "note": "Member community navigation/search/messages/notifications/channels.",
+      "sha256": "a85bfa91dca73291904d55caa2c665cb92eab1f7e75ed06088fd34702c1d1a04",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42004691583895/img03.png",
+      "note": "Community post composer with channel and attachments.",
+      "sha256": "e5b07652fc7fdefd8f0de41fe3dd87d66202739149d30f16ef447e14743db7e7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005182999959/img01.png",
+      "note": "Member management separates invited/joined/pending and roles; list demo counts need no inference.",
+      "sha256": "5114a8be983bacad521674e3a52e2831d7a8de90a582f5605ae931c6ccae6257",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005182999959/img02.png",
+      "note": "Member status tabs, search, role filter, joined sort.",
+      "sha256": "2d64637720704a23a1c9dbd049e37a8586a8ca4cc46a3815ba9a59cec31c41b5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005182999959/img03.png",
+      "note": "Member actions manage roles or ban.",
+      "sha256": "53635edb3e327e24d0dccd3478ff56e812119acf4f99aceeaed227f74ff61785",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005182999959/img04.png",
+      "note": "Ban confirmation says cannot post/comment and can unban; optional reason visible to admins.",
+      "sha256": "f22081ff3e96b8b382ee06fff7cb9fadacce2ea9353d26817be2d55482bdddd5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005224287511/img01.png",
+      "note": "Join-community modal with member count.",
+      "sha256": "234798d904a03927267bfe6fd4179e548c9fe1e1ab5c3c344bb09242066a6253",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005346689175/img01.png",
+      "note": "Blurred feed behind join gate.",
+      "sha256": "9ce3e46fc16fb1d765f6bb4898ca2f1e8f19052a8d8d43ea10e3aa56dfdfbcc6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005346689175/img02.png",
+      "note": "Community creation entry promises content import and simple structure.",
+      "sha256": "bb5fdcc2d501489e604fb73a28945c85b9318f9673b4b0af8b4bc60509c811f7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img01.png",
+      "note": "Join conversation input and Post.",
+      "sha256": "2fee2efd8ba051e4ea697b9785d657e5e6a67b97932a9b33a09af8be4839941e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img02.png",
+      "note": "Community composer supports title/body/emoji.",
+      "sha256": "399f40290283bfadc36842bc1b78cf92790423f4093fab72aa5635ff25e85ce3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img03.png",
+      "note": "Composer destination selector General/Newsletters.",
+      "sha256": "78f18d1d4c565293c6d1d74e84dbb0a3035e163f3ca9577e8a5b7856d53efab9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img04.png",
+      "note": "Formatting/emoji/image/link/file toolbar.",
+      "sha256": "f6366d50af9c33f422d1d94c11a90cd9d35bab8f915fdb455aaeba72ab0ee0e6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img05.png",
+      "note": "Post submit action.",
+      "sha256": "edeaa6eefd7437b2b816a9c58f5d7765ef73add28661ac7c412557ea6d441db8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img06.png",
+      "note": "Channel post actions include pin/edit/delete and hide/close comments.",
+      "sha256": "cd433f54d98705f25c3650dcf0d2b6439f17e3f7bc606f4a95fb04e56d752d7e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img07.png",
+      "note": "Hide comments action distinct from close comments.",
+      "sha256": "caffeefce59eaa8e51f7ea345aa4beacfcc234c43b904136a4d2019f16dd1546",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img08.png",
+      "note": "Edit post action.",
+      "sha256": "b5d162065d65d72b6c4cc875f5700092cc8c37424d5f01107d9aa431e8ea4ccb",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005581144087/img09.png",
+      "note": "Community feed with nested comment replies.",
+      "sha256": "d56fac26fab4bef0f1f71589348525a1d93c4fafa5391ae3187fff4c63647438",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005816196375/img01.png",
+      "note": "Community creation entry.",
+      "sha256": "bb5fdcc2d501489e604fb73a28945c85b9318f9673b4b0af8b4bc60509c811f7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005816196375/img02.png",
+      "note": "Name/description/URL community basics.",
+      "sha256": "2a3cf60e6b883369ac5db9e04c77fdaadf21cd93924e0357a8dd59fc8c4d8cdb",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005816196375/img03.png",
+      "note": "Four free/paid access choices.",
+      "sha256": "1526bb0b0c7babc15d51a4ccbbb3b2c78df9a615518405527f11fb3d6e4e89a8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005816196375/img04.png",
+      "note": "Recommended auto-sync, optional past-post sync, mobile-app and DM switches.",
+      "sha256": "cfb4c0f5aedb3e2e61694d7d57f6f20e9d8f798aa03d340b7e17e10ce1ff5d4e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img01.png",
+      "note": "Channels navigation.",
+      "sha256": "5069104e0738bf6bdfda9daf696f6853f8082deea0ad64057bdea3a3ea2b0a4e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img02.png",
+      "note": "Channel search and list.",
+      "sha256": "e8178f0ac97b2a1606a2246a2e32513e02652ed4fc965b70786200d9dcd5394b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img03.png",
+      "note": "New channel free or paid.",
+      "sha256": "84e622c52cd8e0fbf84e293df2b9f01b0e9189bcdce9e17fe0389ddf64aae468",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img04.png",
+      "note": "Free channel name/description; automatic slug.",
+      "sha256": "074f4576507c0446c4eb98d8aff880b834b62a8d952f607b8934358af5c5f3ab",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img05.png",
+      "note": "Create free channel confirmation.",
+      "sha256": "359619143d03c41a0414066072e03e6bfdfe50854f8ead84610326c4a61e5cab",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img06.png",
+      "note": "Paid channel prerequisite: Stripe then paid tiers then return.",
+      "sha256": "11b298885d94e2a048b3fedcb6e02c720b262f96b3d625a792f08e6c5c3ead41",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img07.png",
+      "note": "Channel edit/delete menu.",
+      "sha256": "e0e4cbc9988ed5c62443cdbfa82176b2a057d9f0a9b1ba2058f9a53c9f3991f4",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img08.png",
+      "note": "Channel reorder handle.",
+      "sha256": "878da9fdded4c80719c0ba07c5db8626faee4fc0f53d48b316b5f24364c83e10",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img09.png",
+      "note": "Delete channel entry.",
+      "sha256": "bdb170f7f41782ed16d3f593a0fd7659e29ac9447450e5d18025c0368b680bd8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42005900419607/img10.png",
+      "note": "Deletion warns removes all posts and requires typed delete.",
+      "sha256": "02d20c752a7ce9df5fb87c731220ed35314dcd5e12fdce8748e92ed6c78493d7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42006151112983/img01.png",
+      "note": "Community-role override distinct from beehiiv team permission/dashboard access; admin/manager/moderator/member.",
+      "sha256": "106f103fc5602731c2ab22e6eb29bd3ab35cf67451c1eafcaf0cc4f11c1787d9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42006422726423/img01.png",
+      "note": "Community color customization can import website palette.",
+      "sha256": "08b64fb16656d7a66240d7e249d4acb8af1450e419adb846fc17e60082bfa6a8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42006422726423/img02.png",
+      "note": "Community design full preview, logo default and palette.",
+      "sha256": "2a20a3a7c4b63e4fe79ae986958507ff31cec88e73f3ba95bcc1d6b32b7ef2ae",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42006422726423/img03.png",
+      "note": "Import website colors.",
+      "sha256": "0c482f4adcfc802e76ed6e0dc210d6cfa5d13b73df32309d410ea3514cb41259",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42006422726423/img04.png",
+      "note": "Palette presets.",
+      "sha256": "8ef468397299cc8ee0d60d989b9e57ddb3ad2ac863e90f111ae7f7c706c6ac6c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42006422726423/img05.png",
+      "note": "Logo defaults to publication logo; save changes.",
+      "sha256": "1103839d2cb3f1cc19102bda871d4f5775e0960e695709123238b4944aeb9a30",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/img01.png",
+      "note": "Invite members entry.",
+      "sha256": "8f693b5cd5219178aa709251b97c1e3804d5d79edae94b134618fec608ed1d61",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/img02.png",
+      "note": "Audience selection top-engaged, segments, CSV or pasted emails; 10/25/all shortcuts.",
+      "sha256": "3ed2e854a72e4e66ec05f2cc0c36cff9c60f84416c530f37febcb11f40783800",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/img03.png",
+      "note": "Preview/edit invitation before send.",
+      "sha256": "fe13c6112975008b4c9e313ee3f9a147462a9b187f3e7ca64d9fd730a7134219",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/img04.png",
+      "note": "Reminder after three days if not joined, toggle.",
+      "sha256": "931aabe8972e5d2fe527e80ad5ee36f3e3196786a85e45672c1391c902f624c4",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/img05.png",
+      "note": "Send invites final control.",
+      "sha256": "43c524181d52e4804d6e12010fe5da78d6a2e2b1b7076776424475864bdc7594",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007377355927/img06.png",
+      "note": "Invitation status counters.",
+      "sha256": "9298816920187f97b02f9a9bdf43b5590597355d3cf75bda6817c9f90d1c93cb",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007435101847/img01.png",
+      "note": "Agent prompt with analyze/brainstorm/grow/monetize shortcuts.",
+      "sha256": "e073f23d13aafaa36c5559934819acd00a6254c80995d992b7e385c31d510954",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007435101847/img02.png",
+      "note": "Ask beehiiv entry in dashboard.",
+      "sha256": "54bedb0ec6f6d1af59c9d91268a0549c6c6c1296c03b8db485ee425ba02834c7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007435101847/img03.png",
+      "note": "Agent side panel alongside setup progress and post-template task.",
+      "sha256": "7192818a9ecc9e77718b4e62b7d4e72441855d37b93299944bfb08a10ce61b0a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007648642711/img01.png",
+      "note": "Visual editor compose/audience/email/web/review workflow and style controls.",
+      "sha256": "b054eb8bf98f9e641111d623fa754fb9f42a8d23985d0ce40f446bc1b5dea8a8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42007648642711/img02.png",
+      "note": "Change editor experience control.",
+      "sha256": "464bc83545154bd37f23195d8d7c70ffe90c7a9572459b59802f2cdf65e6a3a2",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42122854137623/img01.png",
+      "note": "Podcast Distribution RSS settings.",
+      "sha256": "950294a54706df674d04477694cebe8c6cb2e6e3afb10ff8c081d10bbd75ba83",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42122854137623/img02.png",
+      "note": "Permanent RSS redirect setting supports migration away.",
+      "sha256": "3e3bc8d36b83cd880477b1a936f7c9465501487facfd25139ca239a8cb22b5a0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42149280990487/img01.png",
+      "note": "Spotify embed-show appearance options.",
+      "sha256": "d9e9eaed99c77ba5d0f60d2cef8ee4f2fbc537faa43f4a0580ce91c6c2a22098",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42149280990487/img02.png",
+      "note": "Apple Podcasts Copy Embed Code.",
+      "sha256": "e44347d44d4ef955789b0ad78feddd674c72aafa95647cbd004a3171e186d1cc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42149280990487/img03.png",
+      "note": "Apple podcast embed player dimensions and copy.",
+      "sha256": "4110f033ef6cefb86170971fa7cb6a1890352d93fe8068e9d8dc5e71c637b225",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42173459757335/img01.png",
+      "note": "Apple Podcasts connected but claim-token-needed state.",
+      "sha256": "b3a43adbbd80f0e84304df8f28c7661cba77616e62cffa288247c4c14f76c389",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42180160539031/img01.png",
+      "note": "Subscriber status includes needs approval and pending; distinct from active.",
+      "sha256": "0f849bb88d42ea78dd1e2c344a404d2a228d85a93243833c76282eac21e385ea",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42195302110999/img01.png",
+      "note": "Published-post menu includes Download HTML.",
+      "sha256": "ed9e8d5298fd9a69ffaa51c617eba5a882a4ecda33654867cb392542b02e15ca",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img01.png",
+      "note": "Advanced Builder global-navbar editor entry.",
+      "sha256": "ad89060b09da3d44719cc3a7f5a9bbd187e3bf8af0084a9149bbba433f15a5bf",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img02.png",
+      "note": "Edit navbar control.",
+      "sha256": "6f06c606e0b84e594bf7c9c6d4d3964828028c07c6f1ae0397430744cca1f86e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img03.png",
+      "note": "Navbar block library.",
+      "sha256": "f177cf35c96abbf36d3fdef6522f0878b146e9d21c21ba13788db5629c0802aa",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img04.png",
+      "note": "Advanced label and click-action inspector.",
+      "sha256": "c452bae09e34f8d7f369ca6896322052021769d0c9954c8b1ad3506c1c4f05f8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img05.png",
+      "note": "Link destination selector pages/anchors/custom.",
+      "sha256": "3c787d112a06b06de0e47786500a30262109d88e3fcda9783d5cb5580d61a805",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img06.png",
+      "note": "Separate show-on-mobile visibility control.",
+      "sha256": "9f0c46e3cac7caf9d2a8a7b395dd586a5ddb855ee09c5d1ebe45eb1af953c724",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img07.png",
+      "note": "Mobile viewport preview button.",
+      "sha256": "0747b9aafbe2b1928876f747b34759d592834ebe8200734a1b00608d5f7b0a22",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img08.png",
+      "note": "Advanced mobile viewport navbar menu.",
+      "sha256": "8675984cf93ffcc09258984430f0cba84366cea3090e060b029fad5ce90e0607",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img09.png",
+      "note": "Burger dropdown style controls.",
+      "sha256": "f2b362b98e982b9113e2a4d72e0cdc600f0f06df17aa28b8276faf0638d7ea9b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img10.png",
+      "note": "Disable navbar on current page.",
+      "sha256": "9e3d69ef3663669b1dc916c7521fa3c703660e12003de6d87ba2e9ea7f413cf2",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img11.png",
+      "note": "Mobile viewport switch.",
+      "sha256": "0747b9aafbe2b1928876f747b34759d592834ebe8200734a1b00608d5f7b0a22",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img12.png",
+      "note": "Mobile visibility setting.",
+      "sha256": "9f0c46e3cac7caf9d2a8a7b395dd586a5ddb855ee09c5d1ebe45eb1af953c724",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42298460797079/img13.png",
+      "note": "Burger styling repeated crop.",
+      "sha256": "f2b362b98e982b9113e2a4d72e0cdc600f0f06df17aa28b8276faf0638d7ea9b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42344117081879/img01.png",
+      "note": "Podcast teaser preview before subscription gate.",
+      "sha256": "97a20aa6de01c41edb9ac551dedc61a3f2ff96027e1050ddb33c1988f46db037",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42344117081879/img02.png",
+      "note": "Trim teaser minimum15sec maximum10min.",
+      "sha256": "728f746cf6388877f97c9e8ca2257d4e59d37e440a3d2e2b2a4fb97e5ad7fd86",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42344117081879/img03.png",
+      "note": "Upload separate teaser MP3/WAV within duration bounds.",
+      "sha256": "7ef01291113a49b4f75454616e991146586ba75d91c0b133da0a44769b47eaf8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img01.png",
+      "note": "Legacy slash menu blocks, embeds and premium tools.",
+      "sha256": "7994dfd04b656bb43305bfefadf1fc39b6c5acfc790e4dafd0726b678ce8ae41",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img02.png",
+      "note": "Legacy basic style groups.",
+      "sha256": "5d19c029552a8b0341a8539a6dccaef69adf8826e1fadc8830767ba9fb54d799",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img03.png",
+      "note": "Legacy advanced style groups.",
+      "sha256": "3a9be17e5907f82317281aca5820d03cc35ef86a2e9f2db9bae11293e1ccf1e1",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img04.png",
+      "note": "Basic role colors.",
+      "sha256": "ca84b052eb13cec249440d6ad2d6d656fc8576b8cc396fdbc70c073b586bc035",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img05.png",
+      "note": "Basic heading/body font choices.",
+      "sha256": "e7483517a428157f113fc18f6f5fd112ccc812bc06005453da7539ce61a476b5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img06.png",
+      "note": "Margin/padding sliders.",
+      "sha256": "c3e76b70c2dc6e3da329b28c291453a68f10a6b1f21cfd71a45de18cd44c70cc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img07.png",
+      "note": "Corner radius/border thickness.",
+      "sha256": "f7e73126745492579e363f7bd6424b128cbcd705fa4a2f0359e1c13eaa9811da",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img08.png",
+      "note": "Advanced background styling.",
+      "sha256": "81709bb076e4bcefc1df99c17d7989b90ab9e531fd5a71f3d88bc09298af7cc7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img09.png",
+      "note": "Email-header alignment and code controls.",
+      "sha256": "7a1d7376f7913090d2f747f919ac8f63f287329a3090c8cf28dff69a41543dae",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img10.png",
+      "note": "Body heading/text style and line-height.",
+      "sha256": "c28a282fc1be61a0a80dc5bd3d6c69caeceec47f14befcd765803d7b417fcdc9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img11.png",
+      "note": "Widget link/image/button/table styles.",
+      "sha256": "0373acefc35282fb1a64889e47e308fa3ee821e18864b8ce6a8f5f38b6e82678",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42447301793815/img12.png",
+      "note": "Email-footer customization including address, logo, links and custom content.",
+      "sha256": "2652de465ea82b1a2760d2166d9550029675ba8062048a13628dadbc23e15614",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42474558039063/img01.png",
+      "note": "Automation trigger menu includes link clicked, subscription, commerce and community events.",
+      "sha256": "f77c595eb25fbe10488c48490d73864ceaa5384c98d55e095840a19ea01a67cc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42474558039063/img02.png",
+      "note": "Click source distinguishes posts, emails, specific automations, welcome and opt-in.",
+      "sha256": "046bdfa3316a1a1a85f374a094aeae8ca30169e98145fa9eaaca200f7deeea31",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42474558039063/img03.png",
+      "note": "Exact-page vs begins-with URL matching; parameters treated differently.",
+      "sha256": "33eb205a584306c462ea6245224a37888e3207c350dcd5eb422c399fe357937a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42474558039063/img04.png",
+      "note": "Link URL entry.",
+      "sha256": "b986988fe5f550e8871051963cc5b044b76754d343cfa29b68e00c6993161f26",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42474558039063/img05.png",
+      "note": "Optional conditions exclude nonmatches from automation.",
+      "sha256": "d8363bdc9c880eefc3393833e87fa6ecd82ed2018793288cec90dcede331c6a5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42502679884055/img01.png",
+      "note": "Group subscription list shows seats, prices, invoice/off-platform status.",
+      "sha256": "97d148450d54ea9c16b1c2659f5a04e4670290b1c8d18c800a22606a25a4b489",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img01.png",
+      "note": "Create custom group entry.",
+      "sha256": "a4c60cb01e633496cf866ee0b3adeb5fc380896aa30502140b4864b956c66094",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img02.png",
+      "note": "Group name/tier/admin/publication contact/internal notes.",
+      "sha256": "08202eb8990b2e279e3c0c60e1c58a056d787632c5120ff169c26477c5e13f6c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img03.png",
+      "note": "Credit-card billing; annual or one-time only.",
+      "sha256": "d286fdb1673fae31d9330f0aae803ab9f008bd7eeadd493c021a71f2ef7b4659",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img04.png",
+      "note": "Stripe-invoice deadline and consent checkbox.",
+      "sha256": "f4930be75c6e0755f206dd46b022a8e32e1941aa7ac30f90e4e71d5429fff583",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img05.png",
+      "note": "Invoice grace defaults14days before cancellation.",
+      "sha256": "6a2211fcee5453373150b4297f2a907154dccb19563379785ade79bee763c0cf",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img06.png",
+      "note": "Off-platform billing requires start date and consent.",
+      "sha256": "c3ef65569722731b01452a56dbcc09c3508e64d0c5cc87416a6d06ffab9efa13",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img07.png",
+      "note": "Annual or one-time cadence options.",
+      "sha256": "b50fbace5cfa174b95e61935ef95989cf4cb0eea9bfdabbcaa7c04fe2dccc9af",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img08.png",
+      "note": "Per-seat or total pricing overrides tier; arithmetic preview.",
+      "sha256": "03c224d2fec58a2a79eb88044bef2522d6a5f0e5a428d15a65feb11fd5c6c2da",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img09.png",
+      "note": "Create group/payment-link action.",
+      "sha256": "47723e67a4ae206bf5e398a8e0dd0a76e02cf02657dd7c4c762673990bda6961",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img10.png",
+      "note": "Group activates once payment received.",
+      "sha256": "a292618ae73a331fdddc6ee8fd61d6371e982bac7f78c3df335e18c1ed185ae6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img11.png",
+      "note": "Buyer group review includes seats, total, renewal and editable admin email.",
+      "sha256": "5c33ecc47b06476fb162ccf6bf9ec4f49495cdde96da9ecbe4cc45bd3e726644",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img12.png",
+      "note": "Stripe may email invoice automatically if enabled.",
+      "sha256": "57b897d6337dd162b385f3a010aebd5f401316ed0794fa56b9a2ac0e78cb557a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img13.png",
+      "note": "Example invoice/card payment form.",
+      "sha256": "56f4269c890481c58304535f5a95851fb37eab4cf649d3ceaf63e29a3a97fcf7",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img14.png",
+      "note": "Group payment-link copy.",
+      "sha256": "b90264b9da8801f3e905585b88c5ef573681740d345f8b1ffe5c53cfa68efcfc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img15.png",
+      "note": "Group details action.",
+      "sha256": "e55ec88caed09efb70e74ca10259428ffbc226ce1688ceb2cb36555f13867046",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img16.png",
+      "note": "Pending invoice expiry and disabled invite.",
+      "sha256": "64309c8a4ffaf3a62e88b7820fe78603880fe2e3c9fab7a174552268e59c202b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img17.png",
+      "note": "Cancel-deal action.",
+      "sha256": "cea24f6812857bae8a36a0be77fa4966d3f0a1fb925ae9275027e89cd9568718",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42505970570007/img18.png",
+      "note": "View deal details.",
+      "sha256": "65dfd8aa13c51cfa932e1fa375d5cbb6a35d901388deefa86db3e46a6aadc816",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img01.png",
+      "note": "Badge empty-state claims recognition improves retention; no causal evidence in screenshot.",
+      "sha256": "f3d29c1ff033dcbff620e4047881f24dfd2d8acc09d1711a15d83da58c6b10aa",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img02.png",
+      "note": "Badge creation fields.",
+      "sha256": "9cf95d591421d2ec608bc0ab52e90ef94d6374deeb4f61318e386b6f3489a685",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img03.png",
+      "note": "Badge title/style/description with character counters.",
+      "sha256": "59373a47aa5f19cd80a5c68ff680c2808aede7e36a0fac011dd56c342a5f0ec3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img04.png",
+      "note": "Assign specific members, segment or later.",
+      "sha256": "d96ca074b6c92fca64a65c8fbda02f7d3bd5924ce066e28cf3ae0f02e2dc58d6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img05.png",
+      "note": "Segment assignment only community-member subscribers.",
+      "sha256": "2d18a48693cf77b5f721c115e35829d975f4faeb03170661a02e96eb59a1c8cd",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img06.png",
+      "note": "Manual member picker.",
+      "sha256": "d65f44156d02b64e84a0baf365faced32e01281257c439fdbb55b8c5d303edf8",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img07.png",
+      "note": "Assign selected members action.",
+      "sha256": "23cc39c3dfc81adc0fabb2e475cd580c3f9f779361c35f8b7649adee27e0ff7d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img08.png",
+      "note": "Assign-and-notify example; not actual test result.",
+      "sha256": "5d38eb8e047bdf1b3ca1bb5b74d88ac688ee07c1a3b138dd5bab0f19008814a4",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img09.png",
+      "note": "Static/manual/dynamic segment examples.",
+      "sha256": "99f12504ac6c8db21fb034ba4695f07054961b7498ce0380d01f5b6843b7fa2e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img10.png",
+      "note": "Badge management edit badge/members/delete.",
+      "sha256": "56f7978aa8ea489e62cdd5111193fd5de09f3eee4b9a955ff3ee750cacc1c95a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42645321946135/img11.png",
+      "note": "Profile and post badge tooltip example contains explanatory mock text.",
+      "sha256": "27bc38d5e257bae0bfbc0cdd93865df1d1ec6ca12771d54d72a8dd0ce9c6cf2d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42646485452439/img01.png",
+      "note": "Profile badge display.",
+      "sha256": "b67ec39c993491585101d0da20384c6213052d6c9d7727a288a7cb5685f86434",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42663280520727/img01.png",
+      "note": "Ad report distinguishes recipients, opens and payable clicks; example counts are not a platform benchmark.",
+      "sha256": "b8cf0ee36e8e2bb9713ee7978030edfb6c2271a28eca23e2c629cadc0e82e9f5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img01.png",
+      "note": "Podcast create/import entry.",
+      "sha256": "4eebb1f116f9c09422a8b28d4a3d98f5fc8b31b547d558fc81356e91e5f8f78d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img02.png",
+      "note": "Show metadata and cover requirements.",
+      "sha256": "f5c537b926d8feb619c0190df9402a9aef56c079c2e3b56628b19563f9b03aec",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img03.png",
+      "note": "Primary/secondary/tertiary categories.",
+      "sha256": "a70f07ce15ce7b0413dc7fc1eab406137a9a4f62efa975b014666aedcba16a64",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img04.png",
+      "note": "Premium-show toggle advises keeping mixed shows public and gating episodes.",
+      "sha256": "957462d7bc521890541a49fd909746556487fc19abb26a9f4cd49db6adc9682b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img05.png",
+      "note": "Save show.",
+      "sha256": "4fb391c0f15af34ce3bd47d851139dd5af6feb484dd313eaaec82b21818b8477",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img06.png",
+      "note": "Episode details and preview.",
+      "sha256": "db15e21b8e20e89460a7e142ad22c0a832ca5a171fb355fafa8355f1a7441f6d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img07.png",
+      "note": "Episode audience can inherit show, specify tiers or be free; optional teaser.",
+      "sha256": "8eb265b4365f232da38a5c82bfa112d64faf557fc2b8b0d3a2e853722b118746",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img08.png",
+      "note": "Private premium feed separate from public free feed; Spotify Open Access.",
+      "sha256": "06e2758689eee6ba34c1c2e12f5cb698f7cea5defbf2c66ba9889d48a5432e1b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img09.png",
+      "note": "Subscriber podcast setup entry.",
+      "sha256": "62f7bcbd9e3f88d1704f955c5b71467acec00ce24eae92ff0c0920f99892391c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678894045079/img10.png",
+      "note": "App selection, email-to-self or manual RSS options.",
+      "sha256": "ab330de9f0d8bbdb0380f74eee4eb0b3fd6f751f1d5c97a032178ed0143d9628",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678979487895/img01.png",
+      "note": "Distribution feed view.",
+      "sha256": "437fa59f0ec39e6c13f6575955d39187e72004c7a5c74ba39b3e4a9a9e95df4e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42678979487895/img02.png",
+      "note": "External directory manual-link setup.",
+      "sha256": "752ab44f4bfa6284130e1d51c2109955fc724651804d7e03417fa1af1d00b56f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img01.png",
+      "note": "Advanced global navbar edit.",
+      "sha256": "d567c60d21e4d17a3e47439e9ff995e661b16acbbe2f9b2c3f759ac892953240",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img02.png",
+      "note": "Subscribe button layer selection.",
+      "sha256": "f77e69e08b66e7838962223c659c447930f0bd8ea6c1c3f4bfb6899a02da81a4",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img03.png",
+      "note": "Click action can open signup modal instead of link.",
+      "sha256": "75e6051c19529f7d31ef65ed48fc2e1071c555298802a1c51428cb512834a77a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img04.png",
+      "note": "Select Subscribe page as link; visibility logged-out.",
+      "sha256": "4f43a7f4996d0bf6658b132742f7760cd43a8ed92cf92c3b988b7136256c4ec0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img05.png",
+      "note": "Global-navbar entry repeated.",
+      "sha256": "d567c60d21e4d17a3e47439e9ff995e661b16acbbe2f9b2c3f759ac892953240",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img06.png",
+      "note": "Add navbar link block.",
+      "sha256": "666ead2bba9bcae7b821471074fce86350906166933bc2b43254f7f5b2d7b313",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img07.png",
+      "note": "Set link label.",
+      "sha256": "7aa56e2f0d6ef4d89c244f2288a738d192a29a70484719623ebfe5149c97a6ea",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42703620190615/img08.png",
+      "note": "Select Subscribe page target; visibility all visitors.",
+      "sha256": "b17471d428ccdbc80d19589dacbc432c39e6d1a337692296e9dfb51033e8322c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42790920097175/img01.png",
+      "note": "Subscriber avatar beside comment.",
+      "sha256": "fa041b3c1411abf7be78b01e6248ade37d96035da2bee49bdf17aee78170d001",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42790920097175/img02.png",
+      "note": "Email footer preference/unsubscribe path.",
+      "sha256": "b63de443f496d361b0fdadffeda50cedce4483cddd9d4496414f9bfc99f22925",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42790920097175/img03.png",
+      "note": "Subscriber account Edit profile.",
+      "sha256": "851c61d8e3fd8b8dc634f29ae506912694facba7c2572102febbf44f9b940189",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42790920097175/img04.png",
+      "note": "Profile picture maximum5MB and name fields.",
+      "sha256": "3ad33b4bccf4faea6f341b2447a65d034cb287d814c0c67d578846de59808186",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42869197607703/img01.png",
+      "note": "Post Web AEO settings offer Add schema block, meta/search preview and post visibility.",
+      "sha256": "5a3e10d41770442f13f61626290020b4d26d23af5306460062a9cb0838b9dd14",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42869197607703/img02.png",
+      "note": "Full editor AEO controls include Post to Stocktwits checkbox.",
+      "sha256": "8351981350b4df29eb5d955b34d77056bd6900d267332d056b04ae592fc3feee",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42869197607703/img03.png",
+      "note": "Add schema block control crop.",
+      "sha256": "15324f32b240ac9aeb4d434038d8b2d68b1097182f7087c32917f462ff88d42c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42869197607703/img04.png",
+      "note": "Schema types FAQ, Video, Event, Recipe, Review, Product and Course.",
+      "sha256": "e5e57e651835a83ba40cceacaa6cc21f89fa8a896b416a00a0f7578fbedc4309",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/42869197607703/img05.png",
+      "note": "Site SEO Discoverable toggle and Article/News Article/Blog Post schema choices; noindex wording.",
+      "sha256": "c384421e921a99a902e03870c5532bce03c08e01e24a27fa2215dfc89b6363ae",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43020992553367/img01.png",
+      "note": "Outgoing recommendation preview says unlimited recommendations but only four displayed; website setup needed.",
+      "sha256": "57989e29a9ad5a9ea56ea478ab0d52be0e21c310316c1a9cf5e2d1bccde92875",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43020992553367/img02.png",
+      "note": "Four slots; Smart chooses across entire network, with Subscribe to all and Skip.",
+      "sha256": "116d7f44b40ed4a2c42ab1a42ac943c0eeb022d5f339775e16093d07c73e2a85",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43020992553367/img03.png",
+      "note": "Recommendation slot types Shuffle, Pinned, Smart, Your publication and None.",
+      "sha256": "4a704bdd5019e74b2e2c66b1be99cd4503dbc94abc709409a58c30db23de46ef",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43020992553367/img04.png",
+      "note": "Shuffle recommendation filters free, both or paid.",
+      "sha256": "7d7e994d7b48a1f98243645464411c7a2db7c1ad4a425815fbf2e893aa6a77d5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43022010674967/img01.png",
+      "note": "Recommendation invites expose expiry, filters and free/paid offers.",
+      "sha256": "4fc3df98eb3bbe6ba446f399ed69379b8fd94ee4c0082d24af58589f710ebde3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43022010674967/img02.png",
+      "note": "Inviter detail shows geography, activity and size with Recommend free action.",
+      "sha256": "ae40462cf24b367f35183aa7b5c7b445c70eabcf49860042727bb306fd8076a3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43027088988311/img01.png",
+      "note": "Incoming recommendation table distinguishes verified and total subscribers, open rate and CPA; reciprocal recommend, remove and block actions.",
+      "sha256": "e3d05fe3ebe47ab78b9e6daaf9d736ab1f33154d4a56c4219b39c306b37a0463",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43027355475095/img01.png",
+      "note": "Recommendation marketplace mixes paid applications and free recommendations; geo restrictions and price per subscriber visible.",
+      "sha256": "e3cd7caa85805657ef4291aaec54979c97db93c82352d315996bd6df54d3f165",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43027355475095/img02.png",
+      "note": "Marketplace search by name, category or keyword.",
+      "sha256": "48e27f203a1be15b84b47217788d6764575e4fbd94d7cac20cae56943bcd25fb",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43027355475095/img03.png",
+      "note": "Marketplace filters category, language, size, last posted, audience location, restrictions, type and CPA.",
+      "sha256": "a29485c337cb0186e96a4916efc7b05d135f687ae324e3bdc29d643f0e082590",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43027355475095/img04.png",
+      "note": "Marketplace sorting offers best match, subscriber size, recent post, highest CPA and most funded.",
+      "sha256": "7087e29c654aa138cb98e1ab4d9b5e1dc6fca5cec0348107a134efc6e09d4578",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43128969835543/img01.png",
+      "note": "Post block visibility independently controls web/email and anonymous/free/paid audiences.",
+      "sha256": "88e76652c5c5daccbacc5c15080db93cec17c6db78fe7bb57d69f37220b879e3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43128969835543/img02.png",
+      "note": "Visibility menu includes tiers, referral count and dynamic conditions.",
+      "sha256": "e970f78607b3b3ab4b339a765ba2cc24494da9f3de6861d5258f0e0641a41766",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563061266199/img01.png",
+      "note": "Community directory owner toggles visibility and profile fields with member preview.",
+      "sha256": "24002392200a3570158c7f628b14a00f29e9bb268202d1f0a63af48fd01272f9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563061266199/img02.png",
+      "note": "Community directory enable toggle crop.",
+      "sha256": "e046e1f03aaf87a9baa3a9c2871e9b5e7778e73362ed15444e8feec96d0d50f0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563179507991/img01.png",
+      "note": "Member-facing directory has online, near-you and all filters plus Follow or Message.",
+      "sha256": "96cd9dedd51d495f24d932834af8529e2e85b2631f966c3082a67cc14e74f383",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563179507991/img02.png",
+      "note": "Members navigation in community sidebar.",
+      "sha256": "3ea56920d23ebb7f9d9ffcb7a2f673993eebd3ffb0f8ba269ef7d2cdffb89f9a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563179507991/img03.png",
+      "note": "Member settings allow hiding profile from directory and disabling direct messages independently.",
+      "sha256": "f39a4c601a8402056b0ab533226aab9f3d36681dbe47823edad268c2b7782613",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563294633751/img01.png",
+      "note": "Community profile fields table separates visibility and required status.",
+      "sha256": "61a91226ef3611ec6e02138ad10b71426f3afc45467d7237da8863031aa03e9c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563294633751/img02.png",
+      "note": "Add profile field uses existing custom fields, editable display name and visibility; require-when-joining also prompts existing members next visit.",
+      "sha256": "bd3b2418ab60cbd3ff5999b3e514bac4619a82e53895889e64b732f60f1691a4",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563452813207/img01.png",
+      "note": "Community email notification toggle recommended; sender uses publication sending domain and shared reputation.",
+      "sha256": "433b3996ef5b9018400705ff66ed1ed9dac9d3be55e3193151d5d4e49c5ee608",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/43563452813207/img02.png",
+      "note": "Community sender name editable; address cannot change here, same newsletter domain reputation.",
+      "sha256": "db84938e41dfb1cd04bc12b84fa9d5b802bdd3c3f2d4bd22b873d1975a1bb089",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img01.png",
+      "note": "WordPress plugin diagram writes once in WordPress, toggles send to newsletter and publishes/schedules for beehiiv delivery.",
+      "sha256": "3cad6a4c5f3c82445907d9f47d6d294f77acbc4269d22234528eaf20caa82e52",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img02.png",
+      "note": "WordPress post template selected in beehiiv template library.",
+      "sha256": "5ca49e02830f822240b662136308e52379bdad3d139e8328064407f5054c879b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img03.png",
+      "note": "WordPress email template includes header/footer and content gap.",
+      "sha256": "f652ff14ce30ee69976a4f03b5da145f1a9ff6a47d12dd8b8d595e80e4b624d9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img04.png",
+      "note": "Template audience settings permit email/web choices, newsletter list and include/exclude segments.",
+      "sha256": "d1d2fe4f84dd241ccaab30396643997f7038954adc2bce27af5ae02213167016",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img05.png",
+      "note": "WordPress plugin directory shows beehiiv installation result; screenshot not current installation count evidence.",
+      "sha256": "ae477b05c4da6df42fa035324d0e0f5531cf62c725d5495d1849083b8cebf7ee",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img06.png",
+      "note": "WordPress connection settings say integration available on Max and Enterprise.",
+      "sha256": "a1eec79db22ad5a241dc1979891eaf679590d55c1141eaccfbe3ba311425a171",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img07.png",
+      "note": "Connect to beehiiv action in WordPress.",
+      "sha256": "f10578e6ec26aacf11edd787b9573385c560fe7eb9939adc8a0bae649ec47035",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img08.png",
+      "note": "OAuth grant includes access to publications/posts and create/archive posts.",
+      "sha256": "73c7b4a6908fe07c41c32d70676274681c63673a4bbd1fa26263c6d3c181c17f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img09.png",
+      "note": "Connected WordPress settings choose publication and default post template; Refresh templates after changes.",
+      "sha256": "93acbedeafb99d7efc5e34011a987c5bd75ede67e552dfbcd8e8f2b6fb50a760",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img10.png",
+      "note": "WordPress editor Send to newsletter toggle warns send once and cannot undo; template and snippet controls.",
+      "sha256": "318af0807ffde61d0d999c27cbc944babceaca10d5be2eac6b45483355b965e9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img11.png",
+      "note": "WordPress snippet newsletter uses More block to determine excerpt boundary.",
+      "sha256": "ef42e4242f5cbd289b059bd09c2487133a67aa2eca2cad990d676a923a108fe5",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img12.png",
+      "note": "WordPress warning indicates unsupported block omitted from newsletter.",
+      "sha256": "ff6d61972d49fc10fb4a224b043fa1ea44f0f904183a7e00ed6ec63b80625d6d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img13.png",
+      "note": "WordPress slash insertion offers beehiiv subscribe form block.",
+      "sha256": "a8d6c27a576395965deb19f1293da077c4c213ebf08edf104f95f174d73b838d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img14.png",
+      "note": "Subscribe form block requires form ID from embedded code.",
+      "sha256": "4676ddb3b76f0882aa86fd516a5795d1f53c9ef6423a3b5747b12509147bb61f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img15.png",
+      "note": "Ad offer can be accepted for API to add via Send API later.",
+      "sha256": "4249f697318687836aa7ea275c82510e13bb911c8de461d1c056d8990de660f3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img16.png",
+      "note": "WordPress slash insertion offers beehiiv advertisement block.",
+      "sha256": "979b2fdd24d6ffcc45cd6c88f52a9de820037bcb4820ee26835b728f3e7d0218",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44355513994007/img17.png",
+      "note": "Advertisement block selects cached offer and shows nothing on website; refresh advertisements control.",
+      "sha256": "df43694206008221203462715396d2d40e78ec9825a59a1db5720816667e57fc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img01.png",
+      "note": "API settings create key and publication ID copy, with subscriber consent notice.",
+      "sha256": "ecf187f4eecfdd0b441429d0ab9304353d8355bb22ba476f6bae9f29657fc224",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img02.png",
+      "note": "New API key name and all-publication selection.",
+      "sha256": "cacaed2d29bbf888d9a10fbe03a638dc6f7e79e365db70e3884b56ebbd5ff572",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img03.png",
+      "note": "API key may be restricted to selected publications; empty means all workspace publications.",
+      "sha256": "12fd6bbbb3b2b61f4fa77a064f682807223e25a1b446faeb76d2f296dd0c6473",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img04.png",
+      "note": "Create new key action after publication scope selection.",
+      "sha256": "addf027cb3ffb9e1b2c9731cef17dec73f05e863f693b3c5f382e4584e727180",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img05.png",
+      "note": "API key shown once; save acknowledgment before leaving.",
+      "sha256": "48d9f0893e6d1a6c0ed0e97bd4745225a87e7ec7f8f3ba25f78d75370f7afe4d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img06.png",
+      "note": "API list distinguishes all-publication and single-publication scope.",
+      "sha256": "76b98ae9f734c6b0780238bfa4f19cf0f499b4e4cd9a164a142a458e17be243d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img07.png",
+      "note": "API key edit/delete menu.",
+      "sha256": "b6ab2c809df9596d8d6eb2539c24e9a8165d1897d76b46f59029df60d13d8103",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44358444460695/img08.png",
+      "note": "Update API key permits multiple-publication scope.",
+      "sha256": "ff3f02f8b66e11f4c1db95b04f072b1bc464b1a022a69fb29efd7fdabb9df2b0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/img01.png",
+      "note": "Email sending details separate brand name, sender name and reply-to address.",
+      "sha256": "3b0ff8d663403de082c05b662b49b86d7a04aa700adf15be51f95d3812655a84",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/img02.png",
+      "note": "Brand name field supplies sender name options.",
+      "sha256": "84365fc252ed66379cf35edd684a98dde3d1645f98f0d72d383f2e85bd59e870",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/img03.png",
+      "note": "Sender dropdown supports brand, author first name or author full name.",
+      "sha256": "395ed2eac75e6aaf48d1d5a444229d8e73dd0665e8b8376df727fc231d6f28a9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/img04.png",
+      "note": "Sender can combine brand and author with connecting word.",
+      "sha256": "0d86c128a3d91c5e9fea62cbcf8604fa64eafa0bb2640bf0bfa71b162e943641",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/img05.png",
+      "note": "Custom email headers Add header control.",
+      "sha256": "d554600424269cc7d8fde79fc4d81a4e41ab9548781e54cf7ac04ebde454b2b2",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44361182579863/img06.png",
+      "note": "Custom email header name/value inputs.",
+      "sha256": "51d4f3c7357b6207ca08ac37f830424c5782a6fb0027c77eed65c56802fd20c2",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44462073512471/img01.png",
+      "note": "Custom domain setup offers automatic Entri/provider connection or manual DNS records.",
+      "sha256": "b59fc67c6575d6b856ce23dda0a434cef40c840bbe9feb4a7a8ec7fe94f12ece",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44462073512471/img02.png",
+      "note": "Domain ownership verification uses TXT record and warns DNS can take hour or more.",
+      "sha256": "42b32049786733a0344eedd32efcc46e8dcb6347c37e6bbca2f90feeba2e7a82",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44462073512471/img03.png",
+      "note": "Verify domain ownership action follows manual TXT setup.",
+      "sha256": "d3772ceed0ca6b5846155eb908d401455a0302308cb114b0641b47119a5f5044",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44462426905879/img01.png",
+      "note": "Community post composer includes scheduling clock.",
+      "sha256": "32fdc07cdd65e07d870a8800362d6e5e2634c9b14c7c19dc37b3394f624e1090",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44462426905879/img02.png",
+      "note": "Scheduled community posts visible to whole team but editable only by author.",
+      "sha256": "e44cb32dc49dc328d8f90de8a6506058134785eec6722082264ede46e0969e95",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/img01.png",
+      "note": "Podcast shows list separates regular/premium shows and draft state.",
+      "sha256": "530204b5450d881209679576e9e9a8c44e66fed387f5773cc1111234a8a2e12f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/img02.png",
+      "note": "Podcast setup checklist: first published episode makes website availability; RSS distribution separate; monetization setup CTA.",
+      "sha256": "28b08cfaff73c3562e22bee109efd277121a8d4caff501ed280675eb55d7bf20",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/img03.png",
+      "note": "Podcast ads dynamic at playback, back-catalog opt-in, up to10 pre/post rolls; direct sold ads precede programmatic.",
+      "sha256": "0676af10ea8d63750c8611e6c9d4524e9e17b797ff6155c4935add8ddc841bf6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/img04.png",
+      "note": "Podcast programmatic fill toggle and blocked categories.",
+      "sha256": "a1b75839fb4d32a1ff4f5f941a8cc9259c6b47af5881ed47d908f857584efe2d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/img05.png",
+      "note": "Podcast ad category exclusion searchable list.",
+      "sha256": "81bc0e8566d4aab15e26a5da241ade4dc3751f27ae136bbe6c29bb49c97f81e3",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44479133827863/img06.png",
+      "note": "Programmatic ad exclusion saved.",
+      "sha256": "c85d6eadf67ee2dec81e1f3d7b65efa1732fab5adfa3f20ac2071af7966161ce",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44480731320983/img01.png",
+      "note": "Podcast campaign creation can promote sponsor or own newsletter/show/product.",
+      "sha256": "170d59743a9ff5520b5d1a21a9fe4f5fdf654fcdbc625610b857cbe7ea9a2c2f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44480731320983/img02.png",
+      "note": "Campaign targeting requires existing matching ad breaks; all placements/devices default; geography from podcast-app report; third-party tracking URL.",
+      "sha256": "a5a30f93926fe505ad92045298c5b9e131d7c332de6c4fddbb5343b408e8684b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/img01.png",
+      "note": "Podcast campaign manager empty state with Create campaign.",
+      "sha256": "170d59743a9ff5520b5d1a21a9fe4f5fdf654fcdbc625610b857cbe7ea9a2c2f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/img02.png",
+      "note": "Direct podcast advertiser booking details are private records; sponsor pays directly and amounts not beehiiv earnings.",
+      "sha256": "d50030cf72977763cb819436b8d02d62b80af891b0815105b24f0d60ade0d040",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/img03.png",
+      "note": "Podcast flight sets dates, impression cap, accelerated default/even pacing and listener frequency cap.",
+      "sha256": "e9d3d9c1690b0204a443fdc98b490a7eebebbb71a2327d046bb6b54eb4c31c25",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/img04.png",
+      "note": "Campaign targeting existing shows/ad breaks, all placements and devices default, geo and third-party tracking.",
+      "sha256": "6b4f5201a886641a5b62cccafa819421c7d6b577a77fa8275169b1a08b73a4ff",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/img05.png",
+      "note": "Podcast ad creative accepts mp3/wav up to90 seconds and50MB.",
+      "sha256": "d5a66290bf566a569519885d74db7e3d740401ae03217bec92006bc1394b667d",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44481638507415/img06.png",
+      "note": "Podcast campaign review lists details, flight, targeting and creative before launch.",
+      "sha256": "07fa021f935fbd99d8b61b0f3d1176ee5cba5044be9afa919b5f42ef483478e1",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44483722019735/img01.png",
+      "note": "Programmatic impression estimate requires30days downloads; slider estimates only, not actual setup.",
+      "sha256": "6001fa3bd07f225c8d98e4f7ed5be7cf989042fa47c6267998df62636b61a5f9",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44483722019735/img02.png",
+      "note": "Episode menu Ad locator.",
+      "sha256": "319b2384ff98a616c0969223b91006f631497f13de1a5fb1f9251030121a6598",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44483722019735/img03.png",
+      "note": "Ad locator waveform separates breaks and spots: four breaks containing12spots.",
+      "sha256": "e2d74c824b960e34815905584048f72693346318a4dca1d04c8b0168e94a995b",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44483722019735/img04.png",
+      "note": "Ad locator table preserves show-default pre/post and editable mid-roll timestamps/counts.",
+      "sha256": "feefdb5e9e8b794419825415486befffdc62abf6fa182edfe44b91ca34d1c87a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44483722019735/img05.png",
+      "note": "Update ad locator action summarizes4breaks12spots.",
+      "sha256": "25fdb0f48f51b1fda623487be57b8c7009e08d4453bf19d806b9039cf390816f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44618634272535/img01.png",
+      "note": "Website tracking pixels navigation includes AI Crawl Control and Signup Flows.",
+      "sha256": "74ae70311b7b19af6863cd8047297215200711054676bc423915ebc1f0fd611e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44618634272535/img02.png",
+      "note": "AdSense connection takes publisher ID, adds ads.txt authorization and loads script for ad-slot blocks.",
+      "sha256": "48123f553f09d0943889dfa4d7936a2959ad940441e470f4bee2576d6f1a933a",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44618634272535/img03.png",
+      "note": "Advanced website blocks include AdSense, YouTube, RSS search and HTML.",
+      "sha256": "edccedb7de04a28d6e3f0745d62959717082733e8a8932319f185f5e4d0f5b4f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44618634272535/img04.png",
+      "note": "Ad unit accepts entire code or slot number and sizes to surrounding column.",
+      "sha256": "6a31fa924eccb42e6b2c47c71f05cb37e966ed06228961b7d8eff10f585a4e60",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44618634272535/img05.png",
+      "note": "Website publish menu current/all pages and preview draft before Publish to live site.",
+      "sha256": "ee0a7c9062eb7729890c2437f12ace5bb8749aaa2d44860e860706d5aee601d6",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img01.png",
+      "note": "New builder Pages adds custom HTML section.",
+      "sha256": "71cc7ddfa47b42ea8d346e79d710013c03219080fdf420c776f3547a73314b0c",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img02.png",
+      "note": "Custom HTML code editor alongside AI chat with Layout/Social proof/Grow prompts.",
+      "sha256": "f5ba5d893b23b7c95439b8d221616987596feec809adbf98567c87a30adc588e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img03.png",
+      "note": "HTML section preview renders heading, text and button.",
+      "sha256": "ddd91ff5e14d80a425d803a2f86158aae5c6d1f215e21dbb9a97cafc90920237",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img04.png",
+      "note": "Add HTML section action in desktop preview.",
+      "sha256": "73ea05134abac8623755a392023ebac4e6220b9eac2d2400de9fa61e91d5300f",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img05.png",
+      "note": "Phone builder exposes Add custom HTML section; name/logo/description managed outside builder.",
+      "sha256": "53f238ae23c11ef254a2f2dfa4816447085ba5b62a9ce5fbe70560f32bed2d0e",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img06.png",
+      "note": "Phone section menu adds above/below, hides or deletes section.",
+      "sha256": "d10701c5240cc9391c80c204f71e7e56094ecd862a9a14a127af010ab5b5b2a0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img07.png",
+      "note": "Phone HTML editor has Code/Preview/beehiiv AI tabs and Add.",
+      "sha256": "464a916c2502d1a8078ca0b0d382fc6b7eb06d8fe31a85dfc8cc7117478e7d16",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img08.png",
+      "note": "Phone HTML preview with responsive text.",
+      "sha256": "59794c0f7b4535afd0bd49e14f6a85eb3bca324ebc8a15d78d1484be15ec3029",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img09.png",
+      "note": "Phone HTML section AI chat; layout/social proof/grow prompts.",
+      "sha256": "514ec85b0bd500e755fd7a9d8c067b422e7aff4cfa51f4a72e09e38155096415",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img10.png",
+      "note": "Desktop HTML section edit icon.",
+      "sha256": "6ab5f84cabec16eca49e63bdce76fe884452df44a386fa47572becf4e60772fa",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img11.png",
+      "note": "Update existing HTML section from preview and AI panel.",
+      "sha256": "e702fe1e940cf40ce585f201ae71873a316d89f293e2d5bac8b89816e037d271",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img12.png",
+      "note": "Phone live preview example stats:1subscriber0issues0%open; example not platform performance.",
+      "sha256": "8fc079ae3b32fef6e58352eec54e8d330c5bbcc704205ff2afc0ed6783f76cbd",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img13.png",
+      "note": "Phone HTML edit exposes responsive grid styling.",
+      "sha256": "5f09a4f740ea49bae10a889c91897e016d0ca326eba03592174b59bd4a19bc81",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img14.png",
+      "note": "Phone custom stats preview.",
+      "sha256": "a2f8348e18c888c36fa74ef0a53eb2cf529951b280ec651e707d5b26f6ad0471",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img15.png",
+      "note": "Phone AI editor for updating existing HTML section.",
+      "sha256": "98a10dc9b6180c83cd15db37cd590cbb867f6da7ffb61a93be710410c860f376",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img16.png",
+      "note": "Desktop visible section eye icon.",
+      "sha256": "deba8b019afe1a631216691d493d4d5be9f1df151b209059e36afd7466971eb0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img17.png",
+      "note": "Desktop hidden section eye-off icon.",
+      "sha256": "b42e08d9d735301f6aa6814b8c2c43c429ef12fd86dbc40f9f010f6d2a4a8650",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img18.png",
+      "note": "Phone Hide section action.",
+      "sha256": "d10701c5240cc9391c80c204f71e7e56094ecd862a9a14a127af010ab5b5b2a0",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img19.png",
+      "note": "Phone hidden section Show section action.",
+      "sha256": "3b0f44e06bf3495754bdd3ef32efb40ec19b393d628230658913f30a769a95fc",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img20.png",
+      "note": "Desktop custom section delete icon.",
+      "sha256": "5ff9a1bb37fd42e9f88ac4c34a50b46bb68d595657e8216b08f790f173bdb8aa",
+      "depth": "close_view"
+    },
+    {
+      "path": "archive/raw/product/articles/44988782139543/img21.png",
+      "note": "Delete section confirmation warns permanent customization loss and cannot undo.",
+      "sha256": "e23cc7dd9b501a502d3d7736c80d3191a35e032935a5e55ca3bac779b613f9c0",
+      "depth": "close_view"
+    }
+  ]
+}

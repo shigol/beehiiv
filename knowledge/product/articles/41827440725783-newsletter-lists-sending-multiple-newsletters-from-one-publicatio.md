@@ -32,6 +32,9 @@
 - img08: Newsletter list field is "(optional)" defaulting to "Everyone (no list selected)"; example 726 recipients.
 - img07: duplicates text.
 
+## Audit qualification (2026-11-30)
+- The FAQ distinguishes preference-center toggles from one-click unsubscribe: turning off every list in preferences preserves the publication subscription and web/gated access; one-click unsubscribe from the last list unsubscribes the publication. Do not collapse these into a single churn event. [Full source](../../../archive/raw/product/articles/41827440725783/article.md).
+
 ## First-post relevance
 - Optional layer; default post audience is "Everyone (no list selected)", so a new user does not need lists to send a first post.
 - Adds a possible extra decision on the Audience page if lists exist; gated to Pro/Enterprise select publishers, so most new users will not see it.

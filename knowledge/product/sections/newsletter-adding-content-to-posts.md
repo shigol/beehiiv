@@ -80,7 +80,7 @@ Dynamic content shows or hides individual post blocks per subscriber via block-l
 
 First-post relevance:
 - None directly; this is an optional, paid-plan personalization feature, not on the path to a first post.
-- Shows the editor's complexity surface (block menu with Visibility/Anchor/Custom styles) and the 5-step post flow Compose > Audience > Email > Web > Review.
+- Shows optional block controls (Visibility/Anchor/Custom styles) and five named post tabs: Compose, Audience, Email, Web, Review. Users can jump directly to Review; option count does not establish mandatory effort.
 - Default visibility toggles are all on, so a new user publishing without touching this has no hidden blocks.
 
 ## How to remove text formatting from copy in a post
@@ -101,5 +101,5 @@ Explains the three places social links appear in a post (top-right share icons, 
 First-post relevance:
 - Social links are optional; defaults (sharing icons on, footer links empty) mean no step is required before publishing.
 - The Socials settings page is unavailable until Website Builder onboarding (template and theme colors) is complete, which can be an unexpected blocker.
-- The post builder has five steps (Compose, Audience, Email, Web, Review); sharing to social is offered at Review after publish.
+- The post builder offers five named tabs (Compose, Audience, Email, Web, Review), with direct navigation to Review; social sharing is offered after publication.
 - Terminology overlap: "social sharing links" vs "social media links" are different things in different places.

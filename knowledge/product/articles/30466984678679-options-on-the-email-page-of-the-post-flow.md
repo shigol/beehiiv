@@ -2,7 +2,7 @@
 - URL: https://beehiivhelp.zendesk.com/hc/en-us/articles/30466984678679-Options-on-the-Email-page-of-the-post-flow
 - Section: Newsletter > Writing & Publishing
 - Updated: 2026-09-22 | Images: 9 (9 read) | Video: no
-- One-line summary: Describes the Email step (3rd of 5 tabs) of the post flow: subject line/preview text, A/B test toggle (paid), header buttons, and custom Read Online URL.
+- One-line summary: Describes the Email tab (third named tab; a visit is not mandatory when defaults suffice) of the post flow: subject line/preview text, A/B test toggle (paid), header buttons, and custom Read Online URL.
 
 ## Key facts
 - Post flow has 5 tabs at the top of the Post Builder: Compose, Audience, Email, Web, Review; "Next" button moves step by step; tabs allow jumping out of order.
@@ -34,5 +34,5 @@
 
 ## Insight lines
 - Email step prefills subject line and preview text from title/subtitle, so a new user can proceed without extra typing | publish | no-exp | https://beehiivhelp.zendesk.com/hc/en-us/articles/30466984678679-Options-on-the-Email-page-of-the-post-flow | med
-- Post flow is a 5-tab sequence (Compose, Audience, Email, Web, Review) with Next navigation before sending | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/30466984678679-Options-on-the-Email-page-of-the-post-flow | high
+- Post flow offers five named tabs (Compose, Audience, Email, Web, Review); Next follows their order, while direct Review navigation can skip visits | publish | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/30466984678679-Options-on-the-Email-page-of-the-post-flow | high
 - A/B testing is gated to paid plans, visible as a toggle on the Email step | paid | all | https://beehiivhelp.zendesk.com/hc/en-us/articles/30466984678679-Options-on-the-Email-page-of-the-post-flow | high
