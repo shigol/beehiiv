@@ -12,3 +12,14 @@ Screenshot shared by Eugene from beehiiv onboarding on 1 December 2026. Visible 
 - A Continue button, disabled until answers are given.
 
 File: [what-are-you-building.png](what-are-you-building.png). Analysis: [case/playing-field.md](../../../../case/playing-field.md), section on how onboarding asks about intent.
+
+## Size questions after "I have one" (three more screenshots, same day)
+
+Choosing "I have one" opens a size question for that product. Transcribed:
+
+- Newsletter, "Subscriber list size": 1-5k, 5-25k, 25-100k, 100-250k, 250k+.
+- Podcast, "Avg. monthly downloads": under 1k, 1k-10k, 10k-50k, 50k+.
+- Digital products, "Avg. monthly revenue": under $1k, $1k-10k, $10k-50k, $50k+.
+- Community: no size question appeared after "I have one".
+
+Files: [newsletter-size.png](newsletter-size.png), [newsletter-podcast-size.png](newsletter-podcast-size.png), [all-sizes.png](all-sizes.png).
