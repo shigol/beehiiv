@@ -106,4 +106,4 @@ beehiiv's hiring case connects first publishing with paid conversion, but its il
 
 The creator calculator now makes documented plan and fee rules testable while preserving undisclosed advertising economics.
 
-The [playing field](case/playing-field.md) narrows the work to newsletters and three lanes: migrators for value, experienced writers, and beginners who started a post. A migrator publisher is worth about 6 to 10 times a beginner, and the MCP, template and AI multipliers are mostly self-selection.
+The [playing field](case/playing-field.md) chooses segments by value at stake: migrators (about $9,700 a month per weekly cohort, from 360 stuck people), then beginners and experienced writers (about $3,700 and $3,500), with podcast as a smaller strategic bet. Each segment has a different weak step. The MCP, template and AI multipliers are mostly self-selection.

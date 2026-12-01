@@ -48,3 +48,7 @@ Process note. Five independent subagents read the same fact pack (case PDF numbe
 3. The cap: ship it as a fix (Tyler), test it with a paid guardrail (data, revenue), or explain the contradiction first (skeptic).
 4. Lifecycle email: a lever (data, revenue) against a channel for other levers (activation).
 5. Mobile handoff: probably real (activation) against unproven or mostly selection (data, skeptic).
+
+## Revision after Eugene's challenge, 1 December 2026
+
+Eugene asked why we chose segments by whether we could experiment there, and said a chosen segment needs its own funnel. He was right. The first synthesis mixed testability into segment choice and ranked levers across all segments at once. The page was rewritten to choose segments by value at stake and strategy, read each segment's own funnel from table 1, and only then match levers to each weak step. Podcast moved back onto the field as a smaller strategic bet, learned through bigger changes and qualitative reads. The data lens's sample-size table now informs method only.
