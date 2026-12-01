@@ -1,0 +1,35 @@
+"""Sizing the two safe bets (1 Dec 2026). Inputs marked GUESS are our assumptions, not case data.
+Case inputs: case PDF tables 1 and 2. Run: python3 case/data/safe_bets_sizing.py"""
+SIGNUPS = 10_000
+# --- Bet 1: the newsletter import cap moment (migrators) ---
+MIG, MIG_PUB, MIG_PAID, MIG_ARPU = 1500, 690, 250, 118          # case table 1
+non_pub = MIG - MIG_PUB                                           # 810
+cases1 = {  # share of migrator non-publishers stopped by a held import (GUESS), share recovered (GUESS), paid share among recovered (GUESS)
+  "low":    dict(blocked=0.10, recovered=0.25, paid=0.23),
+  "likely": dict(blocked=0.20, recovered=0.35, paid=0.40),
+  "high":   dict(blocked=0.30, recovered=0.45, paid=0.60),
+}
+# downside: share of today's migrator payers who, warned earlier, trim to 2,500 and stay free instead (GUESS)
+trim = {"low": 0.06, "likely": 0.03, "high": 0.0}   # worst downside paired with the low case
+print("BET 1  import cap moment, migrators")
+for k, c in cases1.items():
+    extra = non_pub * c["blocked"] * c["recovered"]
+    gain = extra * c["paid"] * MIG_ARPU
+    loss = MIG_PAID * trim[k] * MIG_ARPU
+    print(f"  {k:6} extra publishers {extra:5.0f}/wk | migrator rate {MIG_PUB/MIG:.1%} -> {(MIG_PUB+extra)/MIG:.1%} | overall +{extra/SIGNUPS*100:.2f} pts"
+          f" | new paid {extra*c['paid']:4.0f} | +${gain:,.0f}/mo  minus trim loss ${loss:,.0f} = net ${gain-loss:,.0f}/mo per weekly cohort | x52 cohorts ${ (gain-loss)*52*12/1e6:.2f}M ARR")
+# --- Bet 2: podcast RSS redirect (migrating podcasters) ---
+POD, POD_PUB, POD_CREATED, POD_ARPU = 900, 95, 290, 112           # case table 2
+cases2 = {  # share of podcast signups moving an existing show (GUESS), their non-publish rate (GUESS),
+            # share of those stopped by the redirect step (GUESS), recovered (GUESS), paid share among recovered (GUESS)
+  "low":    dict(movers=0.20, nonpub=0.85, blocked=0.20, recovered=0.25, paid=0.10),
+  "likely": dict(movers=0.35, nonpub=0.80, blocked=0.30, recovered=0.35, paid=0.20),
+  "high":   dict(movers=0.50, nonpub=0.75, blocked=0.35, recovered=0.40, paid=0.30),
+}
+print("BET 2  podcast redirect, migrating podcasters")
+for k, c in cases2.items():
+    stuck = POD * c["movers"] * c["nonpub"] * c["blocked"]
+    extra = stuck * c["recovered"]
+    gain = extra * c["paid"] * POD_ARPU
+    print(f"  {k:6} movers {POD*c['movers']:4.0f}/wk, stuck at redirect {stuck:4.0f}, extra publishers {extra:4.1f}/wk | podcast rate {POD_PUB/POD:.1%} -> {(POD_PUB+extra)/POD:.1%}"
+          f" | overall +{extra/SIGNUPS*100:.2f} pts | new paid {extra*c['paid']:.1f} | +${gain:,.0f}/mo per weekly cohort | x52 ${gain*52*12/1e6:.2f}M ARR")

@@ -106,4 +106,4 @@ beehiiv's hiring case connects first publishing with paid conversion, but its il
 
 The creator calculator now makes documented plan and fee rules testable while preserving undisclosed advertising economics.
 
-The [playing field](case/playing-field.md) chooses segments by value at stake: migrators (about $9,700 a month per weekly cohort, from 360 stuck people), then beginners and experienced writers (about $3,700 and $3,500), with podcast as a smaller strategic bet. Each segment has a different weak step. The MCP, template and AI multipliers are mostly self-selection.
+The [playing field](case/playing-field.md) chooses segments by value at stake: migrators (about $9,700 a month per weekly cohort, from 360 stuck people), then beginners and experienced writers (about $3,700 and $3,500), with podcast as a smaller strategic bet. Each segment has a different weak step. The MCP, template and AI multipliers are mostly self-selection. The two safe bets, the import cap moment and the podcast redirect, most likely lift the overall publish rate from 19.0% to about 19.8% and add about $2,400 a month per weekly cohort ([sizing](case/safe-bets-sizing.md)).

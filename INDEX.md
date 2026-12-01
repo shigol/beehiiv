@@ -16,6 +16,7 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth. It is quoted and linked to the themes.
 - [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea (AI drafting, templates, the Free plan, migrators, less friction, web-only publishing, mobile), with evidence and what would settle each argument.
 - [playing-field.md](case/playing-field.md): the playing field before choosing experiments. Segments chosen by value at stake, each segment's own funnel and weakest step, then the levers that fit that step. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md).
+- [safe-bets-sizing.md](case/safe-bets-sizing.md): low, likely and high sizing of the import cap moment and the podcast redirect, with every guess labelled. Script: [safe_bets_sizing.py](case/data/safe_bets_sizing.py).
 - [open-questions.md](case/open-questions.md): prioritized questions about definitions, current behavior, eligibility and experiments.
 
 ## knowledge/ (each area's README is the main file, and the rest is detail)
