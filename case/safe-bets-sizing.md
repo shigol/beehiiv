@@ -6,10 +6,10 @@ Case inputs come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2. 
 
 ## The two bets
 
-1. **The import cap moment, for newsletter migrators.** Keep the 2,500 subscriber cap, because it likely drives payment. Show it at the onboarding size question instead of at the last import step, and make the plan choice clear. Onboarding already asks list size, so anyone answering 5-25k or more is known to collide with the cap on day one ([playing field](playing-field.md), [trial cap check](../knowledge/product/subscriber-limit-on-trial.md)).
+1. **One free first send to the full list, for newsletter migrators.** Keep the 2,500 subscriber cap. But once, let a migrator import their whole list and send their first post to everyone for free. The message is plain: "We are giving you this free way to import and publish your first post to your whole audience. After that, you will need to pay." Onboarding already asks list size, so anyone answering 5-25k or more can be offered this on day one ([playing field](playing-field.md), [trial cap check](../knowledge/product/subscriber-limit-on-trial.md)). This is Eugene's design of 1 December 2026. It replaced a first version that only warned about the cap earlier.
 2. **The redirect, for podcasters moving an existing show.** Assume the redirect at the old host is their biggest block to a first new episode. Cheap version: detect the old host, deep link to its redirect setting, and check automatically that the redirect works. The help docs confirm that import does not publish future episodes. The first new episode is a separate step after import and redirect ([podcast hosting notes](../knowledge/product/sections/podcasts-podcast-hosting.md)).
 
-## Bet 1: the import cap moment
+## Bet 1: one free first send to the full list
 
 **Facts from the case.** 1,500 migrators sign up a week. 690 publish (46%), so 810 do not. 250 pay, at $118 a month on average.
 
@@ -18,22 +18,31 @@ Case inputs come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2. 
 | Input | Low | Likely | High | Basis |
 |---|---:|---:|---:|---|
 | Share of the 810 non-publishers stopped by a held import | 10% | 20% | 30% | Guess. The median migrator publisher sends to 4,800, so many lists are over the cap. But the case also shows at least 95 migrators sending above the cap without paying, which suggests the cap binds less than we think. |
-| Share of those we recover by warning early | 25% | 35% | 45% | Guess. Warning cannot help people who will not pay and will not trim. |
-| Share of recovered people who pay | 23% | 40% | 60% | Low is the model gap between migrator publishers and non-publishers (29% against 6%, from [the 8.4x workbook](data/8x-explained.xlsx)). Higher because keeping a list over 2,500 requires paying. |
-| Share of today's 250 migrator payers who, warned early, trim to 2,500 and stay free | 6% | 3% | 0% | Guess. This is the downside: today some pay after investing effort in the import. |
+| Share of those who now send their first post | 50% | 65% | 65% | Guess. The block is gone, so this is higher than for a warning. Some still stall on other steps, such as sending pauses or confidence about moving paid readers. |
+| Share of those who pay after the free send | 25% | 45% | 55% | Low is the model gap between migrator publishers and non-publishers (29% against 6%, from [the 8.4x workbook](data/8x-explained.xlsx)). Higher because a second send to the full list requires paying, after a good first experience. |
+| Share of today's 250 migrator payers who pay today to release a held import, but would send once for free and never pay | 8% | 4% | 1% | Guess. This is the downside. |
 
 **Results.**
 
 | | Low | Likely | High |
 |---|---:|---:|---:|
-| Extra publishers a week | 20 | 57 | 109 |
-| Migrator publish rate | 46% to 47.3% | 46% to 49.8% | 46% to 53.3% |
-| Overall publish rate | plus 0.2 points | plus 0.6 points | plus 1.1 points |
-| Extra paying accounts a week | 5 | 23 | 66 |
-| Net new monthly revenue per weekly cohort | minus $1,200 | plus $1,800 | plus $7,700 |
-| Yearly run rate after 52 cohorts | minus $0.8M | plus $1.1M | plus $4.8M |
+| Extra publishers a week | 40 | 105 | 158 |
+| Migrator publish rate | 46% to 48.7% | 46% to 53.0% | 46% to 56.5% |
+| Overall publish rate | plus 0.4 points | plus 1.0 points | plus 1.6 points |
+| Extra paying accounts a week, minus lost payers | 10 minus 20 | 47 minus 10 | 87 minus 2 |
+| Net new monthly revenue per weekly cohort | minus $1,200 | plus $4,400 | plus $10,000 |
+| Yearly run rate after 52 cohorts | minus $0.7M | plus $2.8M | plus $6.2M |
 
-Why it matters: this is the only bet where the revenue can go negative. The low case loses money because a few current payers trimming their list outweighs a few recovered publishers. That is why the paid share per signup has to be the guardrail, and why this bet should not offer "import what fits" in its first version.
+Why it matters: the free first send roughly doubles the likely effect of a warning (105 extra publishers against 57) because it removes the block instead of explaining it. It can still lose money in the low case, if more of today's payers send once and leave than new people pay.
+
+**Risks and guardrails specific to this design.**
+
+- **People who send once and leave.** Guardrail: paid share per migrator signup at day 30 and day 90. Kill it if that falls.
+- **Abuse.** A free send to a large imported list invites bought or stale lists. Guardrails: spam complaint rate, bounces, account reviews and paused accounts. Limits to consider: one free send per account, and a maximum list size.
+- **Payment moves later.** Today some pay at the import. Now they pay at the second send. A day-30 read may look worse than the day-90 result.
+- **Deliverability.** Smart Warming (beehiiv's gradual sending ramp) may slow a very large first send, which would spoil the "good experience".
+
+The first version, which only warned about the cap earlier, sized at 57 extra publishers a week and about $1,800 a month per weekly cohort. Its numbers stay in [the script](data/safe_bets_sizing.py).
 
 ## Bet 2: the podcast redirect
 
@@ -64,29 +73,29 @@ Why it matters: inside podcast the lift is large, about 3 points on 10.6%. For t
 
 ## Challenge from several viewpoints, and what changed
 
-- **The case's own numbers.** At least 345 migrator publishers sent to 4,800 or more, but only 250 migrators paid. So at least 95 sent above the cap without paying. If the cap binds less than we think, the low case is more likely. Change: kept the low case at only 10% blocked.
-- **A ceiling check.** The first high case for bet 1 gave 122 extra publishers. That is more than the case's own scenario of 76% of migrator post creators publishing, which adds 108. Change: high recovery cut from 50% to 45%, giving 109.
+- **The case's own numbers.** At least 345 migrator publishers sent to 4,800 or more, but only 250 migrators paid. So at least 95 sent above the cap without paying. If the cap binds less than we think, the low case is more likely. Change: kept the low case at only 10% blocked, and it loses money.
+- **A ceiling check.** The first high case for the free send gave 182 extra publishers, a migrator rate of 58%. Only 360 migrators a week start a post and do not publish, though the free send can also rescue people who quit at the import before starting a post. Change: high share who send cut from 75% to 65%, giving 158.
 - **Podcast scale.** The first high case for bet 2 meant more than 50 extra episodes a week from 900 signups, while only 195 podcasters a week start an episode and do not publish. Change: high share stopped at the redirect cut from 40% to 35%.
 - **A revenue skeptic.** Some recovered migrators would have paid after day 90 anyway, so part of the revenue is pulled forward, not new. Not modelled. It lowers the real numbers.
-- **A data PM, on method only.** The likely lift for migrators (plus 3.8 points on 46%) is below what a two-week test can detect (about 5 points). Testing only signups who answer 5-25k or more concentrates the effect, because the size question is asked before anyone is assigned. Podcast, at about 27 extra a week, is too small to A/B test. Ship it, read it before and after, and interview movers.
-- **The Tyler lens.** He would likely call both bets fixes to ship, not experiments. That fits "safe bet".
+- **A data PM, on method only.** The likely lift for migrators (plus 7 points on 46%) is above what a two-week test can detect (about 5 points). Offering it only to signups who answer 5-25k or more concentrates the effect further, because the size question is asked before anyone is assigned. Podcast, at about 27 extra a week, is too small to A/B test. Ship it, read it before and after, and interview movers.
+- **The Tyler lens.** He stresses customer outcomes, audience ownership and no lock-in ([brief](../BRIEF.md), [founder notes](../knowledge/founder/README.md)). Our inference is that a free first send that shows the product working fits those values better than a held import. He would likely call the redirect a fix to ship.
 
 ## What the two bets add up to
 
 | | Low | Likely | High |
 |---|---:|---:|---:|
-| Overall publish rate, from 19.0% | 19.3% | 19.8% | 20.6% |
-| Net new monthly revenue per weekly cohort | minus $1,100 | plus $2,400 | plus $9,300 |
+| Overall publish rate, from 19.0% | 19.5% | 20.3% | 21.1% |
+| Net new monthly revenue per weekly cohort | minus $1,100 | plus $5,000 | plus $11,500 |
 
-Why it matters: together the safe bets most likely add under 1 point to the share metric, but about $2,400 a month per weekly cohort, most of it from migrators. The big swing has to carry the share metric.
+Why it matters: together the safe bets most likely add about 1.3 points to the share metric and about $5,000 a month per weekly cohort, most of it from migrators. The big swing still has to carry most of the share metric.
 
 ## What would sharpen these numbers
 
 1. The share of migrator signups whose import is held today. beehiiv can count held imports directly.
 2. How many podcast signups answer "I have one", and their publish rate.
 3. How 95 or more migrators send above the cap without paying.
-4. Whether today's migrator payers pay at the held-import screen, after investing effort in the import.
+4. Whether today's migrator payers pay at the held-import screen, and how many of them would leave after one free send.
 
 ## Bottom line
 
-The import cap moment most likely adds about 57 migrator publishers a week, which is 0.6 points on the overall rate and about $1,800 a month per weekly cohort net. Its range runs from a loss of $1,200 to a gain of $7,700, because warning early can also let current payers trim and stay free. The podcast redirect most likely adds about 27 publishers a week: 0.3 points overall, 3 points inside podcast, and about $600 a month per weekly cohort. Together they most likely move the overall rate from 19.0% to about 19.8%. The inputs that decide the result are guesses that beehiiv can measure directly.
+One free first send to the full list most likely adds about 105 migrator publishers a week, which is 1.0 point on the overall rate and about $4,400 a month per weekly cohort net. Its range runs from a loss of $1,200 to a gain of $10,000, because some of today's payers could send once for free and leave. The podcast redirect most likely adds about 27 publishers a week: 0.3 points overall, 3 points inside podcast, and about $600 a month per weekly cohort. Together they most likely move the overall rate from 19.0% to about 20.3%. The inputs that decide the result are guesses that beehiiv can measure directly.

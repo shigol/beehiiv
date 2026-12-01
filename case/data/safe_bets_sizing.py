@@ -33,3 +33,20 @@ for k, c in cases2.items():
     gain = extra * c["paid"] * POD_ARPU
     print(f"  {k:6} movers {POD*c['movers']:4.0f}/wk, stuck at redirect {stuck:4.0f}, extra publishers {extra:4.1f}/wk | podcast rate {POD_PUB/POD:.1%} -> {(POD_PUB+extra)/POD:.1%}"
           f" | overall +{extra/SIGNUPS*100:.2f} pts | new paid {extra*c['paid']:.1f} | +${gain:,.0f}/mo per weekly cohort | x52 ${gain*52*12/1e6:.2f}M ARR")
+
+# --- Bet 1, version B (Eugene, 1 Dec 2026 17:22 Tbilisi): one free first send to the full imported list, then pay ---
+# Not a warning. The cap is lifted once: import everything, send the first post to everyone, then pay to keep sending above 2,500.
+cases1b = {  # blocked (GUESS, same as above), recovered = share of blocked who now send (GUESS, higher: the block is gone),
+             # paid = share of recovered who pay after the free send (GUESS), lost = share of today's 250 migrator payers who
+             # pay today at the held import but, given a free first send, never pay (GUESS)
+  "low":    dict(blocked=0.10, recovered=0.50, paid=0.25, lost=0.08),
+  "likely": dict(blocked=0.20, recovered=0.65, paid=0.45, lost=0.04),
+  "high":   dict(blocked=0.30, recovered=0.65, paid=0.55, lost=0.01),
+}
+print("BET 1B  one free first send to the full list, then pay")
+for k, c in cases1b.items():
+    extra = non_pub * c["blocked"] * c["recovered"]
+    gain = extra * c["paid"] * MIG_ARPU
+    loss = MIG_PAID * c["lost"] * MIG_ARPU
+    print(f"  {k:6} extra publishers {extra:5.0f}/wk | migrator rate {MIG_PUB/MIG:.1%} -> {(MIG_PUB+extra)/MIG:.1%} | overall +{extra/SIGNUPS*100:.2f} pts"
+          f" | new paid {extra*c['paid']:4.0f}, lost payers {MIG_PAID*c['lost']:.0f} | +${gain:,.0f}/mo minus ${loss:,.0f} = net ${gain-loss:,.0f}/mo per weekly cohort | x52 ${(gain-loss)*52*12/1e6:.2f}M ARR")
