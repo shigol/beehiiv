@@ -77,3 +77,17 @@ for name, movers in (("low", 0.2), ("likely", 1/3), ("high", 0.5)):
     send = blocked * 95 / 290      # publish like other podcasters who started an episode: 33% (case table 2)
     paid = send * 0.127            # model paid rate of podcast publishers, 12.7%
     print(f"  pod {name:6} movers stuck {m:.0f}, blocked {blocked:.1f}, publish {send:.1f} (+{send/100:.2f} pts), pay {paid:.2f}, +${paid*112:,.0f}/mo")
+
+# --- V3 podcast corrected (Eugene asked why podcast is so low, 1 Dec 2026 17:35 Tbilisi) ---
+# Fixes: start from all movers (the redirect bites during the move, before an episode is started), and use migrator-like
+# rates after the fix (an existing show with an audience). Constraint from the case: only 95 podcast publishers a week in
+# total, so movers cannot already publish at the newsletter migrators' 46%. We assume movers publish at 20% today.
+print("V3 podcast corrected")
+for name, mover_share, blocked_share in (("low", 1/6, 0.25), ("likely", 1/3, 1/3), ("high", 1/3, 0.5)):
+    movers = 900 * mover_share             # GUESS: share of podcast signups moving a show
+    pub_now = movers * 0.20                # GUESS: movers publish at 20% today (must keep total under 95)
+    nonpub = movers - pub_now
+    blocked = nonpub * blocked_share       # GUESS, after Eugene: the redirect is a main block
+    send = blocked * 690/1050              # publish once unblocked: migrators' 66% start-to-publish (case table 1)
+    paid = send * 0.29                     # model paid rate of migrator publishers
+    print(f"  {name:6} movers {movers:.0f} (publishing now {pub_now:.0f} of 95), blocked {blocked:.0f}, publish {send:.1f} (+{send/100:.2f} pts, podcast {95/900:.1%} -> {(95+send)/900:.1%}), pay {paid:.1f}, +${paid*112:,.0f}/mo, x52 ${paid*112*624/1e6:.2f}M")

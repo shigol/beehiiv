@@ -25,20 +25,24 @@ The chain leaves out migrators who quit at the import before starting a post (45
 
 **Bet 2: the podcast redirect**
 
+A first version of this chain gave only about 11 publishers and $150 a month. Eugene asked why it was so low. It had two mistakes. It started only from podcasters who had already started an episode, but the redirect bites during the move, before any new episode exists. And after the fix it used average podcast rates, but someone moving a show already has an audience and a publishing habit, like a newsletter migrator.
+
 | Step | Number | Basis |
 |---|---:|---|
-| Podcasters who started an episode and did not publish, a week | 195 | Case table 2: 290 started, 95 published |
-| Of those, moving an existing show | about 65 | **Guess: 1 in 3.** Onboarding asks this ("I have one"), so beehiiv knows it. |
-| Of those, stopped by the redirect | about 32 | Half, following Eugene's assumption that it is their biggest block |
-| Of those, publish once it is fixed | about 11 | 33%, the rate at which podcasters who start an episode publish (95 of 290, case table 2) |
-| Of those, upgrade to paid | about 1.4 | 12.7%, the paid rate of podcast publishers in our model |
-| New monthly revenue per weekly cohort | about $150 | 1.4 times $112 |
+| Podcast signups moving an existing show, a week | about 300 | **Guess: 1 in 3** of 900. Onboarding asks this ("I have one"), so beehiiv knows it. |
+| Of those, not publishing today | about 240 | **Guess: they publish at 20% today.** The case caps this: only 95 podcasters publish a week in total, so 300 movers cannot already publish at the newsletter migrators' 46%. |
+| Of those, stopped by the redirect | about 80 | **Guess: 1 in 3**, following Eugene's view that it is their main block. Low 1 in 4, high 1 in 2. |
+| Of those, publish once it is fixed | about 53 | 66%, the rate at which newsletter migrators who start a post publish (case table 1) |
+| Of those, upgrade to paid | about 15 | 29%, the model paid rate of migrator publishers |
+| New monthly revenue per weekly cohort | about $1,700 | 15 times $112 |
 
-Result: about 11 extra podcast publishers a week. That is 0.1 points overall, and podcast goes from 10.6% to about 11.8%. Revenue is about $150 a month per weekly cohort. Eugene's floor of 5 more movers in every 100 finishing the move would give about 16. That is near this chain's high case of 16, so his floor is the optimistic end here.
+Result: about 53 extra podcast publishers a week. That is 0.5 points overall, and podcast goes from 10.6% to about 16.4%. Revenue is about $1,700 a month per weekly cohort, or about $1.1M a year after 52 weekly cohorts. Low and high: 20 to 79 publishers, $640 to $2,600 a month. The low case assumes only 1 in 6 podcast signups is a mover. Eugene's floor of 5 more movers in every 100 publishing gives 15, below the low case.
 
-**Both together:** about 0.4 points on the overall rate (19.0% to about 19.4%) and about $1,150 a month per weekly cohort, or about $0.7M a year after 52 weekly cohorts.
+Why it matters: per person affected, podcast movers are worth about as much as newsletter migrators. The lift looks large inside podcast because podcast publishing starts so low, at 95 a week.
 
-Why it matters: built only from case rates, the safe bets are small, as Eugene expected. They are worth running for the migrator money and for what they teach, not for the share metric.
+**Both together:** about 0.8 points on the overall rate (19.0% to about 19.8%) and about $2,700 a month per weekly cohort, or about $1.7M a year after 52 weekly cohorts.
+
+Why it matters: built from case rates, the safe bets move the share metric by under 1 point, as Eugene expected. Their value is in revenue from creators who already have an audience.
 
 ## Earlier estimates, kept for the record
 
@@ -139,4 +143,4 @@ Why it matters: together the safe bets most likely add about 1.3 points to the s
 
 ## Bottom line
 
-Built step by step from case rates, one free first send to a migrator's full list adds about 30 publishers a week. That is 0.3 points overall and about $1,000 a month per weekly cohort, with a range of $500 to $2,000. The podcast redirect adds about 11 publishers a week, 0.1 points overall, and about $150 a month. Together they move the overall rate from 19.0% to about 19.4%. Each bet rests on one guess that beehiiv can measure: how many migrator imports are held, and how many podcast signups are moving a show. The earlier, larger ranges stay below for the record.
+Built step by step from case rates, one free first send to a migrator's full list adds about 30 publishers a week. That is 0.3 points overall and about $1,000 a month per weekly cohort, with a range of $500 to $2,000. The podcast redirect adds about 53 publishers a week once the chain starts from everyone moving a show: 0.5 points overall, podcast from 10.6% to about 16.4%, and about $1,700 a month. Together they move the overall rate from 19.0% to about 19.8% and add about $2,700 a month per weekly cohort. The guesses that decide the results are things beehiiv can count: held imports, podcast "I have one" answers, and how many movers set the redirect.
