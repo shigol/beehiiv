@@ -97,6 +97,15 @@ What each funnel says:
 
 How we learn about podcast: with 900 signups a week, small changes cannot be read in a normal test. Use bigger changes and qualitative reads, such as interviews with podcasters who stalled in onboarding and session recordings.
 
+## The case flattens a multi-choice question
+
+Onboarding on 1 December 2026 asks "What are you building?" and says "Pick everything that fits". It lists Newsletter, Podcast, Community and Digital products. Each has three answers: "I have one", "I want to start" and "Not for me" ([screenshot and transcript](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md)). Confidence: high for what the screen shows.
+
+- **The case gives each user one product and one intent.** Table 2 says the split is by "what they told us they want to create first". The live screen lets one person answer for all four products. So the case is a simplification, and some users are really several things at once. Why it matters: the newsletter and podcast rows in the case are not clean, separate groups of people.
+- **"I have one" on newsletter is the closest match to the case's migrators.** The screen itself does not show the case's other labels: no experience, experienced, business and exploring. They may come from another question we have not seen.
+- **Multi-channel creators can be identified at signup.** Someone who answers "I have one" for both newsletter and podcast is an existing creator moving more than one channel. Eugene's hypothesis is that they are the most valuable migrators. The case has no data on them. They also face both migrations at once, including the podcast redirect at the old host. Confidence: low, a hypothesis.
+- **Community is on the screen but not in the case.** The case has no row for people who come for community first.
+
 ## Wins beyond the obvious
 
 1. **The cap contradiction above.** The case's own numbers do not fit the cap story. Some migrators may start directly on a paid plan.
@@ -112,7 +121,8 @@ How we learn about podcast: with 900 signups a week, small changes cannot be rea
 3. Does the owner count as an active subscriber for a first email post?
 4. Is the drop after day 14 tied to the trial ending?
 5. Why do half of podcast signups stop in onboarding?
+6. How did the case assign one product and one intent to each user when onboarding lets them pick several? How many say "I have one" to both newsletter and podcast, and how do they convert?
 
 ## Bottom line
 
-Segments are chosen by value at stake. Migrators hold about $9,700 a month per weekly cohort, against about $3,700 for beginners and $3,500 for experienced writers, with podcast as a smaller strategic bet at about $2,200. Each segment's own funnel points to a different weak step: migrators stall only at the final publish, beginners lose more ground at every step toward sending, experienced writers slip at the test and publish, and podcast loses half its signups in onboarding. Levers are matched to those steps. The MCP, template and AI multipliers are mostly self-selection. The case numbers show at least 95 migrators sending above the 2,500 cap without paying, which must be explained before the cap leads.
+Segments are chosen by value at stake. Migrators hold about $9,700 a month per weekly cohort, against about $3,700 for beginners and $3,500 for experienced writers, with podcast as a smaller strategic bet at about $2,200. Each segment's own funnel points to a different weak step: migrators stall only at the final publish, beginners lose more ground at every step toward sending, experienced writers slip at the test and publish, and podcast loses half its signups in onboarding. Levers are matched to those steps. The MCP, template and AI multipliers are mostly self-selection. The case numbers show at least 95 migrators sending above the 2,500 cap without paying, which must be explained before the cap leads. The live onboarding lets users pick several products, so the case's one-product split is a simplification, and creators who already run both a newsletter and a podcast can be spotted at signup.
