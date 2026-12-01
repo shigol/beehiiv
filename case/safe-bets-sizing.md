@@ -4,7 +4,40 @@ Written 1 December 2026. Eugene picked two safe bets and asked how much each cou
 
 Case inputs come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2. "Per weekly cohort" means the monthly revenue that one week of signups adds once it has converted. The yearly figures assume 52 such cohorts, no churn and stable prices. They are scenarios, not forecasts. Confidence in every result below: low, because the key inputs are guesses.
 
-## The current estimate: a chain tied to case numbers
+## Final estimate: one method for both bets
+
+This is the final version, fixed on 1 December 2026. Earlier versions on this page changed because each one used a different method. Version 1 stacked several guesses. Version 2 changed the cap design to a free first send. Version 3 counted only migrators who had already started a post, but counted podcast movers from the start. That mismatch is why the numbers kept moving. This version uses the same four steps for both bets and only changes if beehiiv gives us a real input.
+
+**The method.**
+
+1. Start from everyone in the segment who does not publish and meets the block.
+2. Take one guess: the share of them stopped by that block. We use 25% for both bets.
+3. Once unblocked, they publish at 66%, the rate at which migrators who start a post publish (690 of 1,050, [case table 1](Growth_PM_Case_study.pdf)).
+4. Of those, 29% pay, the paid rate of migrator publishers in our model ([8.4x workbook](data/8x-explained.xlsx)).
+
+Both groups already have an audience, so both use migrator rates.
+
+| Step | Free first send (migrators) | Podcast redirect (movers) |
+|---|---:|---:|
+| Do not publish today | 810 (1,500 minus 690, case table 1) | 240 (300 movers, 20% publish today) |
+| Meet the block | 405 (half are over 2,500: median publisher list 4,800) | 240 (all movers meet the redirect) |
+| Stopped by it, the one guess | 101 (25%) | 60 (25%) |
+| Publish once unblocked, 66% | 67 | 40 |
+| Pay, 29% | 19 | 12 |
+| Monthly revenue per weekly cohort | about $2,300 (at $118) | about $1,300 (at $112) |
+| Overall publish rate | plus 0.7 points | plus 0.4 points |
+
+The podcast column needs two more labelled guesses that the case does not give: 1 in 3 podcast signups moves a show, and 20% of movers publish today. The case caps the second one, because only 95 podcasters publish a week in total. beehiiv knows both numbers from the onboarding "I have one" answer.
+
+**Together:** 19.0% to about 20.1% overall, and about $3,600 a month per weekly cohort, or about $2.2M a year after 52 weekly cohorts with no churn.
+
+**If the guess is wrong.** Every 10 points of the blocked share is worth about 27 migrator publishers and $900 a month, or about 16 podcast publishers and $500 a month. So at 10% blocked the two bets add about 0.4 points and $1,400 a month. At 50% they add about 2.1 points and $7,100 a month.
+
+**The migrator downside.** The free first send breaks even if 19 of today's 250 paying migrators send once for free and never pay.
+
+## Superseded versions, kept for the record
+
+### Version 3: a chain tied to case numbers
 
 Eugene asked on 1 December 2026 what each number rests on, and said he does not expect big lifts in a core product that beehiiv has already optimized. So this version builds each estimate as a chain. Each step uses a case number where one exists, and the guesses are kept to one per bet. It replaces the earlier ranges further down, which are kept for the record.
 
@@ -44,7 +77,7 @@ Why it matters: per person affected, podcast movers are worth about as much as n
 
 Why it matters: built from case rates, the safe bets move the share metric by under 1 point, as Eugene expected. Their value is in revenue from creators who already have an audience.
 
-## Earlier estimates, kept for the record
+### Versions 1 and 2
 
 ### The two bets
 
@@ -143,4 +176,4 @@ Why it matters: together the safe bets most likely add about 1.3 points to the s
 
 ## Bottom line
 
-Built step by step from case rates, one free first send to a migrator's full list adds about 30 publishers a week. That is 0.3 points overall and about $1,000 a month per weekly cohort, with a range of $500 to $2,000. The podcast redirect adds about 53 publishers a week once the chain starts from everyone moving a show: 0.5 points overall, podcast from 10.6% to about 16.4%, and about $1,700 a month. Together they move the overall rate from 19.0% to about 19.8% and add about $2,700 a month per weekly cohort. The guesses that decide the results are things beehiiv can count: held imports, podcast "I have one" answers, and how many movers set the redirect.
+One method sizes both bets: the share stopped by the block, 66% of them publishing once unblocked, and 29% of those paying. With 25% blocked, one free first send to a migrator's full list adds about 67 publishers a week, 0.7 points overall, and about $2,300 a month per weekly cohort. The podcast redirect adds about 40 publishers, 0.4 points, and about $1,300 a month. Together they move the overall rate from 19.0% to about 20.1% and add about $3,600 a month per weekly cohort. Each 10 points of the blocked share moves the combined result by about 0.4 points and $1,400 a month, and beehiiv can measure that share directly.
