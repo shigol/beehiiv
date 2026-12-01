@@ -46,6 +46,10 @@ The live account observation is new evidence, but it is not a clean first-user w
 
 The [dashboard validation receipt](../../case/data/dashboard-source/validation.json) records this focused revision separately from the full captured-content audit above. The dashboard uses only the original case PDF for baseline numbers. Its source counts are unchanged; adjustable scenarios are hypothetical arithmetic, not new research evidence. The subsequent usability revision visually rechecked PDF page 2, restored interactive case tables and added signup-denominator gap highlighting. It did not reread the entire GitHub archive.
 
+## Migration journey receipt · 1 December 2026
+
+The [Substack creator journey](../segments/SUBSTACK-MIGRATION-JOURNEY.md) checks the linked official migration, billing, podcast, domain, advertising and warming documentation. Two independent agents challenged payment and podcast continuity. This was text research, not a live migration, new screenshot review or creator interview. Ratings of difficulty, emotion and opportunity are hypotheses. Private-feed continuity and unusual billing cases remain unresolved.
+
 ## Bottom line
 
 The repository is fully indexed, all original Markdown has full-text receipts, and the curated knowledge has been challenged against its sources. The captured Markdown and individual-image pass is complete, with the structured-artifact and media limits below. This is one complete captured-content pass with targeted contradiction and decision reviews, not three complete rereads or independent verification of every assertion.

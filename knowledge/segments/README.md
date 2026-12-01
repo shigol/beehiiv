@@ -4,6 +4,10 @@ Last reviewed 2026-11-30. **The tables below are assumption-driven scenarios, no
 
 Raw pages are in [archive/raw/segments/](../../archive/raw/segments/README.md). The sizing math is in [model.py](model.py), which anyone can rerun. The revenue side builds on [the revenue map](../revenue/README.md), which this file does not change.
 
+## Solo creators moving from Substack
+
+The [migration journey](SUBSTACK-MIGRATION-JOURNEY.md) maps a creator with a website, newsletter, podcast, paid readers and sponsors. It separates documented requirements from proposed difficulty and stress ratings. Reviewed 1 December 2026.
+
 ## What beehiiv's own site says its segments are
 
 1. **The menus and the footer name exactly four customer groups.** Both the "Solutions" menu and the footer list "Creators & Publishers", "Newsletter Businesses", "Media Companies" and "Marketing Teams". The menu defines Newsletter Businesses as "Established audiences (75k+ subscribers)" and Media Companies as "Editorial brands and newsrooms with a content portfolio". Beside them sit three groups that are not customers of the plans: advertisers ("Advertise with us"), affiliate partners ("Earn up to 60% commission") and creators who want sponsorships ("Become a creator partner"). Why it matters: beehiiv cuts its market by size and type of organisation, not by topic or by what the user wants to do. The case cuts signups by intent, so the two do not line up one to one. Confidence: high. Source: [beehiiv.com home page](https://www.beehiiv.com/), saved in [home-menus-footer-logos.md](../../archive/raw/segments/pages/home-menus-footer-logos.md).
@@ -166,4 +170,4 @@ Treat the examples as types, not as beehiiv customers: Lenny's (a person whose n
 
 ## Bottom line
 
-beehiiv’s site markets four customer groups and its report distinguishes content businesses from businesses using content to sell something else. A publication can serve both purposes. Page CTAs suggest intended acquisition routes but do not determine who can self-serve or enters the case cohort. The numerical segment and two-by-two shares are scenario outputs, not measured facts about beehiiv.
+beehiiv’s site markets four customer groups and its report distinguishes content businesses from businesses using content to sell something else. A publication can serve both purposes. Page CTAs suggest intended acquisition routes but do not determine who can self-serve or enters the case cohort. The numerical segment and two-by-two shares are scenario outputs, not measured facts about beehiiv. The linked migration journey adds a specific creator scenario whose pain ratings remain hypotheses.
