@@ -4,7 +4,45 @@ Written 1 December 2026. Eugene picked two safe bets and asked how much each cou
 
 Case inputs come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2. "Per weekly cohort" means the monthly revenue that one week of signups adds once it has converted. The yearly figures assume 52 such cohorts, no churn and stable prices. They are scenarios, not forecasts. Confidence in every result below: low, because the key inputs are guesses.
 
-## The two bets
+## The current estimate: a chain tied to case numbers
+
+Eugene asked on 1 December 2026 what each number rests on, and said he does not expect big lifts in a core product that beehiiv has already optimized. So this version builds each estimate as a chain. Each step uses a case number where one exists, and the guesses are kept to one per bet. It replaces the earlier ranges further down, which are kept for the record.
+
+**Bet 1: one free first send to the full list, then pay**
+
+| Step | Number | Basis |
+|---|---:|---|
+| Migrators who started a post and did not publish, a week | 360 | Case table 1: 1,050 started, 690 published |
+| Of those, lists over 2,500 subscribers | about 180 | Half. The median migrator publisher sends to 4,800 (case page 3), so at least half of publishers are over the cap. We assume the same for those who stalled. |
+| Of those, stopped by the held import rather than something else | about 45 | **Guess: 1 in 4.** Low 1 in 8, high 1 in 2. No case number exists. beehiiv can count held imports directly. |
+| Of those, publish once the block is gone | about 30 | 66%, the rate at which migrators who start a post publish (690 of 1,050, case table 1) |
+| Of those, upgrade to paid | about 9 | 29%, the paid rate of migrator publishers in our model ([8.4x workbook](data/8x-explained.xlsx)) |
+| New monthly revenue per weekly cohort | about $1,000 | 9 times $118 |
+
+Result: about 30 extra publishers a week. That is 0.3 points on the overall rate (19.0% to 19.3%), and migrators go from 46% to 48%. Revenue is about $1,000 a month per weekly cohort, or about $0.6M a year after 52 weekly cohorts, assuming no churn. Low and high: 15 to 59 publishers, $500 to $2,000 a month. The downside: it breaks even if 9 of today's 250 paying migrators send once for free and never pay.
+
+The chain leaves out migrators who quit at the import before starting a post (450 a week), so it errs low.
+
+**Bet 2: the podcast redirect**
+
+| Step | Number | Basis |
+|---|---:|---|
+| Podcasters who started an episode and did not publish, a week | 195 | Case table 2: 290 started, 95 published |
+| Of those, moving an existing show | about 65 | **Guess: 1 in 3.** Onboarding asks this ("I have one"), so beehiiv knows it. |
+| Of those, stopped by the redirect | about 32 | Half, following Eugene's assumption that it is their biggest block |
+| Of those, publish once it is fixed | about 11 | 33%, the rate at which podcasters who start an episode publish (95 of 290, case table 2) |
+| Of those, upgrade to paid | about 1.4 | 12.7%, the paid rate of podcast publishers in our model |
+| New monthly revenue per weekly cohort | about $150 | 1.4 times $112 |
+
+Result: about 11 extra podcast publishers a week. That is 0.1 points overall, and podcast goes from 10.6% to about 11.8%. Revenue is about $150 a month per weekly cohort. Eugene's floor of 5 more movers in every 100 finishing the move would give about 16. That is near this chain's high case of 16, so his floor is the optimistic end here.
+
+**Both together:** about 0.4 points on the overall rate (19.0% to about 19.4%) and about $1,150 a month per weekly cohort, or about $0.7M a year after 52 weekly cohorts.
+
+Why it matters: built only from case rates, the safe bets are small, as Eugene expected. They are worth running for the migrator money and for what they teach, not for the share metric.
+
+## Earlier estimates, kept for the record
+
+### The two bets
 
 1. **One free first send to the full list, for newsletter migrators.** Keep the 2,500 subscriber cap. But once, let a migrator import their whole list and send their first post to everyone for free. The message is plain: "We are giving you this free way to import and publish your first post to your whole audience. After that, you will need to pay." Onboarding already asks list size, so anyone answering 5-25k or more can be offered this on day one ([playing field](playing-field.md), [trial cap check](../knowledge/product/subscriber-limit-on-trial.md)). This is Eugene's design of 1 December 2026. It replaced a first version that only warned about the cap earlier.
 2. **The redirect, for podcasters moving an existing show.** Assume the redirect at the old host is their biggest block to a first new episode. Cheap version: detect the old host, deep link to its redirect setting, and check automatically that the redirect works. The help docs confirm that import does not publish future episodes. The first new episode is a separate step after import and redirect ([podcast hosting notes](../knowledge/product/sections/podcasts-podcast-hosting.md)).
@@ -101,4 +139,4 @@ Why it matters: together the safe bets most likely add about 1.3 points to the s
 
 ## Bottom line
 
-One free first send to the full list most likely adds about 105 migrator publishers a week, which is 1.0 point on the overall rate and about $2,500 a month per weekly cohort net. Its range runs from a loss of $1,200 to a gain of $10,000, because some of today's payers could send once for free and leave. The podcast redirect most likely adds about 27 publishers a week: 0.3 points overall, 3 points inside podcast, and about $600 a month per weekly cohort. Together they most likely move the overall rate from 19.0% to about 20.3%. The inputs that decide the result are guesses that beehiiv can measure directly.
+Built step by step from case rates, one free first send to a migrator's full list adds about 30 publishers a week. That is 0.3 points overall and about $1,000 a month per weekly cohort, with a range of $500 to $2,000. The podcast redirect adds about 11 publishers a week, 0.1 points overall, and about $150 a month. Together they move the overall rate from 19.0% to about 19.4%. Each bet rests on one guess that beehiiv can measure: how many migrator imports are held, and how many podcast signups are moving a show. The earlier, larger ranges stay below for the record.

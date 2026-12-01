@@ -60,3 +60,20 @@ for k, c in cases2.items():
     extra = max(model, floor)
     gain = extra * c["paid"] * POD_ARPU
     print(f"  {k:6} movers {movers:.0f}: model {model:.1f} ({model/movers:.1%} of movers), floor {floor:.1f} -> use {extra:.1f}/wk | podcast {POD_PUB/POD:.1%} -> {(POD_PUB+extra)/POD:.1%} | overall +{extra/SIGNUPS*100:.2f} pts | +${gain:,.0f}/mo per weekly cohort")
+
+# --- Version 3 (Eugene, 1 Dec 2026 17:31 Tbilisi): an anchored chain, each step tied to a case number, modest by design ---
+print("V3 anchored chain")
+stuck = 1050 - 690                 # migrators who started a post and did not publish (case table 1)
+for name, cap_share in (("low", 0.125), ("likely", 0.25), ("high", 0.5)):
+    over_cap = stuck * 0.5         # half have lists over 2,500: median migrator publisher list is 4,800 (case, page 3); assumed to transfer
+    blocked = over_cap * cap_share # GUESS: share of those whose reason is the held import
+    send = blocked * 690 / 1050    # once unblocked, they publish like other migrators who started a post: 66% (case table 1)
+    paid = send * 0.29             # model paid rate of migrator publishers, 29% (8x workbook, k = 4.68)
+    print(f"  {name:6} over cap {over_cap:.0f}, blocked {blocked:.1f}, publish {send:.1f} (+{send/100:.2f} pts overall, migrators {690/1500:.1%} -> {(690+send)/1500:.1%}), pay {paid:.1f}, +${paid*118:,.0f}/mo; breaks even if {paid:.0f} of 250 current payers send free and leave")
+pod_stuck = 290 - 95               # podcasters who started an episode and did not publish (case table 2)
+for name, movers in (("low", 0.2), ("likely", 1/3), ("high", 0.5)):
+    m = pod_stuck * movers         # GUESS: share moving an existing show
+    blocked = m * 0.5              # Eugene's assumption: the redirect is their biggest block, taken as half
+    send = blocked * 95 / 290      # publish like other podcasters who started an episode: 33% (case table 2)
+    paid = send * 0.127            # model paid rate of podcast publishers, 12.7%
+    print(f"  pod {name:6} movers stuck {m:.0f}, blocked {blocked:.1f}, publish {send:.1f} (+{send/100:.2f} pts), pay {paid:.2f}, +${paid*112:,.0f}/mo")
