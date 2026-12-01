@@ -50,3 +50,13 @@ for k, c in cases1b.items():
     loss = MIG_PAID * c["lost"] * MIG_ARPU
     print(f"  {k:6} extra publishers {extra:5.0f}/wk | migrator rate {MIG_PUB/MIG:.1%} -> {(MIG_PUB+extra)/MIG:.1%} | overall +{extra/SIGNUPS*100:.2f} pts"
           f" | new paid {extra*c['paid']:4.0f}, lost payers {MIG_PAID*c['lost']:.0f} | +${gain:,.0f}/mo minus ${loss:,.0f} = net ${gain-loss:,.0f}/mo per weekly cohort | x52 ${(gain-loss)*52*12/1e6:.2f}M ARR")
+
+# --- Bet 2 floor (Eugene, 1 Dec 2026 17:23 Tbilisi): at least 5 points more podcast movers finish the import and publish ---
+print("BET 2 floor  5 points more movers finish the move and publish")
+for k, c in cases2.items():
+    movers = POD * c["movers"]
+    model = movers * c["nonpub"] * c["blocked"] * c["recovered"]
+    floor = movers * 0.05
+    extra = max(model, floor)
+    gain = extra * c["paid"] * POD_ARPU
+    print(f"  {k:6} movers {movers:.0f}: model {model:.1f} ({model/movers:.1%} of movers), floor {floor:.1f} -> use {extra:.1f}/wk | podcast {POD_PUB/POD:.1%} -> {(POD_PUB+extra)/POD:.1%} | overall +{extra/SIGNUPS*100:.2f} pts | +${gain:,.0f}/mo per weekly cohort")

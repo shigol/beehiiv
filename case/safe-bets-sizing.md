@@ -62,12 +62,14 @@ The first version, which only warned about the cap earlier, sized at 57 extra pu
 
 | | Low | Likely | High |
 |---|---:|---:|---:|
-| Extra podcast publishers a week | 8 | 27 | 47 |
-| Podcast publish rate | 10.6% to 11.4% | 10.6% to 13.5% | 10.6% to 15.8% |
+| Extra podcast publishers a week | 9 | 27 | 47 |
+| Podcast publish rate | 10.6% to 11.6% | 10.6% to 13.5% | 10.6% to 15.8% |
 | Overall publish rate | plus 0.1 points | plus 0.3 points | plus 0.5 points |
 | Extra paying accounts a week | 1 | 5 | 14 |
-| New monthly revenue per weekly cohort | plus $90 | plus $600 | plus $1,600 |
+| New monthly revenue per weekly cohort | plus $100 | plus $600 | plus $1,600 |
 | Yearly run rate after 52 cohorts | plus $0.05M | plus $0.4M | plus $1.0M |
+
+**Eugene's floor (1 December 2026).** At least 5 more of every 100 movers finish the import and publish a first new episode. That lifts the low case from about 8 to 9 extra a week, which is 5% of 180 movers. The likely and high cases already sit above the floor, at about 8 and 10 of every 100 movers. So the floor does not change them.
 
 Why it matters: inside podcast the lift is large, about 3 points on 10.6%. For the overall metric it is small, because podcast is 9% of signups.
 
