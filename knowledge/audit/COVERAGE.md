@@ -48,7 +48,7 @@ The [dashboard validation receipt](../../case/data/dashboard-source/validation.j
 
 ## Migration journey receipt · 1 December 2026
 
-The [Substack creator journey](../segments/SUBSTACK-MIGRATION-JOURNEY.md) checks the linked official migration, billing, podcast, domain, advertising and warming documentation. Two independent agents challenged payment and podcast continuity. This was text research, not a live migration, new screenshot review or creator interview. Ratings of difficulty, emotion and opportunity are hypotheses. Private-feed continuity and unusual billing cases remain unresolved.
+The [Substack creator journey](../segments/SUBSTACK-MIGRATION-JOURNEY.md) checks the linked official migration, billing, podcast, domain, advertising and warming documentation. Two independent agents challenged payment and podcast continuity. This was text research, not a live migration, new screenshot review or creator interview. Ratings of difficulty, emotion and opportunity are hypotheses. Private-feed continuity and unusual billing cases remain unresolved. A second focused text review checked official follower definitions, community portability, import-triggered automations, Stripe account separation and sending readiness, with an independent omission review. It did not repeat the complete archive review.
 
 ## Bottom line
 

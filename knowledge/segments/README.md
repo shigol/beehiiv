@@ -6,7 +6,7 @@ Raw pages are in [archive/raw/segments/](../../archive/raw/segments/README.md). 
 
 ## Solo creators moving from Substack
 
-The [migration journey](SUBSTACK-MIGRATION-JOURNEY.md) maps a creator with a website, newsletter, podcast, paid readers and sponsors. It separates documented requirements from proposed difficulty and stress ratings. Reviewed 1 December 2026.
+The [migration journey](SUBSTACK-MIGRATION-JOURNEY.md) maps a creator with a website, newsletter, podcast, paid readers and sponsors. It separates documented requirements from proposed difficulty and stress ratings. A second challenge adds follower portability, reader habits, community history, import-triggered messages, advertising payouts and sending readiness. Reviewed 1 December 2026.
 
 ## What beehiiv's own site says its segments are
 
@@ -170,4 +170,4 @@ Treat the examples as types, not as beehiiv customers: Lenny's (a person whose n
 
 ## Bottom line
 
-beehiiv’s site markets four customer groups and its report distinguishes content businesses from businesses using content to sell something else. A publication can serve both purposes. Page CTAs suggest intended acquisition routes but do not determine who can self-serve or enters the case cohort. The numerical segment and two-by-two shares are scenario outputs, not measured facts about beehiiv. The linked migration journey adds a specific creator scenario whose pain ratings remain hypotheses.
+beehiiv’s site markets four customer groups and its report distinguishes content businesses from businesses using content to sell something else. A publication can serve both purposes. Page CTAs suggest intended acquisition routes but do not determine who can self-serve or enters the case cohort. The numerical segment and two-by-two shares are scenario outputs, not measured facts about beehiiv. The linked migration journey adds a specific creator scenario whose pain ratings remain hypotheses and whose scope includes the reader relationship as well as technical transfer.
