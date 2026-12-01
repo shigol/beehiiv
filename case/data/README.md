@@ -108,10 +108,14 @@ The [interactive PDF dashboard](dashboard-source/README.md) now uses the origina
 
 Run `python3 case/data/calc.py` for the original models with corrected qualifications. Run `python3 tools/audit/check_case.py` for independent arithmetic and counterexamples. [CALCULATIONS.md](CALCULATIONS.md) explains formulas. [case-numbers.html](case-numbers.html) and the [charts](charts/) are local presentation artifacts. The separately hosted Claude artifact does not automatically update when these files change.
 
+## Simple workbook explaining the 8.4x
+
+[8x-explained.xlsx](8x-explained.xlsx) teaches the two key numbers step by step, with live formulas. The first tab rebuilds the 8.4x from four case numbers. The second tab has one yellow cell, k, and shows that k = 4.68 makes the estimated paying publishers add up to the case's 297. The third tab sets k to 1 and shows that a gap of about 2.2x would appear even if publishing did nothing, only because of who tends to publish. Confidence: high for the arithmetic. The single shared k is our assumption, not case data. Builder: [build_8x_explainer.py](build_8x_explainer.py).
+
 ## Bottom line
 
 The case supplies coherent counts and an 8.44 paid-rate association. It identifies large populations worth investigating, including 1,500 test-only users and 1,562 beginner creators who did not publish. It does not identify the final-step bottleneck, a causal revenue return, or the number of device switchers.
 
 The first tab lets Eugene enter a target percentage and read the revenue impact beside it. Earlier milestones need an explicit estimate of how many extra people would pay. Non-publishers remain a subtotal of two existing groups, so they are not added again to the 10,000-person total.
 
-The separate dashboard makes the original case percentages interactive and highlights not-reached percentages. Revenue changes remain individual scenarios, with source facts separate from assumptions.
+A small three-tab workbook shows the 8.4x, the 4.7x gap inside each group, and the 2.2x that mix alone would create. The separate dashboard makes the original case percentages interactive and highlights not-reached percentages. Revenue changes remain individual scenarios, with source facts separate from assumptions.
