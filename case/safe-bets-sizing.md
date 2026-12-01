@@ -19,7 +19,7 @@ Case inputs come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2. 
 |---|---:|---:|---:|---|
 | Share of the 810 non-publishers stopped by a held import | 10% | 20% | 30% | Guess. The median migrator publisher sends to 4,800, so many lists are over the cap. But the case also shows at least 95 migrators sending above the cap without paying, which suggests the cap binds less than we think. |
 | Share of those who now send their first post | 50% | 65% | 65% | Guess. The block is gone, so this is higher than for a warning. Some still stall on other steps, such as sending pauses or confidence about moving paid readers. |
-| Share of those who pay after the free send | 25% | 45% | 55% | Low is the model gap between migrator publishers and non-publishers (29% against 6%, from [the 8.4x workbook](data/8x-explained.xlsx)). Higher because a second send to the full list requires paying, after a good first experience. |
+| Share of those who pay after the free send | 25% | 30% | 55% | Low is the model gap between migrator publishers and non-publishers (29% against 6%, from [the 8.4x workbook](data/8x-explained.xlsx)). Higher because a second send to the full list requires paying, after a good first experience. |
 | Share of today's 250 migrator payers who pay today to release a held import, but would send once for free and never pay | 8% | 4% | 1% | Guess. This is the downside. |
 
 **Results.**
@@ -29,9 +29,9 @@ Case inputs come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2. 
 | Extra publishers a week | 40 | 105 | 158 |
 | Migrator publish rate | 46% to 48.7% | 46% to 53.0% | 46% to 56.5% |
 | Overall publish rate | plus 0.4 points | plus 1.0 points | plus 1.6 points |
-| Extra paying accounts a week, minus lost payers | 10 minus 20 | 47 minus 10 | 87 minus 2 |
-| Net new monthly revenue per weekly cohort | minus $1,200 | plus $4,400 | plus $10,000 |
-| Yearly run rate after 52 cohorts | minus $0.7M | plus $2.8M | plus $6.2M |
+| Extra paying accounts a week, minus lost payers | 10 minus 20 | 32 minus 10 | 87 minus 2 |
+| Net new monthly revenue per weekly cohort | minus $1,200 | plus $2,500 | plus $10,000 |
+| Yearly run rate after 52 cohorts | minus $0.7M | plus $1.6M | plus $6.2M |
 
 Why it matters: the free first send roughly doubles the likely effect of a warning (105 extra publishers against 57) because it removes the block instead of explaining it. It can still lose money in the low case, if more of today's payers send once and leave than new people pay.
 
@@ -78,6 +78,7 @@ Why it matters: inside podcast the lift is large, about 3 points on 10.6%. For t
 - **The case's own numbers.** At least 345 migrator publishers sent to 4,800 or more, but only 250 migrators paid. So at least 95 sent above the cap without paying. If the cap binds less than we think, the low case is more likely. Change: kept the low case at only 10% blocked, and it loses money.
 - **A ceiling check.** The first high case for the free send gave 182 extra publishers, a migrator rate of 58%. Only 360 migrators a week start a post and do not publish, though the free send can also rescue people who quit at the import before starting a post. Change: high share who send cut from 75% to 65%, giving 158.
 - **Podcast scale.** The first high case for bet 2 meant more than 50 extra episodes a week from 900 signups, while only 195 podcasters a week start an episode and do not publish. Change: high share stopped at the redirect cut from 40% to 35%.
+- **Eugene asked why bet 1 earns so much.** The first likely case assumed 45% of recovered migrators pay. That is above the 36% paid rate of all migrator publishers (250 of 690), although these are people who held back from paying before. Change: likely cut to 30%, which takes the likely net from about $4,400 to about $2,500 a month per weekly cohort.
 - **A revenue skeptic.** Some recovered migrators would have paid after day 90 anyway, so part of the revenue is pulled forward, not new. Not modelled. It lowers the real numbers.
 - **A data PM, on method only.** The likely lift for migrators (plus 7 points on 46%) is above what a two-week test can detect (about 5 points). Offering it only to signups who answer 5-25k or more concentrates the effect further, because the size question is asked before anyone is assigned. Podcast, at about 27 extra a week, is too small to A/B test. Ship it, read it before and after, and interview movers.
 - **The Tyler lens.** He stresses customer outcomes, audience ownership and no lock-in ([brief](../BRIEF.md), [founder notes](../knowledge/founder/README.md)). Our inference is that a free first send that shows the product working fits those values better than a held import. He would likely call the redirect a fix to ship.
@@ -87,9 +88,9 @@ Why it matters: inside podcast the lift is large, about 3 points on 10.6%. For t
 | | Low | Likely | High |
 |---|---:|---:|---:|
 | Overall publish rate, from 19.0% | 19.5% | 20.3% | 21.1% |
-| Net new monthly revenue per weekly cohort | minus $1,100 | plus $5,000 | plus $11,500 |
+| Net new monthly revenue per weekly cohort | minus $1,100 | plus $3,100 | plus $11,500 |
 
-Why it matters: together the safe bets most likely add about 1.3 points to the share metric and about $5,000 a month per weekly cohort, most of it from migrators. The big swing still has to carry most of the share metric.
+Why it matters: together the safe bets most likely add about 1.3 points to the share metric and about $3,100 a month per weekly cohort, most of it from migrators. The big swing still has to carry most of the share metric.
 
 ## What would sharpen these numbers
 
@@ -100,4 +101,4 @@ Why it matters: together the safe bets most likely add about 1.3 points to the s
 
 ## Bottom line
 
-One free first send to the full list most likely adds about 105 migrator publishers a week, which is 1.0 point on the overall rate and about $4,400 a month per weekly cohort net. Its range runs from a loss of $1,200 to a gain of $10,000, because some of today's payers could send once for free and leave. The podcast redirect most likely adds about 27 publishers a week: 0.3 points overall, 3 points inside podcast, and about $600 a month per weekly cohort. Together they most likely move the overall rate from 19.0% to about 20.3%. The inputs that decide the result are guesses that beehiiv can measure directly.
+One free first send to the full list most likely adds about 105 migrator publishers a week, which is 1.0 point on the overall rate and about $2,500 a month per weekly cohort net. Its range runs from a loss of $1,200 to a gain of $10,000, because some of today's payers could send once for free and leave. The podcast redirect most likely adds about 27 publishers a week: 0.3 points overall, 3 points inside podcast, and about $600 a month per weekly cohort. Together they most likely move the overall rate from 19.0% to about 20.3%. The inputs that decide the result are guesses that beehiiv can measure directly.

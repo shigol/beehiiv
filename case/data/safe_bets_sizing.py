@@ -40,7 +40,7 @@ cases1b = {  # blocked (GUESS, same as above), recovered = share of blocked who 
              # paid = share of recovered who pay after the free send (GUESS), lost = share of today's 250 migrator payers who
              # pay today at the held import but, given a free first send, never pay (GUESS)
   "low":    dict(blocked=0.10, recovered=0.50, paid=0.25, lost=0.08),
-  "likely": dict(blocked=0.20, recovered=0.65, paid=0.45, lost=0.04),
+  "likely": dict(blocked=0.20, recovered=0.65, paid=0.30, lost=0.04),
   "high":   dict(blocked=0.30, recovered=0.65, paid=0.55, lost=0.01),
 }
 print("BET 1B  one free first send to the full list, then pay")
