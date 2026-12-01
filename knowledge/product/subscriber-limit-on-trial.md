@@ -1,0 +1,27 @@
+# The 2,500 subscriber limit during the free trial
+
+Checked on 1 December 2026 in Eugene's own account, created on 29 November 2026 and still in its 14-day trial. Read-only: nothing was imported, upgraded or sent. Raw text and screenshots are in [the raw capture](../../archive/raw/product/plan-limit-20261201/README.md).
+
+## What we found
+
+**1. The trial is the Free plan, so the 2,500 cap applies during the trial.** The billing page says "You are currently on a free trial of Pro features", and directly under it "Free Plan, 2,500 subs @ $0/month" with "2 out of 2,500 subscribers". The beehiiv connection (using beehiiv through an AI assistant) returns the same thing: plan "Free", maximum subscriptions 2,500. The help center confirms that during a trial "your account is on the Free plan with temporary access to Pro features". This matters because the trial unlocks Pro features but not Pro's 250,000 subscriber limit. A migrator with 4,800 subscribers cannot bring the list in during the trial without paying. Confidence: high. Sources: [billing screenshot](../../archive/raw/product/plan-limit-20261201/01-billing-free-plan-2500.jpg), [trial article](https://www.beehiiv.com/support/article/22101553752471-whats-included-in-a-beehiiv-free-trial), [pricing](https://www.beehiiv.com/pricing).
+
+**2. The trial article does not mention the subscriber cap.** Its table of "What has limits during your trial" lists ten items, from one post a day to one guest author, but not subscribers. The cap is only implied by the line that the trial is the Free plan. The "Try for free" buttons sit under Lite and Pro on the pricing page, which show limits of 100,000 and 250,000. So a migrator can reasonably start a "Pro trial" expecting to import a full list. Confidence: high for what the pages say. Whether users actually misread it is untested. Sources: [trial article](https://www.beehiiv.com/support/article/22101553752471-whats-included-in-a-beehiiv-free-trial), [pricing](https://www.beehiiv.com/pricing).
+
+**3. The limit blocks the import, not the send.** Sending is unlimited on every plan. The pricing FAQ says "You're never penalized for sending more often or for emailing your full list." The cap is enforced when subscribers are added. The import guide says the Review & confirm step shows whether the import fits the plan limit and how much room is left. This matters because the paywall a migrator meets sits before writing starts, at list import, and not on the Publish button. Confidence: high for the documented rule. We did not see the over-limit screen live. Sources: [pricing](https://www.beehiiv.com/pricing), [import guide](https://www.beehiiv.com/support/article/4412705350679-how-to-import-free-subscribers-and-map-custom-fields-or-tags).
+
+**4. An over-limit import is held whole, and none of it gets in.** If the user goes ahead without upgrading, the import shows "On hold", and "The whole import stays on hold until you upgrade your plan, including subscribers who would fit within your current limit." There is no partial import. The only free way out is to delete the held import, cut the CSV down to fit the room left under 2,500 and import again. This matters because a migrator who does not pay ends up with an empty or near-empty list, not with 2,500 of their 4,800 readers. Confidence: high for the documented rule. Source: [import guide](https://www.beehiiv.com/support/article/4412705350679-how-to-import-free-subscribers-and-map-custom-fields-or-tags).
+
+**5. Nothing in the app warns about the cap before import.** Step 1 of the import wizard shows no limit. The Subscribers page shows "Showing 2 of 2 subscribers" and no counter against 2,500. The only place the cap is visible before an import is the billing page. This matters because the user learns about the limit only at the last step of the import, after uploading and mapping fields. Confidence: high for this account on 1 December 2026. Sources: [import page](../../archive/raw/product/plan-limit-20261201/02-subscribers-import-page.jpg), [wizard step 1](../../archive/raw/product/plan-limit-20261201/03-import-wizard-step1.jpg).
+
+## How this links to the first post
+
+The case says the median migrator has 4,800 subscribers at first send. Those are migrators who did publish, so they likely paid or trimmed their list (see [BRIEF.md](../../BRIEF.md)). For a migrator who does not pay, the held import can leave the email audience empty. Our [product notes](README.md) record that an email audience with no active subscribers blocks publishing or scheduling an email post. So the cap could stop a first post in two steps: the import is held, and then the empty audience blocks sending. This chain is our inference from two documented rules. We have not observed it, and we do not know how many users meet it. Confidence: low for frequency.
+
+## What we did not test
+
+We did not trigger the over-limit path. It needs a list of more than 2,498 real addresses. Importing fake ones can get the account flagged. The exact on-hold message and the Review & confirm wording come from the help article, not from a live screen.
+
+## Bottom line
+
+During the 14-day trial the account is on the Free plan, capped at 2,500 subscribers, even though Pro features are unlocked. The cap is enforced at import, not at sending. An import over the cap is held in full, so a migrator with 4,800 readers gets none of them in without paying or cutting the list. The trial help article and the app's import start screen do not mention the cap.

@@ -42,6 +42,8 @@ The table is authoritative for any remaining images. Individual inspection does 
 
 The live account observation is new evidence, but it is not a clean first-user walkthrough, and the current publishing error was not observed. User interviews and internal telemetry are not available in the repository. See [NEXT.md](NEXT.md) for concrete follow-up work.
 
+On 1 December 2026 a second read-only look at the same account checked the billing page, the subscribers import page, import wizard step 1 and the Subscribers page, with three screenshots closely inspected. It also read three current help articles and the live pricing page in full. The over-limit import screen was not observed. See [the subscriber limit page](../product/subscriber-limit-on-trial.md).
+
 ## Dashboard revision receipt · 30 November 2026
 
 The [dashboard validation receipt](../../case/data/dashboard-source/validation.json) records this focused revision separately from the full captured-content audit above. The dashboard uses only the original case PDF for baseline numbers. Its source counts are unchanged; adjustable scenarios are hypothetical arithmetic, not new research evidence. The subsequent usability revision visually rechecked PDF page 2, restored interactive case tables and added signup-denominator gap highlighting. It did not reread the entire GitHub archive.

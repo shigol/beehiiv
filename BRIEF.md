@@ -42,7 +42,7 @@ The 2.16 composition ratio and 4.68 common within-group multiplier in earlier an
 
 The case says 85% of first posts happen within fourteen days. Median time to first post is three days for migrators, six for experienced creators, seven for businesses, and nine for creators starting from scratch. A separate nineteen-day median from first post to payment cannot be added to obtain a median signup-to-paid journey. Confidence: high. Source: PDF page 3.
 
-Median audience at first send is 4,800 for migrators, 250 for experienced creators, sixty for businesses, and twelve for creators starting from scratch. These are first-sender populations. They do not describe non-publishers or prove zero-audience errors are common. The Free limit of 2,500 creates a plausible payment mechanism for larger senders, but its causal contribution is unknown.
+Median audience at first send is 4,800 for migrators, 250 for experienced creators, sixty for businesses, and twelve for creators starting from scratch. These are first-sender populations. They do not describe non-publishers or prove zero-audience errors are common. The Free limit of 2,500 creates a plausible payment mechanism for larger senders, but its causal contribution is unknown. The 14-day trial does not lift it: on 1 December 2026 Eugene's trial account showed "Free Plan, 2,500 subs", and an import over the cap is held whole until the user pays ([details](knowledge/product/subscriber-limit-on-trial.md)).
 
 Mobile accounts for 57% of signups and desktop for 84% of first posts. Those marginal shares do not measure handoff. Zero switchers fits the counts. The public role nevertheless explicitly names device continuity as work to address. Confidence: high. Sources: PDF, role, case audit.
 
