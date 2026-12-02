@@ -190,7 +190,7 @@ Ranked three ways:
 | Measure | Top steps |
 |---|---|
 | Most work | 6 paid readers, 9 website off Substack, 7 podcast, 8 domain |
-| Most lost if it fails | 13 first send, 6 paid readers, 2 and 14 closing the old account too early, 9 old links |
+| Most lost if it fails | 13 first send, 6 paid readers, 3 and 14 closing the old account too early, 9 old links |
 | Stops the most migrators | 5 import cap (the median list is 4,800), 1 onboarding (300 a week), 13 first send (360 a week start a post and never publish) |
 
 Only the first send appears in both of the last two rows. The paid move is in the first two but only for paid newsletters.
