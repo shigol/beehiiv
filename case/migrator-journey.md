@@ -102,6 +102,22 @@ Two cautions:
 
 Why it matters: the best fit is the self-serve migrator from an email tool, or a paid Substack writer past the break-even line. Their problem is the move, not the decision. That is where a product change can help. Confidence: medium. The case does not say which platforms its migrators come from, so ask beehiiv.
 
+## Migrator personas and how they score
+
+Drafted 2 December 2026 for Eugene's story: not every migrator is an equal fit, so score the main types and pick one to focus on. Scores are our judgement from the table above, not case data.
+
+| Criterion | Mailchimp mover, 5k to 25k free list | Paid Substack writer, 5k list, $1k to $5k a month paid | Free Substack writer, 2k list | Kit creator, 6k list | Big name, like Lenny |
+|---|---|---|---|---|---|
+| 1. What they lose by leaving (reader network) | Nothing | Some | A lot | Nothing | A lot |
+| 2. Money gained by moving | Lower bill | The 10% fee, above about $950 a month | A new bill | A new bill, Kit is free under 10k | The fee, hundreds of thousands a year |
+| 3. Will the trial hold their import? (cap 2,500) | Certainly, and onboarding already knows from the size answer | Yes | No | Yes | Handled by sales |
+| 4. Paid readers to move | No | Yes, a 30-step Stripe move | No | Sometimes, and Kit Stripe Express readers cannot move | Yes |
+| 5. Who does the move | Alone | Alone | Alone | Alone | beehiiv's team |
+| 6. What beehiiv's tools add | A lot: growth tools, ads, AI | A lot | Some | Some | Little, he has a team |
+| **Fit** | **High** | **High** | Low | Medium | Low |
+
+Suggested focus: the Mailchimp mover. They lose nothing by leaving, gain a lower bill and new tools, and every one of them above 2,500 meets the held import alone. Onboarding already asks their list size, so beehiiv can see them coming. The paid Substack writer is the second choice: higher value, but a harder move. Confidence: medium. The case does not say which platforms its migrators come from.
+
 ## What to ask beehiiv
 
 1. Does an imported archive count as a first non-test post in the case?
