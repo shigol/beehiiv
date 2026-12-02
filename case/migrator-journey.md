@@ -312,6 +312,8 @@ The persona scorecard stays above as backup, in case the panel asks who beehiiv 
 6. Which platform each migrator comes from, and whether they charge readers.
 7. Does the Free plan limit sending to 2,500 active readers, as one help article says, or only imports, as the pricing FAQ says?
 8. How many migrators need a second upgrade, from Lite to Pro, for redirects, tiers, seats or podcast downloads?
+9. How long does a large archive take to import, for example 1,000 Substack posts, and is there a limit? The [Substack guide](../knowledge/product/articles/14966988360215-how-to-migrate-from-substack-to-beehiiv.md) only says "usually 5-10 minutes depending on post count".
+10. Do imported posts count against the trial's limit of 1 post a day ([trial article](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md))?
 
 ## Bottom line
 
