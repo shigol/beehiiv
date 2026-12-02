@@ -22,9 +22,13 @@ For everyone together (case table 3): 297 people who published paid, and 150 peo
 
 ## What the case doesn't tell us
 
-Of the 250 migrators who paid, how many published? The case doesn't say. It only gives that split for everyone together, not for each group.
+Three questions the case leaves open:
 
-Without it, we can't see how much more often a migrator who publishes pays than one who doesn't. And that is the number we need.
+1. Of the 250 migrators who paid, how many published?
+2. Of the 106 beginners who paid, how many published?
+3. How much more often does a migrator who publishes pay than one who doesn't?
+
+The case only gives the split for everyone together (297 publishers paid, 150 non-publishers paid), not for each group. Question 3 is the number we need, and it follows from question 1.
 
 ## Our guess
 
