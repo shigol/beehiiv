@@ -43,6 +43,20 @@ Business and exploring stay off. Together they hold less than $1,000 a month at 
 
 The ranking puts migrators first for money, but beginners first for the case's metric. Raising beginners from 32% to 40% of those who start a post adds about 181 publishers a week. The free first send adds about 67 ([funnel](funnel.md), [sizing](safe-bets-sizing.md)).
 
+## How underserved each segment is
+
+Money is one dimension. The other is how badly each segment is served today: of the people who start a post, how many get stuck and never publish ([case table 1](Growth_PM_Case_study.pdf), created a post minus published, divided by created a post). Eugene's addition, 2 December 2026.
+
+| Segment | Get stuck | Value of one extra publisher |
+|---|---:|---:|
+| Migrators | 34% (360 of 1,050) | about $27 |
+| Experienced writers | 54% (408 of 758) | about $8.60 |
+| Business | 65% (130 of 200) | about $5.20 |
+| Beginners | 68% (1,562 of 2,302) | about $2.40 |
+| Exploring | 81% (210 of 260) | about $0.70 |
+
+The two dimensions point opposite ways. Migrators are worth the most but are already the best served. Beginners are the worst served but worth the least. Experienced writers sit in the middle on both: each is worth about 3.5 beginners, and half of them get stuck. Why it matters: this makes experienced writers a stronger candidate than the money ranking alone suggests. Confidence: medium, because "started a post" is only one sign of intent.
+
 ## 3. Top three trade-offs between each pair
 
 ### Migrators against beginners
@@ -88,4 +102,4 @@ Podcast movers are part of the migrator lane, but they compete for the same team
 
 ## Bottom line
 
-Migrators are 15% of signups and bring 70% of new monthly revenue, $29,500 of $42,358, because their lists are larger and pricing rises with list size. Experienced writers and beginners each hold about $3,500 to $3,700 a month at stake. Experienced writers get there with a quarter of the people, while beginners move the share metric most. The core trade-off is money against the metric: one extra migrator publisher is worth about 11 times a beginner, but beginners have more than four times as many stalled posts. Migrator work is plumbing that touches the plan cap and carries revenue risk. Beginner work is content and motivation and carries a risk of empty first posts.
+Migrators are 15% of signups and bring 70% of new monthly revenue, $29,500 of $42,358, because their lists are larger and pricing rises with list size. Experienced writers and beginners each hold about $3,500 to $3,700 a month at stake. Experienced writers get there with a quarter of the people, while beginners move the share metric most. The core trade-off is money against the metric: one extra migrator publisher is worth about 11 times a beginner, but beginners have more than four times as many stalled posts. Migrator work is plumbing that touches the plan cap and carries revenue risk. Beginner work is content and motivation and carries a risk of empty first posts. On how underserved each segment is, the order flips: 34% of migrators who start a post get stuck, against 54% of experienced writers and 68% of beginners.
