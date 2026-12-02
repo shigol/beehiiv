@@ -22,6 +22,8 @@ The older, deeper map of a Substack creator with paid readers, a podcast and spo
 | Published a real post | 690 | 77% of test senders | 360 started a post and never published |
 | Paid within 90 days | 250 | 17% of signups | |
 
+A caution from our [case audit](../knowledge/audit/case-audit.md): the case gives totals, not an ordered funnel. 250 publishers across all segments never sent a test, so "77% of test senders" is a ratio of two totals, not a step rate. The median list of 4,800 describes migrators who sent, not all migrator signups.
+
 Other case facts about them: median 3 days to the first post (the fastest group), median 4,800 subscribers at first send, and $118 a month per paying account.
 
 What it says: migrators lose people in two places. 300 a week never finish onboarding, before any writing. Then 360 a week start a post and never publish it. Writing is not their problem: they start posts more often and faster than anyone. Why it matters: the pain sits before writing (setup) and at the send itself, not in the editor.
@@ -33,7 +35,7 @@ beehiiv's [migrate page](https://www.beehiiv.com/migrate) (read 27 November 2026
 - Subscribers: "Import it into beehiiv, map your fields, and your audience is live."
 - Paid subscribers: "Transfer via Stripe. Billing continues uninterrupted."
 - Domain: "Connect via Entri. No manual DNS changes required."
-- Help: "All plans include documentation, tutorials, and email support." A paid [Experts Directory](https://www.beehiiv.com/experts) is offered for people who want it done for them.
+- Help: "All plans include documentation, tutorials, and email support." The help center says otherwise: human tickets are for paid plans and the trial only, and a Free user after the trial gets the AI agent alone ([support channels](../knowledge/product/articles/18621437457303-ways-to-contact-beehiiv-support.md), [plan table](../archive/raw/revenue/pricing-compare-table.md): "Customer support: beehiiv Agent / Standard / Priority"). A paid [Experts Directory](https://www.beehiiv.com/experts) is offered for people who want it done for them.
 
 Enterprise customers get a different journey: a migration team, a 4 to 8 week plan, staged imports and hands-on warming of the sending domain (same source).
 
@@ -41,28 +43,31 @@ So beehiiv itself names the pains as fear of loss: losing readers, search traffi
 
 ## The journey, step by step
 
-Rewritten 2 December 2026 to cover the whole business a migrator moves, not just posts and readers. Steps 6, 7 and 10 apply only to those with paid readers, a podcast or sponsors. "Felt" is our hypothesis from public stories, not interviews. Complexity is our judgement of work and risk for one person with no team. Sources for each step are in the next section and the linked help articles.
+Rewritten 2 December 2026 to cover the whole business a migrator moves, not just posts and readers. Updated the same day after a sweep of the whole repository: a new step 9 for the website and old links, and more detail in every row. Steps 6, 7, 9 and 11 apply only to those with paid readers, a podcast or sponsors. "Felt" is our hypothesis from public stories, not interviews. Complexity is our judgement of work and risk for one person with no team. Sources for each step are in the next section and the linked help articles.
 
 | # | Stage | What they have to do | Likely felt | Complexity | Blocks the first post? |
 |---|---|---|---|---|---|
-| 0 | Decide to leave | Compare prices and features. Usually pushed by a price rise (Mailchimp) or a fee (Substack's 10%) | Fed up with the old tool, hopeful | Low | |
-| 1 | Sign up and onboarding | Phone code. Say "I have one" and pick a list size. Some are asked for identity details before large imports | "Why are you checking me before I've done anything?" | Low, unless asked for ID | Sometimes. 300 of 1,500 a week do not finish onboarding |
-| 2 | Take stock and export | List what they have: readers, paid readers, posts, podcast, sponsors, forms, automations. Export each from the old platform | "What will I forget?" | Medium | |
-| 3 | Set up the publication | Name, logo, default template before importing posts, otherwise restyle post by post | "So many decisions before I start" | Medium | |
-| 4 | Import old posts | Run the importer. Posts go to the website only. Paywall positions, comments, audio and video do not come | "Is this still my publication?" | Medium, high for a big media archive | No |
-| 5 | Import readers | Upload the CSV, map fields, confirm consent. Over 2,500 the import is held whole until they pay. Rejected addresses vanish without a list. Sign-up dates and engagement history are lost | Shock: "Where are my readers?" Then a forced choice: pay or cut the list | Medium in work, **very high in stakes** | **Yes** |
-| 6 | Move paid readers | A Stripe migration of about 30 steps, mapping each price to a tier. Gifted and app-store payers by hand. Kit Stripe Express readers must subscribe again. Stop the old billing at the right moment. Paid subscriptions are off in the trial | "Will I charge someone twice, or lose them?" | **Very high** | **Yes, for paid newsletters** |
-| 7 | Move the podcast | Import the feed, wait until it completes, set the redirect at the old host, rebuild ad campaigns. Download history is lost | "Will listeners get the next episode?" | High | **Yes, for the first new episode** |
-| 8 | Domain and sender | Connect the domain. Not possible in the trial, so the first send comes from beehiiv's domain. Once paid, 6 to 8 weeks of warming | "Will readers recognise me? Will I land in spam?" | High without technical help | Softly |
-| 9 | Rebuild the plumbing | New signup forms on their own site, website pixels, integrations, welcome emails and automations. Old forms keep feeding the old tool until replaced | Overwhelmed by small tasks | Medium | No |
-| 10 | Sponsors and ads | Keep delivering sold sponsor slots. For beehiiv ads: paid plan, ID check, separate payout account. New publications see mostly general offers | "I still owe advertisers what I sold" | Medium | No, unless a sold slot is due |
-| 11 | Write the first post | Usually "we've moved". Test emails go only to themselves in the trial | Confident, this is the part they know | Low | |
-| 12 | Send to the whole list | The audience must have active readers. A new sender right after a bulk import is when automated reviews can pause sending | Peak anxiety: "Please let this work" | High in stakes | **This is the metric.** 360 a week start a post and never publish |
-| 13 | After the first send | Compare with the old platform, with no past statistics to compare against. Stop old billing. Decide to pay | Relief, or doubt | Medium | |
+| 0 | Decide to leave | Compare prices and features. Usually pushed by a price rise (Mailchimp) or a fee (Substack's 10%). beehiiv's comparison pages promise a Substack move in "less than an hour" and a first send "the same day" | Fed up with the old tool, hopeful | Low | |
+| 1 | Sign up and onboarding | Phone code, then confirm the account email: "no emails are sent until verification is complete". Say "I have one" and pick a list size. Some are asked for identity details before large imports. The trial is one seat, the owner only, so an assistant or co-editor cannot help yet | "Why are you checking me before I've done anything?" | Low, unless asked for ID | Sometimes. 300 of 1,500 a week do not finish onboarding |
+| 2 | Take stock and export | List what they have: readers, paid readers, posts, podcast, sponsors, forms, automations, website pages. Export each from the old platform. Substack app followers and Apple payers are not in the email export | "What will I forget?" | Medium | |
+| 3 | Set up the publication | Name, logo, default template before importing posts. Replace the website template's placeholder text, which "goes live if not edited" | "So many decisions before I start" | Medium | |
+| 4 | Import old posts | Run the importer. Posts go to the website only. Paywall positions, comments, audio and video do not come. Only Substack, WordPress, Ghost and Mailchimp have an importer. Kit, MailerLite, ActiveCampaign, Klaviyo, HubSpot and Campaign Monitor posts are copied by hand | "Is this still my publication?" | Medium, high for a big media archive or an unsupported platform | No |
+| 5 | Import readers | Upload the CSV, map fields, confirm consent. Over 2,500 the import is held whole until they pay. The importer quietly drops inactive and duplicate addresses, and "Overwrite" is on by default. Imported readers get no welcome email unless a box is ticked | Shock: "Where are my readers?" Then a forced choice: pay or cut the list | Medium in work, **very high in stakes** | **Yes** |
+| 6 | Move paid readers | A Stripe move of about 30 steps into a new Stripe account made through beehiiv. The data copy "may take up to 72 hours". Map each price to a tier (Lite allows 1). Apple payers get a discount link to pay again. Kit Stripe Express readers must subscribe again. Stop the old billing. Paid subscriptions are off in the trial | "Will I charge someone twice, or lose them?" | **Very high** | **Yes, for paid newsletters** |
+| 7 | Move the podcast | Import the feed, wait until it completes, set the redirect at the old host. Apps update "within a few days". Rebuild ad campaigns and tracking prefixes. Download history is lost. Free stops new episodes past 5,000 downloads a month | "Will listeners get the next episode?" | High | **Yes, for the first new episode** |
+| 8 | Domain and sender | Connect the domain. Not possible in the trial, so the first send comes from beehiiv's domain. Once paid: DNS and a required DMARC record, "up to 72 hours" to verify, then 6 to 8 weeks of warming | "Will readers recognise me? Will I land in spam?" | High without technical help | Softly |
+| 9 | **Move the website and old links** | Every beehiiv post address has "/p/" in it. Only Substack uses the same pattern. Everyone else needs 301 redirects (permanent forwards) or loses old links and search rankings. Redirects: none in the trial or on Free, 10 on Lite, unlimited on Pro. Pointing the domain at beehiiv replaces the old site. Then verify Google Search Console again | "Will I lose my Google traffic?" | Medium on Substack, high elsewhere | No. It hurts search traffic, not the send |
+| 10 | Rebuild the plumbing | New signup forms, website pixels, integrations, welcome emails and automations. API keys need a Stripe identity check. Lite caps 10 automations and 3 webhooks. The WordPress plugin needs Pro. Old forms keep feeding the old tool until replaced | Overwhelmed by small tasks | Medium | No |
+| 11 | Sponsors and ads | Keep delivering sold sponsor slots. For beehiiv ads: paid plan, ID check, separate payout account, paid on the 20th of the next month. New publications see mostly general offers | "I still owe advertisers what I sold" | Medium | No, unless a sold slot is due |
+| 12 | Write the first post | Usually "we've moved". Test emails go only to themselves in the trial. Lite and Free emails carry "Powered by beehiiv" | Confident, this is the part they know | Low | |
+| 13 | Send to the whole list | The audience must have active readers. If not, a scheduled email post quietly goes back to draft, and an email-and-web post goes out on the web only. A new sender right after a bulk import is when reviews can pause sending | Peak anxiety: "Please let this work" | High in stakes | **This is the metric.** 360 a week start a post and never publish |
+| 14 | After the first send | Compare with the old platform, with no past statistics (Free keeps 30 days). Stop old billing, and ask Substack to stop its 10% on moved subscriptions. Decide to pay. Fees are non-refundable | Relief, or doubt | Medium | |
+
+Sources for the new details, all help articles updated between September and November 2026 unless marked: [account email](../knowledge/product/articles/12314708619159-reasons-your-welcome-emails-may-not-have-sent.md), [trial seats](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md), [placeholder text](../knowledge/product/articles/34055524289687-replacing-placeholder-content-in-advanced-website-builder.md), [manual post moves](../knowledge/product/articles/22433810156311-how-to-migrate-from-mailerlite-to-beehiiv.md), [CSV clean-up](../knowledge/product/articles/12234932545047-common-concerns-with-importing-a-csv-file-into-beehiiv.md), [paid import](../knowledge/product/articles/12231121444759-how-to-import-paid-subscribers.md), [new Stripe account](../knowledge/product/articles/39165102555927-troubleshooting-paid-subscription-issues.md), [Apple payers](../knowledge/product/articles/14966988360215-how-to-migrate-from-substack-to-beehiiv.md), [podcast import](../knowledge/product/articles/39460221594647-importing-your-podcast-to-beehiiv.md), [download caps](../knowledge/product/articles/44993555085719-understanding-usage-based-billing-for-podcast-downloads.md), [DNS and DMARC](../knowledge/product/articles/44462073512471-how-to-add-your-custom-domain-dns-records-manually.md), [the "/p/" rule](../knowledge/product/articles/35440331244823-manually-migrating-post-content-to-beehiiv.md), [redirect limits](../knowledge/product/articles/35125612289303-website-redirect-options.md), [Search Console](../knowledge/product/articles/14493016904983-google-search-console-ownership-verification-and-indexing-setup-f.md), [API keys](../knowledge/product/articles/44358444460695-how-to-create-publication-specific-api-keys.md), [plan table](../archive/raw/revenue/pricing-compare-table.md), [scheduled posts](../knowledge/product/articles/31813557023255-options-on-the-review-page-of-the-post-flow.md), [refunds](../knowledge/product/articles/13092084756631-am-i-eligible-for-a-refund.md), Substack's 10% on moved subscriptions from [Ghost's Substack guide](../archive/raw/competitors/ghost-import-substack.md) (applies to beehiiv by our inference), comparison-page promises from [beehiiv's pages](../archive/raw/segments/pages/llms-full-2026-11-27.txt) (27 November 2026).
 
 **The story in one line.** Hope at the start, a long middle of setup that feels like rebuilding a business, a shock at the import, money anxiety for paid newsletters, then the easiest part, writing, and finally the scariest part, sending. Writing is the only step they are good at, and it sits between the two hardest ones.
 
-**Where it peaks.** Complexity peaks at steps 5 and 6. Feeling peaks at step 12. Three of the four blockers (steps 5, 6 and 8) are set by the trial: the 2,500 cap, no paid subscriptions and no custom domain.
+**Where it peaks.** Complexity peaks at steps 5 and 6. Feeling peaks at step 13. Three of the four blockers (steps 5, 6 and 8) are set by the trial: the 2,500 cap, no paid subscriptions and no custom domain.
 
 ## Everything a migrator moves
 
@@ -79,6 +84,7 @@ Added 2 December 2026 after Eugene pointed out that the steps above miss podcast
 | **Signup forms and integrations** | New forms can be embedded on the migrator's own site ([forms](../knowledge/product/articles/12977090590487-creating-an-embedded-subscribe-form.md)) | Old forms keep feeding the old platform until replaced. Zaps and connections must be rebuilt ([integrations](../knowledge/product/articles/30302043994903-where-to-find-integrations.md)) | Any | No. But new readers can leak to the old tool during the switch |
 | **Welcome emails and automations** | Templates exist. The first import shows a ready welcome automation in draft | Old sequences must be rebuilt by hand ([migrate page](https://www.beehiiv.com/migrate)) | Automations run in the trial but stop after it without a paid plan | No |
 | **Domain and sender** | The domain connects through Entri. Substack post addresses carry over | The sending reputation: a new domain on beehiiv warms up over 6 to 8 weeks ([Smart Warming](../knowledge/product/articles/14976017431319-smart-warming-and-how-it-applies-to-you.md)) | **Custom domains are off during the trial** | Not strictly. But the first send goes out from beehiiv's shared domain, under a sender name readers may not recognise |
+| **Website and old links** | Substack post addresses, which use the same "/p/" pattern. The sitemap is made automatically ([SEO settings](../knowledge/product/articles/37100791400727-seo-settings-for-your-website.md)) | Every other platform's old addresses, unless redirected. Redirects stop if the account drops to Free. The old site at that domain is replaced. Search Console must be verified again, and recrawling takes "days to weeks" | Redirects: none in the trial or on Free, 10 on Lite, unlimited on Pro ([redirects](../knowledge/product/articles/35125612289303-website-redirect-options.md)) | No. It costs search traffic later |
 | **Community** | Members, by invite, and their paid access ([community migration](../knowledge/product/articles/42005010539671-migrating-your-paid-community-to-beehiiv.md)) | Posts, discussions, channels and comments | Paid tiers for paid access | No |
 
 What the table says:
@@ -87,7 +93,75 @@ What the table says:
 2. **Everything else is lost history, not a blocker.** Past statistics, sign-up dates, comments, podcast downloads and sponsor tracking do not come over. A migrator cannot tell whether the first send on beehiiv did better or worse than before. Why it matters: this is a reason to doubt the move after the first send, which hits retention more than publishing. Confidence: high for what is lost, low for its effect.
 3. **Money comes last.** Ads, the sponsor storefront and payouts all need a paid plan, identity verification and a separate payout account. Why it matters: the tools that pull a migrator to beehiiv, money above all, sit behind the same payment the trial asks for. Confidence: high.
 
+## How long the move really takes
 
+beehiiv's comparison pages promise a Substack move in "less than an hour! Upload subscribers (~2 min), import content (~10 min), transfer paid subscriptions (~30 min)", and say many writers "send their first newsletter from beehiiv the same day" ([beehiiv's pages](../archive/raw/segments/pages/llms-full-2026-11-27.txt), 27 November 2026). The help center lists waits that do not fit in an hour:
+
+| Wait | How long | Source |
+|---|---|---|
+| Account email confirmation | Until clicked. No email goes out before it | [welcome email issues](../knowledge/product/articles/12314708619159-reasons-your-welcome-emails-may-not-have-sent.md) |
+| Reader import processing | Minutes, up to about an hour or more for a big file | [CSV concerns](../knowledge/product/articles/12234932545047-common-concerns-with-importing-a-csv-file-into-beehiiv.md) |
+| Stripe data copy for paid readers | "may take up to 72 hours, generally much faster" | [paid import](../knowledge/product/articles/12231121444759-how-to-import-paid-subscribers.md) |
+| Domain records, including DMARC | "up to 72 hours" | [manual DNS](../knowledge/product/articles/44462073512471-how-to-add-your-custom-domain-dns-records-manually.md) |
+| Podcast apps follow the redirect | "within a few days" | [podcast import](../knowledge/product/articles/39460221594647-importing-your-podcast-to-beehiiv.md) |
+| Domain warming | 6 to 8 weeks. A big import after connecting the domain makes it longer | [Smart Warming](../knowledge/product/articles/14976017431319-smart-warming-and-how-it-applies-to-you.md) |
+| Search engines pick up the new site | "days to weeks" | [SEO settings](../knowledge/product/articles/37100791400727-seo-settings-for-your-website.md) |
+| A support ticket answer | 12 to 36 hours, paid plans and the trial only | [support channels](../knowledge/product/articles/18621437457303-ways-to-contact-beehiiv-support.md) |
+
+Real stories match the waits, not the promise. With a beehiiv engineer, one Substack move took about 90 minutes ([Fingers, December 2024](../archive/raw/sentiment/blog-fingers.md)). With beehiiv's solutions team, a move of 1,200 paying readers took one week ([Stark Raving Dad](../archive/raw/segments/case-studies/stark-raving-dad.md)). One writer needed about six months to settle problems with readers exported from Substack ([Out of Your League](../archive/raw/segments/case-studies/out-of-your-league.md)). Why it matters: the paid copy and the domain each take up to 3 days, and both sit inside a 14-day trial. Confidence: high for the documented waits, low for how often they stack up.
+
+## Plan limits a migrator meets beyond the 2,500 cap
+
+From beehiiv's [plan table](../archive/raw/revenue/pricing-compare-table.md) and [trial article](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md), November 2026.
+
+| Limit | Trial or Free | Lite | Pro | Who it hits |
+|---|---|---|---|---|
+| Site redirects | None | 10 | Unlimited | Anyone not on Substack with an old website |
+| Team seats | 1, the owner | 2 | 10 | Anyone with an editor or assistant |
+| Paid subscription tiers | None | 1 | Unlimited | Paid writers with a founding or second tier |
+| Publish to a segment | No | Yes | Yes | Anyone following beehiiv's advice to hold back unengaged readers for 2 to 4 weeks |
+| Live automations, webhooks | Trial 10 automations. Free none | 10 and 3 | Unlimited | Kit and Mailchimp movers with many sequences |
+| Podcast downloads a month | 5,000, then new episodes stop | 15,000, then $1.25 per 1,000 | 50,000, then $1.25 per 1,000 | Podcasters |
+| Private paid podcast feeds | None | 1 | 2 | Paid podcasts |
+| Remove "Powered by beehiiv" | No | No | Yes | Anyone who sent unbranded email before |
+| Newsletter lists, WordPress plugin, RSS to Send | No | No | Yes | Multi-list and WordPress movers |
+| Human support | Trial only, then the AI agent | Standard | Priority | Everyone who gets stuck |
+| Analytics history | 30 days | 12 months | Unlimited | Everyone comparing before and after |
+
+Why it matters: the case treats paying as one step. For many migrators it is two. The trial blocks the move, and then Lite blocks a part of the business, so they need Pro. Confidence: high for the table.
+
+## Where beehiiv's own pages disagree
+
+| What the marketing says | What the help center or another page says |
+|---|---|
+| "Billing continues uninterrupted" and Kit paid readers move "seamlessly" | Kit Stripe Express readers cannot move. Substack's Apple payers must pay again through a discount link ([Substack guide](../knowledge/product/articles/14966988360215-how-to-migrate-from-substack-to-beehiiv.md)) |
+| Lists moved "without losing a single contact" | The importer quietly removes inactive and duplicate addresses ([CSV concerns](../knowledge/product/articles/12234932545047-common-concerns-with-importing-a-csv-file-into-beehiiv.md)) |
+| "Larger lists may go through a brief warm-up period" | Warming lasts 6 to 8 weeks ([Smart Warming](../knowledge/product/articles/14976017431319-smart-warming-and-how-it-applies-to-you.md)) |
+| "No manual DNS changes required" | A DMARC record is required, and Cloudflare records must be changed by hand ([manual DNS](../knowledge/product/articles/44462073512471-how-to-add-your-custom-domain-dns-records-manually.md)) |
+| "All plans include ... email support" | Free gets the AI agent only after the trial |
+| Drop your current URL into the content importer (Kit page) | The importer covers only Substack, WordPress, Ghost and Mailchimp ([migrate help](../archive/raw/competitors/beehiiv-help-migrate.md)) |
+| Sending is never limited, says the pricing FAQ ([trial cap note](../knowledge/product/subscriber-limit-on-trial.md)) | One help article lists a "Free plan sending limit: 2,500 active subscribers" that "can delay sends" ([scheduling issues](../knowledge/product/articles/42697106347927-troubleshooting-post-scheduling-and-audience-selection-issues.md)). Unresolved: ask beehiiv |
+
+Sources for the marketing quotes: [beehiiv's pages](../archive/raw/segments/pages/llms-full-2026-11-27.txt), 27 November 2026. Why it matters: a migrator plans the move on the marketing and meets the help center during it. The gap between the two is where trust breaks. Confidence: high for what each page says.
+
+## What rivals offer at the move
+
+- **Kit** moves Beehiiv users for free on its Creator and Creator Pro plans. "Our team handles the technical work: importing subscribers, rebuilding landing pages, and transferring your content" ([Kit's page](../archive/raw/comparison/kit-vs-beehiiv.md)).
+- **Ghost** does the migration for free "when you make an annual payment" on its paid plans, and its Substack guide warns that "Substack will continue to take 10% fees on your existing paid subscriptions" until Substack support removes them ([Ghost](../archive/raw/comparison/ghost-vs-beehiiv.md), [Ghost's Substack guide](../archive/raw/competitors/ghost-import-substack.md)).
+- **beehiiv** is self-serve below Enterprise, with a paid [Experts Directory](https://www.beehiiv.com/experts). Enterprise gets a migration team, staged imports, and imports of unsubscribed and bounced status ([beehiiv's pages](../archive/raw/segments/pages/llms-full-2026-11-27.txt)).
+
+Why it matters: the good beehiiv stories all had a person helping. Two rivals give that person away to win movers. Confidence: high for what the pages say.
+
+## What movers report after the move
+
+These are selected public stories, not rates.
+
+- **Established movers lose accounts on send day.** A Substack mover with over 10,000 members: "my account was deactivated for no reason whatsoever... on the day" of the weekly send (Reddit, 22 June 2026, [r/beehiiv sample](../archive/raw/sentiment/first-posts-2026-11-25/)).
+- **Paid readers fail silently.** On the Stripe account beehiiv creates, emails about failed and expiring cards start switched off, so "the paid subscription quietly ends" (Reddit, 25 October 2026, same sample, matching the [troubleshooting article](../knowledge/product/articles/39165102555927-troubleshooting-paid-subscription-issues.md)).
+- **Paid tiers can be impossible.** Stripe does not support some countries. A South African writer: "South Africa is not supported, therefore I cannot activate the tiers" (Reddit, 3 August 2026, same sample).
+- **Movers cut their lists before importing.** One cut more than 2,000 of about 6,500 free readers who came "via Substack's recommendation engine" and had not opened in six months ([Fingers](../archive/raw/sentiment/blog-fingers.md)). Inference: cutting may bring some lists under the 2,500 cap, so the cap may push list cleaning as much as payment.
+
+## The three most painful moments
 
 1. **The import is held.** For a migrator above 2,500, the trial cannot deliver beehiiv's own promise that "your audience is live" after import. The cap appears only at the last import step, and nothing gets in until they pay or cut the list. A migrator with a held import sees an empty audience, which also blocks an email post. Confidence: high for the rules, unknown for how often it happens. Why it matters: for the median migrator, paying comes before the first send, not after it.
 2. **The trial switches off exactly what a migrator needs to test.** The trial is Free plus some Pro features. It withholds the subscriber room, paid subscriptions, the custom domain and test sends to anyone else. Those are the four things that keep a newsletter running unchanged. Confidence: high, from the [trial article](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md). Why it matters: the trial seems built for someone starting from zero. A migrator cannot try the real move without paying.
@@ -101,7 +175,7 @@ What the good stories have in common: a person helped. A Kit mover got an onboar
 
 1. **Does an imported archive count as a published post?** Imported posts go live on the website on day one. In our crawl of 259 new publications, about 1 in 4 put 3 or more posts live on the same first day, most likely imports ([crawl sample](../knowledge/market/sentiment/crawl-sample.md)). If the case counts these, part of the migrators' 46% is imports, not new sends. If it does not, the 46% is real sends. Ask Jake. Why it matters: it decides whether migrators are really as healthy as the table says.
 2. **The cap story strains against the numbers.** At least half of the 690 migrator publishers, so at least 345, sent to 4,800 subscribers or more. Only 250 migrators paid within 90 days. So at least 95 sent above the 2,500 cap without converting. Possible reasons: some start on a paid plan from day one and so never "convert", some come through sales, or the illustrative numbers are loose. Why it matters: the cap may block fewer people than the rules suggest. It must be explained before we build on it.
-3. **Some migrators pay and still never publish.** Our model ([value per publisher](value-per-publisher.md)) puts about 50 of the 250 paying migrators among those who never published. That is a model, not case data. It fits a Reddit story: a user paid about $95 for 2 months, set up the domain and sent tests, but never moved the list ([Reddit notes](../knowledge/market/sentiment/reddit.md)). Why it matters: they may be people who paid at the held import and then stalled. They are likely the first to cancel.
+3. **Some migrators pay and still never publish.** Our model ([value per publisher](value-per-publisher.md)) puts about 50 of the 250 paying migrators among those who never published. That is a model, not case data. One Reddit user (19 July 2026) paid $95 a month for 2 months, set up the domain and sent tests, but never moved a 14,000 list. He blamed family and a vacation, not the product, and he had paid at the 1,000 level, so his import was never held ([raw thread](../archive/raw/sentiment/reddit/2025-05-20-beehiiv-1kr7z9j.md)). So that story shows paying and stalling, not a held import. Why it matters: stalled payers may come from several causes, not only the cap. They are likely the first to cancel.
 4. **The 300 lost in onboarding have no explanation in the case.** Phone codes, identity checks before large imports, and the plain fact that some people only wanted to look are all possible. The case cannot tell them apart.
 5. **The exit survey hides the migrators.** It is not split by segment. "Too few subscribers to bother" (24%) sounds like a beginner, but it is also literally true for a migrator whose import is held. Why it matters: ask for the survey by segment.
 6. **The 14-day trial and the 14-day publishing window overlap.** 85% of first posts happen by day 14, and the trial lasts 14 days. A migrator whose import is held has to decide about paying inside that window.
@@ -109,9 +183,9 @@ What the good stories have in common: a person helped. A Kit mover got an onboar
 ## Challenged from four sides
 
 - **A CEO lens.** The cap is also why migrators pay: they bring 250 of the 447 paying accounts. Removing the pain at step 5 for free could remove the reason to pay. So the fix should move the payment later, not remove it ([safe bets sizing](safe-bets-sizing.md)).
-- **A deliverability lens.** The friction at steps 2, 5 and 10 protects every sender's reputation from bought or stale lists. Some of it is the product working as intended, not a bug.
+- **A deliverability lens.** The friction at steps 1, 5 and 13 protects every sender's reputation from bought or stale lists. Some of it is the product working as intended, not a bug.
 - **A data lens.** Most "felt" columns rest on fewer than 50 public stories, chosen by the people who wrote them. The ranking of pains is a judgement, not a measurement.
-- **A designer's lens.** beehiiv already asks list size at signup. Anyone answering 5-25k or more will certainly hit the cap, so the shock at step 5 is predictable on day one and could be handled before they upload anything ([playing field](playing-field.md)).
+- **A designer's lens.** beehiiv already asks list size at signup. Anyone answering 5-25k or more will certainly hit the cap, so for them the shock at step 5 is predictable on day one. But the smallest answer, 1-5k, straddles 2,500, and the median migrator at 4,800 sits inside it. So onboarding cannot see the cap coming for the most common migrator ([playing field](playing-field.md)). A finer size question, or one more question, would fix that.
 
 ## Which migrators beehiiv fits best
 
@@ -183,7 +257,9 @@ The persona scorecard stays above as backup, in case the panel asks who beehiiv 
 4. The exit survey split by segment.
 5. How many new migrators hit an account review before or at the first send?
 6. Which platform each migrator comes from, and whether they charge readers.
+7. Does the Free plan limit sending to 2,500 active readers, as one help article says, or only imports, as the pricing FAQ says?
+8. How many migrators need a second upgrade, from Lite to Pro, for redirects, tiers, seats or podcast downloads?
 
 ## Bottom line
 
-Migrators lose 300 a week before finishing onboarding and 360 a week who start a post but never publish it, while they write faster than anyone, with a median of 3 days to the first post. The worst moments are the held import (the trial's 2,500 cap against a median list of 4,800), a trial that withholds paid subscriptions, the custom domain and external test sends, and the first big send, when automated reviews can pause sending. beehiiv's own migrate page names the fears as losing readers, search traffic, paid readers and the domain, and promises "your audience is live" after import, which the trial cannot deliver above 2,500. The case data partly fits: at least 95 migrators sent above the cap without paying, and the case does not say whether imported archives count as published posts. beehiiv fits best the migrators leaving an email tool such as Mailchimp, and paid Substack writers past about $950 a month in paid revenue. For them the move, not the decision, is the hard part. Across everything a migrator moves, four parts can block the first post: readers, paid readers, the podcast redirect and the sender. Three of these are tied to the trial. Past statistics, sign-up dates, comments, podcast downloads and sponsor tracking are lost rather than blocking.
+Migrators lose 300 a week before finishing onboarding and 360 a week who start a post but never publish it, while they write faster than anyone, with a median of 3 days to the first post. The journey has 15 steps. Four of them can block the first post: readers, paid readers, the podcast redirect and, softly, the sender. Three of those four are set by the trial: the 2,500 cap against a median list of 4,800, no paid subscriptions and no custom domain. The website is a 15th part of the move. Every platform except Substack needs redirects to keep old links and search traffic, and redirects are not in the trial or Free, and capped at 10 on Lite. beehiiv's marketing promises a move in under an hour, "without losing a single contact" and with "email support" on all plans. The help center describes waits of up to 72 hours each for the paid data copy and the domain, an importer that drops inactive addresses, and AI-only support on Free after the trial. Kit and Ghost move creators for free with a person, while beehiiv is self-serve below Enterprise. Our audit also limits the case data: the case gives totals, not an ordered funnel, and onboarding's 1-5k answer cannot show who will hit the 2,500 cap.
