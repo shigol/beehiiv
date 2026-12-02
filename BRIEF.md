@@ -1,6 +1,6 @@
 # beehiiv knowledge brief
 
-Last substantively audited: 30 November 2026. This is the starting point for Eugene's Growth PM hiring project. GitHub is the shared source of truth for Claude and Codex. Read the [audit](knowledge/audit/README.md) alongside this brief. The [coverage record](knowledge/audit/COVERAGE.md) distinguishes indexed sources from material actually read or visually inspected. The previous brief is preserved [here](archive/old-summaries/BRIEF-20261127-pre-audit.md).
+Last substantively audited: 30 November 2026. Case work from 1 and 2 December 2026 is summed up in the section on solving the case below. This is the starting point for Eugene's Growth PM hiring project. GitHub is the shared source of truth for Claude and Codex. Read the [audit](knowledge/audit/README.md) alongside this brief. The [coverage record](knowledge/audit/COVERAGE.md) distinguishes indexed sources from material actually read or visually inspected. The previous brief is preserved [here](archive/old-summaries/BRIEF-20261127-pre-audit.md).
 
 The captured-content pass covers all 1,899 original Markdown files, all 3,419 saved images and the four-page case PDF. Targeted repeat reviews challenged contradictions and decision implications. This does not mean three complete rereads, independent verification of every assertion or review of every linked video. Machine-payload and legibility limits are recorded in coverage. Confidence: high from the per-file review receipts.
 
@@ -100,10 +100,20 @@ The Five Whys must stop when evidence runs out. For every proposed explanation, 
 
 The priorities are the current authenticated first-post journey, actual publish-error behavior, device continuity, and trial-state differences. Internal questions include the case period, event definitions, intersection counts, pay-before-publish behavior, feature-exposure denominators, survey design, and repeat-use relationships. These are listed in [open questions](case/open-questions.md) and the [research backlog](knowledge/audit/NEXT.md).
 
+## Solving the case: where we stand (1 and 2 December 2026)
+
+**The metric.** The share of new publication owners who publish a non-test post within 14 days of signup, read by segment, about 16% today. Secondaries are days to first post and a second post within 30 days. Guardrails are onboarding completion, spam reports and paused accounts, and revenue and paid share at day 30 and day 90. Digital products are out of scope, as an assumption. Source: [metric](case/metric.md).
+
+**Segments, chosen by value at stake.** Migrators hold about $9,700 a month per weekly cohort, from 360 people who started a post and stopped. Beginners hold about $3,700 and experienced writers about $3,500. Newsletter is the focus. Podcast stays on the field only through creators moving an existing show. An earlier lean toward podcast as a focus was wrong. Sources: [playing field](case/playing-field.md), [value per publisher](case/value-per-publisher.md).
+
+**Money against the metric.** Migrators are 15% of signups and bring 70% of new monthly revenue, $29,500 of $42,358. Beginners have more than four times as many stalled posts, so they move the share metric most. Source: [segment trade-offs](case/segment-tradeoffs.md).
+
+**The two safe bets.** One free first send to a migrator's full list, and help with the podcast redirect. The redirect at the old host blocks a mover's first new episode from reaching existing listeners; an earlier claim that it does not block publishing was wrong. With 25% of exposed people blocked, together they lift the overall publish rate from 19.0% to about 20.1% and add about $3,600 a month per weekly cohort. Confidence: low, one guessed input. Source: [safe-bet sizing](case/safe-bets-sizing.md).
+
+**Onboarding is multi-product.** The live screen lets one person pick newsletter, podcast, community and digital products at once, and asks list size for an existing newsletter. The case flattens this into one product and one intent per user. Source: [onboarding screens](archive/raw/product/onboarding-what-are-you-building-20261201/README.md).
+
 ## Bottom line
 
-beehiiv's hiring case connects first publishing with paid conversion, but its illustrative data does not identify the causal mechanism. The completed captured-content pass strengthens the evidence base while preserving its limits. The research is broad; the project should be focused, and every important conclusion should remain distinguishable from its assumptions.
+beehiiv's hiring case connects first publishing with paid conversion, but its illustrative data does not identify the causal mechanism. The completed captured-content pass strengthens the evidence base while preserving its limits, and the creator calculator makes documented plan and fee rules testable.
 
-The creator calculator now makes documented plan and fee rules testable while preserving undisclosed advertising economics.
-
-The [playing field](case/playing-field.md) chooses segments by value at stake: migrators (about $9,700 a month per weekly cohort, from 360 stuck people), then beginners and experienced writers (about $3,700 and $3,500), with podcast as a smaller strategic bet. Each segment has a different weak step. The MCP, template and AI multipliers are mostly self-selection. The two safe bets, one free first send to a migrator's full list and the podcast redirect, lift the overall publish rate from 19.0% to about 20.1% and add about $3,600 a month per weekly cohort, if a quarter of the exposed people are stopped by each block. Migrators bring 70% of new monthly revenue from 15% of signups, so the core segment choice trades money against the share metric ([trade-offs](case/segment-tradeoffs.md)), when built step by step from case rates ([sizing](case/safe-bets-sizing.md)).
+The case work now has a settled metric: the share of new publication owners publishing a non-test post within 14 days, by segment, about 16% today. Migrators bring 70% of new monthly revenue from 15% of signups, while beginners move the share metric most, and newsletter is the focus. The two safe bets, one free first send to a migrator's full list and help with the podcast redirect, lift the overall rate from 19.0% to about 20.1% and add about $3,600 a month per weekly cohort on one guessed input.

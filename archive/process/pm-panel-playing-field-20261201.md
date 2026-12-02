@@ -1,5 +1,7 @@
 # PM panel on the playing field, 1 December 2026
 
+> Outdated in parts, noted 2 December 2026. This is the raw panel record and is kept as it was. Its values per extra publisher (for example about $43 for migrators) used a simpler method and are superseded by [value per publisher](../../case/value-per-publisher.md) (about $27). Any lean toward podcast as a focus is superseded: newsletter is the focus ([playing field](../../case/playing-field.md)).
+
 Process note. Five independent subagents read the same fact pack (case PDF numbers, the trial cap check, product facts, leadership notes, Eugene's settled metric). Each had one lens. They first answered with experiments, then Eugene narrowed the scope to the playing field only, and each answered again. These are simulated lenses, not interviews. The synthesis is in [case/playing-field.md](../../case/playing-field.md).
 
 ## Revenue-first growth PM

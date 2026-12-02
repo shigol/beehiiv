@@ -15,10 +15,11 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [insights.md](case/insights.md): the insight bank. It has ten evidence-qualified themes, with challenges and next tests.
 - [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth. It is quoted and linked to the themes.
 - [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea (AI drafting, templates, the Free plan, migrators, less friction, web-only publishing, mobile), with evidence and what would settle each argument.
-- [playing-field.md](case/playing-field.md): the playing field before choosing experiments. Segments chosen by value at stake, each segment's own funnel and weakest step, then the levers that fit that step. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md).
+- [metric.md](case/metric.md): our point of view on the metric, settled 1 December 2026. The primary metric, secondaries, guardrails, scope and risks.
+- [playing-field.md](case/playing-field.md): the playing field before choosing experiments. Segments chosen by value at stake, each segment's own funnel and weakest step, then the levers that fit that step. Newsletter is the focus; podcast only through movers. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md), outdated in parts.
 - [value-per-publisher.md](case/value-per-publisher.md): step by step, why about 4 times as many beginners as migrators start a post and never publish it, why publishers are estimated to pay 4.68 times as often, and why one more migrator publishing is worth about $27 a month against $2.40 for a beginner, with what we have, assume and want to learn at each step.
 - [segment-tradeoffs.md](case/segment-tradeoffs.md): where the money comes from by segment and product, the biggest opportunities, and the top three trade-offs between each pair of segments.
-- [safe-bets-sizing.md](case/safe-bets-sizing.md): low, likely and high sizing of one free first send to a migrator's full list and the podcast redirect, with every guess labelled. Script: [safe_bets_sizing.py](case/data/safe_bets_sizing.py).
+- [safe-bets-sizing.md](case/safe-bets-sizing.md): the final sizing of one free first send to a migrator's full list and the podcast redirect, one method for both, with every guess labelled. Earlier versions are in the Git history. Script: [safe_bets_sizing.py](case/data/safe_bets_sizing.py).
 - [open-questions.md](case/open-questions.md): prioritized questions about definitions, current behavior, eligibility and experiments.
 
 ## knowledge/ (each area's README is the main file, and the rest is detail)

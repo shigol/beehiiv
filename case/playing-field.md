@@ -1,6 +1,6 @@
 # The playing field: segments, their funnels, then levers
 
-Revised 1 December 2026 after Eugene's challenge. The first version chose segments partly by whether a test could read them. That was the wrong order. This version works in three steps:
+Revised 1 December 2026 after Eugene's challenge. Corrected 2 December 2026: the podcast redirect does block a mover's first new episode, and newsletter is the focus. The first version chose segments partly by whether a test could read them. That was the wrong order. This version works in three steps:
 
 1. Choose segments by value at stake and strategy.
 2. Read each chosen segment's own funnel and find its weakest step.
@@ -8,7 +8,7 @@ Revised 1 December 2026 after Eugene's challenge. The first version chose segmen
 
 Testability decides how we learn in each segment, not which segments we play in.
 
-Numbers come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2, which the case calls "directionally representative". Derived numbers are our arithmetic. The five-lens panel behind this page is in [the panel notes](../archive/process/pm-panel-playing-field-20261201.md). Already settled: the metric, and digital products out of scope.
+Numbers come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 2, which the case calls "directionally representative". Derived numbers are our arithmetic. The five-lens panel behind this page is in [the panel notes](../archive/process/pm-panel-playing-field-20261201.md). Already settled: [the metric](metric.md), and digital products out of scope.
 
 ## Step 1. Choose segments by value at stake
 
@@ -30,7 +30,7 @@ The value column is a model and an upper bound. Publishing may cause less paymen
 - **Migrators, first.** The most value at stake, about $9,700 a month per weekly cohort, from only 360 people. One extra migrator publisher is worth about 11 times a beginner on this model. Strategically they are the Substack and Mailchimp switching story Tyler tells, and he called 20 Mailchimp movers himself in February 2026 ([founder views](../knowledge/founder/VIEWS.md)).
 - **Beginners, second.** About $3,700 at stake, and by far the most people: 1,562 stuck a week. They are the segment that moves the share metric. Strategically they fit Tyler's view that "every founder, creator, and media operator should have a newsletter".
 - **Experienced writers, third.** About $3,500 at stake, nearly the same as beginners, from a quarter of the people. Each publisher is worth about 3.5 times a beginner.
-- **Podcast, a smaller strategic bet.** About $2,200 at stake, but the value per publisher (about $11) is higher than for a newsletter (about $9). Podcast is part of where beehiiv is expanding. Keep it on the field as a smaller bet.
+- **Podcast, only as a smaller bet through movers.** About $2,200 at stake. The value per publisher (about $11) is a little higher than for a newsletter (about $9), but newsletter brings 81% of new revenue ([segment trade-offs](segment-tradeoffs.md)). So the focus is newsletter. Podcast stays on the field only for creators moving an existing show, who look like newsletter migrators. An earlier draft leaned toward podcast as a focus. That was wrong.
 - **Off:** business (about $700) and exploring (about $140).
 
 Why it matters: value and headcount point at different groups. Migrators hold the money. Beginners hold the share metric. Both stay on the field, read separately.
@@ -93,7 +93,7 @@ What each funnel says:
 | Lever | Real or self-selection | Note |
 |---|---|---|
 | Show setup before the first episode | Likely real | Half of podcast signups never finish onboarding. |
-| Moving an existing show: feed import, then a redirect at the old host | Real pain | The redirect decides whether listeners follow. It does not block publishing an episode, but fear of losing listeners may stall the move. Hypothesis, low confidence. |
+| Moving an existing show: feed import, then a redirect at the old host | Real block | Until the redirect at the old host is live, listening apps follow the old feed, so a first new episode on beehiiv does not reach existing listeners. The help center says to finish the import before setting the redirect ([import guide](../knowledge/product/articles/39460221594647-importing-your-podcast-to-beehiiv.md)). An earlier version of this page said the redirect does not block publishing. That was wrong. How many movers stall here is unknown. |
 
 How we learn about podcast: with 900 signups a week, small changes cannot be read in a normal test. Use bigger changes and qualitative reads, such as interviews with podcasters who stalled in onboarding and session recordings.
 
@@ -129,4 +129,4 @@ Onboarding on 1 December 2026 asks "What are you building?" and says "Pick every
 
 ## Bottom line
 
-Segments are chosen by value at stake. Migrators hold about $9,700 a month per weekly cohort, against about $3,700 for beginners and $3,500 for experienced writers, with podcast as a smaller strategic bet at about $2,200. Each segment's own funnel points to a different weak step: migrators stall only at the final publish, beginners lose more ground at every step toward sending, experienced writers slip at the test and publish, and podcast loses half its signups in onboarding. Levers are matched to those steps. The MCP, template and AI multipliers are mostly self-selection. The case numbers show at least 95 migrators sending above the 2,500 cap without paying, which must be explained before the cap leads. The live onboarding lets users pick several products, so the case's one-product split is a simplification, and creators who already run both a newsletter and a podcast can be spotted at signup. Onboarding also asks list size, so anyone answering 5-25k or more will certainly hit the cap, while the 1-5k bucket hides who will.
+Segments are chosen by value at stake. Migrators hold about $9,700 a month per weekly cohort, against about $3,700 for beginners and $3,500 for experienced writers. Newsletter is the focus. Podcast, at about $2,200, stays on the field only through creators moving an existing show, whose first new episode is blocked until the redirect at the old host is live. Each segment's own funnel points to a different weak step: migrators stall only at the final publish, beginners lose more ground at every step toward sending, experienced writers slip at the test and publish, and podcast loses half its signups in onboarding. The MCP, template and AI multipliers are mostly self-selection. The case numbers show at least 95 migrators sending above the 2,500 cap without paying, which must be explained before the cap leads. The live onboarding lets users pick several products and asks list size, so the case's one-product split is a simplification, anyone answering 5-25k or more will certainly hit the cap, and the 1-5k bucket hides who will.

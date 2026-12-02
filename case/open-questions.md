@@ -1,6 +1,6 @@
 # Questions that could change the case
 
-Updated 30 November 2026. Ask the few questions that change eligibility, prioritization or experiment design; do not bring an exhaustive interrogation to the panel. Public research cannot answer internal telemetry questions.
+Updated 30 November 2026, with answered items marked on 2 December 2026. The sharpest current questions, from the segment work of 1 December, are in the [playing field](playing-field.md#questions-that-change-the-field). Ask the few questions that change eligibility, prioritization or experiment design; do not bring an exhaustive interrogation to the panel. Public research cannot answer internal telemetry questions.
 
 ## Highest priority: definitions before diagnosis
 
@@ -21,6 +21,12 @@ Updated 30 November 2026. Ask the few questions that change eligibility, priorit
 | Migration | Import eligibility/errors, field preservation, safe sending, eventual versus accelerated conversion |
 | Revenue impact | Segment-level payment and publication cross-tab; pay-before-publish; retained paid outcomes and marginal costs |
 
+## Answered or narrowed since 30 November
+
+- **Trial entitlements and the subscriber cap.** Answered on 1 December 2026: the 14-day trial runs on the Free plan with its 2,500 subscriber cap, and an import over the cap is held in full until the user pays ([trial cap check](../knowledge/product/subscriber-limit-on-trial.md)). Still open: how many migrator imports are held today.
+- **How segments are assigned.** Narrowed on 1 December 2026: live onboarding asks "What are you building?" and lets one person pick several products, then asks list size, downloads or revenue ([screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md)). Still open: how the case gave each user one product and one intent.
+- **Podcast moves.** Answered from the help center: a mover's first new episode reaches existing listeners only after the redirect at the old host ([safe-bet sizing](safe-bets-sizing.md)). Still open: how many podcast signups are moving a show.
+
 ## What we can investigate directly
 
 - A [November 30 observation](../knowledge/product/onboarding/live-account-observation-20261130.md) now covers a live dashboard, automation entitlement banner, post list and existing draft overview. It was an existing account with a prior publication and trial, not clean first signup. The loaded editor and publish error were not observed.
@@ -31,4 +37,4 @@ Updated 30 November 2026. Ask the few questions that change eligibility, priorit
 
 ## Bottom line
 
-Define the population and outcome, establish the real failing task, and check what already exists. Then request the smallest additional data cut that could change the chosen experiment.
+Define the population and outcome, establish the real failing task, and check what already exists. Then request the smallest additional data cut that could change the chosen experiment. Since 30 November, the trial cap and the multi-product onboarding have been checked live, so the open questions now centre on held imports, how the case assigned one segment per user, and how many podcast signups are moving a show.

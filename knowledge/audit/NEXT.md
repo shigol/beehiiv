@@ -1,6 +1,6 @@
 # Next research that can improve our judgment
 
-Updated 30 November 2026. This is an ordered backlog, not a claim that the work below is complete. The immediate objective remains a dependable knowledge base. The earlier project scope defers choosing experiments and building the hiring prototype until the knowledge phase is ready.
+Updated 30 November 2026. Status note, 2 December 2026: the knowledge phase is over. Eugene started solving the case on 1 December 2026, with the [metric](../../case/metric.md), the [playing field](../../case/playing-field.md) and the [safe-bet sizing](../../case/safe-bets-sizing.md). Use this page as the evidence backlog, not as the project plan. The trial-state question below was partly answered by the [trial cap check](../product/subscriber-limit-on-trial.md). This is an ordered backlog, not a claim that the work below is complete.
 
 ## Work added and executed in this audit
 
@@ -51,6 +51,6 @@ The eventual deliverable should follow the actual assignment: three experiments 
 
 ## Bottom line
 
-The captured text and image pass is complete with documented limits. The largest remaining evidence gaps concern firsthand task behavior and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.
+The captured text and image pass is complete with documented limits, and the project moved from knowledge to solving the case on 1 December 2026. The largest remaining evidence gaps concern firsthand task behavior and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.
 
 The completed pricing and fee calculator adds tested scenario arithmetic; actual invoice reconciliation remains a distinct evidence step.
