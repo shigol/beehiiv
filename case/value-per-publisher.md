@@ -99,12 +99,16 @@ k = 4.68 in every group. Rows 1 to 4 and row 13 come from case table 1. The rest
 | 12. Gap in share who pay (row 8 minus row 7) | 4.9 points | 10.5 points | 22.8 points | 3.9 points | 1.5 points | |
 | 13. Paying account, a month | $49 | $82 | $118 | $135 | $45 | |
 | 14. One more publisher is worth, a month (row 12 × row 13) | **$2.40** | **$8.60** | **$26.90** | **$5.20** | **$0.70** | |
+| 15. Created a post (case table 1) | 2,302 | 758 | 1,050 | 200 | 260 | 4,570 |
+| 16. Started a post and never published it (row 15 minus row 2) | 1,562 | 408 | 360 | 130 | 210 | 2,670 |
+| 17. Money at stake if all of them published, a month (row 16 × row 14) | about $3,700 | about $3,500 | about $9,700 | about $700 | about $140 | **about $17,700** |
 
 How to read it:
 
 - **Two rules fix k.** Row 11 must match the paid count of each group from case table 1. The total of row 9 must match the 297 publishers who paid from case table 3. Only k = 4.68 meets both rules at once. With k = 4 the total of row 9 would be 283, and with k = 5 it would be 303.
 - **The bold totals are the check.** Row 9 adds up to 297 and row 10 to 150. Those are exactly the case's numbers for publishers and non-publishers who paid.
 - **Row 14 is the answer.** One more migrator publishing is worth about $27 a month. One more beginner is worth about $2.40, so a migrator is worth about 11 beginners.
+- **Row 17 puts value and reach together.** It is an upper bound for each group, not a forecast. Migrators hold the most, about $9,700 a month. Beginners and experienced writers hold about the same, $3,700 and $3,500, but beginners need almost four times as many people to get there.
 
 ## A simpler check
 
