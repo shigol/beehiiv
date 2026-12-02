@@ -1,6 +1,6 @@
 # Can a writer do the whole move through beehiiv's MCP?
 
-Checked on 2 December 2026. The MCP connection means using beehiiv through an AI assistant. We checked each of the 14 migrator steps ([migrator journey](../../case/migrator-journey.md)) against two sources. The first is the full tool list of the beehiiv MCP connected to this project on that day. The second is beehiiv's help article [What you can do with the beehiiv MCP](https://www.beehiiv.com/support/article/41262491804439-what-you-can-do-with-the-beehiiv-mcp) (updated 4 October 2026).
+Checked on 2 December 2026. The MCP connection means using beehiiv through an AI assistant. We checked each of the 15 migrator steps ([migrator journey](../../case/migrator-journey.md)) against two sources. The first is the full tool list of the beehiiv MCP connected to this project on that day. The second is beehiiv's help article [What you can do with the beehiiv MCP](https://www.beehiiv.com/support/article/41262491804439-what-you-can-do-with-the-beehiiv-mcp) (updated 4 October 2026).
 
 ## Short answer
 
@@ -24,11 +24,12 @@ Why it matters: an "AI does your move" idea cannot be built on today's MCP. The 
 | 9 Bring paying readers | No | No Stripe copy tool. Pausing old billing happens on the old platform |
 | 10 Bring the podcast | No | Shows and episodes can be created one by one. There is no feed import. The show's `redirect_uri` is for moving a show away from beehiiv |
 | 11 Switch the web address | No | No domain tool. Site redirects exist, but only within the publication's own domain |
-| 12 Send the first post | Yes, on paid plans | `schedule_post` (at least 10 minutes ahead) and test sends. Free is read-only, Lite drafts only, Pro and Enterprise send |
-| 13 Close the old account | Not a beehiiv action | Happens on the old platform |
+| 12 Bring sponsors | No | The help article says direct sponsorship data is read-only through the MCP |
+| 13 Send the first post | Yes, on paid plans | `schedule_post` (at least 10 minutes ahead) and test sends. Free is read-only, Lite drafts only, Pro and Enterprise send |
+| 14 Close the old account | Not a beehiiv action | Happens on the old platform |
 
 The help article lists one more limit: the MCP on the Free plan is read-only. The [trial article](https://www.beehiiv.com/support/article/22101553752471-whats-included-in-a-beehiiv-free-trial) lists "AI scheduling and sending (MCP)" as a trial feature that turns off after the trial unless the writer upgrades.
 
 ## Bottom line
 
-Today's beehiiv MCP covers the set-up around a move but not the move. Of the 14 migrator steps, it fully helps with two (sign-up forms and the first send) and partly with two (the look and paid tiers). It has no tool for the three imports, the domain, sign-up or paying. The steps writers fear most, moving paying readers and switching the domain, are all outside it.
+Today's beehiiv MCP covers the set-up around a move but not the move. Of the 15 migrator steps, it fully helps with two (sign-up forms and the first send) and partly with two (the look and paid tiers). It has no tool for the three imports, the domain, sign-up or paying. The steps writers fear most, moving paying readers and switching the domain, are all outside it.
