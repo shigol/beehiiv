@@ -104,13 +104,13 @@ Why it matters: the best fit is the self-serve migrator from an email tool, or a
 
 ## Migrator personas and how they score
 
-Drafted 2 December 2026 for Eugene's story: not every migrator is an equal fit, so score the main types and pick one to focus on. Scores are our judgement from the table above, not case data.
+Drafted 2 December 2026 for Eugene's story: not every migrator is an equal fit, so score the main types and pick one to focus on. Scores are our judgement from the table above, not case data. Personas carry no made-up list sizes. The only lines that matter are real ones: the 2,500 trial cap, Kit's free 10,000, and the point where Substack's 10% passes the beehiiv plan price.
 
-| Criterion | Mailchimp mover, 5k to 25k free list | Paid Substack writer, 5k list, $1k to $5k a month paid | Free Substack writer, 2k list | Kit creator, 6k list | Big name, like Lenny |
+| Criterion | Mailchimp mover, free list | Paid Substack writer | Free Substack writer | Kit creator | Big name, like Lenny |
 |---|---|---|---|---|---|
 | 1. What they lose by leaving (reader network) | Nothing | Some | A lot | Nothing | A lot |
-| 2. Money gained by moving | Lower bill | The 10% fee, above about $950 a month | A new bill | A new bill, Kit is free under 10k | The fee, hundreds of thousands a year |
-| 3. Will the trial hold their import? (cap 2,500) | Certainly, and onboarding already knows from the size answer | Yes | No | Yes | Handled by sales |
+| 2. Money gained by moving | Lower bill | The 10% fee, once it is bigger than the beehiiv plan | A new bill | A new bill while Kit is free (under 10,000) | The fee, hundreds of thousands a year |
+| 3. Will the trial hold their import? (cap 2,500) | If over 2,500, and onboarding already knows from the size answer | If over 2,500 | If over 2,500 | If over 2,500 | Handled by sales |
 | 4. Paid readers to move | No | Yes, a 30-step Stripe move | No | Sometimes, and Kit Stripe Express readers cannot move | Yes |
 | 5. Who does the move | Alone | Alone | Alone | Alone | beehiiv's team |
 | 6. What beehiiv's tools add | A lot: growth tools, ads, AI | A lot | Some | Some | Little, he has a team |
