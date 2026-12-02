@@ -37,15 +37,16 @@ High confidence means a documented rule or recorded observation, not proof of pr
 15. **The free trial runs on the Free plan, so the 2,500 subscriber cap applies during it.** On 1 December 2026 Eugene's trial account showed "Free Plan, 2,500 subs" under "You are currently on a free trial of Pro features". The cap is enforced at import, not at sending, and an over-limit import is held whole until the user pays. The trial help article's list of trial limits does not mention subscribers. This matters because a migrator with the case's median 4,800 readers gets none of them in during the trial without paying or cutting the list. [Details](subscriber-limit-on-trial.md), [import guide](https://www.beehiiv.com/support/article/4412705350679). Confidence: high for the rule, not observed at the over-limit screen.
 
 ## Contradictions and unknowns
+16. **beehiiv's MCP connection (using beehiiv through an AI assistant) cannot do a migration.** On 2 December 2026 its tool list had no tool to import posts, readers or paying readers, and none for the domain, signing up or paying. It helps with forms, the welcome email, part of the look, tier names and the first send. This matters because an "AI moves you over" idea would need new import tools first. [Details](migration-through-mcp.md). Confidence: high for today's tool list.
 
 The [audit](../audit/product-audit.md) records unresolved conflicts about scheduling timezones, paused-subscriber eligibility, community permissions, badge notifications, survey edits and metric formulas. Do not silently resolve these in favor of a project idea. We still need a relevant pre-first-post state, a loaded current post editor, the exact empty-audience error and the case's event definitions. Embedded videos have not been reviewed in this product audit.
 
 ## Deep files
 
 - [Article index](article-notes.md), [individual notes](articles/) and [section summaries](sections/).
-- [Observed signup](onboarding/desktop-walkthrough.md), [existing-account observation](onboarding/live-account-observation-20261130.md) and [the subscriber limit during the trial](subscriber-limit-on-trial.md).
+- [Observed signup](onboarding/desktop-walkthrough.md), [existing-account observation](onboarding/live-account-observation-20261130.md) [the subscriber limit during the trial](subscriber-limit-on-trial.md) and [what the MCP can and cannot do in a migration](migration-through-mcp.md).
 - [Archived source material](../../archive/raw/product/) and [November 30 primary-source memo](../../archive/raw/audit/product-check-20261130.md).
 
 ## Bottom line
 
-Empty email audiences and the gap between scheduled and completed publication are credible failure modes worth measuring. The trial keeps the Free cap of 2,500 subscribers, and an import over it is held whole, so a migrator with 4,800 readers cannot bring them in during the trial without paying. The evidence does not support five mandatory screens or a total absence of writing direction. A strong project should explain a specific recoverable failure, preserve trust and measure repeat publisher value.
+Empty email audiences and the gap between scheduled and completed publication are credible failure modes worth measuring. The trial keeps the Free cap of 2,500 subscribers, and an import over it is held whole, so a migrator with 4,800 readers cannot bring them in during the trial without paying. beehiiv's MCP connection has no tool for the imports or the domain, so it cannot do a move. The evidence does not support five mandatory screens or a total absence of writing direction. A strong project should explain a specific recoverable failure, preserve trust and measure repeat publisher value.
