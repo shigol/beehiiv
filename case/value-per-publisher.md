@@ -6,9 +6,12 @@ Written 2 December 2026, rewritten the same day to be simpler. Numbers come from
 
 1. **The goal.** Choose which segment to invest in.
 2. **What that needs.** How much more often publishers pay than non-publishers inside each segment.
-3. **What the case gives.** 8.4x, but only for all users mixed together. Publishers are 36% migrators, while non-publishers are 10% migrators, and migrators pay most either way. So 8.4x mixes the effect of publishing with who publishes.
-4. **What we did.** Using only the case's own numbers, we found the gap inside each segment that reproduces the case's 297 paying publishers: about 4.7x. About 2.2x would appear from who publishes alone.
-5. **What it tells us.** Publishing is a strong signal but not the whole cause. One more migrator publishing is worth roughly 6 to 11 beginners. To confirm it, we ask beehiiv for paid rates by publishing status within each segment.
+3. **What the case gives.** 8.4x, but only for all users mixed together. That mixes two things.
+   - **Who is in each pile.** Migrators are 36% of publishers (690 of 1,900) but only 10% of non-publishers (810 of 8,100).
+   - **Migrators pay far more anyway.** 16.7% of migrators pay, against 2.0% of beginners (case table 1).
+   - **So the publisher pile pays more partly because it holds more migrators.** Even if publishing changed nothing, publishers would pay 7.9% against 3.7% for non-publishers, which is about 2.2x.
+4. **What we did.** Using only the case's numbers, plus one assumption, we found the gap inside each segment. **The assumption:** the gap is the same in every segment, because the case gives only one total to match. The gap that reproduces the case's 297 paying publishers is about 4.7x.
+5. **What it tells us.** Publishing is a strong signal, but part of the 8.4x is who publishes. One more migrator publishing is worth roughly 6 to 11 beginners. To confirm it, and to drop the assumption, we ask beehiiv for paid rates by publishing status within each segment.
 
 ## The question
 
