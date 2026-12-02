@@ -83,6 +83,25 @@ What the good stories have in common: a person helped. A Kit mover got an onboar
 - **A data lens.** Most "felt" columns rest on fewer than 50 public stories, chosen by the people who wrote them. The ranking of pains is a judgement, not a measurement.
 - **A designer's lens.** beehiiv already asks list size at signup. Anyone answering 5-25k or more will certainly hit the cap, so the shock at step 5 is predictable on day one and could be handled before they upload anything ([playing field](playing-field.md)).
 
+## Which migrators beehiiv fits best
+
+Eugene's hypothesis, 2 December 2026: beehiiv fits smaller migrators better than big names like Lenny ([Lenny on beehiiv](lenny-on-beehiiv.md)). Smaller ones get little growth from the old platform, they have no team to do the move, and beehiiv's tools help them more. Our read: mostly right, with one split by where they come from.
+
+| Where they come from | What they lose | What they gain | Fit |
+|---|---|---|---|
+| Mailchimp or another email tool | No reader network to lose | Usually a lower bill. Tyler's early pitch was $99 on beehiiv against $800 or more on Mailchimp ([founder views](../knowledge/founder/VIEWS.md)). Plus growth tools, the Ad Network and AI | **Strong.** This was the "massive influx" Tyler saw in February 2026 |
+| Kit, above 10,000 subscribers | No reader network to lose | A lower bill at scale: $399 against $679 at 100,000 by beehiiv's table ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)) | **Good** |
+| Kit, under 10,000 subscribers | Kit's free plan | Tools, but a new bill: about $95 a month at 5,000 on Lite, billed yearly | **Weak.** Price turns against beehiiv |
+| Substack, with paid readers | Some of Substack's network | The 10% fee. At 5,000 subscribers, Lite costs about $95 a month billed yearly, so beehiiv pays off once paid revenue passes about $950 a month | **Good above that line** |
+| Substack, free newsletter | Substack's network, which Substack says brings more than half of new subscribers on the platform | Tools, but a new bill where Substack was free | **Weak** |
+
+Two cautions:
+
+- **Ads help, but only a little at this size.** The pricing page shows "Avg. $39/mo" from ads next to Lite. A 4,800 list earns tens of dollars a month, enough to cover part of the plan, not to change a life ([Ad Network notes](segment-strategic-value.md)).
+- **beehiiv's own trial works against its best match.** The migrators it fits best are exactly the ones above 2,500 subscribers whose import is held during the trial (see the most painful moments above).
+
+Why it matters: the best fit is the self-serve migrator from an email tool, or a paid Substack writer past the break-even line. Their problem is the move, not the decision. That is where a product change can help. Confidence: medium. The case does not say which platforms its migrators come from, so ask beehiiv.
+
 ## What to ask beehiiv
 
 1. Does an imported archive count as a first non-test post in the case?
@@ -90,7 +109,8 @@ What the good stories have in common: a person helped. A Kit mover got an onboar
 3. How do 95 or more migrators send above the cap without paying?
 4. The exit survey split by segment.
 5. How many new migrators hit an account review before or at the first send?
+6. Which platform each migrator comes from, and whether they charge readers.
 
 ## Bottom line
 
-Migrators lose 300 a week before finishing onboarding and 360 a week who start a post but never publish it, while they write faster than anyone, with a median of 3 days to the first post. The worst moments are the held import (the trial's 2,500 cap against a median list of 4,800), a trial that withholds paid subscriptions, the custom domain and external test sends, and the first big send, when automated reviews can pause sending. beehiiv's own migrate page names the fears as losing readers, search traffic, paid readers and the domain, and promises "your audience is live" after import, which the trial cannot deliver above 2,500. The case data partly fits: at least 95 migrators sent above the cap without paying, and the case does not say whether imported archives count as published posts.
+Migrators lose 300 a week before finishing onboarding and 360 a week who start a post but never publish it, while they write faster than anyone, with a median of 3 days to the first post. The worst moments are the held import (the trial's 2,500 cap against a median list of 4,800), a trial that withholds paid subscriptions, the custom domain and external test sends, and the first big send, when automated reviews can pause sending. beehiiv's own migrate page names the fears as losing readers, search traffic, paid readers and the domain, and promises "your audience is live" after import, which the trial cannot deliver above 2,500. The case data partly fits: at least 95 migrators sent above the cap without paying, and the case does not say whether imported archives count as published posts. beehiiv fits best the migrators leaving an email tool such as Mailchimp, and paid Substack writers past about $950 a month in paid revenue. For them the move, not the decision, is the hard part.
