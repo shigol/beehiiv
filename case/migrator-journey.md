@@ -118,6 +118,33 @@ Drafted 2 December 2026 for Eugene's story: not every migrator is an equal fit, 
 
 Suggested focus: the Mailchimp mover. They lose nothing by leaving, gain a lower bill and new tools, and every one of them above 2,500 meets the held import alone. Onboarding already asks their list size, so beehiiv can see them coming. The paid Substack writer is the second choice: higher value, but a harder move. Confidence: medium. The case does not say which platforms its migrators come from.
 
+## A simpler cut for the case, revised the same day
+
+Eugene asked whether the persona scorecard above is overdoing it. On a second pass, yes, for the main story. Three reasons:
+
+1. **Most of its criteria are about the decision to move, not the move.** Network loss, money gained and what the tools add decide whether someone signs up. Everyone in the case's funnel has already signed up. The metric is about what blocks them after that.
+2. **It rests on data the case does not have.** The case does not say which platform each migrator comes from, so every score is a guess.
+3. **It does not lead to experiments.** Knowing that a Kit creator is a medium fit does not tell us what to change in the product.
+
+The cut that does lead to experiments uses two things beehiiv can see on day one:
+
+| | Free newsletter | Paid newsletter |
+|---|---|---|
+| **List under 2,500** | The easy case. Nothing in the trial blocks them | The trial has no paid subscriptions, so they cannot set up paid tiers or move paid readers without paying |
+| **List over 2,500** | The import is held whole until they pay. The median migrator, at 4,800, is here | Both blocks at once |
+
+beehiiv already asks list size in onboarding. Whether someone has paid readers is not asked today, but could be. Both rows meet the third pain, the first big send, whatever their cell.
+
+Suggested story for the next stage:
+
+1. **Why migrators.** Already made: the most value at stake.
+2. **One line on fit.** beehiiv wins easily with movers from email tools and with paid Substack writers. Big names like Lenny decide on growth, not on the move. Lenny can be a 30-second example or a backup slide.
+3. **Their journey and the three worst moments,** tied to the case funnel: 300 lost before finishing onboarding, 360 who start a post and never publish it.
+4. **The two-by-two above,** to show who meets which block.
+5. **Experiments, one per worst moment,** from a safe bet to a big swing.
+
+The persona scorecard stays above as backup, in case the panel asks who beehiiv should go after.
+
 ## What to ask beehiiv
 
 1. Does an imported archive count as a first non-test post in the case?
