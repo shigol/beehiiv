@@ -33,7 +33,7 @@ We rank segments by value at stake: the money that would follow if the people wh
 
 | Rank | Segment | People who started a post and stopped, a week | Value of one extra publisher | Monthly value at stake | Sized safe bet |
 |---|---|---:|---:|---:|---|
-| 1 | Migrators, newsletter and podcast | 360 newsletter, plus podcast movers | about $27 | about $9,700 for newsletter, plus about $2,200 for all of podcast | Free first send: about 67 publishers, $2,300 a month. Podcast redirect: about 40 publishers, $1,300 a month |
+| 1 | Migrators, newsletter and podcast | 360 newsletter, plus podcast movers | about $27 | about $9,700 for newsletter, plus about $2,200 for all of podcast | Free first send: about 67 publishers, $1,800 a month. Podcast redirect: about 40 publishers, $1,000 a month |
 | 2 | Experienced writers | 408 | about $8.60 | about $3,500 | None sized yet |
 | 3 | Beginners | 1,562 | about $2.40 | about $3,700 | None sized yet |
 
@@ -49,7 +49,7 @@ The ranking puts migrators first for money, but beginners first for the case's m
 
 1. **Money against the metric.** One extra migrator publisher is worth about $27 a month, and one beginner about $2.40. But beginners have 1,562 stalled posts a week against 360. The same relative lift moves the share metric about four times more with beginners. The case scores the share metric. The panel will also ask about money.
 2. **Plumbing against motivation.** Migrators stall on mechanics: the held import, sending pauses on the first big send, moving paid readers, and the podcast redirect. That is engineering work across billing, imports and deliverability. Beginners stall on belief and content: "don't know what to write" (31%) and "too few subscribers" (24%) ([case page 3](Growth_PM_Case_study.pdf)). That is design, lifecycle email and possibly AI. One team cannot do both well in one quarter.
-3. **Revenue risk against quality risk.** Migrator levers touch the cap, which likely sells plans. The free first send loses money if more than 19 of today's 250 paying migrators send once and leave ([sizing](safe-bets-sizing.md)). Beginner levers carry almost no revenue risk. Their risk is empty wins: web-only posts to nobody, or a first post to 12 subscribers that is never followed by a second.
+3. **Revenue risk against quality risk.** Migrator levers touch the cap, which likely sells plans. The free first send loses money if more than 15 of today's 250 paying migrators send once and leave ([sizing](safe-bets-sizing.md)). Beginner levers carry almost no revenue risk. Their risk is empty wins: web-only posts to nobody, or a first post to 12 subscribers that is never followed by a second.
 
 ### Migrators against experienced writers
 
@@ -67,7 +67,7 @@ The ranking puts migrators first for money, but beginners first for the case's m
 
 Podcast movers are part of the migrator lane, but they compete for the same team.
 
-1. **A bigger lift on a smaller base.** The redirect lifts podcast publishing from 10.6% to about 15%. The free first send lifts newsletter migrators from 46% to about 50%. In money, about $1,300 against $2,300 a month ([sizing](safe-bets-sizing.md)).
+1. **A bigger lift on a smaller base.** The redirect lifts podcast publishing from 10.6% to about 15%. The free first send lifts newsletter migrators from 46% to about 50%. In money, about $1,000 against $1,800 a month ([sizing](safe-bets-sizing.md)).
 2. **Strategy against the core.** Podcast is where beehiiv is expanding. Newsletter holds 81% of revenue, and Tyler calls beehiiv "a newsletter platform first and foremost" ([founder notes](../knowledge/founder/BELIEFS.md)).
 3. **Learning differently.** With 900 podcast signups a week, small changes cannot be read in a normal test. Podcast needs bigger changes and interviews. Newsletter migrators can be tested in a few weeks. The onboarding size question also lets us target only those over the cap.
 
@@ -81,7 +81,7 @@ Podcast movers are part of the migrator lane, but they compete for the same team
 
 ## 5. Where we land
 
-1. **Lead with migrators, newsletter and podcast, as the money lane.** Both safe bets live here. They add about 1.1 points to the share metric and about $3,600 a month per weekly cohort ([sizing](safe-bets-sizing.md)).
+1. **Lead with migrators, newsletter and podcast, as the money lane.** Both safe bets live here. They add about 1.1 points to the share metric and about $2,800 a month per weekly cohort ([sizing](safe-bets-sizing.md)).
 2. **Experienced writers second.** About the same money at stake as beginners, from a quarter of the people, with fixes at Review that help everyone.
 3. **Beginners are the place for the share metric.** That is where a bigger swing has to work, because they are 53% of signups.
 4. **Multi-channel creators are worth a look.** Someone who answers "I have one" to both newsletter and podcast is visible at signup. Eugene's hypothesis is that they are the most valuable migrators. No case data yet.

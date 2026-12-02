@@ -95,7 +95,8 @@ for name, mover_share, blocked_share in (("low", 1/6, 0.25), ("likely", 1/3, 1/3
 # --- FINAL (1 Dec 2026 17:36 Tbilisi): one method for both bets ---
 # Start from everyone in the segment who does not publish and is exposed to the block.
 # One guess per bet: the share of them stopped by that block. Same guess (25%) for both.
-# After the fix they behave like migrators: 66% publish (690/1050, case table 1), 29% of publishers pay (model).
+# After the fix they behave like migrators: 66% publish (690/1050, case table 1). Each extra publisher adds the model lift
+# in the chance of paying: 29.0% minus 6.2% = 22.8 points (k*x - x for migrators, k = 4.68). Corrected 2 Dec 2026 from 29%.
 print("FINAL")
 exposed = {"migrators over the cap": (810 * 0.5, 118),   # 810 non-publishers, half over 2,500 (median publisher list 4,800)
            "podcast movers": (900/3 * 0.8, 112)}         # 1 in 3 podcast signups move a show, 20% of them publish today
@@ -103,7 +104,7 @@ tot_p = tot_r = 0
 for name, (n, arpu) in exposed.items():
     per10 = n * 0.10 * 0.66
     blocked = 0.25
-    pubs = n * blocked * 0.66; pay = pubs * 0.29; rev = pay * arpu
+    pubs = n * blocked * 0.66; pay = pubs * 0.228; rev = pay * arpu
     tot_p += pubs; tot_r += rev
-    print(f"  {name}: exposed {n:.0f}; each 10% blocked = {per10:.0f} publishers, ${per10*0.29*arpu:,.0f}/mo; at 25%: {pubs:.0f} publishers (+{pubs/100:.2f} pts), {pay:.1f} payers, ${rev:,.0f}/mo")
+    print(f"  {name}: exposed {n:.0f}; each 10% blocked = {per10:.0f} publishers, ${per10*0.228*arpu:,.0f}/mo; at 25%: {pubs:.0f} publishers (+{pubs/100:.2f} pts), {pay:.1f} payers, ${rev:,.0f}/mo")
 print(f"  together: +{tot_p/100:.2f} pts (19.0% -> {19+tot_p/100:.1f}%), ${tot_r:,.0f}/mo per weekly cohort, ${tot_r*624/1e6:.1f}M a year after 52 cohorts")
