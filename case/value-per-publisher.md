@@ -2,6 +2,8 @@
 
 Written 2 December 2026, rewritten the same day to be simpler. Numbers come from the [case PDF](Growth_PM_Case_study.pdf). The sums are ours, and they are also in the [8.4x workbook](data/8x-explained.xlsx).
 
+The same story is laid out as sticky notes on the [Miro board](https://miro.com/app/board/uXjVEI1dZWQ=/?moveToWidget=3458764692218662963), next to the frame "A point of view on the metric". Eugene's working calculation is in his [Google Sheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit?gid=183244185#gid=183244185).
+
 ## Why we did this, in five steps
 
 1. **The goal.** Choose which segment to invest in.
@@ -139,6 +141,15 @@ So treat $27 and $2.40 as the most each could be, not as a forecast.
 ## How this fits with the case's 8.4 times
 
 The case says publishers pay 8.4 times as often as everyone else. Part of that is only about who publishes. Migrators publish the most and also pay the most. Even if publishing changed nothing, that alone would make publishers look 2.2 times more likely to pay. So not all of the 8.4 times comes from publishing.
+
+## Where this points
+
+The segment choice that follows from these numbers:
+
+1. **Migrators first.** They are worth the most per extra publisher, about $27 a month, and hold the most money at stake, about $9,700 a month.
+2. **Experienced writers second.** About $8.60 each, from 408 people a week who started a post and stopped.
+3. **Beginners for the share metric.** They are the biggest group, 1,562 a week, so they move the percentage most, but each is worth about $2.40.
+4. **Podcast movers as a small bet** inside the migrator lane.
 
 ## What to ask beehiiv
 
