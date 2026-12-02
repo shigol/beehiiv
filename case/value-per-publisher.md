@@ -1,138 +1,136 @@
-# What one extra publisher is worth, step by step
+# What one more person publishing is worth
 
-Written 2 December 2026 at Eugene's request. It sets out how we got "4 times more stalled posts", "k = 4.68" and "$27 against $2.40". Each step says what we have, what we don't know, what we assume and what we want to learn. All case numbers come from the [case PDF](Growth_PM_Case_study.pdf), checked against the PDF on 2 December 2026. The arithmetic is our own. It is also in the [8.4x workbook](data/8x-explained.xlsx) and [CALCULATIONS.md](data/CALCULATIONS.md).
+Written 2 December 2026 at Eugene's request, and simplified the same day. It explains three numbers we use:
 
-## Step 1. Stalled posts: beginners have about 4 times as many
+- Beginners have about 4 times as many people who started a post but never published it as migrators do.
+- Publishers pay about 4.7 times as often as people who don't publish, inside each group.
+- One more migrator who publishes is worth about $27 a month. One more beginner who publishes is worth about $2.40.
 
-**What we have.** Case table 1, the "Created a post" and "Published a non-test post" columns.
+Each step says what we have, what we don't know, what we assume and what we want to learn. The numbers come from the [case PDF](Growth_PM_Case_study.pdf), checked on 2 December 2026. The sums are ours. They are also in the [8.4x workbook](data/8x-explained.xlsx) and [CALCULATIONS.md](data/CALCULATIONS.md).
 
-| Segment | Created a post | Published | Started but did not publish |
+## Step 1. Who started a post but never published it
+
+**What we have.** Case table 1, the columns "Created a post" and "Published a non-test post".
+
+| Group | Started a post | Published | Started but never published |
 |---|---:|---:|---:|
-| No experience | 2,302 | 740 | 1,562 |
-| Experienced | 758 | 350 | 408 |
-| Migrating | 1,050 | 690 | 360 |
+| Beginners (no experience) | 2,302 | 740 | 1,562 |
+| Experienced writers | 758 | 350 | 408 |
+| Migrators | 1,050 | 690 | 360 |
 | Business | 200 | 70 | 130 |
-| Exploring or skipped | 260 | 50 | 210 |
+| Just exploring | 260 | 50 | 210 |
 
-1,562 divided by 360 is 4.3. So beginners have about 4 times as many stalled posts as migrators.
+1,562 divided by 360 is 4.3. So about 4 times as many beginners as migrators started a post and gave up.
 
-**What we don't know.** Whether every publisher created a post first. The case says its columns are "not strictly sequential".
+**What we don't know.** Whether everyone who published started a post first. The case says its columns are "not strictly sequential".
 
-**What we assume.** Every publisher created a post. If some did not, the stalled counts are a little higher.
+**What we assume.** Everyone who published started a post first.
 
-**What we want to learn.** How many people created a post, sent a test and published, as overlapping groups, by segment.
+**What we want to learn.** How many people in each group started a post, sent a test and published, counted together, not column by column.
 
-## Step 2. Paying publishers: we know the total, not the split
+## Step 2. Who paid: we know the total, but not by group
 
 **What we have.**
-- Case table 1 gives paid accounts per segment: 106, 77, 250, 8 and 6, adding to 447.
-- Case table 3 gives paid accounts by publishing status for everyone: 297 publishers paid (15.6% of 1,900) and 150 non-publishers paid (1.85% of 8,100).
+- Case table 1 gives how many paid in each group: 106, 77, 250, 8 and 6. That adds up to 447.
+- Case table 3 gives, for everyone together: 297 of the people who published paid, and 150 of the people who didn't publish paid.
 
-**What we don't know.** How the 297 paying publishers split across segments. So we cannot see how often publishers pay inside each segment.
+**What we don't know.** How the 297 people who published and paid split across the five groups. So we can't see how often publishers pay inside each group.
 
-**What we assume.** Nothing yet. This is the gap the next step fills.
+**What we want to learn.** Inside each group, the share of publishers who pay and the share of non-publishers who pay. That one table would replace the estimate below.
 
-**What we want to learn.** Paid rates for publishers and for non-publishers inside each segment. That one table would replace our model.
+## Step 3. Our estimate: publishers pay 4.68 times as often
 
-## Step 3. The model: k = 4.68
+**What we assume.** Inside every group, people who publish pay a fixed number of times more often than people who don't. We use the same number for all five groups. We call it the multiplier.
 
-**What we have.** The per-segment counts from step 2 and the total of 297.
+**How we find it.** Try different multipliers. For each one, work out how many publishers would pay in each group. Keep the one where the five groups add up to the real 297.
 
-**What we assume.** Inside every segment, publishers pay k times as often as non-publishers, and k is the same for all five segments.
-
-For each segment: paid accounts = r times non-publishers, plus k times r times publishers. Here r is that segment's paid rate for non-publishers. Any k gives an r for each segment, and so a number of paying publishers. We look for the k at which they add up to 297.
-
-| k | Paying publishers, all segments |
+| Multiplier | Publishers who paid, all groups |
 |---:|---:|
-| 1, publishing does nothing | 150 |
+| 1, meaning publishing makes no difference | 150 |
 | 3 | 256 |
 | 4 | 283 |
-| **4.68** | **297** |
+| **4.68** | **297, matches the case** |
 | 8.4 | 343 |
 
-The check at 4.68:
+What 4.68 gives for each group:
 
-| Segment | Signups | Publishers | Paid | Non-publishers' paid rate | Publishers' paid rate | Paying publishers |
+| Group | Signups | Published | Paid | Share who pay, didn't publish | Share who pay, published | Publishers who paid |
 |---|---:|---:|---:|---:|---:|---:|
-| No experience | 5,300 | 740 | 106 | 1.3% | 6.2% | 45.8 |
-| Experienced | 1,400 | 350 | 77 | 2.9% | 13.4% | 46.9 |
-| Migrating | 1,500 | 690 | 250 | 6.2% | 29.0% | 199.9 |
+| Beginners | 5,300 | 740 | 106 | 1.3% | 6.2% | 45.8 |
+| Experienced writers | 1,400 | 350 | 77 | 2.9% | 13.4% | 46.9 |
+| Migrators | 1,500 | 690 | 250 | 6.2% | 29.0% | 199.9 |
 | Business | 500 | 70 | 8 | 1.1% | 4.9% | 3.5 |
-| Exploring or skipped | 1,300 | 50 | 6 | 0.4% | 1.9% | 0.9 |
+| Just exploring | 1,300 | 50 | 6 | 0.4% | 1.9% | 0.9 |
 | **Total** | | | | | | **296.9** |
 
-**What we don't know.** Whether k really is the same everywhere. It could be higher for beginners and lower for migrators, or the reverse. Many different splits fit the same 297.
+**What we don't know.** Whether the multiplier really is the same in every group. It could be bigger for beginners and smaller for migrators, or the other way round. Many different splits add up to the same 297.
 
-**What we want to learn.** The same table as in step 2. If k differs by segment, every number in step 4 changes.
+**What we want to learn.** The same table as in step 2. If the multiplier differs by group, every number in step 4 changes.
 
-## Step 4. Value of one extra publisher: about $27 against $2.40
+## Step 4. What one more publisher is worth: about $27 against $2.40
 
-**What we have.** The paid rates from step 3, and case table 1's paid revenue per paying account.
+**What we have.** The shares from step 3, and from case table 1 what a paying account pays a month in each group.
 
-**The arithmetic.** One extra publisher adds the gap between the two paid rates, times the monthly revenue of a paying account.
+**The sum.** One more person publishing moves them from the "didn't publish" share to the "published" share. Multiply the difference by what a paying account pays a month.
 
-| Segment | Gap in paid rate | Monthly revenue per paying account | Value of one extra publisher, a month |
+| Group | Difference in share who pay | Paying account, a month | One more publisher is worth, a month |
 |---|---:|---:|---:|
-| Migrating | 29.0% minus 6.2% = 22.8 points | $118 | about $26.90 |
-| Experienced | 13.4% minus 2.9% = 10.5 points | $82 | about $8.60 |
+| Migrators | 29.0% minus 6.2% = 22.8 points | $118 | about $26.90 |
+| Experienced writers | 13.4% minus 2.9% = 10.5 points | $82 | about $8.60 |
 | Business | 4.9% minus 1.1% = 3.9 points | $135 | about $5.20 |
-| No experience | 6.2% minus 1.3% = 4.9 points | $49 | about $2.40 |
-| Exploring or skipped | 1.9% minus 0.4% = 1.5 points | $45 | about $0.70 |
+| Beginners | 6.2% minus 1.3% = 4.9 points | $49 | about $2.40 |
+| Just exploring | 1.9% minus 0.4% = 1.5 points | $45 | about $0.70 |
 
-So a migrator publisher is worth about 11 times a beginner.
+So one more migrator publishing is worth about 11 beginners publishing.
 
 **What we don't know.**
-- Whether publishing causes payment at all. The gap could be people who were going to pay anyway also choosing to publish.
-- Whether an extra publisher, nudged by a product change, behaves like today's publishers.
+- Whether publishing makes people pay at all. The people who were going to pay anyway may simply also be the ones who publish.
+- Whether someone nudged into publishing behaves like someone who published on their own.
 
-**What we assume.** The model gap is the effect of publishing, and revenue per paying account stays the same. Both make this an upper bound.
+**What we assume.** The whole difference comes from publishing, and prices stay the same. So these numbers are the most it could be.
 
-**What we want to learn.**
-- A test result: paid conversion at day 90 for people pushed to publish, compared with a control group.
-- Whether beehiiv has ever run a test that raised publishing, and what it did to payment.
+**What we want to learn.** From a test: of people helped to publish, how many paid by day 90, compared with a group that wasn't helped. Also, whether beehiiv has run such a test before.
 
-## Step 5. A check without the model
+## Step 5. A simpler check that skips the estimate
 
 **What we have.** Case table 1 only.
 
-**The arithmetic.** Paid accounts divided by publishers, times revenue per paying account.
+**The sum.** Divide the people who paid by the people who published, then multiply by what a paying account pays a month.
 
-| Segment | Paid per publisher | Revenue per paying account | Value per publisher |
+| Group | Paid for each publisher | Paying account, a month | Each publisher is worth |
 |---|---:|---:|---:|
-| Migrating | 250 of 690 = 36% | $118 | about $43 |
-| Experienced | 77 of 350 = 22% | $82 | about $18 |
+| Migrators | 250 of 690 = 36% | $118 | about $43 |
+| Experienced writers | 77 of 350 = 22% | $82 | about $18 |
 | Business | 8 of 70 = 11% | $135 | about $15 |
-| No experience | 106 of 740 = 14% | $49 | about $7 |
-| Exploring or skipped | 6 of 50 = 12% | $45 | about $5 |
+| Beginners | 106 of 740 = 14% | $49 | about $7 |
+| Just exploring | 6 of 50 = 12% | $45 | about $5 |
 
-On this check, a migrator publisher is worth about 6 times a beginner.
+Here a migrator publisher is worth about 6 beginner publishers.
 
-**What we don't know.** How many payers in each segment never published. This check credits all of them to publishing, so it overstates every value.
+**What we don't know.** How many people in each group paid without publishing. This check counts all of them as if publishing did it, so every number comes out too high.
 
-**What we assume.** Nothing beyond the case.
+**The result.** The two ways give 6 to 11 times. Either way, one more migrator publishing is worth many beginners publishing.
 
-**The result.** The two methods give 6 to 11 times. The direction holds either way: one extra migrator publisher is worth many beginner publishers.
+## Step 6. How this fits with the 8.4 times in the case
 
-## Step 6. How this relates to the 8.4x
+**What we have.** Case table 3: 15.6% of publishers pay, against 1.85% of everyone else. That is 8.4 times.
 
-**What we have.** Case table 3: publishers pay at 15.6%, non-publishers at 1.85%, so 8.4 times.
+**The sums.**
+- Suppose publishing made no difference inside any group, a multiplier of 1. Publishers would still pay 2.2 times as often as everyone else. That is only because of who publishes: migrators publish the most, and they also pay the most.
+- With a multiplier of 4.68, the groups match the real 297 publishers who paid, and so the real 8.4 times.
 
-**The arithmetic.**
-- Set k = 1, meaning publishing changes nothing inside any segment. The segments still produce 150 paying publishers. Publishers would then pay at 7.9% and non-publishers at 3.7%, a gap of 2.2 times. That 2.2 times comes only from who publishes. Migrators publish most and pay most.
-- With k = 4.68, the segments reproduce the real 297 paying publishers and the real 8.4 times.
+**What it means.** 2.2 and 4.7 are two separate "what if" numbers, not two parts of 8.4. Multiplied together they give about 10. The plain reading: part of the 8.4 times is about who publishes, and part may be publishing itself.
 
-**What it means.** 2.2 and 4.7 are two separate what-ifs, not two factors of 8.4. Multiplied together they give about 10, not 8.4. The plain reading: part of the 8.4 times is mix, and part may be publishing itself.
+**What we don't know.** How much of the 8.4 times publishing itself causes. It could be almost none or most of it.
 
-**What we don't know.** How much of the 8.4 times is caused by publishing. It could be anywhere from nothing to most of it.
-
-**What we want to learn.** The causal share. Only a randomized test or a long holdout can show it.
+**What we want to learn.** Only a test with a control group, or a group kept back for a long time, can show it.
 
 ## Questions for the panel, in order
 
-1. What are the paid rates for publishers and non-publishers inside each segment? This replaces steps 2 to 5.
-2. How many people created a post, sent a test and published, as overlapping groups? This firms up step 1.
-3. Has any past test raised publishing, and what happened to payment by day 90? This answers step 4's causal question.
+1. Inside each group, what share of publishers pay, and what share of non-publishers pay? This replaces steps 2 to 5.
+2. In each group, how many people started a post, sent a test and published, counted together? This firms up step 1.
+3. Has a past test raised publishing, and what did it do to payment by day 90? This answers step 4.
 
 ## Bottom line
 
-Beginners have 1,562 stalled posts a week against migrators' 360, about 4 times as many. The case gives 297 paying publishers in total but not by segment, so we model a shared multiplier. Publishers paying 4.68 times as often as non-publishers in every segment is the value that reproduces the 297. Under that model one extra migrator publisher is worth about $27 a month and one beginner about $2.40, about 11 times. A check without the model gives about 6 times. Mix alone would create a 2.2 times gap, so not all of the 8.4 times can be credited to publishing. One table from beehiiv, paid rates by publishing status within each segment, would replace the model.
+About 1,562 beginners a week start a post and never publish it, against 360 migrators, so about 4 times as many. The case tells us 297 publishers paid in total, but not how they split by group. If publishers pay 4.68 times as often as non-publishers in every group, the groups add up to that 297. On that estimate, one more migrator publishing is worth about $27 a month and one more beginner about $2.40, about 11 times. A simpler check gives about 6 times. Because of who publishes, publishers would pay 2.2 times as often even if publishing changed nothing, so not all of the 8.4 times comes from publishing. One table from beehiiv, the share who pay by publishing status inside each group, would replace the estimate.
