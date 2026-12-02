@@ -51,6 +51,16 @@ Why it matters: the Substack part should run inside the creator's own browser, n
 
 **No platform sells an AI migration that we found.** One sign that the idea is in the air: a community-made [Claude skill for migrating to Ghost](https://skills.lc/thinkmorestupidless/claude-marketplace/thinkmorestupidless-claude-marketplace-plugins-ghost-skills-ghost-migrate-skill-md) from Substack and others. It is a third-party instruction set, not a Ghost product, and it still points large publications to Ghost's human concierge. Confidence: medium. One extended web search, not an exhaustive review.
 
+## Checked 2 December 2026: does "paste your old address, get your site" exist?
+
+Eugene's medium bet: the creator gives a URL, and beehiiv analyses it and builds a site that looks the same.
+
+- **beehiiv: no.** Its [AI website builder](https://www.beehiiv.com/features/ai-website) works from "simple text prompts". It can take "Image References" ("Upload images to inform layouts, components, and copy that matches your brand"), and its design system pulls "design context from your website", meaning the beehiiv site. There is no URL input. The help center's "Generate with AI" palette also works from the builder, not from an outside site. The latest website update in beehiiv's feed is the 20 November roundup (two builders, AI website publishing), with no URL import. The MCP's `derive_brand_spec` reads only the publication's own beehiiv theme. Confidence: high.
+- **Mailchimp: partly.** Its [Brand Kit](https://mailchimp.com/help/use-brand-kit-creative-assistant/) "will automatically add fonts from your website or landing pages" and "automatically add colors from your website". That is brand tokens for emails, not a rebuilt website. Confidence: high for the wording.
+- **Outside newsletters:** general website builders already advertise generating a site from a URL ([Hostinger guide](https://www.hostinger.com/ph/tutorials/how-to-generate-website-from-url)). So the technology is ordinary. Among newsletter platforms we found nobody who rebuilds the old site. One extended search, not exhaustive.
+
+Why it matters: the idea is new for newsletter platforms but not new technology, so it is a medium bet, not a big swing. It also fixes a trap in the journey: imported posts take the default template, and styling can only be fixed post by post after import, so a look copied before the import saves every old post.
+
 ## Bottom line
 
 An agent with the creator's account access could do every step of the move except cancelling iPhone-app subscriptions, which only the reader can do. The creator would still give a few minutes of approvals: security codes, the plan payment, and the first send. The waits of up to 72 hours for the domain and up to 3 days for the Stripe copy would not shrink, but the creator's own work would drop from hours to minutes. beehiiv already owns the importers. What is missing is exposing them to its agent, browser control of the other platforms, and checks between steps. Substack's terms (6 October 2026) forbid letting someone else log in as the creator, so the Substack side is the weak point: the agent there should run in the creator's own browser, and beehiiv should never hold the Substack password.
