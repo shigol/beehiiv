@@ -46,6 +46,27 @@ Do that for all five groups and add up the publishers who paid. Then find the k 
 
 Migrators at k = 4.68: 250 = 810 × x + 690 × 4.68 × x = 4,039 × x. So x = 6.2%, and publishers pay 4.68 × 6.2% = 29.0%. That gives 690 × 29.0% = about 200 migrator publishers who paid.
 
+## The calculation for both groups
+
+k = 4.68 for both. Rows 1 to 4 come from case table 1. The rest is our arithmetic.
+
+| Step | Migrators | Beginners |
+|---|---:|---:|
+| 1. Signups | 1,500 | 5,300 |
+| 2. Published | 690 | 740 |
+| 3. Didn't publish (1 minus 2) | 810 | 4,560 |
+| 4. Paid | 250 | 106 |
+| 5. k × published (4.68 × row 2) | 3,229 | 3,463 |
+| 6. Row 3 plus row 5 | 4,039 | 8,023 |
+| 7. Share of non-publishers who pay, x (row 4 ÷ row 6) | 6.2% | 1.3% |
+| 8. Share of publishers who pay (4.68 × row 7) | 29.0% | 6.2% |
+| 9. Publishers who paid (row 2 × row 8) | about 200 | about 46 |
+| 10. Non-publishers who paid (row 3 × row 7) | about 50 | about 60 |
+| 11. Check: row 9 plus row 10 equals row 4 | 250 | 106 |
+| 12. Gap in share who pay (row 8 minus row 7) | 22.8 points | 4.9 points |
+| 13. Paying account, a month (case table 1) | $118 | $49 |
+| 14. One more publisher is worth, a month (row 12 × row 13) | about $26.90 | about $2.40 |
+
 ## A worked example: migrators
 
 With the 4.7 guess, the 250 paying migrators split like this:
