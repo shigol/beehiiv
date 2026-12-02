@@ -63,9 +63,35 @@ So for paid money alone, the fee has likely outgrown what the network brings him
 | Insider tier and Product Pass | Whatever checks who gets the free tools today must be pointed at beehiiv's subscriber data. How it works today is not public | The biggest reason readers pay the annual price, by the accounts we read |
 | Paid Slack community | Access is tied to paid status, so the check must be rebuilt | Same as above |
 | About 7 years of posts | Substack importer for free and paid posts | Paywall positions, comments, audio and video posts do not come over. Comments are what one mover called "the biggest genuine loss" ([threads](../knowledge/market/sentiment/threads.md)) |
-| Lenny's Podcast | His Substack page has the podcast turned on. Import the feed, then redirect the old feed ([podcast import](../knowledge/product/articles/39460221594647-importing-your-podcast-to-beehiiv.md)) | Whether Substack lets him redirect the feed: we have not checked. Download history does not import. YouTube is unaffected |
+| Two podcasts: Lenny's Podcast and How I AI (hosted by Claire Vo) | Both are sections of his Substack publication, read 2 December 2026. His page also shows a subscriber-only podcast feed. Import each feed, then redirect the old feed ([podcast import](../knowledge/product/articles/39460221594647-importing-your-podcast-to-beehiiv.md)) | The paid-only feed: moving private feeds and old private links is not documented ([Substack migration journey](../knowledge/segments/SUBSTACK-MIGRATION-JOURNEY.md)). Whether Substack lets him redirect: not checked. Download history does not import. YouTube is unaffected |
 | Domain lennysnewsletter.com | Already his own domain. beehiiv says Substack post addresses carry over | Low |
 | Substack recommendations, app followers and Notes | Cannot move | The real price, see above |
+
+## How he would get recommended on beehiiv
+
+Checked 2 December 2026 against Substack's public recommendation data for his publication ([our copy](../archive/raw/lenny/substack-recommendations-to-lenny-first-page-20261202.json)) and beehiiv's help center.
+
+**What Substack gives him today.** Recommendations on Substack belong to the publication, so his two podcasts are recommended together with the newsletter. The newest 50 publications that started recommending him did so between 15 and 2 December 2026, about 3 a day. Most are small personal Substacks. Why it matters: the network keeps adding recommenders without any work from him. We read only that first page, so we do not know the total.
+
+**His peers stay behind.** He recommends 12 publications, including Elena's Growth Scoop, The Pragmatic Engineer, One Useful Thing and Simon Willison's Newsletter. All 12 come from Substack's own data, so all 12 are Substack publications. Recommendations work best between peers who recommend each other. Why it matters: on beehiiv he would start with none of his peer group around him.
+
+**What beehiiv offers instead** ([free recommendations](../knowledge/product/articles/43027088988311-how-free-recommendations-work.md), [invites](../knowledge/product/articles/22410773697047-inviting-publications-to-recommend-you.md), [slots](../knowledge/product/articles/43020992553367-configuring-your-recommendation-slots.md), [FAQ](../knowledge/product/articles/14194737991319-faqs-about-the-recommendations-network.md)):
+
+1. **Free recommendations.** Any beehiiv publication can put him in its "Top 4", which new subscribers see right after they subscribe. There is no opt-out. He becomes eligible once he has sent a post in the last 60 days and has a name and logo.
+2. **Invites.** He can invite beehiiv publications to recommend him, filtered by category, language and country. Invites expire after 7 days.
+3. **"Smart" slots.** Other publishers can let beehiiv match their slots automatically. beehiiv does not say how it chooses.
+4. **Paid recommendations.** He can pay per verified new subscriber. beehiiv's example is $2.50 a subscriber, of which beehiiv keeps 20%.
+
+**What beehiiv does not have.** A reader app with a feed, Notes, or follows. On beehiiv a recommendation shows up only at signup or inside a post. And a podcast listener who subscribes in Apple Podcasts or Spotify never passes through a beehiiv signup, so a podcast gets recommended only through its newsletter.
+
+**What replacing the network could cost.** He went from 574,000 subscribers in January 2024 ([CNBC](https://www.nbclosangeles.com/news/business/money-report/42-year-old-brings-in-an-average-of-41000-a-month-from-his-podcast-and-works-on-it-just-5-hours-a-week/3309318/)) to over 1.2 million in December 2026. That is about 210,000 new subscribers a year. If Substack still brings 72% of them, as in 2022, that is about 150,000 a year. Buying them at beehiiv's example price of $2.50 would cost about $375,000 a year. That is about the same as the $360,000 to $600,000 he would save on the fee. Confidence: low. The 72% is from 2022 and the $2.50 is an example, not a quote.
+
+**How beehiiv could make sure he is recommended.** These are our ideas, not beehiiv features:
+
+- **Measure before he moves.** He can see in Substack how many subscribers a month come from recommendations. beehiiv could show a forecast of what its network sends to product and tech newsletters of his size. The move is a growth trade, so he needs both numbers.
+- **A launch package for big names.** On day one, invite the matching beehiiv publications for him, place him in Smart slots in his category, and fund paid recommendations for the first months.
+- **Bring his peers.** The 12 writers he recommends are the network he loses. A big name is more likely to move if a few peers move too.
+- **Use beehiiv's own audiences.** beehiiv's own newsletters, such as Tyler's Big Desk Energy, could recommend him at launch.
 
 ## What this means for the case
 
@@ -75,4 +101,4 @@ So for paid money alone, the fee has likely outgrown what the network brings him
 
 ## Bottom line
 
-Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him.
+Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save.
