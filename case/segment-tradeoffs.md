@@ -29,7 +29,7 @@ What this says:
 
 ## 2. The biggest opportunities
 
-We rank segments by value at stake: the money that would follow if the people who started a post but did not publish went on to publish. This uses our model, in which publishers pay about 4.7 times as often as non-publishers inside every segment ([8.4x workbook](data/8x-explained.xlsx)). It is an upper bound, not a forecast.
+We rank segments by value at stake: the money that would follow if the people who started a post but did not publish went on to publish. This uses our model, in which publishers pay about 4.7 times as often as non-publishers inside every segment ([8.4x workbook](data/8x-explained.xlsx)). It is an upper bound, not a forecast. The full derivation is in [value per publisher](value-per-publisher.md).
 
 | Rank | Segment | People who started a post and stopped, a week | Value of one extra publisher | Monthly value at stake | Sized safe bet |
 |---|---|---:|---:|---:|---|
