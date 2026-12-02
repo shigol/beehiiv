@@ -128,6 +128,29 @@ So recommending others adds roughly $15,000 to $40,000 a year. That is under a t
 
 What the two lists say for Lenny: one strong tailwind, money, against five headwinds about growth and belonging. He moves only if beehiiv can keep his growth going. So the pitch to him has to start with growth, not with the fee. Confidence: medium. These are our judgements, not his.
 
+## The trade-off: growth from Substack against the fee
+
+Eugene's framing, 2 December 2026: moving costs Lenny the growth Substack gives him and gains him the fee. Which is worth more? One method, used for both sides: turn each into paid readers a year at $200.
+
+**What he gains.** Substack's fee is about $360,000 to $600,000 a year. At $200 a year per paid reader, that equals 1,800 to 3,000 paid readers a year. So moving pays off if Substack's network brings him fewer paid readers than that each year.
+
+**What he loses.** Substack's network brings about 150,000 new free subscribers a year (72% of about 210,000, using his 2022 share). Some of them later pay:
+
+| If Substack's free readers later pay at | Paid readers a year | Against the 1,800 to 3,000 the fee equals |
+|---|---:|---|
+| 1% | 1,500 | Below. Moving wins |
+| 2% | 3,000 | About equal |
+| 3% | 4,500 | Above. Staying wins |
+
+For reference, his whole list pays at about 2.5 to 3.3% on outside estimates (30,000 to 40,000 paid out of 1.2 million). Readers who find him through other newsletters may pay less often than his average. Nobody outside Substack knows.
+
+**What else tips it.**
+
+- Toward staying: free readers also grow his podcast audience and his sponsor prices, which the table leaves out.
+- Toward moving: beehiiv's own network would replace part of the lost growth, and readers Substack already brought him move with him.
+
+**Our read.** It is close to a wash, and the deciding number is one he can see and we cannot: how often readers who came through Substack go on to pay. When the money is close, staying is the safe choice, which fits that he has stayed. The same answer came from the other direction above: buying back Substack's growth through beehiiv would cost about $375,000 a year, roughly the fee. Why it matters: for a big name, beehiiv cannot win on the fee alone. It has to show that its network replaces most of Substack's. Confidence: low for the numbers, medium for the logic.
+
 ## Lenny against the median migrator
 
 The same lists read very differently for the case's median migrator, who brings 4,800 subscribers.
@@ -150,4 +173,4 @@ Why it matters: for most migrators beehiiv's tailwinds are real and the headwind
 
 ## Bottom line
 
-Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save. His headwinds are about growth and belonging: the network, app readers, his Substack peers and his place as Substack's showcase. His only big tailwind is the fee, since recommending others would add roughly $15,000 to $40,000 a year and the other tools solve problems he has already solved. For the median migrator the picture flips: the tools matter and most headwinds do not apply.
+Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save. His headwinds are about growth and belonging: the network, app readers, his Substack peers and his place as Substack's showcase. His only big tailwind is the fee, since recommending others would add roughly $15,000 to $40,000 a year and the other tools solve problems he has already solved. Turned into paid readers at $200 a year, the fee equals 1,800 to 3,000 a year, about what Substack's 150,000 free readers a year would bring if 1.2 to 2% of them pay, so the trade is close to a wash. For the median migrator the picture flips: the tools matter and most headwinds do not apply.
