@@ -67,7 +67,7 @@ Sources for the new details, all help articles updated between September and Nov
 
 **The story in one line.** Hope at the start, a long middle of setup that feels like rebuilding a business, a shock at the import, money anxiety for paid newsletters, then the easiest part, writing, and finally the scariest part, sending. Writing is the only step they are good at, and it sits between the two hardest ones.
 
-**Where it peaks.** Complexity peaks at steps 5 and 6. Feeling peaks at step 13. Three of the four blockers (steps 5, 6 and 8) are set by the trial: the 2,500 cap, no paid subscriptions and no custom domain.
+**Where it peaks.** Work peaks at step 6. The loss if something fails peaks at step 13, the step with the least work. The number of migrators stopped peaks at step 5, which is a price wall rather than hard work. See the section on hard work against real risk below. Feeling peaks at step 13. Three of the four blockers (steps 5, 6 and 8) are set by the trial: the 2,500 cap, no paid subscriptions and no custom domain.
 
 ## Everything a migrator moves
 
@@ -160,6 +160,40 @@ These are selected public stories, not rates.
 - **Paid readers fail silently.** On the Stripe account beehiiv creates, emails about failed and expiring cards start switched off, so "the paid subscription quietly ends" (Reddit, 25 October 2026, same sample, matching the [troubleshooting article](../knowledge/product/articles/39165102555927-troubleshooting-paid-subscription-issues.md)).
 - **Paid tiers can be impossible.** Stripe does not support some countries. A South African writer: "South Africa is not supported, therefore I cannot activate the tiers" (Reddit, 3 August 2026, same sample).
 - **Movers cut their lists before importing.** One cut more than 2,000 of about 6,500 free readers who came "via Substack's recommendation engine" and had not opened in six months ([Fingers](../archive/raw/sentiment/blog-fingers.md)). Inference: cutting may bring some lists under the 2,500 cap, so the cap may push list cleaning as much as payment.
+
+## Hard work against real risk, rethought on 2 December
+
+Eugene asked to rethink what is really hard and what costs the most if it fails. The journey table above mixes three different things: how much work a step is, whether it blocks the first post, and what is lost if it goes wrong. Pulled apart, they point at different steps.
+
+| Step | How much work | What goes wrong | What is lost | Can it be undone? | Does the writer notice? |
+|---|---|---|---|---|---|
+| 5. Import readers | Low: upload a file and map fields | Over 2,500 the whole import waits for payment. Inactive and duplicate addresses are dropped quietly | Time, and a forced decision to pay. No reader is lost | Yes. Paying releases the import | Yes, at once |
+| 6. Move paid readers | The most: about 30 steps, a new Stripe account, a copy of up to 72 hours | If old billing is not paused, "subscribers will be charged twice — once by Substack and once by beehiiv". Ghost "has no bulk pause". Apple payers and Kit Stripe Express readers must pay again. Emails about failed cards start switched off | Money, and the trust of the readers who pay | Partly. Double charges can be refunded. A payer who leaves rarely comes back (our inference) | Double charges, loudly, through angry readers. Lost payers, silently |
+| 13. Send to the whole list | The least: press send | The trial sends from beehiiv's address, not the one readers know. beehiiv's problem line for spam reports is 0.30%, and only about 30% of a list can report through mailbox feedback. Complaints through beehiiv's abuse form are invisible to the writer and "lead to quicker enforcement". A scheduled post with no active readers quietly goes back to draft | The sender's reputation, and sometimes the account | Slowly. Warming takes 6 to 8 weeks | A pause, loudly. The spam folder, not at all: mail there "cannot be reported" |
+| 9. Website and old links | High off Substack | Pointing the domain at beehiiv before redirects exist breaks every old link. The trial and Free allow no redirects | Search traffic | Partly. Search engines take "days to weeks" to recrawl | Weeks later, in traffic |
+| 7. Podcast | High | The redirect is set before the import completes, or a Free show passes 5,000 downloads and new episodes stop | Listeners. Download history is never moved | Hard | Slowly |
+| 2 and 14. Export, then close the old account | Medium | Something is left behind. Substack app followers and Apple payers are not in the email export. Substack keeps its 10% on moved subscriptions until asked to stop | Readers and history, for good once the old account closes | No | No |
+| 10. Rebuild forms and automations | Medium | Old signup forms keep feeding the old tool | New signups, for as long as nobody checks | Only going forward | No |
+
+Sources: [Substack guide](../knowledge/product/articles/14966988360215-how-to-migrate-from-substack-to-beehiiv.md) and [Ghost guide](../knowledge/product/articles/36458339256727-how-to-migrate-from-ghost-to-beehiiv.md) for double billing and the missing bulk pause, [paid troubleshooting](../knowledge/product/articles/39165102555927-troubleshooting-paid-subscription-issues.md), [spam complaints 101](../knowledge/product/articles/13092270804631-spam-complaints-101-causes-impacts-and-solutions.md) (updated 19 November 2026), plus the step sources above.
+
+What changes when the three are pulled apart:
+
+1. **The step that stops the most migrators is not hard.** The import cap is a price wall. It takes little work, loses nothing and is undone by paying. It costs the metric, not the writer. Why it matters: it is the cheapest pain to fix, and fixing it removes no real risk. Confidence: high for the rules.
+2. **The hardest step fails on timing, not on skill.** The paid move is about 30 steps, but its worst failure is pausing old billing at the wrong moment. Too late, and readers are charged twice. The Stripe copy can take up to 72 hours, so the right moment is uncertain. On Ghost there is no bulk pause at all. Why it matters: a person or a guided checklist that sets the order would prevent the worst outcome. Confidence: high for the documented warnings, low for how often it happens.
+3. **The riskiest step takes the least work.** The first send is the only step where a failure is both loud and slow to undo, and it is the metric itself. The trial makes it riskier: the first send to thousands of imported readers comes from an address they do not know, and test sends cannot go to anyone else first. For a median list of 4,800, about 1,440 readers sit with providers that report complaints, so about 5 visible spam reports cross beehiiv's 0.30% problem line. Gmail complaints never show. Why it matters: the moment with the most to lose gets the least help. Confidence: high for the thresholds, medium for the arithmetic, and the link from an unknown sender to more complaints is our inference.
+4. **The most expensive failures are silent.** Lost payers, dropped addresses, mail in the spam folder, old forms still collecting signups, lost search traffic and Substack's continuing 10% all happen without an alert. None of them shows in the metric. Why it matters: a migrator can count as "published" and still have lost part of the business, so the publish rate alone can rise while migrator value falls.
+5. **Fixing the wall raises the risk at the send.** Letting a 4,800-reader import through in the trial puts a bigger first send on an unknown address and a new account. Why it matters: any experiment on the import cap needs a guardrail on spam reports and paused accounts in the first 14 days, for migrators alone. Confidence: medium, it is reasoning from the rules above.
+
+Ranked three ways:
+
+| Measure | Top steps |
+|---|---|
+| Most work | 6 paid readers, 9 website off Substack, 7 podcast, 8 domain |
+| Most lost if it fails | 13 first send, 6 paid readers, 2 and 14 closing the old account too early, 9 old links |
+| Stops the most migrators | 5 import cap (the median list is 4,800), 1 onboarding (300 a week), 13 first send (360 a week start a post and never publish) |
+
+Only the first send appears in both of the last two rows. The paid move is in the first two but only for paid newsletters.
 
 ## The three most painful moments
 
@@ -262,4 +296,4 @@ The persona scorecard stays above as backup, in case the panel asks who beehiiv 
 
 ## Bottom line
 
-Migrators lose 300 a week before finishing onboarding and 360 a week who start a post but never publish it, while they write faster than anyone, with a median of 3 days to the first post. The journey has 15 steps. Four of them can block the first post: readers, paid readers, the podcast redirect and, softly, the sender. Three of those four are set by the trial: the 2,500 cap against a median list of 4,800, no paid subscriptions and no custom domain. The website is a 15th part of the move. Every platform except Substack needs redirects to keep old links and search traffic, and redirects are not in the trial or Free, and capped at 10 on Lite. beehiiv's marketing promises a move in under an hour, "without losing a single contact" and with "email support" on all plans. The help center describes waits of up to 72 hours each for the paid data copy and the domain, an importer that drops inactive addresses, and AI-only support on Free after the trial. Kit and Ghost move creators for free with a person, while beehiiv is self-serve below Enterprise. Our audit also limits the case data: the case gives totals, not an ordered funnel, and onboarding's 1-5k answer cannot show who will hit the 2,500 cap.
+Migrators lose 300 a week before finishing onboarding and 360 a week who start a post but never publish it, while they write faster than anyone, with a median of 3 days to the first post. The journey has 15 steps. The step that stops the most migrators, the 2,500 import cap against a median list of 4,800, takes little work and loses nothing. The hardest step is the paid move, about 30 steps, and its worst failure is timing: readers "charged twice" if old billing is not paused. The riskiest step is the first send, which takes the least work: from beehiiv's address in the trial, about 5 visible spam reports on a 4,800 list cross beehiiv's 0.30% problem line, and warming takes 6 to 8 weeks. Most costly failures, such as lost payers, dropped addresses, the spam folder and broken old links, are silent and do not show in the metric. Every platform except Substack needs redirects to keep old links, and redirects are not in the trial or Free and capped at 10 on Lite. The marketing promises a move in under an hour, while the help center lists waits of up to 72 hours each for the paid copy and the domain. Kit and Ghost move creators for free with a person. The case gives totals, not an ordered funnel.
