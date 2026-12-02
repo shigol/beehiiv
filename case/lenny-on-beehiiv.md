@@ -93,6 +93,32 @@ Checked 2 December 2026 against Substack's public recommendation data for his pu
 - **Bring his peers.** The 12 writers he recommends are the network he loses. A big name is more likely to move if a few peers move too.
 - **Use beehiiv's own audiences.** beehiiv's own newsletters, such as Tyler's Big Desk Energy, could recommend him at launch.
 
+## The decision: what holds him on Substack, and what pulls him to beehiiv
+
+Eugene's question on 2 December 2026: leave the work of moving aside. What are the top five headwinds and tailwinds for Lenny himself? Ranked by how much each matters to his business, as we judge it.
+
+**Headwinds: what holds him on Substack**
+
+| # | Headwind | Evidence | Why it weighs |
+|---|---|---|---|
+| 1 | Substack's network grows him for free | In 2022 he said Substack drove 72% of his free growth and 10% of his paid growth. About 3 new publications a day still start recommending him | Buying that growth on beehiiv could cost about $375,000 a year, see above |
+| 2 | Readers who live in the Substack app | Substack says more than half of its new subscribers come from inside the platform ([Substack's page](../archive/raw/comparison/substack-vs-beehiiv.md)). App followers are not email addresses. iPhone app payers are billed by Apple, not Stripe | Part of his audience is Substack's, not his, and cannot be exported |
+| 3 | His peers and collaborations are on Substack | All 12 publications he recommends are Substack publications. Substack names him and Elena Verna as an example of cross-posts and recommendations ([release notes](../archive/raw/comparison/substack-releasebot.md)) | Moving alone cuts him off from the circle that sends him readers |
+| 4 | Two podcasts hosted free | Both podcasts, plus a subscriber-only feed, run inside his Substack. Substack says its hosting has no download cap. On beehiiv, Pro includes 50,000 downloads a month, then $1.25 per 1,000, and larger shows get a contract ([plan map](../knowledge/revenue/PLAN-VALUE-MAP.md)). At an estimated 100,000 to 200,000 downloads an episode, twice a week, that is roughly $12,000 to $25,000 a year at Pro's list rate | A new bill where today he pays nothing. Small against the fee, but it is new |
+| 5 | He is Substack's showcase, and it has worked for him | Substack's own page quotes him: "Substack changed my life". Substack's business-model post features his Product Pass. In 2022 he said the network "covered their fees" | Leaving is a public statement, and his own past numbers say the fee pays for itself |
+
+**Tailwinds: what he gets on beehiiv that Substack does not give him**
+
+| # | Tailwind | Evidence | Why it pulls |
+|---|---|---|---|
+| 1 | 0% of subscription revenue | Substack takes 10%. beehiiv takes 0% ([fee map](../knowledge/revenue/OFFICIAL-FEE-MAP.md)) | About $360,000 to $600,000 a year on outside estimates, minus an Enterprise plan |
+| 2 | Selling new ads into old podcast episodes | beehiiv launched podcast ads with dynamic insertion across the back catalog on 27 October 2026, with direct campaigns and reports ([release](../knowledge/releases/notes/2026-10-27_podcasts-that-pay.md)). Substack's version is in early access, with launch in early 2027 ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)) | He sells his own podcast sponsors, and hundreds of old episodes could carry new sponsor reads. This lead lasts only until Substack launches |
+| 3 | Paid when he recommends others | beehiiv pays per verified subscriber he sends to another newsletter, with beehiiv keeping 20%. We found no paid version on Substack | His roughly 210,000 new subscribers a year each see up to 4 recommendations. Today he gives that moment away |
+| 4 | One subscriber record to run his whole business | API, webhooks, automations and custom fields ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)). Substack added segment emails in October 2026, but not automations or an open API | Product Pass, the paid Slack and the job board all depend on knowing who pays. On beehiiv he could run them from one place instead of by hand |
+| 5 | An AI assistant that can run the newsletter | beehiiv's MCP connection can draft, schedule and manage on paid plans. Substack's MCP gives stats only, and only to bestselling writers ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)) | He runs a podcast called How I AI. A publication run through AI fits his own brand |
+
+What the two lists say: the tailwinds are money and control, and the headwinds are growth. A writer of his size moves only if he believes beehiiv can keep his growth going, or if growth matters less to him than control. So beehiiv's pitch to him has to start with growth, not with the fee. Confidence: medium. These are our judgements, not his.
+
 ## What this means for the case
 
 - Lenny is not the case's migrator. The case's median migrator moves 4,800 subscribers on their own, through the trial. Lenny would go through beehiiv's sales and migration team.
@@ -101,4 +127,4 @@ Checked 2 December 2026 against Substack's public recommendation data for his pu
 
 ## Bottom line
 
-Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save.
+Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save. His top headwinds are growth (the network, app readers and his Substack peers), and his top tailwinds are money and control (0% fee, new ads in old podcast episodes, paid recommendations, one subscriber record and AI that runs the newsletter).
