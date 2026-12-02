@@ -6,11 +6,11 @@ Read this with care. The case gives plan revenue and publishing only. It says no
 
 ## The facts we lean on
 
-- **The Ad Network is about a third of beehiiv's revenue**, by Darren's account ([CMO notes](../knowledge/cmo/README.md)). That money is not in the case's monthly plan price. beehiiv keeps 5 to 20% of the pre-sold ads it places ([founder views](../knowledge/founder/VIEWS.md)).
-- **The Recommendation Network has driven more than 20 million subscriptions** ([founder views](../knowledge/founder/VIEWS.md)). Readers move between publications on beehiiv.
-- **Signups who were readers first pay at 6.4%, against 3.7% for others**, up to 12% in some cohorts (Darren, [CMO notes](../knowledge/cmo/README.md)). An association, not proof. Darren also says beehiiv "is not naturally a viral loop".
-- **The "Powered by beehiiv" footer brought "tens of thousands" of signups** in the early years (Tyler, [founder views](../knowledge/founder/VIEWS.md)).
-- **List size at first send:** migrators 4,800, experienced writers 250, business 60, beginners 12 ([case page 3](Growth_PM_Case_study.pdf)).
+- **The Ad Network is about a third of beehiiv's revenue**, by Darren's account on the [Demand Genius podcast](https://demand-genius.com/podcast/darren-chait-newsletter-growth-playbook) ([our notes](../knowledge/cmo/README.md)). Public statement, not case data. That money is not in the case's monthly plan price. beehiiv keeps 5 to 20% of the pre-sold ads it places ([founder views](../knowledge/founder/VIEWS.md)).
+- **The Recommendation Network has driven more than 20 million subscriptions**, by Tyler's account in [Big Desk Energy](https://mail.bigdeskenergy.com/p/hacker-house-mexico) ([our notes](../knowledge/founder/VIEWS.md)). Public statement, not case data. Readers move between publications on beehiiv.
+- **Signups who were readers first pay at 6.4%, against 3.7% for others**, up to 12% in some cohorts, by Darren's account at [Demand Day](https://demandcollective.substack.com/p/recordings-slides-the-demand-day-0a1) ([our notes](../knowledge/cmo/README.md)). Public statement, not case data. An association, not proof. Darren also says beehiiv "is not naturally a viral loop".
+- **The "Powered by beehiiv" footer brought "tens of thousands" of signups** in the early years, by Tyler's account in [Big Desk Energy](https://mail.bigdeskenergy.com/p/startup-revenue-playbook) ([our notes](../knowledge/founder/VIEWS.md)).
+- **List size at first send:** migrators 4,800, experienced writers 250, business 60, beginners 12 ([case page 3](Growth_PM_Case_study.pdf)). Case data.
 - **Plan price rises with list size**, so a growing list is built-in expansion ([revenue](../knowledge/revenue/README.md)).
 - **For a writer starting from zero, every rival is cheaper or gives more.** Substack is free with no limit. Kit is free up to 10,000 subscribers. beehiiv's edge is money and growth tools for someone who already has an audience ([differentiation](../knowledge/market/competitors/DIFFERENTIATION.md)).
 - **Retention comes from habit**, in Darren's words: "If you get going, but it's not part of your process, your habit, you're not going to retain" ([CMO notes](../knowledge/cmo/README.md)).
