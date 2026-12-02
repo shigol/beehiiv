@@ -10,7 +10,7 @@ The same story is laid out as sticky notes on the [Miro board](https://miro.com/
 2. **What that needs.** How much more often publishers pay than non-publishers inside each segment.
 3. **What the case gives.** 8.4x, but only for all users mixed together. That mixes two things.
    - **Who is in each pile.** Migrators are 36% of publishers (690 of 1,900) but only 10% of non-publishers (810 of 8,100).
-   - **Migrators pay far more anyway.** 16.7% of migrators pay, against 2.0% of beginners (case table 1).
+   - **Migrators pay more as a group.** 16.7% of all migrator signups pay, against 2.0% of beginners (case table 1). This counts publishers and non-publishers together.
    - **So the publisher pile pays more partly because it holds more migrators.** Even if publishing changed nothing, publishers would pay 7.9% against 3.7% for non-publishers, which is about 2.2x.
 4. **What we did.** Using only the case's numbers, plus one assumption, we found the gap inside each segment. **The assumption:** the gap is the same in every segment, because the case gives only one total to match. The gap that reproduces the case's 297 paying publishers is about 4.7x.
 5. **What it tells us.** Publishing is a strong signal, but part of the 8.4x is who publishes. One more migrator publishing is worth roughly 6 to 11 beginners. To confirm it, and to drop the assumption, we ask beehiiv for paid rates by publishing status within each segment.
