@@ -109,15 +109,38 @@ Eugene's question on 2 December 2026: leave the work of moving aside. What are t
 
 **Tailwinds: what he gets on beehiiv that Substack does not give him**
 
-| # | Tailwind | Evidence | Why it pulls |
-|---|---|---|---|
-| 1 | 0% of subscription revenue | Substack takes 10%. beehiiv takes 0% ([fee map](../knowledge/revenue/OFFICIAL-FEE-MAP.md)) | About $360,000 to $600,000 a year on outside estimates, minus an Enterprise plan |
-| 2 | Selling new ads into old podcast episodes | beehiiv launched podcast ads with dynamic insertion across the back catalog on 27 October 2026, with direct campaigns and reports ([release](../knowledge/releases/notes/2026-10-27_podcasts-that-pay.md)). Substack's version is in early access, with launch in early 2027 ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)) | He sells his own podcast sponsors, and hundreds of old episodes could carry new sponsor reads. This lead lasts only until Substack launches |
-| 3 | Paid when he recommends others | beehiiv pays per verified subscriber he sends to another newsletter, with beehiiv keeping 20%. We found no paid version on Substack | His roughly 210,000 new subscribers a year each see up to 4 recommendations. Today he gives that moment away |
-| 4 | One subscriber record to run his whole business | API, webhooks, automations and custom fields ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)). Substack added segment emails in October 2026, but not automations or an open API | Product Pass, the paid Slack and the job board all depend on knowing who pays. On beehiiv he could run them from one place instead of by hand |
-| 5 | An AI assistant that can run the newsletter | beehiiv's MCP connection can draft, schedule and manage on paid plans. Substack's MCP gives stats only, and only to bestselling writers ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)) | He runs a podcast called How I AI. A publication run through AI fits his own brand |
+Revised the same day after Eugene's challenge: for Lenny, only the first one is big.
 
-What the two lists say: the tailwinds are money and control, and the headwinds are growth. A writer of his size moves only if he believes beehiiv can keep his growth going, or if growth matters less to him than control. So beehiiv's pitch to him has to start with growth, not with the fee. Confidence: medium. These are our judgements, not his.
+| # | Tailwind | Evidence | Does it matter to Lenny? |
+|---|---|---|---|
+| 1 | 0% of subscription revenue | Substack takes 10%. beehiiv takes 0% ([fee map](../knowledge/revenue/OFFICIAL-FEE-MAP.md)) | **Yes.** About $360,000 to $600,000 a year on outside estimates, minus an Enterprise plan |
+| 2 | Paid when he recommends others | beehiiv pays the publisher $2 of a $2.50 example price per verified subscriber he sends on. We found no paid version on Substack | **A little.** See the estimate below: roughly $15,000 to $40,000 a year |
+| 3 | Selling new ads into old podcast episodes | beehiiv launched dynamic insertion across the back catalog on 27 October 2026 ([release](../knowledge/releases/notes/2026-10-27_podcasts-that-pay.md)). Substack's version launches in early 2027 | **Hardly.** Sponsors already come to him, and Substack will have the same tool within months |
+| 4 | One subscriber record to run the business | API, webhooks and automations. Substack has no open API or automations ([comparison](../knowledge/market/competitors/DIFFERENTIATION.md)) | **Hardly.** He already runs Product Pass, the paid Slack and the job board on Substack, with about ten contractors ([Origin Notes](https://originnotes.substack.com/p/lenny-rachitsky-content-engine)) |
+| 5 | AI that can run the newsletter | beehiiv's MCP connection can draft and schedule. Substack's gives stats only, to bestsellers | **Hardly.** He has people who do this for him |
+
+**How much recommending others could pay him.** Two rough ways, both low confidence:
+
+- **From a real dashboard.** A beehiiv video thumbnail shows Big Desk Energy's outgoing recommendations at $9,923.45, on the way to about 120,000 subscribers ([release notes](../knowledge/releases/notes/2026-07-30_upgrade-your-podcast.md)). That is about $0.08 for each subscriber the newsletter gained. At Lenny's roughly 210,000 new subscribers a year, that is about $17,000 a year. The period behind the dashboard is not shown.
+- **From one guess.** If 10% of his new subscribers accept one paid recommendation at $2, that is 210,000 × 10% × $2, about $42,000 a year. Each 5 points of acceptance is worth about $21,000.
+
+So recommending others adds roughly $15,000 to $40,000 a year. That is under a tenth of what the fee saves. Why it matters: for Lenny, beehiiv's case is one line, the fee. Everything else is small.
+
+What the two lists say for Lenny: one strong tailwind, money, against five headwinds about growth and belonging. He moves only if beehiiv can keep his growth going. So the pitch to him has to start with growth, not with the fee. Confidence: medium. These are our judgements, not his.
+
+## Lenny against the median migrator
+
+The same lists read very differently for the case's median migrator, who brings 4,800 subscribers.
+
+| | Lenny | Median migrator (4,800 subscribers) |
+|---|---|---|
+| Biggest tailwind | 0% fee, worth hundreds of thousands a year | Tools the old platform lacked or charged for: automations, the Ad Network, recommendations, AI that drafts and schedules. The 0% fee matters only if they charge readers |
+| Other tailwinds | Small, he already has sponsors and a team | Real. They have no team, no sponsors coming to them, and no workarounds built |
+| Network headwind | Strong, 72% of his free growth in 2022 | None if they come from Mailchimp or Kit, which have no reader network. Strong if they come from Substack, where Substack says more than half of new subscribers come from inside the platform |
+| App, peers, showcase headwinds | Strong | Mostly do not apply |
+| Podcast hosting headwind | A new bill, small against the fee | Only if they have a show |
+
+Why it matters: for most migrators beehiiv's tailwinds are real and the headwinds are light. Their pain is the move itself ([migrator journey](migrator-journey.md)). For a big name like Lenny it is the opposite: the move is handled by beehiiv's team, and the decision is the hard part. Confidence: medium. The case does not say which platforms its migrators come from.
 
 ## What this means for the case
 
@@ -127,4 +150,4 @@ What the two lists say: the tailwinds are money and control, and the headwinds a
 
 ## Bottom line
 
-Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save. His top headwinds are growth (the network, app readers and his Substack peers), and his top tailwinds are money and control (0% fee, new ads in old podcast episodes, paid recommendations, one subscriber record and AI that runs the newsletter).
+Lenny's Newsletter has over 1.2 million subscribers and "tens of thousands" of paid ones at $20 a month or $200 a year. Public estimates of its paid revenue run from about $3.6 million to $6 million a year, none confirmed by him. On beehiiv he would keep Substack's 10% cut, about $360,000 to $600,000 a year, minus an Enterprise plan whose price is not public. Little else on beehiiv adds money for him, because he turns down newsletter ads and sells his own podcast sponsors. The real cost of moving is Substack's network, which brought 72% of his new free subscribers in 2022 and cannot move with him. Buying that growth back through beehiiv's paid recommendations, at its $2.50 example price, would cost about $375,000 a year, roughly the fee he would save. His headwinds are about growth and belonging: the network, app readers, his Substack peers and his place as Substack's showcase. His only big tailwind is the fee, since recommending others would add roughly $15,000 to $40,000 a year and the other tools solve problems he has already solved. For the median migrator the picture flips: the tools matter and most headwinds do not apply.
