@@ -201,9 +201,9 @@ Eugene's frame, from his time at Riverside (2 December): podcasters moving their
 
 | Kind | What it feels like | Steps |
 |---|---|---|
-| **Fear of losing it** | The newsletter, the show or the income itself is at stake. The step cannot be undone, and the writer cannot see that it worked until it is too late | 6 paid readers (charged twice, or payers lost). 7 podcast redirect. 8 and 9 the domain switch, which replaces the old site and breaks old links. 13 the first send (will readers get it, will it land in spam, will the account be paused). 2 and 14 export and closing the old account |
+| **Scary: fear of losing it** | The newsletter, the show or the income itself is at stake. The step cannot be undone, and the writer cannot see that it worked until it is too late | 6 paid readers (charged twice, or payers lost). 7 podcast redirect. 8 and 9 the domain switch, which replaces the old site and breaks old links. 13 the first send (will readers get it, will it land in spam, will the account be paused). 2 and 14 export and closing the old account |
 | **Pay and it's solved** | Annoying, but the price is known and one upgrade fixes it | 5 the 2,500 import cap. Redirects (10 on Lite, unlimited on Pro). Team seats. Paid tiers. "Powered by beehiiv". Automations and webhooks. Podcast downloads past the cap. Analytics history. Human support after the trial |
-| **Grind** | Takes time, nothing is at risk | 1 onboarding, 3 publication setup, 4 importing old posts, 10 forms and automations, 11 sponsors |
+| **Annoying, takes time** | Solved with time. Nothing is at risk | 1 onboarding, 3 publication setup, 4 importing old posts, 10 forms and automations, 11 sponsors |
 
 What this shows:
 
