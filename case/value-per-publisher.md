@@ -1,89 +1,61 @@
 # What one more person publishing is worth
 
-Written 2 December 2026, rewritten the same day to be simpler. Numbers come from the [case PDF](Growth_PM_Case_study.pdf). The sums are ours, and they are also in the [8.4x workbook](data/8x-explained.xlsx).
+Written 2 December 2026. Rewritten the same day to be clearer, with no numbers changed. Case numbers come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 3. The sums are ours and are also in the [8.4x workbook](data/8x-explained.xlsx).
 
-The same story is laid out as sticky notes on the [Miro board](https://miro.com/app/board/uXjVEI1dZWQ=/?moveToWidget=3458764692218662963), next to the frame "A point of view on the metric". Eugene's working calculation is in his [Google Sheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit?gid=183244185#gid=183244185).
-
-## Why we did this, in five steps
-
-1. **The goal.** Choose which segment to invest in.
-2. **What that needs.** How much more often publishers pay than non-publishers inside each segment.
-3. **What the case gives.** 8.4x, but only for all users mixed together. That mixes two things.
-   - **Who is in each pile.** Migrators are 36% of publishers (690 of 1,900) but only 10% of non-publishers (810 of 8,100).
-   - **Migrators pay more as a group.** 16.7% of all migrator signups pay, against 2.0% of beginners (case table 1). This counts publishers and non-publishers together.
-   - **So the publisher pile pays more partly because it holds more migrators.** Even if publishing changed nothing, publishers would pay 7.9% against 3.7% for non-publishers, which is about 2.2x.
-4. **What we did.** Using only the case's numbers, plus one assumption, we found the gap inside each segment. **The assumption:** the gap is the same in every segment, because the case gives only one total to match. The gap that reproduces the case's 297 paying publishers is about 4.7x.
-5. **What it tells us.** Publishing is a strong signal, but part of the 8.4x is who publishes. One more migrator publishing is worth roughly 6 to 11 beginners. To confirm it, and to drop the assumption, we ask beehiiv for paid rates by publishing status within each segment.
+The same story is on the [Miro board](https://miro.com/app/board/uXjVEI1dZWQ=/?moveToWidget=3458764692218662963), next to the frame "A point of view on the metric". Eugene's working sheet is in his [Google Sheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit?gid=183244185#gid=183244185).
 
 ## The question
 
-If a product change gets one more migrator to publish, how much money does beehiiv make? And how does that compare with one more beginner?
+If a product change gets one more person to publish, how much more money does beehiiv make? And is that number different for a migrator and a beginner?
 
-## What the case tells us
+## Why we can't just use the case's 8.4x
 
-For migrators (case table 1):
-- 1,500 sign up a week.
-- 690 publish, and 810 don't.
-- 250 pay, at $118 a month.
+The case says publishers pay 15.6% and non-publishers 1.85%, so 8.4 times as often (case table 3). That number mixes all groups together, and the groups are not mixed evenly.
 
-For beginners:
-- 5,300 sign up a week.
-- 740 publish, and 4,560 don't.
-- 106 pay, at $49 a month.
+1. **Migrators are crowded into the publisher pile.** They are 36% of publishers (690 of 1,900) but only 10% of non-publishers (810 of 8,100).
+2. **Migrators pay more as a group.** 16.7% of all migrator signups pay (250 of 1,500), against 2.0% of beginners (106 of 5,300). This counts publishers and non-publishers together.
+3. **So the publisher pile looks better partly because it holds more migrators.** The test: pretend publishing changes nothing. Then each group's publishers pay at that group's overall rate.
 
-For everyone together (case table 3): 297 people who published paid, and 150 people who didn't publish paid.
+| Group | Publishers | Group's paid rate | Publishers who would pay |
+|---|---:|---:|---:|
+| Beginners | 740 | 2.0% (106 of 5,300) | 15 |
+| Experienced | 350 | 5.5% (77 of 1,400) | 19 |
+| Migrators | 690 | 16.7% (250 of 1,500) | 115 |
+| Business | 70 | 1.6% (8 of 500) | 1 |
+| Exploring | 50 | 0.5% (6 of 1,300) | 0.2 |
+| **Total** | **1,900** | | **about 150** |
 
-## What the case doesn't tell us
+- Publishers: 150 of 1,900 pay, which is 7.9%.
+- Non-publishers: the other 297 of the 447 payers (447 minus 150), out of 8,100, which is 3.7%. It is a coincidence that 297 and 150 are the case's two totals swapped.
+- 7.9% against 3.7% is **2.2x, with publishing doing nothing at all.**
 
-Three questions the case leaves open:
+Why it matters: part of the 8.4x is only who publishes. To pick a segment we need the gap inside each group.
 
-1. Of the 250 migrators who paid, how many published?
-2. Of the 106 beginners who paid, how many published?
-3. How much more often does a migrator who publishes pay than one who doesn't?
+## What the case gives, and what it doesn't
 
-The case only gives the split for everyone together (297 publishers paid, 150 non-publishers paid), not for each group. Question 3 is the number we need, and it follows from question 1.
+The case gives, for each group: signups, publishers, payers and price (table 1). It gives one total for everyone: 297 payers published and 150 did not (table 3).
 
-## Our guess
+It does not say, inside a group, how many payers published. For example, of the 250 migrators who paid, how many published? That is the missing number.
 
-We guess that inside every group, people who publish pay about 4.7 times as often as people who don't.
+## Our one assumption
 
-Why 4.7? It is the only number that makes the five groups add up to the case's real total of 297 publishers who paid. A smaller number gives too few, and a bigger one gives too many.
+Inside every group, publishers pay **k times** as often as non-publishers, with the same k in every group. Each group has its own base rate, called x: the share of its non-publishers who pay.
 
-**The equation.** For each group, call the share of non-publishers who pay x. Publishers then pay k times x.
+For each group, the people who paid must add up:
 
-- Paid in the group = non-publishers × x + publishers × k × x
-- So x = paid ÷ (non-publishers + k × publishers)
-- Publishers who paid in the group = publishers × k × x
+> non-publishers × x + publishers × k × x = paid in that group
 
-Do that for all five groups and add up the publishers who paid. Then find the k where the total equals 297. There is no neat formula for k, so we try values: k = 4 gives 283, k = 5 gives about 303, and k = 4.68 gives 297.
+Across all groups, the paying publishers must add up to the case's 297:
 
-Migrators at k = 4.68: 250 = 810 × x + 690 × 4.68 × x = 4,039 × x. So x = 6.2%, and publishers pay 4.68 × 6.2% = 29.0%. That gives 690 × 29.0% = about 200 migrator publishers who paid.
+> sum of (publishers × k × x) over the five groups = 297
 
-## The six equations
+That is six equations (one per group, plus the total) and six unknowns (five x values and one k). They have one answer: **k = 4.68**. We found it by trying values: k = 4 gives 283 paying publishers, k = 5 gives 303, and k = 4.68 gives 297.
 
-Each group has its own x (the share of its non-publishers who pay). k is the same for all groups. The numbers come from case tables 1 and 3.
+Why it matters: the assumption is the weak point. If beehiiv shares paid rates by publishing status inside each group, we drop it.
 
-First as general equations. For each group g:
+## The full table
 
-- **Group equation:** non-publishers(g) × x(g) + publishers(g) × k × x(g) = paid(g)
-- **Total equation:** publishers(1) × k × x(1) + publishers(2) × k × x(2) + ... + publishers(5) × k × x(5) = publishers who paid, all groups
-
-Then with the case numbers:
-
-| Group | Equation |
-|---|---|
-| Beginners | 4,560 × x1 + 740 × k × x1 = 106 |
-| Experienced | 1,050 × x2 + 350 × k × x2 = 77 |
-| Migrators | 810 × x3 + 690 × k × x3 = 250 |
-| Business | 430 × x4 + 70 × k × x4 = 8 |
-| Exploring | 1,250 × x5 + 50 × k × x5 = 6 |
-| All groups | 740 × k × x1 + 350 × k × x2 + 690 × k × x3 + 70 × k × x4 + 50 × k × x5 = 297 |
-
-That is six equations with six unknowns (x1 to x5 and k). The only solution is k = 4.68.
-
-## The calculation for every group
-
-k = 4.68 in every group. Rows 1 to 4 and row 13 come from case table 1. The rest is our arithmetic.
+k = 4.68 in every group. Rows 1, 2, 4, 13 and 15 are from case table 1. Everything else is our arithmetic.
 
 | Step | Beginners | Experienced | Migrators | Business | Exploring | Total |
 |---|---:|---:|---:|---:|---:|---:|
@@ -101,61 +73,43 @@ k = 4.68 in every group. Rows 1 to 4 and row 13 come from case table 1. The rest
 | 12. Gap in share who pay (row 8 minus row 7) | 4.9 points | 10.5 points | 22.8 points | 3.9 points | 1.5 points | |
 | 13. Paying account, a month | $49 | $82 | $118 | $135 | $45 | |
 | 14. One more publisher is worth, a month (row 12 × row 13) | **$2.40** | **$8.60** | **$26.90** | **$5.20** | **$0.70** | |
-| 15. Created a post (case table 1) | 2,302 | 758 | 1,050 | 200 | 260 | 4,570 |
+| 15. Created a post | 2,302 | 758 | 1,050 | 200 | 260 | 4,570 |
 | 16. Started a post and never published it (row 15 minus row 2) | 1,562 | 408 | 360 | 130 | 210 | 2,670 |
 | 17. Money at stake if all of them published, a month (row 16 × row 14) | about $3,700 | about $3,500 | about $9,700 | about $700 | about $140 | **about $17,700** |
 
-How to read it:
+How to read it, with migrators as the example:
 
-- **Two rules fix k.** Row 11 must match the paid count of each group from case table 1. The total of row 9 must match the 297 publishers who paid from case table 3. Only k = 4.68 meets both rules at once. With k = 4 the total of row 9 would be 283, and with k = 5 it would be 303.
-- **The bold totals are the check.** Row 9 adds up to 297 and row 10 to 150. Those are exactly the case's numbers for publishers and non-publishers who paid.
-- **Row 14 is the answer.** One more migrator publishing is worth about $27 a month. One more beginner is worth about $2.40, so a migrator is worth about 11 beginners.
-- **Row 17 puts value and reach together.** It is an upper bound for each group, not a forecast. Migrators hold the most, about $9,700 a month. Beginners and experienced writers hold about the same, $3,700 and $3,500, but beginners need almost four times as many people to get there.
+- **Row 7.** 250 = 810 × x + 690 × 4.68 × x, so x = 250 ÷ 4,039 = 6.2%. A migrator who doesn't publish pays 6.2% of the time.
+- **Row 8.** A migrator who publishes pays 4.68 × 6.2% = 29.0% of the time.
+- **Rows 9 to 11.** That gives about 200 paying migrator publishers and 50 paying non-publishers, which add back to the case's 250. Across all groups they add to 297 and 150, the case's totals.
+- **Row 12.** Publishing adds 22.8 points. We use this gap, not the 29.0%, because 6.2% would have paid anyway.
+- **Row 14.** 22.8% × $118 = about $27 a month. For a beginner it is about $2.40, so one migrator is worth about 11 beginners.
+- **Row 17.** Migrators hold the most, about $9,700 a month. Beginners and experienced writers hold about the same, $3,700 and $3,500, but beginners need almost four times as many people to get there (1,562 against 408). Each figure is a ceiling: it assumes everyone who started a post publishes.
 
-## A simpler check
+## A check without the assumption
 
-Skip the guess. Divide the people who paid by the people who published:
+Divide payers by publishers, as if every payer published:
+
 - Migrators: 250 of 690 is 36%. 36% of $118 is about $43.
 - Beginners: 106 of 740 is 14%. 14% of $49 is about $7.
 
-That gives about 6 times instead of 11. It is too high for both groups, because it treats everyone who paid as if they published. Either way, the answer points the same direction.
-
-## How many people we could reach
-
-The money per person is only half the picture. The other half is how many people start a post and never publish it (case table 1, "Created a post" minus "Published"):
-- Beginners: 2,302 minus 740 is 1,562 a week.
-- Migrators: 1,050 minus 690 is 360 a week.
-
-So there are about 4 times as many beginners to help, but each is worth about a tenth as much.
+That is about 6 times, against 11 times in the table. Both numbers are too high here, because some payers never published. Either way migrators come out well ahead.
 
 ## How sure we are
 
-Not very sure about the exact numbers. Three things could be wrong:
+Not very sure of the exact figures. Three things could be wrong:
 
-1. The 4.7 may differ between groups. The case doesn't let us check.
-2. Publishing may not cause paying at all. People who were going to pay anyway may simply also be the ones who publish.
+1. The 4.68 may differ between groups. The case doesn't let us check.
+2. Publishing may not cause paying. People who were going to pay anyway may also be the ones who publish.
 3. Someone nudged into publishing may not behave like someone who published on their own.
 
 So treat $27 and $2.40 as the most each could be, not as a forecast.
 
-## How this fits with the case's 8.4 times
-
-The case says publishers pay 8.4 times as often as everyone else. Part of that is only about who publishes. Migrators publish the most and also pay the most. Even if publishing changed nothing, that alone would make publishers look 2.2 times more likely to pay. So not all of the 8.4 times comes from publishing.
-
-## Where this points
-
-The segment choice that follows from these numbers:
-
-1. **Migrators first.** They are worth the most per extra publisher, about $27 a month, and hold the most money at stake, about $9,700 a month.
-2. **Experienced writers second.** About $8.60 each, from 408 people a week who started a post and stopped.
-3. **Beginners for the share metric.** They are the biggest group, 1,562 a week, so they move the percentage most, but each is worth about $2.40.
-4. **Podcast movers as a small bet** inside the migrator lane.
-
 ## What to ask beehiiv
 
-1. Inside each group, what share of people who published paid, and what share of people who didn't publish paid? That one answer replaces the 4.7 guess.
+1. Inside each group, what share of publishers paid, and what share of non-publishers paid? This one answer replaces the 4.68 assumption.
 2. Has a past test raised publishing? What did it do to payment by day 90?
 
 ## Bottom line
 
-The case tells us how many migrators and beginners paid, but not how many of those payers published. We fill that gap with one guess: publishers pay about 4.7 times as often as non-publishers in every group, which is the only number that matches the case's total. On that guess, one more migrator publishing is worth about $27 a month and one more beginner about $2.40, so about 11 times. A simpler check gives about 6 times. Beginners who start a post and never publish outnumber migrators about 4 to 1 (1,562 against 360). Put together, migrators hold about $9,700 a month at stake for each week of signups, beginners about $3,700 and experienced writers about $3,500, out of about $17,700. Both money figures are the most they could be, because publishing may not cause all of the paying.
+The case's 8.4x mixes groups. Migrators are 36% of publishers but 10% of non-publishers, and they pay more as a group, so publishers would look 2.2 times better even if publishing did nothing. Assuming the same gap inside every group, the case's totals give publishers paying 4.68 times as often as non-publishers. On that assumption, one more migrator publishing is worth about $27 a month and one more beginner about $2.40, about 11 times apart (a simpler check gives 6 times). Across the 2,670 people a week who start a post and never publish it, up to about $17,700 a month is at stake, about $9,700 of it with migrators.
