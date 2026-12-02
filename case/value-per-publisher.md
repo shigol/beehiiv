@@ -2,6 +2,14 @@
 
 Written 2 December 2026, rewritten the same day to be simpler. Numbers come from the [case PDF](Growth_PM_Case_study.pdf). The sums are ours, and they are also in the [8.4x workbook](data/8x-explained.xlsx).
 
+## Why we did this, in five steps
+
+1. **The goal.** Choose which segment to invest in.
+2. **What that needs.** How much more often publishers pay than non-publishers inside each segment.
+3. **What the case gives.** 8.4x, but only for all users mixed together. Publishers are 36% migrators, while non-publishers are 10% migrators, and migrators pay most either way. So 8.4x mixes the effect of publishing with who publishes.
+4. **What we did.** Using only the case's own numbers, we found the gap inside each segment that reproduces the case's 297 paying publishers: about 4.7x. About 2.2x would appear from who publishes alone.
+5. **What it tells us.** Publishing is a strong signal but not the whole cause. One more migrator publishing is worth roughly 6 to 11 beginners. To confirm it, we ask beehiiv for paid rates by publishing status within each segment.
+
 ## The question
 
 If a product change gets one more migrator to publish, how much money does beehiiv make? And how does that compare with one more beginner?
