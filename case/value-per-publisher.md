@@ -26,7 +26,7 @@ Each step says what we have, what we don't know, what we assume and what we want
 
 **What we assume.** Everyone who published started a post first.
 
-**What we want to learn.** How many people in each group started a post, sent a test and published, counted together, not column by column.
+**What we want to learn.** For each of the five groups (beginners, experienced writers, migrators, business, just exploring), the path each person took. The case counts each step separately, so we can't tell whether the same people appear in each column. For migrators, we know 1,050 started a post, 900 sent a test and 690 published. We don't know how many of the 690 also sent a test, or how many of the 900 who tested never published. For everyone together, table 3 lets us work out that 1,650 sent a test and published, and 250 published without a test. The case doesn't give that split by group.
 
 ## Step 2. Who paid: we know the total, but not by group
 
@@ -128,7 +128,7 @@ Here a migrator publisher is worth about 6 beginner publishers.
 ## Questions for the panel, in order
 
 1. Inside each group, what share of publishers pay, and what share of non-publishers pay? This replaces steps 2 to 5.
-2. In each group, how many people started a post, sent a test and published, counted together? This firms up step 1.
+2. In each group, how many people who sent a test went on to publish, and how many published without a test? This firms up step 1.
 3. Has a past test raised publishing, and what did it do to payment by day 90? This answers step 4.
 
 ## Bottom line
