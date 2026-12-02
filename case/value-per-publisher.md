@@ -36,6 +36,16 @@ We guess that inside every group, people who publish pay about 4.7 times as ofte
 
 Why 4.7? It is the only number that makes the five groups add up to the case's real total of 297 publishers who paid. A smaller number gives too few, and a bigger one gives too many.
 
+**The equation.** For each group, call the share of non-publishers who pay x. Publishers then pay k times x.
+
+- Paid in the group = non-publishers × x + publishers × k × x
+- So x = paid ÷ (non-publishers + k × publishers)
+- Publishers who paid in the group = publishers × k × x
+
+Do that for all five groups and add up the publishers who paid. Then find the k where the total equals 297. There is no neat formula for k, so we try values: k = 4 gives 283, k = 5 gives about 303, and k = 4.68 gives 297.
+
+Migrators at k = 4.68: 250 = 810 × x + 690 × 4.68 × x = 4,039 × x. So x = 6.2%, and publishers pay 4.68 × 6.2% = 29.0%. That gives 690 × 29.0% = about 200 migrator publishers who paid.
+
 ## A worked example: migrators
 
 With the 4.7 guess, the 250 paying migrators split like this:
