@@ -46,6 +46,21 @@ Do that for all five groups and add up the publishers who paid. Then find the k 
 
 Migrators at k = 4.68: 250 = 810 × x + 690 × 4.68 × x = 4,039 × x. So x = 6.2%, and publishers pay 4.68 × 6.2% = 29.0%. That gives 690 × 29.0% = about 200 migrator publishers who paid.
 
+## The six equations
+
+Each group has its own x (the share of its non-publishers who pay). k is the same for all groups. The numbers come from case tables 1 and 3.
+
+| Group | Equation |
+|---|---|
+| Beginners | 4,560 × x1 + 740 × k × x1 = 106 |
+| Experienced | 1,050 × x2 + 350 × k × x2 = 77 |
+| Migrators | 810 × x3 + 690 × k × x3 = 250 |
+| Business | 430 × x4 + 70 × k × x4 = 8 |
+| Exploring | 1,250 × x5 + 50 × k × x5 = 6 |
+| All groups | 740 × k × x1 + 350 × k × x2 + 690 × k × x3 + 70 × k × x4 + 50 × k × x5 = 297 |
+
+That is six equations with six unknowns (x1 to x5 and k). The only solution is k = 4.68.
+
 ## The calculation for every group
 
 k = 4.68 in every group. Rows 1 to 4 and row 13 come from case table 1. The rest is our arithmetic.
