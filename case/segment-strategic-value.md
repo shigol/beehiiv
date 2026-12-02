@@ -1,0 +1,56 @@
+# Which segment is worth most to beehiiv beyond plan revenue
+
+Written 2 December 2026 for Eugene's question: beyond the plan money in [value per publisher](value-per-publisher.md), which segment is more strategic? Which brings more people into the top of the funnel, grows more after it pays, stays longer, and makes beehiiv more competitive? And which bets help more than one segment at once?
+
+Read this with care. The case gives plan revenue and publishing only. It says nothing about retention, expansion, advertising money or referrals by segment. So almost everything below is a hypothesis built from public statements and product facts, and each one says what would prove it wrong.
+
+## The facts we lean on
+
+- **The Ad Network is about a third of beehiiv's revenue**, by Darren's account ([CMO notes](../knowledge/cmo/README.md)). That money is not in the case's monthly plan price. beehiiv keeps 5 to 20% of the pre-sold ads it places ([founder views](../knowledge/founder/VIEWS.md)).
+- **The Recommendation Network has driven more than 20 million subscriptions** ([founder views](../knowledge/founder/VIEWS.md)). Readers move between publications on beehiiv.
+- **Signups who were readers first pay at 6.4%, against 3.7% for others**, up to 12% in some cohorts (Darren, [CMO notes](../knowledge/cmo/README.md)). An association, not proof. Darren also says beehiiv "is not naturally a viral loop".
+- **The "Powered by beehiiv" footer brought "tens of thousands" of signups** in the early years (Tyler, [founder views](../knowledge/founder/VIEWS.md)).
+- **List size at first send:** migrators 4,800, experienced writers 250, business 60, beginners 12 ([case page 3](Growth_PM_Case_study.pdf)).
+- **Plan price rises with list size**, so a growing list is built-in expansion ([revenue](../knowledge/revenue/README.md)).
+- **For a writer starting from zero, every rival is cheaper or gives more.** Substack is free with no limit. Kit is free up to 10,000 subscribers. beehiiv's edge is money and growth tools for someone who already has an audience ([differentiation](../knowledge/market/competitors/DIFFERENTIATION.md)).
+- **Retention comes from habit**, in Darren's words: "If you get going, but it's not part of your process, your habit, you're not going to retain" ([CMO notes](../knowledge/cmo/README.md)).
+
+## Scorecard by segment
+
+Each cell is our judgement, with the reason. None of it comes from case data.
+
+| Question | Migrators | Experienced writers | Beginners | Business |
+|---|---|---|---|---|
+| **Brings people into the top of the funnel?** | **Highest.** Each brings about 4,800 readers who see the footer and the Recommendation Network. Readers-first signups pay about 1.7 times as often | Medium. Small lists today, but they grow on beehiiv | Low. 12 readers at first send | Low. 60 readers, and readers are customers of a company, not future creators |
+| **Grows after paying (outside the plan price)?** | High for ads: big lists are what advertisers buy. Plan expansion is lower, because they arrive already large | **Highest runway.** They start at 250, under the 2,500 cap, and pay more as they grow. They are the ones who need growth tools | Long runway, but few will grow | Low. Lists stay small. Higher price, $135 |
+| **Likely to stay?** | **Likely highest.** They bring a publishing habit and pay a switching cost to move (import, domain, paid readers) | Medium to high. They know what to write, so a habit is likely | Likely lowest. No habit yet, 12 readers, and a first post may not be followed by a second | Unknown. Depends on the company's marketing plan, not on the writer |
+| **Makes beehiiv more competitive?** | **Highest.** Every migrator is a customer taken from Substack, Mailchimp or Kit. Tyler tells this story himself | High. This is where beehiiv's tools beat free rivals: growth, ads, no revenue cut | Low. beehiiv is the costliest place to start from zero, so winning here means beating free | Medium. Supports the move toward companies and the 2026 enterprise report |
+| **Builds beehiiv's next stage?** | High. Creators moving a newsletter and a podcast together prove the "one platform" thesis | Medium | Low | Medium. Upmarket and enterprise |
+
+What the scorecard says: on almost every dimension outside the share metric, migrators and experienced writers lead. Beginners lead only on the number of people who could publish. Why it matters: this strengthens the money ranking, and it lifts experienced writers above beginners on the strategic dimensions.
+
+## Bets where one segment helps another (1 + 1 = 3)
+
+1. **Migrators bring readers, and readers fill beginners' lists.** Every migrator adds about 4,800 readers to beehiiv. The Recommendation Network can route some of them to small newsletters. That attacks the second biggest reason beginners give for not publishing: "too few subscribers", 24% ([case page 3](Growth_PM_Case_study.pdf)). Wrong if: few readers of migrated newsletters subscribe through recommendations to small new ones.
+2. **Migrators feed the Ad Network, and the Ad Network pays experienced writers.** Advertisers come for reach. More large lists make the network more attractive to advertisers, which brings more campaigns to mid-size writers. Wrong if: ad demand, not list supply, is what limits the network today.
+3. **Readers of migrated newsletters become new creators.** Readers-first signups pay at 6.4%, against 3.7%. So a migrator's audience is also an acquisition channel for the next wave of creators, through the footer. Wrong if: readers-first signups are already mostly people who would have joined anyway.
+4. **Experienced writers become tomorrow's big payers.** Today they send to 250 readers. With growth tools they move toward migrator-size lists and prices. Investing here builds the next cohort of high-value accounts from inside beehiiv, instead of only buying them from rivals. Wrong if: experienced writers' lists rarely cross the paid thresholds within a year.
+5. **One fix at the shared step helps every segment.** Experienced writers stall at the test and at Review. A fix to send readiness at Review helps every segment that reaches that step. Wrong if: each segment stalls for a different reason at the same step.
+6. **Creators moving a newsletter and a podcast together.** Onboarding already lets one person say "I have one" for both. Winning them proves beehiiv's one-platform thesis and makes the podcast bet ride on the newsletter one. No case data yet.
+
+## Where this leaves the choice
+
+- Migrators win on money, top of the funnel, retention, competition and the next stage. Their weakness is that they are already the best served: only 34% of those who start a post get stuck.
+- Experienced writers win on expansion and sit in the middle on everything else. Half of those who start a post get stuck. They are the strongest second choice.
+- Beginners matter for the share metric, and they gain most from bets 1 and 3. A strong case for the panel: help beginners through what migrators bring, instead of competing with free rivals head-on.
+
+## What to ask beehiiv
+
+1. Retention at 6 and 12 months by segment.
+2. Ad Network and paid recommendation revenue per account by segment.
+3. How many new signups each segment's readers produce, through the footer and recommendations.
+4. How often an experienced writer's list crosses 2,500 within a year.
+
+## Bottom line
+
+Outside plan revenue, migrators look strongest: each brings about 4,800 readers who feed the Recommendation Network and the footer, they likely stay longest, and each one is a customer taken from a rival. Experienced writers have the longest expansion runway, starting at 250 readers under the 2,500 cap. Beginners lead only on numbers, and beehiiv is the costliest place to start from zero. The best combined bets route what migrators bring, readers and ad supply, to beginners and experienced writers. None of this is in the case data, and retention and ad revenue by segment would confirm or overturn it.

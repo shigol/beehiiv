@@ -108,6 +108,8 @@ The priorities are the current authenticated first-post journey, actual publish-
 
 **Money against the metric.** Migrators are 15% of signups and bring 70% of new monthly revenue, $29,500 of $42,358. Beginners have more than four times as many stalled posts, so they move the share metric most. Source: [segment trade-offs](case/segment-tradeoffs.md).
 
+**Strategic value beyond plan money.** Migrators also lead on readers brought in (about 4,800 each, feeding recommendations and the footer), likely retention and taking share from rivals. Experienced writers have the longest expansion runway, starting at 250 readers under the 2,500 cap. These are hypotheses, not case data. Source: [segment strategic value](case/segment-strategic-value.md).
+
 **The two safe bets.** One free first send to a migrator's full list, and help with the podcast redirect. The redirect at the old host blocks a mover's first new episode from reaching existing listeners; an earlier claim that it does not block publishing was wrong. With 25% of exposed people blocked, together they lift the overall publish rate from 19.0% to about 20.1% and add about $2,800 a month per weekly cohort. Confidence: low, one guessed input. Source: [safe-bet sizing](case/safe-bets-sizing.md).
 
 **Onboarding is multi-product.** The live screen lets one person pick newsletter, podcast, community and digital products at once, and asks list size for an existing newsletter. The case flattens this into one product and one intent per user. Source: [onboarding screens](archive/raw/product/onboarding-what-are-you-building-20261201/README.md).
