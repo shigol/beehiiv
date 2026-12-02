@@ -71,7 +71,7 @@ So for paid money alone, the fee has likely outgrown what the network brings him
 
 Checked 2 December 2026 against Substack's public recommendation data for his publication ([our copy](../archive/raw/lenny/substack-recommendations-to-lenny-first-page-20261202.json)) and beehiiv's help center.
 
-**What Substack gives him today.** Recommendations on Substack belong to the publication, so his two podcasts are recommended together with the newsletter. The newest 50 publications that started recommending him did so between 15 and 2 December 2026, about 3 a day. Most are small personal Substacks. Why it matters: the network keeps adding recommenders without any work from him. We read only that first page, so we do not know the total.
+**What Substack gives him today.** Recommendations on Substack belong to the publication, so his two podcasts are recommended together with the newsletter. The newest 50 publications that started recommending him did so between 15 November and 2 December 2026, about 3 a day. Judging by names such as "Amy's Substack", many are small personal publications. Why it matters: the network keeps adding recommenders without any work from him. We read only that first page, so we do not know the total.
 
 **His peers stay behind.** He recommends 12 publications, including Elena's Growth Scoop, The Pragmatic Engineer, One Useful Thing and Simon Willison's Newsletter. All 12 come from Substack's own data, so all 12 are Substack publications. Recommendations work best between peers who recommend each other. Why it matters: on beehiiv he would start with none of his peer group around him.
 
