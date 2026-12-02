@@ -128,7 +128,7 @@ Here a migrator publisher is worth about 6 beginner publishers.
 ## Questions for the panel, in order
 
 1. Inside each group, what share of publishers pay, and what share of non-publishers pay? This replaces steps 2 to 5.
-2. In each group, how many people who sent a test went on to publish, and how many published without a test? This firms up step 1.
+2. Only if we work on the last step before publishing: in each group, how many people who sent a test went on to publish? The test email itself is not a lever. It only shows how close someone got. Neither safe bet depends on it, because the import cap and the podcast redirect block people before they write.
 3. Has a past test raised publishing, and what did it do to payment by day 90? This answers step 4.
 
 ## Bottom line
