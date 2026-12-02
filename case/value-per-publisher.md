@@ -46,56 +46,32 @@ Do that for all five groups and add up the publishers who paid. Then find the k 
 
 Migrators at k = 4.68: 250 = 810 × x + 690 × 4.68 × x = 4,039 × x. So x = 6.2%, and publishers pay 4.68 × 6.2% = 29.0%. That gives 690 × 29.0% = about 200 migrator publishers who paid.
 
-## The calculation for both groups
+## The calculation for every group
 
-k = 4.68 for both. Rows 1 to 4 come from case table 1. The rest is our arithmetic.
+k = 4.68 in every group. Rows 1 to 4 and row 13 come from case table 1. The rest is our arithmetic.
 
-| Step | Migrators | Beginners |
-|---|---:|---:|
-| 1. Signups | 1,500 | 5,300 |
-| 2. Published | 690 | 740 |
-| 3. Didn't publish (1 minus 2) | 810 | 4,560 |
-| 4. Paid | 250 | 106 |
-| 5. k × published (4.68 × row 2) | 3,229 | 3,463 |
-| 6. Row 3 plus row 5 | 4,039 | 8,023 |
-| 7. Share of non-publishers who pay, x (row 4 ÷ row 6) | 6.2% | 1.3% |
-| 8. Share of publishers who pay (4.68 × row 7) | 29.0% | 6.2% |
-| 9. Publishers who paid (row 2 × row 8) | about 200 | about 46 |
-| 10. Non-publishers who paid (row 3 × row 7) | about 50 | about 60 |
-| 11. Check: row 9 plus row 10 equals row 4 | 250 | 106 |
-| 12. Gap in share who pay (row 8 minus row 7) | 22.8 points | 4.9 points |
-| 13. Paying account, a month (case table 1) | $118 | $49 |
-| 14. One more publisher is worth, a month (row 12 × row 13) | about $26.90 | about $2.40 |
+| Step | Beginners | Experienced | Migrators | Business | Exploring | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| 1. Signups | 5,300 | 1,400 | 1,500 | 500 | 1,300 | 10,000 |
+| 2. Published | 740 | 350 | 690 | 70 | 50 | 1,900 |
+| 3. Didn't publish (row 1 minus row 2) | 4,560 | 1,050 | 810 | 430 | 1,250 | 8,100 |
+| 4. Paid | 106 | 77 | 250 | 8 | 6 | 447 |
+| 5. k × published (4.68 × row 2) | 3,463 | 1,638 | 3,229 | 328 | 234 | |
+| 6. Row 3 plus row 5 | 8,023 | 2,688 | 4,039 | 758 | 1,484 | |
+| 7. x, share of non-publishers who pay (row 4 ÷ row 6) | 1.3% | 2.9% | 6.2% | 1.1% | 0.4% | |
+| 8. Share of publishers who pay (4.68 × row 7) | 6.2% | 13.4% | 29.0% | 4.9% | 1.9% | |
+| 9. Publishers who paid (row 2 × row 8) | 45.8 | 46.9 | 199.9 | 3.5 | 0.9 | **297** |
+| 10. Non-publishers who paid (row 3 × row 7) | 60.2 | 30.1 | 50.1 | 4.5 | 5.1 | **150** |
+| 11. Check: row 9 plus row 10 equals row 4 | 106 | 77 | 250 | 8 | 6 | 447 |
+| 12. Gap in share who pay (row 8 minus row 7) | 4.9 points | 10.5 points | 22.8 points | 3.9 points | 1.5 points | |
+| 13. Paying account, a month | $49 | $82 | $118 | $135 | $45 | |
+| 14. One more publisher is worth, a month (row 12 × row 13) | **$2.40** | **$8.60** | **$26.90** | **$5.20** | **$0.70** | |
 
-## A worked example: migrators
+How to read it:
 
-With the 4.7 guess, the 250 paying migrators split like this:
-- About 200 published. That is 29% of the 690 who published.
-- About 50 didn't publish. That is 6% of the 810 who didn't.
-
-So a migrator who publishes is about 23 points more likely to pay (29% minus 6%).
-
-One more migrator publishing is therefore worth 23% of $118, about **$27 a month**.
-
-## The same for beginners
-
-With the same guess, the 106 paying beginners split like this:
-- About 46 published. That is 6% of the 740 who published.
-- About 60 didn't publish. That is 1.3% of the 4,560 who didn't.
-
-So a beginner who publishes is about 5 points more likely to pay. One more beginner publishing is worth 5% of $49, about **$2.40 a month**.
-
-## The answer
-
-One more migrator publishing is worth about 11 beginners publishing.
-
-| Group | One more publisher is worth, a month |
-|---|---:|
-| Migrators | about $27 |
-| Experienced writers | about $9 |
-| Business | about $5 |
-| Beginners | about $2.40 |
-| Just exploring | about $0.70 |
+- **Two rules fix k.** Row 11 must match the paid count of each group from case table 1. The total of row 9 must match the 297 publishers who paid from case table 3. Only k = 4.68 meets both rules at once. With k = 4 the total of row 9 would be 283, and with k = 5 it would be 303.
+- **The bold totals are the check.** Row 9 adds up to 297 and row 10 to 150. Those are exactly the case's numbers for publishers and non-publishers who paid.
+- **Row 14 is the answer.** One more migrator publishing is worth about $27 a month. One more beginner is worth about $2.40, so a migrator is worth about 11 beginners.
 
 ## A simpler check
 
