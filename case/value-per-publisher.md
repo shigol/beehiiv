@@ -50,6 +50,13 @@ Migrators at k = 4.68: 250 = 810 × x + 690 × 4.68 × x = 4,039 × x. So x = 6.
 
 Each group has its own x (the share of its non-publishers who pay). k is the same for all groups. The numbers come from case tables 1 and 3.
 
+First as general equations. For each group g:
+
+- **Group equation:** non-publishers(g) × x(g) + publishers(g) × k × x(g) = paid(g)
+- **Total equation:** publishers(1) × k × x(1) + publishers(2) × k × x(2) + ... + publishers(5) × k × x(5) = publishers who paid, all groups
+
+Then with the case numbers:
+
 | Group | Equation |
 |---|---|
 | Beginners | 4,560 × x1 + 740 × k × x1 = 106 |
