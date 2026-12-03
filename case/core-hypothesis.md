@@ -112,9 +112,9 @@ Sizes on the earlier 75% version: hypothesis 1 was up to about $9,300 a month (3
 - Hypothesis 1: count migrators who hit a paid wall (an import held over 2,500, paid tiers, a custom domain) and never upgraded. Then count how many of them never published.
 - Hypothesis 2: count paying migrator accounts with no published post by day 14 and by day 30. Then look at their cancellation rate by day 90, against payers who published.
 
-**Rebuilt on the case stages on 3 December 2026 (new Miro frame "Migrators, by the case numbers").** A fresh first-principles review found the chart above rests on a made-up fork (80% asked to pay) and skips the case's own stages. Eugene chose to rebuild on the case stages in a separate frame and keep the old one. The new frame uses only case numbers, our Excel table and one assumption:
+**Rebuilt on the case stages on 3 December 2026 (new Miro frame "Migrators, by the case numbers").** A fresh first-principles review found the chart above rests on a made-up fork (80% asked to pay) and skips the case's own stages. Eugene chose to rebuild on the case stages in a separate frame and keep the old one. The new frame uses only case numbers and our Excel table:
 - Each week 1,500 migrators sign up, 1,200 finish onboarding, 1,050 start a post and 690 publish (46%). Source: case table 1.
-- Drop-outs are subtractions: 300 never finish onboarding (1,500 − 1,200), 150 never start a post (1,200 − 1,050), 360 start a post but never publish (1,050 − 690). The only assumption: all 690 publishers started a post.
+- Drop-outs are subtractions: 300 never finish onboarding (1,500 − 1,200), 150 never start a post (1,200 − 1,050), 360 start a post but never publish (1,050 − 690). You can't publish without starting a post, so the 690 are inside the 1,050.
 - 250 pay within 90 days (case). About 200 of them publish and about 50 never do (our [value-per-publisher table](value-per-publisher.md), rows 9 and 10).
 - Opportunity 1 (the 360): about $970 a month for every 1 in 10 we win back (36 × $26.90), and 2.4 more points of publishing each time (36 of 1,500).
 - Opportunity 2 (the 50): about $590 a month for every 1 in 10 we keep paying (5 × $118 a month, the case's migrator plan).
