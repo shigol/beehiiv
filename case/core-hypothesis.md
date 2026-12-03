@@ -119,6 +119,7 @@ Sizes on the earlier 75% version: hypothesis 1 was up to about $9,300 a month (3
 - Opportunity 1 (the 360): about $970 a month for every 1 in 10 we win back (36 × $26.90), and 2.4 more points of publishing each time (36 of 1,500).
 - Opportunity 2 (the 50): about $590 a month for every 1 in 10 we keep paying (5 × $118 a month, the case's migrator plan).
 - Check: 300 + 150 + 360 + 690 = 1,500, and 200 + 50 = 250.
+- The 50 are among the 810 who never publish (300 + 150 + 360), so some may also be in the 360. The two opportunities overlap and should not be added together.
 Sizes are shown per 1 in 10 so the chart never assumes everyone succeeds. Every arrow is a straight line, and each drop-out sits directly under the step it leaves from.
 
 ## 7. How we'll measure it
