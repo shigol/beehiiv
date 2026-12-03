@@ -115,6 +115,26 @@ beehiiv's comparison pages promise a Substack move in "less than an hour! Upload
 
 Real stories match the waits, not the promise. With a beehiiv engineer, one Substack move took about 90 minutes ([Fingers, December 2024](../archive/raw/sentiment/blog-fingers.md)). With beehiiv's solutions team, a move of 1,200 paying readers took one week ([Stark Raving Dad](../archive/raw/segments/case-studies/stark-raving-dad.md)). One writer needed about six months to settle problems with readers exported from Substack ([Out of Your League](../archive/raw/segments/case-studies/out-of-your-league.md)). Why it matters: the paid copy and the domain each take up to 3 days, and both sit inside a 14-day trial. Confidence: high for the documented waits, low for how often they stack up.
 
+## What the trial blocks, step by step (board row added 3 December 2026)
+
+Checked against the live [trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471) (updated 19 October 2026), the [Substack guide](https://beehiivhelp.zendesk.com/hc/en-us/articles/14966988360215) (updated 30 November 2026), the [Ad Network FAQ](https://beehiivhelp.zendesk.com/hc/en-us/articles/17507491038231), [podcast ads](https://beehiivhelp.zendesk.com/hc/en-us/articles/44479745846295) and [podcast downloads](https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719), on 3 December 2026. Paying at step 3 unlocks every blocked item.
+
+| Step | Blocked by the trial? | How |
+|---|---|---|
+| 4 Set up paid tiers | Fully | Paid subscriptions are off in the trial, so no tiers can be made. Our live test got "included from the Lite plan" |
+| 5 Sign-up forms and emails | Partly | Forms, welcome emails and up to 10 live automations work. Newsletter lists and RSS to Send are blocked |
+| 6 Send the last old issue | No | It happens on the old platform |
+| 7 Bring old posts | Partly, paid newsletters only | Free posts import. Paid posts need a paid tier first, or paywalled content arrives fully visible |
+| 8 Bring readers | Partly | Up to 2,500 readers import. Over 2,500, the whole import is held until they pay |
+| 9 Bring paying readers | Fully | Paid subscriptions are off, so payers have nowhere to land |
+| 10 Bring the podcast | Partly | One show, the import and the redirect work. Paid private feeds and podcast ads (Lite and up) are blocked. The trial counts as Free, so likely 5,000 downloads a month before new episodes pause (our inference) |
+| 11 Switch the web address | Fully | Custom domains and site redirects are off. Only writers staying on a platform address skip this step |
+| 12 Bring sponsors | Partly | The writer's own sponsors can go in the post by hand. The Ad Network needs a paid plan and the sponsor storefront needs Pro |
+| 13 Send the first post | Partly | Only to imported readers, up to 2,500, from beehiiv's address rather than their own domain. Test emails go only to the writer. One post a day |
+| 14 Close the old account | No | It happens on the old platform |
+
+Why it matters: of the eleven steps after paying, three are fully blocked and six partly. Confidence: high for the documented rules, except the podcast download limit during the trial.
+
 ## Plan limits a migrator meets beyond the 2,500 cap
 
 From beehiiv's [plan table](../archive/raw/revenue/pricing-compare-table.md) and [trial article](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md), November 2026.
