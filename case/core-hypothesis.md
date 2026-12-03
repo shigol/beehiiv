@@ -88,7 +88,18 @@ Added 3 December 2026 after Eugene asked how big each one is. One method for bot
 
 Why it matters: hypothesis 1 is about twice the money and five times the metric. Hypothesis 2 is smaller but safer money, because those writers have already paid. Confidence: low. Both groups come from our guesses, not measured data.
 
-**Board version, rebuilt the same day with Eugene's assumption that 80% are asked to pay.** This replaces the table above on the board. Of 1,200 who finish onboarding (case), 960 are asked to pay (assumption, 80%). 250 pay (case, and we assume all of them were asked). 460 never pay and never publish (case: 1,200 minus 690 publishers minus 50 payers who never publish). We assume 80% of them were asked, so about 370 leave at the price. That leaves about 340 who are asked, don't pay, and still publish: they cut their list to 2,500, or the cap did not stop them. Of the 250 payers, about 50 never publish (our model) and about 200 do. Sizes: hypothesis 1 is up to about $10,000 a month and 25 points (370 × $26.90). Hypothesis 2 is up to about $5,900 a month and 3 points (all 50 × $118). Changed the same day: Eugene asked why not all of them cancel if they could not move. The ceiling now assumes all 50 cancel, the same way hypothesis 1's ceiling assumes everyone who leaves is won back. The earlier 60% was a guess with no source. Some may still keep paying for a while (an annual plan, or still trying to move), which only lowers the real number.
+**Board version, rebuilt the same day with Eugene's assumption that 80% are asked to pay.** This replaces the table above on the board, and it adds up to the case's 690 publishers.
+- 1,200 finish onboarding (case). 960 are asked to pay (assumption, 80%). 240 are not.
+- 250 pay (case). We assume all of them were asked. About 50 never publish (our model), about 200 do.
+- 710 are asked and don't pay. 950 never pay in all, so 75% of non-payers were asked.
+- 460 never pay and never publish (1,200 − 690 − 50). At the same 75%, about 345 of them were asked: they leave at the price.
+- The other asked non-payers, about 365, still publish: they cut their list to 2,500, or the cap did not stop them.
+- Of the 240 never asked, about 125 publish for free (690 − 200 − 365) and about 115 never publish.
+- Check: publishers 200 + 365 + 125 = 690. Non-publishers 50 + 345 + 115 = 510.
+
+An earlier version used 80% of the 460 (370 leave). That was wrong, because the 80% includes the payers, who were all asked. Eugene asked if the chart adds up to 690, which found a missing branch (the 240 never asked) and this error.
+
+Sizes: hypothesis 1 is up to about $9,300 a month (345 × $26.90), and migrators publishing would go from 46% to 69%. Hypothesis 2 is up to about $5,900 a month (all 50 × $118), and 46% to 49%. The ceiling assumes all 50 cancel, the same way hypothesis 1's ceiling assumes everyone who leaves is won back.
 
 **How beehiiv could measure the real size in a day:**
 - Hypothesis 1: count migrators who hit a paid wall (an import held over 2,500, paid tiers, a custom domain) and never upgraded. Then count how many of them never published.
@@ -111,4 +122,4 @@ If both drop-outs turn out small, our bets need another reason.
 
 ## Bottom line
 
-Migrators must pay before they can move, and the move stays hard after paying. Our best guess is that of the 1,200 migrators a week who finish onboarding, about 720 are asked to pay: about 225 pay, about 225 cut their list to fit, and about 270 leave. About 50 pay and never publish, and about 30 of them cancel, so the 16.7% paid share is likely nearer 14.7% still paying. About 200 stuck migrators a week are never asked to pay, so the trial is not the whole story. Every figure rests on four labelled guesses. The case's 4,800 median first send clashes with the model: at least 145 migrators a week send to more than 2,500 readers without paying, so the price wall may stop fewer than we assume. On the board's 80% assumption, winning back everyone who leaves at the price is worth up to about $10,000 a month a weekly cohort and 25 points of migrator publishing. Saving the payers who never publish is worth up to about $5,900 a month and 3 points.
+Migrators must pay before they can move, and the move stays hard after paying. Our best guess is that of the 1,200 migrators a week who finish onboarding, about 720 are asked to pay: about 225 pay, about 225 cut their list to fit, and about 270 leave. About 50 pay and never publish, and about 30 of them cancel, so the 16.7% paid share is likely nearer 14.7% still paying. About 200 stuck migrators a week are never asked to pay, so the trial is not the whole story. Every figure rests on four labelled guesses. The case's 4,800 median first send clashes with the model: at least 145 migrators a week send to more than 2,500 readers without paying, so the price wall may stop fewer than we assume. On the board's 80% assumption, winning back everyone who leaves at the price is worth up to about $9,300 a month a weekly cohort and 23 points of migrator publishing. Saving the payers who never publish is worth up to about $5,900 a month and 3 points.
