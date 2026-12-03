@@ -11,6 +11,7 @@ The two hypotheses are on the board frame "Migrators, by the case numbers" and i
 - **Big swing: all three picked AI moves you over.** Run B adds a 30-day way back. Why it matters: three separate runs landing on Eugene's own big swing is the strongest signal on this page.
 - **Medium: all three picked a version of "see the move work before you pay"** for hypothesis 1. Run A moves the payment to the send. Run B unlocks everything with a card on file. Run C lets a clean first send to the most engaged 2,500 readers release the rest of the list. Why it matters: the runs agree on the lever and differ only on what beehiiv asks for in return.
 - **All three warn that the case's own numbers weaken hypothesis 1.** At least about 145 migrators a week send to more than 2,500 readers without paying ([core hypothesis](../core-hypothesis.md), section 5). So the price test must be cheap, and it must come with a data pull.
+- **A second clue in the case, found on a full re-read.** For all payers, the median time from first post to paying is 19 days (case, other signals). Migrators are 250 of the 447 payers a week. Only 97 non-migrators publish and pay, so at least about 50 migrators who publish and pay did it 19 days or more after their first post. They published first and paid weeks later, which hypothesis 1 says the trial should stop. Why it matters: it is a second, independent hint that the price wall stops fewer migrators than we think. Confidence: medium, because the case gives the median for all segments together.
 - **All three found Eugene's safe and medium picks weak in this frame.** Podcast redirect help reaches about 3 of the 50 stuck payers (its value sits with podcast movers, about $1,000 a month, [safe bets sizing](../safe-bets-sizing.md)). Copying the look removes an annoyance, not a fear.
 - **All three say hypothesis 2 is too small for a clean A/B test.** About 50 people a week. Its experiments are read before and after, with a small holdout.
 
@@ -87,6 +88,11 @@ To design end to end, runs B and C both pick the medium. It has every state the 
 - Safe bet: podcast redirect help becomes the person call. Podcast help stays a strong idea for podcast movers.
 - Medium: copying the look becomes "see the move work before you pay". Copying the look fits better as one step inside the AI move.
 - Big swing: unchanged.
+
+## What a full re-read of the case adds
+
+- **The case says its columns are not strictly in order.** Some users publish without a test post, and some pay without publishing. So the board's 150 who finish onboarding but never start a post is a rough split. What is certain: 450 migrators a week never start a post (1,500 minus 1,050). The 360 who start a post and never publish is solid, because nobody publishes without a post.
+- **The safe bet helps people who already pay.** The case defines converting as upgrading from the free plan, and these 50 have done that. The case's metric is still the share who publish, and they count in it. Expect a panel question on it.
 
 ## Bottom line
 
