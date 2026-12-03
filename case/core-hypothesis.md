@@ -54,12 +54,16 @@ Why 51%: 5 points is about the smallest lift a two-week test on all migrators ca
 - **Price itself is the wall, not its timing:** unlocking the move with a card on file, charged at trial end, works as well as no payment until the first full send.
 - **We bought first posts with churn:** publishing rises but fewer are still paying at day 90.
 
-## Open questions for beehiiv's data
+## Questions we want to ask beehiiv's data
 
-1. Of migrators whose import was held, how many paid, cut the list or left?
-2. Are migrators who paid at the held import still paying at day 90 and day 180, compared with other payers? The case only counts payment at any point within 90 days.
-3. How many migrator signups have a list over 2,500, paying readers or their own domain?
-4. Of migrators who pay, how many start an import but never send a first post, and how many of them cancel by day 90?
+1. How many migrators are asked to pay? (List over 2,500, paying readers or their own domain.)
+2. Of those, how many pay, and how many leave without paying?
+3. How many cut their list to 2,500 to avoid paying?
+4. Of those who pay, how many never send a first post?
+5. Of those, how many cancel within 90 days?
+6. Do migrators who pay stay as long as other paying customers?
+
+What the answers tell us: if question 2 shows many leave, leak A is real. If questions 4 and 5 show many pay, never publish and cancel, leak B is real. If both are small, the chain is wrong and our bets need another reason.
 
 ## Bottom line
 
