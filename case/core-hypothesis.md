@@ -81,7 +81,7 @@ Added 3 December 2026 after Eugene asked how big each one is. One method for bot
 | People affected a week | About 270 (range 170 to 320, set by the guess of how many are asked to pay) | About 50 (the case allows 0 to 150) |
 | What fixing it gains | New publishers who would otherwise be lost | Payers who publish instead of cancelling. They already pay, so the gain is the cancellations avoided |
 | Value of each | $26.90 a month, one more migrator publisher | $118 a month, one migrator plan kept. About 30 of the 50 cancel |
-| Ceiling, a month | About $7,300 (range $4,600 to $8,600) | About $3,500 |
+| Ceiling, a month | About $7,300 (range $4,500 to $8,600) | About $3,500 |
 | Ceiling on the metric | Plus 18 points: migrators publishing goes from 46% to 64% | Plus 3 points: 46% to 49% |
 | Each 10% of the group won back | 27 publishers, about $730 a month, plus 1.8 points | 5 publishers, about $350 a month, plus 0.3 points |
 
