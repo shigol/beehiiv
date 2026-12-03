@@ -101,7 +101,7 @@ Why it matters: hypothesis 1 is about twice the money and five times the metric.
 - 8 in 10 of the 1,200 hit a paywall (960). Most bring more than 2,500 readers, the free limit.
 - Everyone who pays hit the paywall first, so 710 are asked and don't pay.
 - 4 in 5 payers publish, about 200 (our value-per-publisher table: publishers pay about 4.7 times as often). So about 50 never publish.
-- About half of the 710 leave (about 345). This is a placeholder: the case numbers only limit it to between about 220 and 460. Every 10% of the 710 is worth about $1,900 a month.
+- Half of the 710 leave and half publish: about 355 each. That leaves about 135 never-asked publishers and 105 never-asked non-publishers. Check: 200 + 355 + 135 = 690. This is a placeholder: the case numbers only limit the leavers to between about 220 and 460. Every 10% of the 710 is worth about $1,900 a month. Opportunity 1 becomes about $9,500 a month (355 × $26.90), and migrator publishing could go from 46% to 70%.
 - All 50 payers who never publish cancel, as a ceiling.
 
 An earlier version used 80% of the 460 (370 leave). That was wrong, because the 80% includes the payers, who were all asked. Eugene asked if the chart adds up to 690, which found a missing branch (the 240 never asked) and this error.
@@ -129,4 +129,4 @@ If both drop-outs turn out small, our bets need another reason.
 
 ## Bottom line
 
-Migrators must pay before they can move, and the move stays hard after paying. The board's chart follows the 1,200 migrators a week who finish onboarding, assuming 80% are asked to pay. 250 pay: about 200 publish and about 50 never do. About 710 are asked and don't pay: about 365 publish anyway and about 345 leave. About 240 are never asked: about 125 publish and about 115 don't. That adds up to the case's 690 publishers. Winning back everyone who leaves at the price is worth up to about $9,300 a month for each weekly cohort, which would take migrator publishing from 46% to 69%. Saving the payers who never publish is worth up to about $5,900 a month, from 46% to 49%. The earlier 60% model (720 asked, 270 leave) is kept above for history only.
+Migrators must pay before they can move, and the move stays hard after paying. The board's chart follows the 1,200 migrators a week who finish onboarding, assuming 80% are asked to pay. 250 pay: about 200 publish and about 50 never do. About 710 are asked and don't pay: we guess half publish anyway and half leave, about 355 each. About 240 are never asked: about 135 publish and about 105 don't. That adds up to the case's 690 publishers. Winning back everyone who leaves at the price is worth up to about $9,500 a month for each weekly cohort (about 355 people, a placeholder guess of half), which would take migrator publishing from 46% to 70%. Saving the payers who never publish is worth up to about $5,900 a month, from 46% to 49%. The earlier 60% model (720 asked, 270 leave) is kept above for history only.
