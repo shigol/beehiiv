@@ -2,6 +2,13 @@
 
 Written 3 December 2026 with Eugene, as the backbone for every migrator experiment.
 
+## Background
+
+We walked the migrator journey step by step ([migrator journey](migrator-journey.md)). Two things stand out.
+
+1. **Migrators must pay before they can move.** The trial fully blocks paid tiers, paying readers and the web address, and partly blocks six more steps. A list over 2,500 readers is held whole until they pay ([trial limit](../knowledge/product/subscriber-limit-on-trial.md)). So most migrators are asked to pay before they have seen anything work.
+2. **Even after paying, the move is hard.** Eleven steps follow, including a Stripe move of about 30 steps, waits of up to 72 hours for the payer copy and the domain, and 6 to 8 weeks of domain warming.
+
 ## The hypothesis (Eugene's chain, 3 December 2026)
 
 Eugene's model of what happens to migrators, with what the case can and cannot say at each step:
@@ -54,17 +61,27 @@ Why 51%: 5 points is about the smallest lift a two-week test on all migrators ca
 - **Price itself is the wall, not its timing:** unlocking the move with a card on file, charged at trial end, works as well as no payment until the first full send.
 - **We bought first posts with churn:** publishing rises but fewer are still paying at day 90.
 
-## Questions we want to ask beehiiv's data
+## Questions, with our best-guess answers
 
-1. How many migrators are asked to pay? (List over 2,500, paying readers or their own domain.)
-2. Of those, how many pay, and how many leave without paying?
-3. How many cut their list to 2,500 to avoid paying?
-4. Of those who pay, how many never send a first post?
-5. Of those, how many cancel within 90 days?
-6. Do migrators who pay stay as long as other paying customers?
+No one will give us this data, so we estimate it. Script: [migrator_chain.py](data/migrator_chain.py). It starts from the 1,200 migrators a week who finish onboarding, 690 who publish and 250 who pay (case table 1), and our model's split of payers: about 200 publish and 50 do not ([value per publisher](value-per-publisher.md), rows 9 and 10). It adds four labelled guesses. Every answer is consistent with the case totals. Confidence: low.
 
-What the answers tell us: if question 2 shows many leave, leak A is real. If questions 4 and 5 show many pay, never publish and cancel, leak B is real. If both are small, the chain is wrong and our bets need another reason.
+| Question | Best guess, a week | Based on |
+|---|---:|---|
+| 1. How many migrators are asked to pay? | About 720 (60% of 1,200) | Guess 1. At least half of migrator publishers send to 4,800 or more, plus some with paying readers or their own domain |
+| 2. Of those, how many pay, and how many leave? | About 225 pay, about 270 leave | Guess 2: 90% of the 250 payers were asked to pay. Leavers are what remains after payers and workarounds |
+| 3. How many cut their list to avoid paying? | About 225 | Guess 3: migrators never asked to pay publish at 58% (88% start a post, 66% of those publish, case table 1). Workarounds fill the rest of the 690 publishers |
+| 4. Of those who pay, how many never send a first post? | About 50 | Our model. The case allows anything from 0 to 150 ([case data](data/README.md)) |
+| 5. Of those, how many cancel within 90 days? | About 30 | Guess 4: 60%, since they got nothing from paying |
+| 6. Do paying migrators stay as long as others? | Unknown | Assume the same. A finished move (payers, domain, redirects) makes leaving costly, so they may stay longer |
+
+What the estimates say:
+- **The price leak is the bigger one.** About 270 a week leave when asked to pay, against about 50 who pay and never publish.
+- **About 200 stalled migrators a week were never asked to pay.** The chain does not explain them, so the trial is not the whole story.
+- **The 16.7% is likely inflated.** If 30 of the 250 cancel, the share still paying at day 90 is about 14.7%.
+- **The main guess moves the price leak.** If 40% are asked to pay, about 170 leave. At 70%, about 320.
+
+What would change our minds: if few leave at the price, the price leak is not real. If almost every payer publishes and stays, the after-paying leak is not real. If both are small, our bets need another reason.
 
 ## Bottom line
 
-Eugene's chain gives migrators two leaks: some leave when asked to pay before they have seen the move work, and some pay, find the move too hard, never publish and cancel. The case bounds the second group at between 0 and 150 of the 250 migrator payers a week, and cannot see cancellations at all, so the 16.7% may be inflated. Letting migrators move before paying targets the first leak, while the podcast, copy-the-look and AI-move bets target the second. Success is migrator publishing from 46% to at least 51% within 14 days, with more still paying at day 90.
+Walking the journey shows migrators must pay before they can move, and the move stays hard after paying. Our best guess is that about 720 of the 1,200 migrators a week who finish onboarding are asked to pay: about 225 pay, about 225 cut their list to fit, and about 270 leave. About 50 pay and never publish, and about 30 of them cancel, so the 16.7% paid share is likely nearer 14.7% still paying. About 200 stalled migrators a week are never asked to pay, so the trial is not the whole story. Every figure rests on four labelled guesses.
