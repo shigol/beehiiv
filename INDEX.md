@@ -29,6 +29,7 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [lenny-on-beehiiv.md](case/lenny-on-beehiiv.md): what Lenny's Newsletter earns by public accounts, what it would keep on beehiiv (Substack's 10% fee, about $360,000 to $600,000 a year), what it would lose (Substack's network) and what it would have to move.
 - [safe-bets-sizing.md](case/safe-bets-sizing.md): the final sizing of one free first send to a migrator's full list and the podcast redirect, one method for both, with every guess labelled. Earlier versions are in the Git history. Script: [safe_bets_sizing.py](case/data/safe_bets_sizing.py).
 - [experiments/run-a.md](case/experiments/run-a.md): run A of three. Nine experiments for each migrator hypothesis (the price, the hard move), one sizing method, and a pick of three: move guarantee, pay at the send, AI moves you over. Script: [experiments_run_a.py](case/data/experiments_run_a.py). 3 December 2026.
+- [experiments/run-b.md](case/experiments/run-b.md): run B of three: nine experiments for each migrator hypothesis (the price, the hard move), sized one way, and three picks in the case's format. 3 December 2026.
 - [open-questions.md](case/open-questions.md): prioritized questions about definitions, current behavior, eligibility and experiments.
 
 ## knowledge/ (each area's README is the main file, and the rest is detail)
