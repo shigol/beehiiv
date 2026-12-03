@@ -1,0 +1,12 @@
+3286
+ - After placing a redirect, we suggest keeping your old host subscription active for at least a 45-90 day forwarding period to ensure all your listeners are forwarded and updated properly.
+ - Make sure to cancel your subscription after the forwarding period is over.
+ - Scroll to the " Copy Protection " and disable the feature if it is active.
+ - com subscription and redirect active long enough for directories and listeners to be forwarded to your new feed URL.
+ - We suggest a forwarding period of 45-90 days before canceling your subscription.
+ - Important: Redirects work on every plan, Free included.
+ - They are not available before you choose a plan or after you cancel your podcast subscription.
+ - It's also important to note that placing a redirect does not automatically cancel your subscription.
+ - Related: How to delete/remove the redirect of my podcast? · How do I access my podcast analytics if redirect is active? · How do I cancel my podcast subscription? Was this article helpful? No Yes That’s Great! Thank you for your feedback Sorry! We couldn't be helpful Thank you for your feedback Your
+ - Cancel Send Feedback sent We appreciate your effort and will try to fix the article Print Articles in this folder - How do I redirect my podcast feed to a different hosting provider? How to delete/remove the redirect of my podcast? How to turn off Copy Protection on RSS.
+ - com You may like to read - How to delete/remove the redirect of my podcast? How to turn off Copy Protection on RSS.

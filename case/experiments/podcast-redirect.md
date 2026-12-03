@@ -1,102 +1,130 @@
-# Experiment 1: help podcast movers through the redirect
+# Experiment 1: get podcast movers through the redirect
 
-Written 3 December 2026, from Eugene's three experiments (podcast redirect first, then the trust-based paywall, then AI moves you over through an MCP). The format follows the [case](../Growth_PM_Case_study.pdf) ("the hypothesis, the insight, what you'd change, the primary metric and guardrails, and roughly how big a lift"; then "test and control, who's eligible, sample size or run time, success metric, guardrails, and the result that would make you kill it") plus standard experiment practice: a minimum detectable effect, decision rules set in advance, and a plan for success and failure.
+Rewritten 3 December 2026. The first version described product screens I had not checked. This one uses only what I could verify: beehiiv's help article on importing a podcast ([article](https://beehiivhelp.zendesk.com/hc/en-us/articles/39460221594647-Importing-your-podcast-to-beehiiv), updated 4 November 2026) and the redirect pages of eight old hosts that the article links to ([saved copies](../../archive/raw/product/podcast-redirect-hosts-20261203/README.md)).
 
-A migrator here means anyone who answers "I have one" for a newsletter or a podcast in onboarding ([onboarding screen](../../archive/raw/product/onboarding-what-are-you-building-20261201/README.md)). For podcasts, a post is an episode (case, table 2).
+**Not verified:** the beehiiv app itself. I'm not signed in, so I can't see what the Podcasts dashboard shows when an import finishes. Anything below about that screen is marked "not verified".
 
-## The experiment, in one line
+## What a podcast mover does today
 
-When a podcast mover's episodes have finished importing, beehiiv tells them it is now safe to redirect, shows the exact steps for their old host, and checks the old feed until the redirect works. A second version adds an agent that walks them through it.
+| Step | Where | What happens | Source |
+|---|---|---|---|
+| 1. Start the import | beehiiv, Podcasts, "Import podcast" (or the arrow next to Create show, then "Import show") | A wizard asks five questions. The first is which host they're leaving, from a list of 20 (Acast, ART19, Blubrry, Buzzsprout, Captivate, Castos, Libsyn, Megaphone, Omny Studio, Podbean, Podigee, Podomatic, Podspace, RedCircle, RSS.com, Simplecast, SoundCloud, Spotify for Creators, Spreaker, Transistor) or "Other" | beehiiv article |
+| 2. Paste the feed | beehiiv | They paste the old RSS feed address, confirm they own the content, and press "Submit for import" | beehiiv article |
+| 3. Wait | beehiiv | "Import progress can be monitored from your Podcasts dashboard." What the dashboard says when it ends is not verified | beehiiv article |
+| 4. Redirect | The old host, not beehiiv | The article says to confirm the full import first, then set a 301 redirect at the old host. It links redirect steps for 15 hosts | beehiiv article |
+| 5. Publish | beehiiv, Podcasts, the show, "New episode" | Import only brings the back catalogue. New episodes are published here from now on | beehiiv article |
 
-## Why
+Why it matters: step 4 is the only step that happens outside beehiiv, and beehiiv's own article says that without it, listeners on the old feed "won't automatically see new episodes you publish on beehiiv." Confidence: high, from beehiiv's article.
 
-- **Insight.** Moving a show has three steps: import the feed, set a redirect at the old host, then publish new episodes on beehiiv. beehiiv's guide says to confirm the import is complete before setting the redirect ([podcast import](../../knowledge/product/articles/39460221594647-importing-your-podcast-to-beehiiv.md)). Until the redirect is live, listening apps still follow the old feed. So a new episode on beehiiv does not reach the mover's listeners, which the case's definition needs: a post "sent or published to an audience".
-- **Today's experience.** beehiiv sends the mover to a help article. The redirect happens on another company's site, and beehiiv says nothing about whether it worked.
-- **Why it matters beyond the numbers.** Podcasts are 9% of signups (case, table 2) and a newer product. A mover who brings a show is a multi-product customer.
+## Why movers stall at the redirect
+
+Eugene's view is that 20 to 50% of podcast movers get stuck here. The host pages suggest why. The redirect is rarely just a setting. On several hosts it sits next to cancelling, downgrading or losing data:
+
+| Host | What the redirect page says | Source |
+|---|---|---|
+| Buzzsprout | The button is "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan". Keep the account at least three weeks | [Buzzsprout](https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout) |
+| Acast | "Export any listen and revenue data you want to keep, as you will lose access once the redirect is in place." | [Acast](https://learn.acast.com/en/articles/5087325-how-to-redirect-your-podcast-cancel-your-subscription-or-delete-your-account) |
+| Captivate | beehiiv links to "How do I cancel a podcast?". The redirect is inside "Cancel Show", after which the dashboard is no longer accessible | [Captivate](https://help.captivate.fm/en/articles/3385348-how-do-i-cancel-a-podcast) |
+| RSS.com | Keep paying for 45 to 90 days. Redirects are not available after you cancel | [RSS.com](https://help.rss.com/en/support/solutions/articles/44001245023) |
+| Spotify for Creators | Up to 7 days to complete. Wait at least a week before deleting the account | [Spotify](https://support.spotify.com/us/creators/article/switching-away-from-spotify-for-creators-with-a-301-redirect/) |
+| RedCircle | Wait about 30 days before deleting the show | [RedCircle](https://support.redcircle.com/redirecting-your-podcast-away-from-redcircle) |
+| Transistor | The redirect stays "permanently and for free, even after you cancel" | [Transistor](https://support.transistor.fm/en/article/how-to-forward-your-transistor-podcast-feed-301-redirect-1r1j8lj/) |
+
+On top of that, beehiiv does not import download history: "tracking starts fresh from your import date forward" (beehiiv article).
+
+Why it matters: the redirect is the moment a mover risks losing their stats, their listeners and their old account, with a different waiting rule on every host. That fits Eugene's lens that people stall on fear of irreversible loss, not on effort. Confidence: medium. The host pages are facts. That this is why movers stall is our reading, not measured.
+
+Two more gaps in today's help:
+- 5 of the 20 hosts in beehiiv's own wizard have no redirect link in the article: ART19, Castos, Omny Studio, Podigee and Podspace.
+- The wizard already records the host in step 1, so beehiiv knows which guide each mover needs. The article still shows one list of 15 links to everyone.
 
 ## What we change
 
-1. **Version 1, for everyone: a guide plus a check.**
-   - Guides for the top 50 hosts movers come from, each with where the redirect setting is and what it needs.
-   - In the product, when the import finishes: "All 84 episodes are in. It's now safe to redirect." Then the guide for their host, found from the old feed's address.
-   - beehiiv checks the old feed every few hours and says when the redirect works.
-2. **Version 2, an agent, on a few hosts first.** The agent opens the right page at the old host in the mover's own browser, says exactly what to click, and confirms through the same feed check. It is the first agent of the "move it for you" idea, so it starts where success can be checked from outside.
+**Version 1: a host-specific redirect card, plus a check.**
+1. When the import finishes, the mover sees one card for the host they picked in the wizard. It says:
+   - where the redirect setting is,
+   - what they will lose and should export first (their stats, on every host),
+   - how long to keep the old account, and whether the redirect survives cancelling.
+2. Cards for all 20 wizard hosts. The 5 missing ones get written first.
+3. beehiiv already has the old feed address from step 2. It requests that address and sees whether it now redirects to the beehiiv feed. The card then says "redirect is live" or "not yet".
+4. Once live, the card says when it's safe to cancel the old host, by that host's rule (for example three weeks on Buzzsprout).
 
-## How it works for the mover
-
-1. They import the show. Today's flow.
-2. Import finishes. Email and in-app message: "Safe to redirect now", with their host's steps.
-3. They set the redirect at the old host.
-4. beehiiv's check sees the old feed point to beehiiv. Message: "Your listeners now get new episodes from beehiiv."
-5. If there's no redirect after 2 days: a reminder. After 5 days: a person offers help.
+**Version 2: an agent, on a few hosts.** It opens the redirect page at the old host in the mover's own browser, says what to click, and confirms with the same check. Start with hosts where the step is a single field (Transistor, Podbean). It is the first agent for "beehiiv moves you over".
 
 ## When
 
-- **In the mover's journey:** the moment the episode import finishes. Not earlier, because redirecting before every episode is in loses episodes.
-- **In our order:** first of the three experiments. It is the smallest build, and the check it needs is reused by the AI move later.
+- **In the mover's journey:** when the import finishes. Earlier is unsafe, since the article says to confirm the full import first.
+- **In our order:** first of the three experiments. It's the smallest build, and the feed check is reused by the AI move later.
 
 ## Hypothesis
 
-If podcast movers are told when it's safe to redirect, shown their host's exact steps, and told when it worked, more of them will publish a first episode that reaches their listeners within 14 days of signup.
+If podcast movers get their own host's redirect steps, including what to export and when it's safe to cancel, and are told when the redirect is live, more of them will set the redirect and publish their next episode on beehiiv within 14 days of signup.
+
+The mechanism: without the redirect, an episode published on beehiiv reaches none of the old listeners. So a mover who hasn't redirected keeps publishing on the old host, and never publishes on beehiiv. This is an assumption.
 
 ## Metrics
 
-| Type | Metric | Why |
+| Type | Metric | How it's measured |
 |---|---|---|
-| Main | Share of podcast movers who publish a non-test episode within 14 days of signup | The case's metric. 85% of first posts happen in the first 14 days |
-| How we detect success early | Share of podcast movers whose old feed redirects to beehiiv within 7 days of the import finishing | beehiiv can read the old feed itself, so it's exact. It moves first and more than the main metric |
-| Secondary | Days from import to redirect. Share still paying at day 90 | Speed of the move, and whether it holds |
-| Guardrails | Episodes missing after the move. Support tickets about the redirect. Listener downloads in the first 30 days against the old host's level | The move must not lose episodes or listeners |
+| Main | Share of podcast movers who publish a non-test episode within 14 days of signup | The case's metric. A post is an episode (case, table 2). 85% of first posts happen in the first 14 days (case) |
+| Redirect rate (the step we change) | Share of podcast movers whose old feed redirects to their beehiiv feed within 14 days of the import finishing | beehiiv requests the old feed address it already has and sees the redirect. It works the same for both groups, so it can be read for the control group too, without showing them anything |
+| Secondary | Days from import finished to redirect live. Share still paying at day 90 | The same feed check, and billing |
+| Guardrails | Redirects set before the import finished. Support tickets about podcast import. beehiiv downloads in the first 30 days | Episodes and listeners must not be lost |
+
+Why a redirect rate as well as the main metric: it's the exact step the change targets, beehiiv measures it per mover without asking anyone, and it changes before publishing does. If the redirect rate rises and publishing doesn't, the redirect wasn't the block.
 
 ## Expected uplift
 
-- **Who:** podcast movers who finish the feed import. **Assumption:** about 100 a week. The case doesn't give this, beehiiv knows it exactly.
-- **Baseline:** 46% publish, the migrator rate (case, table 1).
-- **Assumption:** the fix lifts their 14-day publishing by 10 points, to 56%. Eugene's view is that at least 20% of podcast movers get stuck at the redirect. If half of them get through, that's 10 points.
-- **Result:** about 10 more publishers a week, about $270 a month per weekly cohort ($26.90 a migrator publisher, [value per publisher](../value-per-publisher.md)), and 0.7 points on all migrators.
-- **If the guess is wrong:** each 10 points of lift is worth about 10 publishers and $270 a month.
-- The money is small. The case for it is strategic: more people using several beehiiv products, and the first agent.
+- **Who:** podcast movers who finish the import. The case doesn't give this number. The podcast row has 900 signups a week, all intents together (case, table 2). beehiiv knows the exact count from the wizard.
+- **Redirect rate today:** if 20 to 50% get stuck (Eugene), between 50% and 80% redirect. We use 65%. Assumption.
+- **If half the stuck get through:** the redirect rate goes from 65% to about 80%.
+- **Publishing:** 46% today, using the migrator row (case, table 1). Assumption, because the case row is for newsletter migrators. If each extra redirect leads to an extra episode on beehiiv, publishing rises by up to 15 points. We plan on 10, to 56%.
+- **Value:** about $26.90 a month for each extra migrator publisher ([value per publisher](../value-per-publisher.md)). At 100 movers a week, 10 extra publishers is about $270 a month from each week's signups. The money is small. The point is strategic: a second product per creator, and the first agent.
 
-## Why the main metric can't be a normal A/B test
+## Why the main metric isn't a plain A/B test
 
-**How we calculated it.** The standard formula for comparing two shares, with a 5% false-alarm rate (two-sided) and an 80% chance of catching a real effect:
+Standard formula for comparing two shares: 5% chance of a false alarm (two-sided), 80% chance of catching a real effect.
 
 n per group = (1.96 × √(2p̄(1−p̄)) + 0.84 × √(p₁(1−p₁) + p₂(1−p₂)))² ÷ (p₂ − p₁)²
 
-p₁ is the baseline, p₂ the share we hope for, and p̄ their average. The time to run is the number of people needed in both groups, divided by how many qualify a week, plus 14 days to see who publishes.
+p₁ is today's share, p₂ the share we hope for, and p̄ their average. Run time is both groups together, divided by movers a week, plus the time to see the result.
 
-| Smallest lift we want to detect (MDE) | People per group | At 100 movers a week | At 300 a week |
-|---|---:|---:|---:|
-| 10 points (46% to 56%) | 392 | about 8 weeks, plus 2 to read | about 3 weeks, plus 2 |
-| 5 points (46% to 51%) | 1,568 | about 31 weeks, plus 2 | about 10 weeks, plus 2 |
+| Metric | Smallest lift we want to see | People per group | At 50 movers a week | At 100 | At 200 |
+|---|---|---:|---:|---:|---:|
+| Publishing (main) | 46% to 56% | 392 | 16 weeks | 8 weeks | 4 weeks |
+| Publishing (main) | 46% to 51% | 1,568 | 63 weeks | 31 weeks | 16 weeks |
+| Redirect rate | 65% to 80% | 138 | 6 weeks | 3 weeks | 1.5 weeks |
+| Redirect rate | 65% to 75% | 329 | 13 weeks | 7 weeks | 3.5 weeks |
 
-At our guess of 100 movers a week, even a large 10-point lift takes about 10 weeks to read, and a 5-point lift more than half a year.
+Add 2 weeks to each, for the 14-day window.
 
-**What we do instead.**
-1. **A/B test the early signal, not the main metric.** The redirect share moves more. From 60% to 80% (if Eugene's 20 to 50% stuck is right) needs about 82 people per group, under 2 weeks at 100 a week, plus 7 days to read.
-2. **Roll out host by host for the main metric.** Turn the guide and check on for a few hosts at a time, and compare publishing before and after, against hosts not yet switched on. Every mover gets it in the end.
-3. **Only the in-product part can be held back from a control group.** The help articles are public, so a control group could find them. That's another reason to test the in-product message and check, not the articles.
+So: at 100 movers a week, the main metric needs about 10 weeks even for a 10-point lift. The redirect rate needs about 5 weeks for a 15-point lift.
 
-## Decision rules, set before we start
+**What we do:**
+1. A/B test the in-product card and check, half of movers each, and read the redirect rate. The control group still has the public help article, so we test the card, not the guides.
+2. Read publishing on the same groups when there are enough people, and keep the test running for that.
+3. If movers are far fewer than 100 a week, switch the card on host by host and compare each host before and after.
 
-- **Success:** the redirect share rises by at least 15 points, with no rise in missing episodes. → Ship to all hosts. Use the feed check in the AI move. Start the agent on the next hosts.
-- **Mixed:** the redirect share rises, but publishing doesn't. → The redirect wasn't the block. Stop investing here and ask the movers what stopped them.
-- **Failure:** the redirect share doesn't rise. → Guides aren't enough, so test the agent version or a person, or stop if movers don't want it.
-- **Kill it if** missing episodes or lost listeners rise in the test group.
+## What happens next, decided before we start
+
+- **The redirect rate rises by 15 points or more, and publishing rises:** ship the card for all hosts. Build version 2, the agent, on two single-field hosts.
+- **The redirect rate rises, publishing doesn't:** the redirect wasn't what stopped them. Stop here. Ask 10 movers who redirected but didn't publish what stopped them.
+- **The redirect rate doesn't rise:** the card isn't enough. Try the agent on one host, or stop if movers don't want help.
+- **Stop at once if:** redirects before the import finished, or support tickets, rise in the test group.
 
 ## Risks
 
-- **Redirecting too early** loses episodes. The message only appears once the import is complete.
-- **Hosts differ and change their screens.** The guides need an owner, and the agent must fail safely. If the check sees no redirect, it says so.
-- **Listening apps can take days to follow the redirect.** We measure the feed itself, which beehiiv can see at once.
-- **Small group.** About 100 a week is our guess. If it's far smaller, even the early signal takes long, and we rely on the host-by-host rollout and interviews.
+- **Redirecting too early loses episodes.** The card only appears after the import finishes.
+- **Hosts change their screens and rules.** The cards need an owner. The live check catches a redirect that wasn't really set.
+- **Fewer movers than we guess** makes even the redirect test slow. Then host by host.
+- **We may be wrong about fear.** The host pages show the risk exists. They don't show it is why movers stall.
 
 ## Questions for Eugene
 
-1. Is this the layout you want for all three experiments, and on the board as one frame each?
-2. Agent as version 2 on a few hosts, after the guide and check? Or both at once?
-3. Is "podcast movers who finished the feed import" the right group, or do you want everyone who answered "I have one" for a podcast?
+1. Can you sign in to beehiiv in the built-in browser? Then I can check what the Podcasts dashboard says when an import finishes, and whether it already mentions the redirect.
+2. The case's migrator row is "Migrating newsletter from another platform". Are you comfortable using its 46% and $26.90 for podcast movers, or should the podcast row (11% publish, $112 ARPU) frame this one?
+3. Agent as version 2, after the card? Or both at once?
 
 ## Bottom line
 
-The experiment tells podcast movers when it's safe to redirect, shows their host's steps, and checks the old feed until the redirect works, with an agent as the second version. At a guessed 100 movers a week and a 10-point lift, it adds about 10 publishers and $270 a month per weekly cohort. Its value is mainly strategic. A normal A/B test on publishing would need 392 people per group, about 10 weeks for a 10-point lift and more than half a year for 5 points. So we A/B test the redirect share, which needs about 82 per group, and roll out host by host for the main metric.
+Podcast movers do every step inside beehiiv except the redirect, which they set at the old host. On several hosts that step comes with a downgrade (Buzzsprout), a loss of stats (Acast) or a "Cancel Show" button (Captivate), and waiting rules range from 7 days to 90. beehiiv's wizard already knows each mover's host, but the help shows everyone the same 15 links, and 5 of the 20 hosts in the wizard have none. A plain A/B test on publishing needs 392 movers a group for a 10-point lift, so we A/B test the redirect rate (138 a group for 65% to 80%) and read publishing on the same groups as it builds up.

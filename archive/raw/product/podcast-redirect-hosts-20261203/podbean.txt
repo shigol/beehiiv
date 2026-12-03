@@ -1,0 +1,2 @@
+2316
+ - When you want to remove the 301 redirect: You just need to delete the link URL in the "Redirect to a New Feed" field.

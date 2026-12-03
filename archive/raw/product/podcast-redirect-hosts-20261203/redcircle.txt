@@ -1,0 +1,5 @@
+2443
+ - The redirect should remain indefinitely on RedCircle as long as you don’t permanently delete your show from our platform.
+ - However, if you are looking to permanently delete your show, then see this Help article for instructions.
+ - We recommend waiting at least 4 weeks (~30 days) after redirecting before you delete your show from our platform.
+ - If you purchased a Growth or Pro Plan, then be sure to cancel it before it renews! See this Help article for instructions.

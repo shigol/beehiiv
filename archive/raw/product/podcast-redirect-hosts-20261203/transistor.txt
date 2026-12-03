@@ -1,0 +1,5 @@
+1701
+ - How do I redirect my Transistor RSS feed to a new host? | Transistor Help Go to website Getting Started, Settings & Episodes Related articles What size should my podcast cover art be? Why am I getting an error when I upload my audio or video file? Why are my episodes not in the correct order? What a
+ - We keep the redirect in place permanently and for free, even after you cancel.
+ - To set up the redirect: Copy the RSS feed URL your new host gives you In Transistor, go to your podcast's Settings tab, then RSS Feed Paste the URL into Permanent Redirect (301) of your RSS feed to another URL Click Save changes If you're leaving Transistor, see: How do I export all of my podcast an
+ - fm/contact/ Updated on: 21/11/2026 Was this article helpful? Yes No Share your feedback Send My Feedback Cancel Thank you! Not finding what you are looking for? Chat with us or send us an email.
