@@ -72,13 +72,32 @@ No one will give us this data, so we estimate it. We start from case numbers for
 - **The 16.7% is likely nearer 14.7% still paying at day 90**, if 30 of the 250 cancel.
 - **One guess matters most:** the share asked to pay. At 40%, about 170 leave at the price. At 70%, about 320.
 
-## 6. How we'll measure it
+## 6. Opportunity size for each hypothesis
+
+Added 3 December 2026 after Eugene asked how big each one is. One method for both: people affected a week, times the money each is worth a month. All money is a month, for one weekly cohort of migrators. Per-publisher values come from [value per publisher](value-per-publisher.md) (case table 1, plus our 4.68 assumption).
+
+| | Hypothesis 1: they leave at the price | Hypothesis 2: they pay but never publish |
+|---|---|---|
+| People affected a week | About 270 (range 170 to 320, set by the guess of how many are asked to pay) | About 50 (the case allows 0 to 150) |
+| What fixing it gains | New publishers who would otherwise be lost | Payers who publish instead of cancelling. They already pay, so the gain is the cancellations avoided |
+| Value of each | $26.90 a month, one more migrator publisher | $118 a month, one migrator plan kept. About 30 of the 50 cancel |
+| Ceiling, a month | About $7,300 (range $4,600 to $8,600) | About $3,500 |
+| Ceiling on the metric | Plus 18 points: migrators publishing goes from 46% to 64% | Plus 3 points: 46% to 49% |
+| Each 10% of the group won back | 27 publishers, about $730 a month, plus 1.8 points | 5 publishers, about $350 a month, plus 0.3 points |
+
+Why it matters: hypothesis 1 is about twice the money and five times the metric. Hypothesis 2 is smaller but safer money, because those writers have already paid. Confidence: low. Both groups come from our guesses, not measured data.
+
+**How beehiiv could measure the real size in a day:**
+- Hypothesis 1: count migrators who hit a paid wall (an import held over 2,500, paid tiers, a custom domain) and never upgraded. Then count how many of them never published.
+- Hypothesis 2: count paying migrator accounts with no published post by day 14 and by day 30. Then look at their cancellation rate by day 90, against payers who published.
+
+## 7. How we'll measure it
 
 - **Main measure:** share of migrators who publish a non-test post within 14 days ([metric](metric.md)).
 - **It must not cost money:** share still paying at day 90, and revenue per signup from plans still active at day 90.
 - **Safety:** spam reports and paused accounts.
 
-## 7. What would prove us wrong
+## 8. What would prove us wrong
 
 - **Few leave at the price.** Few held imports are abandoned, or those who leave say price was not the reason.
 - **Almost every payer publishes and stays.** Then the after-paying drop-out is not real.
@@ -89,4 +108,4 @@ If both drop-outs turn out small, our bets need another reason.
 
 ## Bottom line
 
-Migrators must pay before they can move, and the move stays hard after paying. Our best guess is that of the 1,200 migrators a week who finish onboarding, about 720 are asked to pay: about 225 pay, about 225 cut their list to fit, and about 270 leave. About 50 pay and never publish, and about 30 of them cancel, so the 16.7% paid share is likely nearer 14.7% still paying. About 200 stuck migrators a week are never asked to pay, so the trial is not the whole story. Every figure rests on four labelled guesses.
+Migrators must pay before they can move, and the move stays hard after paying. Our best guess is that of the 1,200 migrators a week who finish onboarding, about 720 are asked to pay: about 225 pay, about 225 cut their list to fit, and about 270 leave. About 50 pay and never publish, and about 30 of them cancel, so the 16.7% paid share is likely nearer 14.7% still paying. About 200 stuck migrators a week are never asked to pay, so the trial is not the whole story. Every figure rests on four labelled guesses. At most, winning back everyone who leaves at the price is worth about $7,300 a month a weekly cohort and 18 points of migrator publishing. Saving the payers who never publish is worth about $3,500 and 3 points.
