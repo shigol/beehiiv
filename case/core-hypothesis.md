@@ -6,7 +6,15 @@ Written 3 December 2026 with Eugene, as the backbone for every migrator experime
 
 We walked the migrator journey step by step ([migrator journey](migrator-journey.md)). Two things stand out.
 
-1. **Migrators must pay before they can move.** The trial fully blocks paid tiers, paying readers and the web address, and partly blocks six more steps. A list over 2,500 readers is held whole until they pay ([trial limit](../knowledge/product/subscriber-limit-on-trial.md)). So most migrators are asked to pay before they have seen anything work.
+1. **Migrators must pay before they can move.** Until they pay, a migrator cannot:
+   - bring more than 2,500 readers. The whole list waits, not just the extra ([trial limit](../knowledge/product/subscriber-limit-on-trial.md))
+   - bring paying readers, or charge anyone
+   - keep paid posts paid. Without a paid tier they import free to read
+   - use their own web address, or keep old links working
+   - send a test to anyone but themselves
+   - earn from beehiiv's ads or sell sponsorships
+
+   Source: the [trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471), checked 3 December 2026. So most migrators are asked to pay before they have seen anything work.
 2. **Even after paying, the move is hard.** Eleven steps follow, including a Stripe move of about 30 steps, waits of up to 72 hours for the payer copy and the domain, and 6 to 8 weeks of domain warming.
 
 ## The hypothesis (Eugene's chain, 3 December 2026)
