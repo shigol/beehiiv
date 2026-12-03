@@ -11,17 +11,17 @@ Yes, technically, for every step but one. Nothing in it needs new technology. Th
 | Part | How an agent could do it | What exists today |
 |---|---|---|
 | Posts, readers, paying readers, podcast feed into beehiiv (steps 6 to 9) | Call beehiiv's own importers | The importers exist in the app ([Substack guide](https://www.beehiiv.com/support/article/14966988360215-how-to-migrate-from-substack-to-beehiiv)). They are not in the MCP: our [live test](../knowledge/product/migration-through-mcp.md) found no tool for readers, payers or a feed import |
-| Substack side: export, pause billing, podcast redirect, disable the domain, ask support to stop the 10% (steps 6 to 10, 13) | A browser agent logged in as the creator | Substack has no public API for these that we found. Browser agents can operate logged-in web dashboards today |
+| Substack side: export, pause billing, podcast redirect, disable the domain, ask support to stop the 10% (steps 6 to 10, 12) | A browser agent logged in as the creator | Substack has no public API for these that we found. Browser agents can operate logged-in web dashboards today |
 | Stripe customer copy and restricted key (step 8) | A browser agent in both Stripe accounts, or a one-click Stripe sign-in built by beehiiv to replace the key | Today the guide has the creator click "Copy all customers", accept in the receiving account and create a restricted key with a verification step |
 | Domain (step 10) | Automatic DNS through the registrar sign-in | beehiiv already uses Entri for this |
 | Checks between steps | The agent verifies counts, episodes and billing state before the next step | New. This is what turns the blind waits into confirmations |
-| Sponsors (step 11) | Draft emails to sponsors, place sold slots, make tracking links | Drafts and link tracking settings exist in the MCP. Sponsor products need Pro |
+| Sponsors (part of writing posts) | Draft emails to sponsors, place sold slots, make tracking links | Drafts and link tracking settings exist in the MCP. Sponsor products need Pro |
 
 ## What still needs the creator
 
 1. Logins and security codes. Substack, Stripe and registrars ask for two-factor or email codes, and Stripe's restricted key needs a verification step.
 2. Money. Approving the plan payment, and the identity check for ad payouts.
-3. The one-way buttons, by choice: the first send (step 12) and closing the old account (step 13).
+3. The one-way buttons, by choice: the first send (step 11) and closing the old account (step 12).
 
 ## The one hard wall
 
