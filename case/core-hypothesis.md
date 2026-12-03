@@ -16,6 +16,11 @@ Eugene's model of what happens to migrators, with what the case can and cannot s
 | 6 | Some give up, never publish, and stop paying | Between 0 and 150 of the 250 migrator payers never published ([case data](data/README.md)). Our model puts it at about 50 ([value per publisher](value-per-publisher.md), row 10). Cancellations are invisible: the case counts any payment within 90 days |
 | 7 | Some pay, move and succeed | Between 100 and 250 pay and publish |
 
+Three additions to the chain:
+- **A workaround branch.** The only free way past the cap is to cut the list to 2,500 and send. At least 95 migrators a week send above 2,500 without paying ([trial limit](../knowledge/product/subscriber-limit-on-trial.md)), so some likely take it: they publish, don't pay and never fully move. Our inference.
+- **Step 3 comes late.** The cap shows only at the last import step, after the look, forms and tiers are set up, so those who refuse leave after real effort.
+- **Not every migrator reaches step 2.** A small free newsletter on a platform address is never asked to pay. The 300 who leave before onboarding ends are outside the chain.
+
 **So migrators leak at two points.**
 
 - **Leak A, at the price (step 3).** Asked to pay before they have seen the move work, some leave.
