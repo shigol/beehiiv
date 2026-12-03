@@ -97,6 +97,13 @@ Why it matters: hypothesis 1 is about twice the money and five times the metric.
 - Of the 240 never asked, about 125 publish for free (690 − 200 − 365) and about 115 never publish.
 - Check: publishers 200 + 365 + 125 = 690. Non-publishers 50 + 345 + 115 = 510.
 
+**Simplified for the board on 3 December 2026.** Eugene said the derived split was hard to follow and hard to defend. The board now tags only five plain guesses, and leaves case numbers and subtractions untagged:
+- 8 in 10 of the 1,200 hit a paywall (960). Most bring more than 2,500 readers, the free limit.
+- Everyone who pays hit the paywall first, so 710 are asked and don't pay.
+- 4 in 5 payers publish, about 200 (our value-per-publisher table: publishers pay about 4.7 times as often). So about 50 never publish.
+- About half of the 710 leave (about 345). This is a placeholder: the case numbers only limit it to between about 220 and 460. Every 10% of the 710 is worth about $1,900 a month.
+- All 50 payers who never publish cancel, as a ceiling.
+
 An earlier version used 80% of the 460 (370 leave). That was wrong, because the 80% includes the payers, who were all asked. Eugene asked if the chart adds up to 690, which found a missing branch (the 240 never asked) and this error.
 
 Sizes: hypothesis 1 is up to about $9,300 a month (345 × $26.90), and migrators publishing would go from 46% to 69%. Hypothesis 2 is up to about $5,900 a month (all 50 × $118), and 46% to 49%. The ceiling assumes all 50 cancel, the same way hypothesis 1's ceiling assumes everyone who leaves is won back.
