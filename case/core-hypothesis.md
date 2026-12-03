@@ -106,7 +106,7 @@ Why it matters: hypothesis 1 is about twice the money and five times the metric.
 
 An earlier version used 80% of the 460 (370 leave). That was wrong, because the 80% includes the payers, who were all asked. Eugene asked if the chart adds up to 690, which found a missing branch (the 240 never asked) and this error.
 
-Sizes: hypothesis 1 is up to about $9,300 a month (345 × $26.90), and migrators publishing would go from 46% to 69%. Hypothesis 2 is up to about $5,900 a month (all 50 × $118), and 46% to 49%. The ceiling assumes all 50 cancel, the same way hypothesis 1's ceiling assumes everyone who leaves is won back.
+Sizes on the earlier 75% version: hypothesis 1 was up to about $9,300 a month (345 × $26.90). The board now uses the even half above: about $9,500 (355 × $26.90), 46% to 70%. Hypothesis 2 is up to about $5,900 a month (all 50 × $118), and 46% to 49%. The ceiling assumes all 50 cancel, the same way hypothesis 1's ceiling assumes everyone who leaves is won back.
 
 **How beehiiv could measure the real size in a day:**
 - Hypothesis 1: count migrators who hit a paid wall (an import held over 2,500, paid tiers, a custom domain) and never upgraded. Then count how many of them never published.
