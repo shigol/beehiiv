@@ -11,12 +11,16 @@ We walked the migrator journey step by step ([migrator journey](migrator-journey
 - bring paying readers, or charge anyone
 - keep paid posts paid. Without a paid tier, they import free to read
 - use their own web address, or keep old links working
-- send a test to anyone but themselves
-- earn from beehiiv's ads or sell sponsorships
 
-Source: beehiiv's [trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471), checked 3 December 2026. So most migrators are asked to pay before they have seen anything work.
+The trial also blocks test emails to anyone else and beehiiv's ad tools, but neither stops the move. Source: beehiiv's [trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471), checked 3 December 2026. So most migrators are asked to pay before they have seen anything work.
 
-**Even after paying, the move is hard.** Eleven steps follow. They include a Stripe move of about 30 steps, waits of up to 72 hours for the payer copy and the domain, and 6 to 8 weeks of domain warming ([migrator journey](migrator-journey.md)).
+**Even after paying, the move is hard.** The hard part is not the number of steps. It is a few complex steps where a mistake is costly ([migrator journey](migrator-journey.md)):
+- **Paying readers:** a Stripe move of about 30 steps. Pause old billing at the wrong time and readers are charged twice. The data copy "may take up to 72 hours, generally much faster".
+- **Web address:** DNS records, then a redirect for every old link, or old links and Google traffic break.
+- **Podcast:** set the redirect at the old host too early and listeners miss episodes.
+- The risky clicks happen on the old platform, where beehiiv can't see or help.
+
+Domain warming (6 to 8 weeks) runs on its own and holds no email back, so it is not friction the writer feels. Confidence: high for the documented warnings.
 
 ## 2. What we think happens
 
