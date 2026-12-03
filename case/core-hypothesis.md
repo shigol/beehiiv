@@ -20,6 +20,10 @@ The trial also blocks test emails to anyone else and beehiiv's ad tools, but nei
 - **Podcast:** set the redirect at the old host too early and listeners miss episodes.
 - The risky clicks happen on the old platform, where beehiiv can't see or help.
 
+On the board this row now lists the steps after paying, in journey order, by how they feel ([migrator journey](migrator-journey.md)):
+- Annoying, takes time: 4. Set up paid tiers. 5. Rebuild sign-up forms. 6. Bring old posts. 7. Bring readers.
+- Scary, could lose money: 8. Bring paying readers. 9. Bring the podcast. 10. Switch the web address. 11. Send the first post.
+
 Domain warming (6 to 8 weeks) runs on its own and holds no email back, so it is not friction the writer feels. Confidence: high for the documented warnings.
 
 ## 2. What we think happens
