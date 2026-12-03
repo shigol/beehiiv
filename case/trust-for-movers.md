@@ -1,0 +1,29 @@
+# Trust instead of trial limits, for migrators
+
+Written 3 December 2026, from a discussion with Eugene. Our reading, not beehiiv's stated policy.
+
+## Why the trial has limits
+
+The trial needs no credit card ([trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471), [our note](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md)). It unlocks what stays inside the writer's own account (automations, segments, custom pages, Send API, webhooks, sending through the MCP connection). It blocks what reaches other people or outlives the trial: sending above 2,500 readers, test sends to others, paid subscriptions, custom domain and redirects. Our inference: these limits protect shared sending reputation and money from anonymous accounts. Confidence: medium.
+
+## Who the limits actually hit
+
+Beginners' median first send goes to 12 people, so the limits rarely bite them. Migrators' median list is 4,800, almost twice the cap, and a move needs payments, a domain and redirects ([funnel](funnel.md), [migrator journey](migrator-journey.md)). Migrators are 15% of signups and 70% of new revenue. They are also the easiest to trust, because they arrive with a sending history. The case adds a caution: at least 95 migrators a week sent above 2,500 without paying, so the cap may be looser in practice.
+
+## Trust signals a migrator already gives during the move
+
+| Signal | Strength | Could unlock |
+|---|---|---|
+| Old newsletter's public address and archive | Weak, anyone can paste a link | Nothing on its own |
+| Proof of ownership: a code on the old About page, or a DNS record (needed later anyway) | Medium | Full import, test sends to a few people |
+| Existing Stripe account, already identity-checked by Stripe, with payout history | Strong | Paid subscriptions on the trial |
+| Card on file | Medium, makes abuse expensive | Domain and redirects, charged at trial end |
+| A clean first send to the most engaged readers (low bounces and spam reports) | Strong, earned | The rest of the list, automatically |
+
+Guardrails to check it is safe: spam reports, bounces and paused accounts for verified movers against today's trial ([metric](metric.md)).
+
+It is also the first thing the big swing needs: an agent cannot finish a move the trial blocks ([AI moves you over](ai-moves-you-over.md)).
+
+## Bottom line
+
+The trial's limits likely exist because it needs no card, so they block what reaches other people's inboxes or money. They rarely touch beginners, whose median first send is 12 people, but block migrators at every step, whose median list is 4,800. Most steps of a move are already trust checks: ownership through DNS, identity through Stripe, and a clean first send. Unlocking by trust rather than by trial status removes friction for the 15% of signups who bring 70% of new revenue.
