@@ -19,7 +19,9 @@ Why by segment: migrators publish at 46% and beginners at 14% ([funnel](funnel.m
 
 - Onboarding completion.
 - Spam reports and paused accounts.
-- Revenue from new signups, and the share who pay. Read early at day 30, and finally at day 90.
+- Revenue from new signups, counting only plans still active at day 90. Read early at day 30, and finally at day 90.
+- The share of new owners still paying at day 90, not "paid at some point". The case counts any payment within 90 days, so someone who pays only to unlock a move and then cancels still counts (added 3 December 2026).
+- Still paying at 6 months: the share of day-90 payers still paying at day 180, by user type. A follow-up check, not a reason to wait to ship. The case has no retention data.
 
 ## Why the 8.4x needs care
 
@@ -39,4 +41,4 @@ The live onboarding lets one person pick several products ("Pick everything that
 
 ## Bottom line
 
-The primary metric is the share of new publication owners who publish a non-test post within 14 days, read by segment, about 16% today. Secondaries are days to first post and a second post within 30 days of the first. Guardrails are onboarding completion, spam reports and paused accounts, and revenue and paid share at day 30 and day 90. In our model the case's 8.4x is about 4.7x inside each segment, and segment mix alone would give 2.2x, so publishing gains will not carry the full 8.4x into payment.
+The primary metric is the share of new publication owners who publish a non-test post within 14 days, read by segment, about 16% today. Secondaries are days to first post and a second post within 30 days of the first. Guardrails are onboarding completion, spam reports and paused accounts, and revenue and the share still paying at day 30 and day 90, with a 6-month retention check. In our model the case's 8.4x is about 4.7x inside each segment, and segment mix alone would give 2.2x, so publishing gains will not carry the full 8.4x into payment.
