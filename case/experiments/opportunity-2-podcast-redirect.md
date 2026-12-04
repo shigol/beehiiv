@@ -40,15 +40,17 @@ Why it matters: a mover who brings a show is a multi-product customer from day o
 
 ## The calculation, step by step
 
-| Step | Sum | Result | Where it comes from |
-|---|---|---|---|
-| Podcast signups a week | | 900 | Case, table 2 |
-| Bring an existing show | 900 × 25% | about 225 | Eugene's assumption |
-| Stuck somewhere in the podcast move | 225 × 25% | about 56 | Eugene's assumption |
-| Get through after the fix | half of 56 | about 28 | Our assumption |
-| Value of one extra publisher | 23 points × $118 | about $26.90 a month | Our Excel table: 29% of migrator publishers pay, 6% of non-publishers. $118 plan from the case |
-| Money | 28 × $26.90 | about $760 a month from each week's signups | |
-| Publishing points | 28 ÷ 1,500 migrators | plus 1.9 points (46% to about 47.9%) | Case, table 1 |
+| # | Step | Sum | Result | Source |
+|---|---|---|---|---|
+| 1 | Podcast signups a week | | 900 | Case, table 2 |
+| 2 | Bring an existing show | 900 × 25% | 225 | 25% is Eugene's assumption |
+| 3 | Stuck somewhere in the podcast move | 225 × 25% | about 56 | 25% is Eugene's assumption |
+| 4 | Get through after the fix | 56 ÷ 2 | about 28 | Half is our assumption |
+| 5 | Chance to pay, migrator who publishes | | 29.0% | Our Excel table |
+| 6 | Chance to pay, migrator who doesn't publish | | 6.2% | Our Excel table |
+| 7 | Value of one extra publisher | (29.0% − 6.2%) × $118 | about $26.90 a month | $118 migrator plan from the case, table 1 |
+| 8 | Money | 28 × $26.90 | about $760 a month from each week's signups | Steps 4 and 7 |
+| 9 | Publishing points | 28 ÷ 1,500 | plus 1.9 points, 46% to about 47.9% | 1,500 migrators a week, case table 1 |
 
 Each 10 points of the stuck share is worth about 11 publishers and $300 a month.
 
