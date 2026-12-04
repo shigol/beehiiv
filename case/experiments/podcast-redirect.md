@@ -79,14 +79,19 @@ The mechanism: without the redirect, an episode published on beehiiv reaches non
 
 Decided with Eugene, 4 December 2026. They follow [our metric](../metric.md), read for podcast movers.
 
-| Type | Metric | How it's measured |
-|---|---|---|
-| Primary | Share of podcast movers who publish a non-test post within 14 days of signup | The case's metric. Only a new episode counts. Imported episodes do not count (Eugene, 4 December 2026) |
-| Secondary | Redirect rate: share whose old RSS points to beehiiv within 14 days of the import finishing | beehiiv checks the old RSS it already has. Works the same for both groups. It moves before publishing does |
-| Secondary | Days from signup to first post | From our metric |
-| Secondary | A second post within 30 days of the first | From our metric |
-| Guardrails, from our metric | Onboarding completion. Spam reports and paused accounts. Share still paying at day 90, read early at day 30 | Billing and account data |
-| Guardrails, for this flow | Redirects set before the import finished. Support tickets about the move. beehiiv downloads in the first 30 days | Episodes and listeners must not be lost |
+Final set, agreed with Eugene on 4 December 2026. It matches the live page. Each metric counts everyone who starts a podcast import, in the group they were put in, from the day they start the import.
+
+| Role | Metric | How we measure | Today | Goal | When we know |
+|---|---|---|---|---|---|
+| Primary | Publish within 14 days | Share who publish a new episode within 14 days of starting the import. Imports don't count | About 20%. Assumption | +5 points or more | Day 14 |
+| Secondary | Import finished | Share whose episodes all reach beehiiv | beehiiv has it | Up | Same day |
+| Secondary | Redirect found | Share whose old RSS points to beehiiv within 14 days | beehiiv has it | Up | Day 14 |
+| Secondary | Days to first post | Median days from import start to first new episode | Migrators: 3 days from signup (case) | Faster | Day 14 |
+| Secondary | Second episode | Share of first-time publishers who publish again within 30 days | beehiiv has it | Up, or no drop | Day 44 |
+| Guardrail | Support tickets | Tickets about the move per 100 import starters | beehiiv has it | No more than 10% above today's wizard | Weekly |
+| Guardrail | Still paying | Share with an active paid plan at day 90 | Podcast signups: 3.8% pay (case) | No drop | Day 30, final day 90 |
+
+Left out on purpose: episodes lost (the redirect step only comes after the import, so it can't happen), listeners kept (downloads per show are too noisy at this size), still paying at 6 months (too slow), and a drop-off breakdown (a diagnostic, not a metric). The even split between groups is a setup check, not a metric.
 
 If the redirect rate rises and publishing doesn't, the redirect wasn't the block.
 
@@ -136,7 +141,7 @@ If movers turn out far fewer than 225 a week, the test gets longer in proportion
 - **The redirect rate rises by 15 points or more, and publishing rises:** ship the card for all hosts. Build version 2, the agent, on two single-field hosts.
 - **The redirect rate rises, publishing doesn't:** the redirect wasn't what stopped them. Stop here. Ask 10 movers who redirected but didn't publish what stopped them.
 - **The redirect rate doesn't rise:** the card isn't enough. Try the agent on one host, or stop if movers don't want help.
-- **Stop at once if:** redirects before the import finished, or support tickets, rise in the test group.
+- **Stop at once if:** support tickets rise in the test group.
 
 ## Risks
 
