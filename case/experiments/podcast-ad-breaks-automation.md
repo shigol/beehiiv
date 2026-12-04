@@ -11,13 +11,19 @@ Today the live import asks dynamic-ads shows to fill in a sheet of break times f
 
 Why it matters: a sheet is the industry norm, so beehiiv is not behind. But an automatic default already exists at a big rival, so the manual sheet is not the only way.
 
+## Eugene's rule (4 December 2026, 19:19 Tbilisi)
+
+This step shows only to shows that already run dynamic ads, so every one of them has break positions on the old host.
+1. Ideal: put the breaks exactly where they were on the old host.
+2. Acceptable: beehiiv decides where to put them.
+3. Not allowed: manual work from the customer.
+
 ## Proposed approach (not built, not checked with beehiiv engineering)
 
-1. Default: beehiiv places the breaks itself. A pre-roll at the start and mid-rolls at natural pauses, found from silence and the transcript. The step then says how many breaks were placed and shows a few episodes on the waveform to review. One click to accept.
-2. If the show already has breaks on the old host: accept that host's own export file as it is (for example Triton's columns), so nobody retypes it.
-3. If dynamic ads are still on at the old host: download each episode twice. Where the two copies differ is where the old host inserts ads, so those are the old break positions. Needs an engineering spike, because a host can serve the same ad twice.
-4. The manual sheet stays as the fallback, and breaks never block the import.
+1. Exact positions, no customer work: download each episode two or three times while dynamic ads are still on. The parts that match in every copy are the show itself. The parts that differ are the inserted ads, and where they start are the old break positions. Subtract the ad lengths before each break to get its time in the clean episode. The same comparison also yields a clean file without the old ads, by keeping only the matching parts. Engineering spike needed: a host can serve the same ad in every download, a break can be empty at that moment, and each extra download counts as a play on the old host.
+2. If the comparison finds nothing for an episode, beehiiv places the breaks itself: one at the start and mid-rolls at natural pauses from silence and the transcript, like Acast's back-catalogue feature.
+3. The step only shows the result ("Breaks placed in 372 episodes, 364 where they were on your old host, 8 chosen by beehiiv") with a few episodes on the waveform. No sheet, no upload.
 
 ## Bottom line
 
-Ad break positions are not in the RSS, and Acast, Triton and PRX all move them with a GUID-and-times CSV that the old host's support has to export. Acast already places back-catalogue mid-rolls automatically with silence detection (one break for 10 to 20 minutes, two above that). So beehiiv could default to automatic breaks with a one-click review, accept old-host export files as they are, and keep the manual sheet only as a fallback.
+Ad break positions are not in the RSS, and Acast, Triton and PRX all move them with a GUID-and-times CSV that the old host's support has to export. Acast already places back-catalogue mid-rolls automatically with silence detection (one break for 10 to 20 minutes, two above that). Every show that reaches this step already runs dynamic ads, so comparing two downloads of each episode can recover the old break positions without any customer work, with beehiiv's own placement where that fails.
