@@ -88,11 +88,21 @@ Why a redirect rate as well as the main metric: it's the exact step the change t
 
 ## Expected uplift
 
-- **Who:** podcast movers who finish the import. The case doesn't give this number. The podcast row has 900 signups a week, all intents together (case, table 2). beehiiv knows the exact count from the wizard.
-- **Redirect rate today:** if 20 to 50% get stuck (Eugene), between 50% and 80% redirect. We use 65%. Assumption.
-- **If half the stuck get through:** the redirect rate goes from 65% to about 80%.
-- **Publishing:** 46% today, using the migrator row (case, table 1). Assumption, because the case row is for newsletter migrators. If each extra redirect leads to an extra episode on beehiiv, publishing rises by up to 15 points. We plan on 10, to 56%.
-- **Value:** about $26.90 a month for each extra migrator publisher ([value per publisher](../value-per-publisher.md)). At 100 movers a week, 10 extra publishers is about $270 a month from each week's signups. The money is small. The point is strategic: a second product per creator, and the first agent.
+Revised 4 December 2026. The board's opportunity 2 counts only the about 50 migrators a week who pay and never publish. This experiment is not limited to payers: the import and the redirect both work on the free trial ([migrator journey](../migrator-journey.md), step 8). So it is sized on its own here.
+
+| Step | Number a week | Where it comes from |
+|---|---:|---|
+| Podcast signups | 900 | Case, table 2 |
+| Podcast movers | about 300 | Assumption: 1 in 3 podcast signups brings a show. beehiiv knows the real number from the onboarding answer "I have one" |
+| Publish today | about 60 (20%) | Assumption. The case caps it: only 95 podcasters a week publish at all (table 2), so at most 32% of 300 movers |
+| Stuck at the redirect | 60 to 150 | Eugene: 20 to 50% of movers |
+| Get through with the fix, half of the stuck | 30 to 75 | Assumption |
+| Value | about $810 to $2,020 a month from each week's signups | $26.90 a month for each extra migrator publisher ([value per publisher](../value-per-publisher.md)) |
+| Migrator publishing | plus 2 to 5 points (of 1,500) | 30 to 75 divided by 1,500 |
+
+At the middle of Eugene's range, 35% stuck, it is about 52 more publishers and about $1,400 a month. The money is modest. The point is strategic: a second product per creator, and the first agent.
+
+One limit sits right after the redirect. On the Free plan, publishing new episodes can be blocked at 5,000 downloads in a billing period ([beehiiv help](https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719-Understanding-usage-based-billing-for-podcast-downloads)). Once the redirect is live, the old listeners' downloads count on beehiiv. So a mover with a sizeable show may meet a paid wall at their first new episode. Why it matters: some of the gain may need the mover to pay, which ties this experiment to the price question too. Confidence: high that the limit exists, low on how many movers it hits.
 
 ## Why the main metric isn't a plain A/B test
 
@@ -102,21 +112,20 @@ n per group = (1.96 × √(2p̄(1−p̄)) + 0.84 × √(p₁(1−p₁) + p₂(1�
 
 p₁ is today's share, p₂ the share we hope for, and p̄ their average. Run time is both groups together, divided by movers a week, plus the time to see the result.
 
-| Metric | Smallest lift we want to see | People per group | At 50 movers a week | At 100 | At 200 |
-|---|---|---:|---:|---:|---:|
-| Publishing (main) | 46% to 56% | 392 | 16 weeks | 8 weeks | 4 weeks |
-| Publishing (main) | 46% to 51% | 1,568 | 63 weeks | 31 weeks | 16 weeks |
-| Redirect rate | 65% to 80% | 138 | 6 weeks | 3 weeks | 1.5 weeks |
-| Redirect rate | 65% to 75% | 329 | 13 weeks | 7 weeks | 3.5 weeks |
+| Metric | Smallest lift we want to see | People per group | At 100 movers a week | At 300 |
+|---|---|---:|---:|---:|
+| Publishing (main) | 20% to 30% | 294 | 6 weeks | 2 weeks |
+| Publishing (main) | 20% to 25% | 1,094 | 22 weeks | 7 weeks |
+| Redirect rate | 65% to 80% | 138 | 3 weeks | 1 week |
+| Redirect rate | 65% to 75% | 329 | 7 weeks | 2 weeks |
 
 Add 2 weeks to each, for the 14-day window.
 
-So: at 100 movers a week, the main metric needs about 10 weeks even for a 10-point lift. The redirect rate needs about 5 weeks for a 15-point lift.
+So: at 300 movers a week, a plain A/B test on publishing is possible, about 4 weeks for a 10-point lift. At 100 a week it takes about 8 weeks, and a 5-point lift takes most of a year. The redirect rate reads faster in every case.
 
 **What we do:**
-1. A/B test the in-product card and check, half of movers each, and read the redirect rate. The control group still has the public help article, so we test the card, not the guides.
-2. Read publishing on the same groups when there are enough people, and keep the test running for that.
-3. If movers are far fewer than 100 a week, switch the card on host by host and compare each host before and after.
+1. A/B test the in-product card and check, half of movers each. Read the redirect rate first, then publishing on the same groups. The control group still has the public help article, so we test the card, not the guides.
+2. If movers are far fewer than 100 a week, switch the card on host by host and compare each host before and after.
 
 ## What happens next, decided before we start
 
@@ -135,9 +144,9 @@ So: at 100 movers a week, the main metric needs about 10 weeks even for a 10-poi
 ## Questions for Eugene
 
 1. Can you sign in to beehiiv in the built-in browser? Then I can check what the Podcasts dashboard says when an import finishes, and whether it already mentions the redirect.
-2. The case's migrator row is "Migrating newsletter from another platform". Are you comfortable using its 46% and $26.90 for podcast movers, or should the podcast row (11% publish, $112 ARPU) frame this one?
+2. The case's migrator row is "Migrating newsletter from another platform". This page uses its $26.90 value for podcast movers, but a 20% publishing rate, because the podcast row caps it. Is that the right mix?
 3. Agent as version 2, after the card? Or both at once?
 
 ## Bottom line
 
-Podcast movers do every step inside beehiiv except the redirect, which they set at the old host. On several hosts that step comes with a downgrade (Buzzsprout), a loss of stats (Acast) or a "Cancel Show" button (Captivate), and waiting rules range from 7 days to 90. beehiiv's wizard already knows each mover's host, but the help shows everyone the same 15 links, and 5 of the 20 hosts in the wizard have none. A plain A/B test on publishing needs 392 movers a group for a 10-point lift, so we A/B test the redirect rate (138 a group for 65% to 80%) and read publishing on the same groups as it builds up.
+Podcast movers do every step inside beehiiv except the redirect, which they set at the old host. On several hosts that step comes with a downgrade (Buzzsprout), a loss of stats (Acast) or a "Cancel Show" button (Captivate), and waiting rules range from 7 days to 90. beehiiv's wizard already knows each mover's host, but the help shows everyone the same 15 links, and 5 of the 20 hosts in the wizard have none. Sized on its own, not as part of the payers in opportunity 2, it is worth about $810 to $2,020 a month from each week's signups and 2 to 5 points of migrator publishing, on a guessed 300 movers a week with 20 to 50% stuck. At 300 movers a week, an A/B test on publishing needs 294 a group for 20% to 30%, about 4 weeks, and the redirect rate reads faster.
