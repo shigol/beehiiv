@@ -182,11 +182,26 @@ ol.hs li{margin-bottom:4px}
 .big{background:var(--okbg);border-radius:8px;padding:9px 12px;margin:8px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
 .big b{color:var(--ok)}
 .what p.x svg{color:var(--mute)}
-.iw{display:flex;gap:8px;align-items:flex-start;background:var(--waitbg);color:var(--wait);border-radius:8px;padding:8px 10px;margin:2px 0 8px;font-size:12.5px;line-height:1.4}
+.iw{display:flex;gap:8px;align-items:flex-start;background:var(--waitbg);color:var(--wait);border-radius:8px;padding:8px 10px;margin:0 0 6px;font-size:12.5px;line-height:1.4}
+.iw>div{flex:1}
+.what .iw svg{color:var(--wait)}
+.iw>u{flex:none;font-size:12.5px;white-space:nowrap;margin-top:1px}
 .iw svg{flex:none;margin-top:2px}
-.what .iw b{display:block;font-size:13.5px;text-transform:none;letter-spacing:0;color:var(--wait);margin:0 0 2px}
+.what .iw b{display:block;font-size:13.5px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--wait);margin:0 0 2px}
 .iw u{color:var(--wait);font-weight:600}
 .what p.w,.what p.w svg{color:var(--wait)}
+.pg{margin:14px 0 4px}
+.pg-bar{height:8px;border-radius:9px;background:var(--card);overflow:hidden}
+.pg-bar i{display:block;height:100%;background:var(--ok);border-radius:9px}
+.pg-row{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-top:6px}
+.done{text-align:center;margin:4px 0 12px}
+.done .dot{margin:0 auto 8px;width:30px;height:30px;font-size:15px}
+.done b{display:block;font-size:16px}
+.done span{display:block;font-size:13px;color:var(--mute);margin-top:3px}
+.nx{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.nx small{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.nx b{display:block;font-size:15px;margin:3px 0}
+.nx span{font-size:13px;color:var(--mute)}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
 .kv p:first-child{border-top:0}
@@ -224,7 +239,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Baked-in ads can't be seen in the RSS, so we ask. The plan dynamic ads need shows up later, as a next step.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><div class="cap"><div><b>Today</b>You're asked about beehiiv's own website, with an "I don't know" option.</div><div><b>New flow</b>beehiiv checks its own website. If it finds a Podcast feed block, it points the block at the new show and says so. If not, nothing is asked.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS comes last.</div><div><b>New flow</b>The RSS, or the show's name, comes first. We show the cover and episode count, and, before Import, say the show keeps playing on the old host.</div></div></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>One checklist: done, now, next. No red.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>A progress bar, then "All 312 episodes imported" and one next step: the redirect. No red.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/09_show_page_redirect_card.jpg" alt="Show page with redirect card"></div><span class="badge b-ink">Gets a check button</span><div class="cap"><div><b>Today</b>"New episode" is greyed out. You can't ask beehiiv if the redirect worked.</div><div><b>New flow</b>A "Check now" button and a check every minute. An email and a notification when it works, or after 24 hours with next steps.</div></div></div>
 </div>
 </div></section>
@@ -338,12 +353,11 @@ a{color:inherit;text-underline-offset:3px}
 <div class="big"><b>Your show stays live on Buzzsprout</b> until you redirect the RSS.</div>
 <div class="what">
 <p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>309 episodes come over</p>
-<div class="iw"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17v.5"/></svg><div><b>3 episodes can't come over</b>They're AAC files, and beehiiv hosts MP3 or WAV. Convert them and add them after the import. <u>See the 3 episodes</u></div></div>
+<div class="iw"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17v.5"/></svg><div><b>3 episodes can't come over</b>They're AAC. Convert them to MP3 and add them later.</div><u>See which</u></div>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Stats stay on Buzzsprout</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Video stays on Buzzsprout for now</p></div>
 <div class="foot"><span class="bk">Back</span><span class="b">Import 309 episodes</span></div>
 <div class="fine">By importing, you confirm that you own or have a license to this content.</div>
-<div class="cap2">Example: error 3.9</div>
 </div>
 </div>
 <div>
@@ -361,7 +375,7 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'3.';counter-reset:r 8">
-<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC files, and beehiiv hosts MP3 or WAV. Convert them and add them after the import. See the 3 episodes.</q><span class="hint">Shown inline under "309 episodes come over". The rest of the screen stays, and the button changes to "Import 309 episodes". It doesn't block the import.</span></li>
+<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC. Convert them to MP3 and add them later. Link: See which.</q><span class="hint">Shown inline under "309 episodes come over". The rest of the screen stays, and the button changes to "Import 309 episodes". It doesn't block the import.</span></li>
 </ol>
 <div class="ans"><b>Why before the import.</b> The RSS lists each episode's file type, so we know before the click. Saying it here means no surprise afterwards. beehiiv's team should confirm what import does with AAC today.</div>
 <div class="ans"><b>Dropped from this screen.</b> Today's summary table. The person already saw those answers on the screen before.</div>
@@ -370,35 +384,41 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 
 <div class="step">
+<div class="mstack">
 <div class="m">
-<div class="t" style="text-align:left">Finish moving The Weekly Build</div>
+<div class="t">Importing your episodes</div>
 <div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
-<div class="ck"><div class="dot d-ok">✓</div><span>309 of 312 episodes imported<small>3 AAC episodes need MP3. Stats and ad campaigns stay on Buzzsprout.</small></span><em>Done</em></div>
-<div class="ck now"><div class="dot d-now"></div><span>Save your Buzzsprout stats</span><em>Now</em></div>
-<div class="ck"><div class="dot d-next"></div><span>Redirect from Buzzsprout</span><em>Next</em></div>
-<div class="ck"><div class="dot d-next"></div><span>Publish your next episode</span><em>After redirect</em></div>
-<div class="ck"><div class="dot d-next"></div><span>Bring over ad breaks</span><em>Optional</em></div>
-<div class="ck"><div class="dot d-next"></div><span>Turn on dynamic ads</span><em>With Lite</em></div>
+<div class="pg"><div class="pg-bar"><i style="width:68%"></i></div><div class="pg-row"><span>214 of 312 episodes</span><span>68%</span></div></div>
+<div class="big"><b>Your show stays live on Buzzsprout</b> while we import.</div>
+<div class="fine">You can close this window. We'll email you when it's done.</div>
+</div>
+<div class="m">
+<div class="done"><div class="dot d-ok">✓</div><b>All 312 episodes imported</b><span>Your show is copied to beehiiv. It's still live on Buzzsprout.</span></div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
+<div class="nx"><small>Next step</small><b>Redirect your RSS from Buzzsprout</b><span>This moves your listeners to beehiiv. Until then, nothing changes for them.</span></div>
+<span class="b">Set up the redirect</span>
+</div>
 </div>
 <div>
 <div class="n">Step 4</div>
-<h3>One checklist instead of "You're all set"</h3>
+<h3>Show the import, then one next step</h3>
 <ol class="req" style="--s:'4.'">
-<li class="grp">The checklist</li><li>"You're all set" is replaced by one checklist.</li>
-<li>Each item is marked Done, Now, Next or Optional.</li>
-<li>Nothing is red.</li>
-<li>Each locked item says what unlocks it.</li>
-<li class="grp">What comes first</li><li>The first item says what didn't come over and what to do: episodes we couldn't copy, stats and ad campaigns. Only ad-break times carry over. <span class="src s-doc">beehiiv help</span></li>
-<li>"Save your stats" comes next. Stats don't move to beehiiv, and some hosts cut access after the redirect.</li>
-<li class="grp">Optional items</li><li>Ad breaks are optional, so they can't block the import.</li>
-<li>Plan needs show up here as next steps: "Turn on dynamic ads" with Lite, and "Set up a paid tier" for premium shows.</li>
+<li class="grp">While importing</li><li>A progress bar counts episodes: "214 of 312".</li>
+<li>The green line stays: the show is still live on the old host.</li>
+<li>They can close the window. We email them when it's done. <span class="src s-ours">Our proposal</span></li>
+<li class="grp">When it's done</li><li>A clear "done": "All 312 episodes imported".</li>
+<li>One line says it's a copy and the show is still live on the old host.</li>
+<li>Only one next step: redirect the RSS from the old host. "You're all set" is gone.</li>
+<li>One button: "Set up the redirect".</li>
+<li>Nothing else competes with it. Ad breaks and plan needs come after the redirect, in step 6.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'4.';counter-reset:r 8">
-<li><b>Some episodes didn't come over</b><span class="src s-ours">Our proposal</span><q>3 of 312 episodes didn't come over. They're AAC files, and beehiiv hosts MP3 or WAV. Convert them to MP3 and add them before you redirect, or they can disappear from podcast apps.</q></li>
-<li><b>Stats don't move to beehiiv</b><span class="src s-doc">beehiiv help</span><q>Save your Buzzsprout stats now. Some hosts cut access after the redirect.</q></li>
+<li><b>The import stops partway</b><span class="src s-ours">Our proposal</span><q>We imported 214 of 312 episodes, then hit a problem. Nothing changed on Buzzsprout. Try again to bring over the rest.</q></li>
 </ol>
-<div class="ans"><b>Ad breaks, moved here.</b> Today the wizard brings them over after the RSS check. As an optional task they can't block the import.</div>
+</div>
+</div>
+
 </div>
 </div>
 
@@ -461,9 +481,11 @@ a{color:inherit;text-underline-offset:3px}
 <li>"New episode" is the main button.</li>
 <li>We show the date it's safe to cancel the old host, from the host's rule. On Buzzsprout that's 3 weeks.</li>
 <li>On Free, we warn that publishing pauses above 5,000 downloads in a billing month.</li>
+<li>Optional tasks show here, after the redirect: bring over ad breaks, turn on dynamic ads (Lite), set up a paid tier (paid plan).</li>
+<li>They never block publishing.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
-<ol class="req err" style="--s:'6.';counter-reset:r 4">
+<ol class="req err" style="--s:'6.';counter-reset:r 6">
 <li><b>More than 5,000 downloads a month on Free</b><span class="src s-doc">beehiiv help</span><q>Your old listeners now count. Publishing pauses above 5,000 downloads until you upgrade.</q></li>
 </ol>
 <div class="ans"><b>Download limit, shown here.</b> After the redirect, every listener's download counts toward the plan. A show with more than about 1,200 downloads a week will hit it.</div>
@@ -488,7 +510,7 @@ a{color:inherit;text-underline-offset:3px}
 <h2>Open questions, answered</h2>
 <p class="sub">From beehiiv's help pages and a walk through the live wizard on a Free plan with no paid tier. Nothing was imported.</p>
 <div class="qa">
-<div class="q"><h3>Where does the ad-break upload appear?</h3><p>After the RSS check. Picking "I insert ads dynamically" adds a step, and the wizard says: "Next we'll check your feed, then help you bring over your ad breaks." In your own test run that step didn't appear before "Here's what's next", so it may depend on the RSS.</p><p class="where">In the new flow: an optional task on the checklist. Confidence: medium. I couldn't open the step without checking a real RSS.</p></div>
+<div class="q"><h3>Where does the ad-break upload appear?</h3><p>After the RSS check. Picking "I insert ads dynamically" adds a step, and the wizard says: "Next we'll check your feed, then help you bring over your ad breaks." In your own test run that step didn't appear before "Here's what's next", so it may depend on the RSS.</p><p class="where">In the new flow: an optional task after the redirect, in step 6. Confidence: medium. I couldn't open the step without checking a real RSS.</p></div>
 <div class="q"><h3>What happens above 5,000 downloads on Free?</h3><p>New episodes are paused until you upgrade. Old episodes and distribution keep working. The count covers all shows and resets on the billing day.</p><p class="where">In the new flow: step 6, right after the redirect. Confidence: high, from the billing help page.</p></div>
 <div class="q"><h3>What if someone says "premium" without a paid plan?</h3><p>The wizard accepts it with no warning, skips the ads question and ends on "Submit for import". Premium podcasts need a paid plan and at least one paid tier. What the import then does with those episodes isn't documented.</p><p class="where">In the new flow: step 2. Confidence: high for the wizard, low for what happens after.</p></div>
 <div class="q"><h3>What does beehiiv do with the Feed block answer?</h3><p>No help page says. My guess: it points the block at the beehiiv show, because pages for an external RSS can't be customised and pages for a beehiiv show can.</p><p class="where">In the new flow: step 2, done for the person. Confidence: low, it's a guess.</p></div>
@@ -497,6 +519,6 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Bottom line</h2>
-<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. A checklist with no red leads to a host-specific redirect card with a "Check now" button. Two plan limits are shown where they bite: paid plans for premium and dynamic ads before the import, and the 5,000-download pause on Free after the redirect.</p>
+<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. After the import, a progress bar and a "done" screen point to one next step: the redirect, on a host-specific card with a "Check now" button. Plan needs and the 5,000-download pause on Free show only after the redirect.</p>
 <p class="small" style="max-width:68ch">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">importing a podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/44480287118103-podcast-monetization-on-beehiiv-overview">podcast monetization</a>, <a href="https://www.beehiiv.com/support/article/44993555085719-understanding-usage-based-billing-for-podcast-downloads">download billing</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">moving away from beehiiv</a>, <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout redirect</a>. Screens: Eugene's Miro frame "Podcast Redirect" and a walk through the wizard on 4 December 2026. The show in the mock-ups is made up.</p>
 </div></section>
