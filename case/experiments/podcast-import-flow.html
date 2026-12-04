@@ -338,6 +338,8 @@ ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .q .where{font-size:13px;color:var(--mute)}
 .why{margin:10px 0 0;padding-left:22px;max-width:72ch;font-size:16px;line-height:1.5}
 .why li{margin:0 0 8px;padding-left:4px}
+.whysub{margin:6px 0 2px;padding-left:18px;list-style:disc}
+.whysub li{margin:0 0 4px}
 .why li::marker{color:var(--mute);font-size:14px}
 .why a{font-size:13px;color:var(--mute);margin-left:4px}
 .small{font-size:13.5px;color:var(--mute)}
@@ -356,8 +358,15 @@ a{color:inherit;text-underline-offset:3px}
 <li>We focus on migrators: podcasters moving an existing show. Assumption: about 300 a week, 1 in 3 of the 900 podcast signups. <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">Case</a></li>
 <li>A migrator can't publish a new episode on beehiiv until beehiiv sees the redirect.</li>
 <li>Set the redirect wrong and listeners miss episodes. So people stall out of fear, not effort.</li>
-<li>Today the wizard asks what the RSS already knows: the host, episode count and format.</li>
-<li>It then says "You're all set", while publishing stays locked and there's no way to check the redirect.</li>
+<li>Problems with today's wizard:<ul class="whysub">
+<li>It asks what the RSS already knows: the host, from a list of 20, the episode count and audio or video.</li>
+<li>It asks about beehiiv's own website, with an "I don't know" option.</li>
+<li>The RSS comes last, after all the questions.</li>
+<li>No hint that premium episodes need a paid plan, or that dynamic ads need Lite.</li>
+<li>It ends with "You're all set", but publishing stays locked until the redirect.</li>
+<li>The redirect step is shown in pink-red, like an error.</li>
+<li>There's no way to check if the redirect worked.</li>
+</ul></li>
 <li>Assumption: 20 to 50% of podcast migrators get stuck at the redirect.</li>
 <li>About $1,000 a month per weekly cohort, if 1 in 4 migrators are stuck. <a href="https://github.com/shigol/beehiiv/blob/main/case/safe-bets-sizing.md">Sizing</a></li>
 <li>The redirect check is the first step to "beehiiv moves you over".</li>
