@@ -113,6 +113,18 @@ ol.hs li{margin-bottom:4px}
 .req.err li:before{color:var(--wait)}
 .req.err q{display:block;quotes:none;color:var(--mute);font-size:14.5px}
 .req.err q:before,.req.err q:after{content:'"'}
+.ec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px 28px}
+.ec h3{font-size:15px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute);margin:0 0 4px}
+.ec ol{list-style:none;margin:0;padding:0;counter-reset:e var(--start)}
+.ec li{counter-increment:e;position:relative;padding:9px 0 9px 30px;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.ec li:before{content:counter(e);position:absolute;left:0;top:10px;font-size:12.5px;font-weight:600;color:var(--wait)}
+.ec q{display:block;quotes:none;color:var(--mute);font-size:14px;margin-top:2px}
+.ec q:before,.ec q:after{content:'"'}
+.src{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 7px;margin-left:6px;vertical-align:1px;font-weight:500}
+.s-doc{background:var(--okbg);color:var(--ok)}
+.s-live{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.s-ours{background:var(--waitbg);color:var(--wait)}
+.s-unk{background:transparent;color:var(--mute);border:1px dashed var(--line)}
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wait);margin-right:6px;animation:p 1.6s ease-out infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--wait) 50%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
@@ -169,18 +181,6 @@ a{color:inherit;text-underline-offset:3px}
 <li>Each result shows the cover, name, host and episode count.</li>
 <li>From the RSS we read the host, episode count and format.</li>
 </ol>
-<div class="errh">When something goes wrong</div>
-<ol class="req err" style="--s:'1.';counter-reset:r 3">
-<li><b>No show matches the name.</b><q>We couldn't find that show. Try its exact name, or paste your RSS. Here's where your host keeps it.</q></li>
-<li><b>A YouTube link, which has no RSS.</b><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
-<li><b>The RSS is private or for members only.</b><q>This RSS is private. Paste your show's public RSS.</q></li>
-<li><b>The host blocks beehiiv.</b><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
-<li><b>The RSS was moved, removed or mistyped.</b><q>We can't find anything at this address. Check the RSS with your host.</q></li>
-<li><b>The host is down or slow.</b><q>Your host isn't answering right now. We'll keep trying and email you when it works.</q></li>
-<li><b>The RSS has no audio episodes.</b><q>This RSS has no episodes to import. Is it your podcast's RSS?</q></li>
-<li><b>The show is already on beehiiv.</b><q>This show is already on beehiiv. Importing it again can duplicate episodes.</q></li>
-</ol>
-<p class="note-s">Private, blocked, moved, down and already-on-beehiiv cases come from beehiiv's help pages. The other three are our proposal.</p>
 </div>
 </div>
 
@@ -290,6 +290,43 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 <div class="ans"><b>Download limit, shown here.</b> After the redirect, every listener's download counts toward the plan. A show with more than about 1,200 downloads a week will hit it.</div>
 </div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Edge cases</h2>
+<p class="sub">17 cases, each with the message we show and where its limit comes from. Every limit here is in beehiiv's help pages or the live wizard.</p>
+<div class="ans" style="margin-bottom:20px"><b>Not in beehiiv's docs, so left out until the team confirms:</b> the largest episode file an import takes, which file formats it takes, and the most episodes one import can bring. New uploads are MP3 or WAV up to 500 MB, but no page says the same rule applies to imports.</div>
+<div class="ec">
+<div><h3>Finding the RSS</h3>
+<ol style="--start:0">
+<li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q>We couldn't find that show. Try its exact name, or paste your RSS.</q></li>
+<li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
+<li><b>The RSS is private or for members only</b><span class="src s-doc">Help page</span><q>This RSS is private. Paste your show's public RSS.</q></li>
+<li><b>The host blocks beehiiv</b><span class="src s-doc">Help page</span><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
+<li><b>The RSS was moved, removed or mistyped</b><span class="src s-doc">Help page</span><q>We can't find anything at this address. Check the RSS with your host.</q></li>
+<li><b>The host is down or slow</b><span class="src s-doc">Help page</span><q>Your host isn't answering right now. We'll keep trying and email you when it works.</q></li>
+<li><b>The RSS has no episodes</b><span class="src s-ours">Our proposal</span><q>This RSS has no episodes to import. Is it your podcast's RSS?</q></li>
+</ol></div>
+<div><h3>The show itself</h3>
+<ol style="--start:7">
+<li><b>The show is already on beehiiv</b><span class="src s-doc">Help page</span><q>This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS.</q></li>
+<li><b>No room for another show on the plan</b><span class="src s-doc">Help page</span><q>Your plan has room for 1 show, and you already have one. Lite allows 2, Pro has no limit.</q></li>
+<li><b>A video podcast</b><span class="src s-live">Live wizard</span><q>Video hosting is coming soon. We'll let you know when it's ready.</q></li>
+</ol></div>
+<div><h3>Plan limits</h3>
+<ol style="--start:10">
+<li><b>Premium show on the Free plan</b><span class="src s-doc">Help page</span><q>Premium episodes need a paid plan and a paid tier.</q></li>
+<li><b>Dynamic ads on the Free plan</b><span class="src s-doc">Help page</span><q>Dynamic ads need Lite or higher. You can import on Free and upgrade later.</q></li>
+<li><b>More than 5,000 downloads a month on Free</b><span class="src s-doc">Help page</span><q>Your old listeners now count. Publishing pauses above 5,000 downloads until you upgrade.</q></li>
+</ol></div>
+<div><h3>After the import</h3>
+<ol style="--start:13">
+<li><b>Stats don't move to beehiiv</b><span class="src s-doc">Help page</span><q>Save your Buzzsprout stats now. Some hosts cut access after the redirect.</q></li>
+<li><b>The person wants to cancel the old host too early</b><span class="src s-doc">Help page</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
+<li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
+<li><b>No redirect found in 24 hours</b><span class="src s-ours">Our proposal</span><q>We couldn't find your redirect yet. Here's what to check, the steps again and a support link.</q></li>
+</ol></div>
 </div>
 </div></section>
 
