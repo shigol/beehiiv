@@ -253,7 +253,8 @@ a{color:inherit;text-underline-offset:3px}
 <div class="dots"><i></i><i class="on"></i></div>
 <div class="res"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio, on Buzzsprout</small></div></div>
 <div class="q2"><span>Any episodes only for paying subscribers?</span><div class="seg"><i>Yes</i><i class="on">No</i></div></div>
-<div class="q2"><span>Do you run ads?</span><div class="seg"><i>Baked in</i><i>Dynamic</i><i>None</i></div></div>
+<div class="q2"><span>Do you run ads?</span><div class="seg"><i>Baked in</i><i class="on">Dynamic</i><i>None</i></div>
+<small class="hint">We spotted ads that change on each download.</small></div>
 <div class="what"><b>When you import</b>
 <p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your 312 episodes come over, with their episode IDs</p>
 <p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your website's podcast block switches to this show</p>
@@ -267,7 +268,7 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'2.'">
 <li>We show the show's card, read from the RSS.</li>
 <li>We ask only what the RSS can't show: premium episodes and ads.</li>
-<li>No ads answer is pre-selected. A host with one ad running serves the same file every time, so we can't reliably detect dynamic ads. We just ask.</li>
+<li>During the RSS check we download one episode twice. If the audio differs, "Dynamic" is pre-selected, with "We spotted ads that change on each download". If it's the same, nothing is pre-selected and we just ask. It raises the chance of catching dynamic ads, but can miss a show with only one ad running. <span class="src s-ours">Our proposal</span>, based on <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">our test</a></li>
 <li>Nothing on this screen blocks the import or talks about plans. Every choice works on Free.</li>
 <li>Plan needs move to the step 3 checklist, where they are a next step, not a gate: "Turn on dynamic ads (Lite)" and, for premium, "Set up a paid tier (paid plan)". <span class="src s-doc">beehiiv help</span></li>
 <li>If the show has video, we repeat the video warning here.</li>
