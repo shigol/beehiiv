@@ -182,6 +182,7 @@ ol.hs li{margin-bottom:4px}
 .big{background:var(--okbg);border-radius:8px;padding:9px 12px;margin:8px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
 .big b{color:var(--ok)}
 .what p.x svg{color:var(--mute)}
+.what p.w,.what p.w svg{color:var(--wait)}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
 .kv p:first-child{border-top:0}
@@ -317,25 +318,29 @@ a{color:inherit;text-underline-offset:3px}
 <div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Import a copy of your show</div>
 <div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
-<div class="big"><b>Only a copy.</b> Your show stays live on Buzzsprout until you redirect the RSS.</div>
+<div class="big"><b>Your show stays live on Buzzsprout</b> until you redirect the RSS.</div>
 <div class="what">
-<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>All 312 episodes come over</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>309 episodes come over</p>
+<p class="w"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17v.5"/></svg>3 episodes are AAC and will be skipped. Convert them to MP3 to add them later.</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Stats stay on Buzzsprout</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Video stays on Buzzsprout for now</p></div>
-<div class="foot"><span class="bk">Back</span><span class="b">Import my 312 episodes</span></div>
+<div class="foot"><span class="bk">Back</span><span class="b">Import 309 episodes</span></div>
 <div class="fine">By importing, you confirm that you own or have a license to this content.</div>
 </div>
 <div>
 <div class="n">Step 3</div>
 <h3>Make it clear it's a copy</h3>
 <ol class="req" style="--s:'3.'">
-<li>Three short lines: what comes over, and what stays on the old host.</li>
+<li>Short lines: what comes over, what can't, and what stays on the old host.</li>
 <li>What stays uses a grey icon for the thing itself, a chart for stats and a camera for video, not a cross. It's by design, not an error.</li>
-<li>Under the show card, one green line: "Only a copy. Your show stays live on Buzzsprout until you redirect the RSS."</li>
+<li>Under the show card, one green line: "Your show stays live on Buzzsprout until you redirect the RSS."</li>
+<li>The title already says "a copy", so the green line doesn't repeat it.</li>
 <li>It frames the list below it, so "stays on Buzzsprout" reads as the plan.</li>
 <li>Stats don't come over. <span class="src s-doc">beehiiv help</span></li>
 <li>The video line shows only for shows with video. <span class="src s-live">Live wizard</span></li>
-<li>Back keeps the answers. The button says "Import my 312 episodes".</li>
+<li>Episodes beehiiv can't host are named before the import, not after. The RSS lists each file's type, so we know. <span class="src s-ours">Our proposal</span></li>
+<li>That line is amber with a warning icon: it needs action, unlike stats and video.</li>
+<li>Back keeps the answers. The button counts only what will come over: "Import 309 episodes".</li>
 </ol>
 <div class="ans"><b>Dropped from this screen.</b> Today's summary table. The person already saw those answers on the screen before.</div>
 <div class="ans"><b>Feed block, handled quietly.</b> If beehiiv's website has one, it switches to the new show at import. What it does today is undocumented, so this is our proposal.</div>
@@ -454,7 +459,7 @@ a{color:inherit;text-underline-offset:3px}
 <li><b>Keep the old host for 2 to 3 weeks</b>Transistor says about two weeks, Buzzsprout three. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout</a></li>
 <li><b>Files the apps accept</b>Apple's RSS takes MP3 or AAC. Spotify takes MP3 at 96 to 320 kbps, up to 12 hours. <a href="https://podcasters.apple.com/support/893-audio-requirements">Apple</a></li>
 </ul>
-<div class="ans" style="margin-top:18px"><b>Ask beehiiv's team:</b> what an import does with AAC files and with files over 500 MB. Our proposal is in step 3: import the rest, then name the skipped episodes before the redirect. New uploads must be MP3 or WAV up to 500 MB, but Apple recommends AAC, so many shows may have it. No help page gives a cap on episode count either.</div>
+<div class="ans" style="margin-top:18px"><b>Ask beehiiv's team:</b> what an import does with AAC files and with files over 500 MB. Our proposal: name the skipped episodes in step 3, before the import, then import the rest. New uploads must be MP3 or WAV up to 500 MB, but Apple recommends AAC, so many shows may have it. No help page gives a cap on episode count either.</div>
 </div></section>
 
 <section class="band"><div class="wrap">
