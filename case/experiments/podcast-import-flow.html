@@ -42,6 +42,13 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .n{font-size:14px;font-weight:600;color:var(--mute)}
 .step h3{font-size:22px;line-height:1.25;margin:2px 0 8px;letter-spacing:-.01em}
 .step p{margin:0 0 8px;max-width:58ch}
+.whyw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.whyg{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.whyg h3{font-size:15px;margin:0 0 6px}
+.whyg ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.5}
+.whyg li{margin:0 0 6px}
+.whyg a{font-size:12.5px;color:var(--mute);margin-left:3px}
+@media(max-width:820px){.whyw{grid-template-columns:minmax(0,1fr)}}
 .why{color:var(--mute)}
 .ans{background:var(--waitbg);border-radius:10px;padding:10px 12px;font-size:14.5px;margin-top:10px;max-width:58ch}
 .ans b{color:var(--wait)}
@@ -340,19 +347,12 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear</h1>
-<p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show. 4 December 2026.</p>
+<p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
 <h2>Why</h2>
-<ol class="why">
-<li>The goal: more new users publish their first post. Publishers convert to paid 8.4 times more often. <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">Case brief</a></li>
-<li>Our focus is people moving from another platform. Each extra one who publishes is worth about $26.90 a month. <a href="https://github.com/shigol/beehiiv/blob/main/case/value-per-publisher.md">Our estimate</a></li>
-<li>A podcaster can't publish a new episode on beehiiv until it finds the redirect. <a href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv</a></li>
-<li>Today the wizard says "You're all set", yet publishing stays locked, and there's no way to check the redirect. <a href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv</a></li>
-<li>The redirect happens on the old host, often next to cancelling. Buzzsprout's button reads "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan". <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout help</a></li>
-<li>So people stall out of fear of losing their listeners, not because of effort. Eugene's estimate: 20 to 50% of podcast movers get stuck here.</li>
-</ol>
+<div class="whyw"><div class="whyg"><h3>The goal</h3><ul><li>More new owners publish a first real post within 14 days. About 16% do today. <a href="https://github.com/shigol/beehiiv/blob/main/case/metric.md">Our metric</a></li><li>Inside a segment, publishers pay about 4.7 times as often. The case's 8.4x mixes segments. <a href="https://github.com/shigol/beehiiv/blob/main/case/value-per-publisher.md">Our model</a></li></ul></div><div class="whyg"><h3>Why migrators</h3><ul><li>Our focus: 1,500 movers a week, 46% publish. <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">Case</a></li><li>Our core hypothesis: the move is too hard, even after paying. About 50 a week pay and never publish. Confidence: high. <a href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Core hypothesis</a></li></ul></div><div class="whyg"><h3>Why the podcast redirect</h3><ul><li>It's one of the scary steps: done on the old host, often next to a downgrade, and a mistake costs listeners. <a href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></li><li>beehiiv locks "New episode" until it sees the redirect. Yet the wizard says "You're all set", and there's no way to check.</li><li>Eugene's guess: 20 to 50% of podcast movers get stuck here.</li></ul></div><div class="whyg"><h3>What it's worth</h3><ul><li>Small money: about $1,000 a month per weekly cohort, if 1 in 4 movers are stuck. <a href="https://github.com/shigol/beehiiv/blob/main/case/safe-bets-sizing.md">Sizing</a></li><li>Big strategy: podcasts are 9% of signups and a second product per creator. The redirect check is the first step to "beehiiv moves you over".</li></ul></div></div>
 </div></section>
 
 <section class="band"><div class="wrap">
