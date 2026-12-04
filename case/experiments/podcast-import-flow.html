@@ -111,6 +111,7 @@ ol.hs li{margin-bottom:4px}
 .note-s{color:var(--mute);font-size:14px;margin:6px 0 0;max-width:58ch}
 .errh{font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--wait);margin:16px 0 2px}
 .req.err li:before{color:var(--wait)}
+.req.err .src{margin-left:6px}
 .req.err q{display:block;quotes:none;color:var(--mute);font-size:14.5px}
 .req.err q:before,.req.err q:after{content:'"'}
 .ec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px 28px}
@@ -187,6 +188,21 @@ a{color:inherit;text-underline-offset:3px}
 <li>Each result shows the cover, name, host and episode count.</li>
 <li>From the RSS we read the host, episode count and format.</li>
 </ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'1.';counter-reset:r 3">
+<li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q>We couldn't find that show. Try its exact name, or paste your RSS.</q></li>
+<li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
+<li><b>The RSS is private or for members only</b><span class="src s-doc">beehiiv help</span><q>This RSS is private. Paste your show's public RSS.</q></li>
+<li><b>The host blocks beehiiv</b><span class="src s-doc">beehiiv help</span><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
+<li><b>The RSS is locked against moving</b><span class="src s-oth">Other hosts</span><q>Your RSS is locked, so no host can import it. Unlock it on Buzzsprout, wait a few minutes, then try again.</q></li>
+<li><b>The RSS was moved, removed or mistyped</b><span class="src s-doc">beehiiv help</span><q>We can't find anything at this address. Check the RSS with your host.</q></li>
+<li><b>The host is down or slow</b><span class="src s-doc">beehiiv help</span><q>Your host isn't answering right now. We'll keep trying and email you when it works.</q></li>
+<li><b>The RSS has no episodes</b><span class="src s-ours">Our proposal</span><q>This RSS has no episodes to import. Is it your podcast's RSS?</q></li>
+<li><b>The show is already on beehiiv</b><span class="src s-doc">beehiiv help</span><q>This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS.</q></li>
+<li><b>No room for another show on the plan</b><span class="src s-doc">beehiiv help</span><q>Your plan has room for 1 show, and you already have one. Lite allows 2, Pro has no limit.</q></li>
+<li><b>A video podcast</b><span class="src s-live">Live wizard</span><q>Video hosting is coming soon. We'll let you know when it's ready.</q></li>
+<li><b>The RSS shows only recent episodes</b><span class="src s-oth">Other hosts</span><q>Your RSS lists 500 episodes, the most SoundCloud shows. Older ones won't come over unless your host lists them.</q></li>
+</ol>
 </div>
 </div>
 
@@ -214,6 +230,12 @@ a{color:inherit;text-underline-offset:3px}
 <li>Right above the button we say: "We only copy your episodes. Your show keeps playing on Buzzsprout."</li>
 <li>One button: "Import my show".</li>
 </ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'2.';counter-reset:r 8">
+<li><b>Premium show on the Free plan</b><span class="src s-doc">beehiiv help</span><q>Premium episodes need a paid plan and a paid tier.</q></li>
+<li><b>Dynamic ads on the Free plan</b><span class="src s-doc">beehiiv help</span><q>Dynamic ads need Lite or higher. You can import on Free and upgrade later.</q></li>
+<li><b>Dynamic ads still on at the old host</b><span class="src s-oth">Other hosts</span><q>Turn off dynamic ads on Buzzsprout first. Otherwise today's ads get stuck in the imported files.</q></li>
+</ol>
 <div class="ans"><b>Plan limits, shown here.</b> Premium shows need a paid plan and a paid tier. Dynamic ads need Lite or higher. Today the wizard accepts both on Free with no warning.</div>
 <div class="ans"><b>Feed block, handled here.</b> beehiiv finds the block on its own site and points it at the new show. What it does today is undocumented, so this is our proposal.</div>
 </div>
@@ -238,6 +260,11 @@ a{color:inherit;text-underline-offset:3px}
 <li>Each locked item says what unlocks it.</li>
 <li>"Save your stats" comes first. Stats don't move to beehiiv, and some hosts cut access after the redirect.</li>
 <li>Ad breaks are optional, so they can't block the import.</li>
+</ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'3.';counter-reset:r 6">
+<li><b>Some episodes didn't come over</b><span class="src s-ours">Our proposal</span><q>3 of 312 episodes didn't come over. They're AAC files, and beehiiv hosts MP3 or WAV. Convert them to MP3 and add them before you redirect, or they can disappear from podcast apps.</q></li>
+<li><b>Stats don't move to beehiiv</b><span class="src s-doc">beehiiv help</span><q>Save your Buzzsprout stats now. Some hosts cut access after the redirect.</q></li>
 </ol>
 <div class="ans"><b>Ad breaks, moved here.</b> Today the wizard brings them over after the RSS check. As an optional task they can't block the import.</div>
 </div>
@@ -274,6 +301,13 @@ a{color:inherit;text-underline-offset:3px}
 <li>If we find nothing in 24 hours, we send an email and a notification with what to check, the steps again and a support link.</li>
 <li>We say apps follow within a few days, with nothing to resubmit.</li>
 </ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'4.';counter-reset:r 10">
+<li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
+<li><b>The old host is Libsyn</b><span class="src s-oth">Other hosts</span><q>Apple Podcasts may not follow Libsyn's redirect. Also change the RSS in Apple Podcasts Connect.</q></li>
+<li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
+<li><b>No redirect found in 24 hours</b><span class="src s-ours">Our proposal</span><q>We couldn't find your redirect yet. Here's what to check, the steps again and a support link.</q></li>
+</ol>
 <p class="note-s">"Usually minutes" is our target, since we check every minute. No doc says how fast each host serves the redirect. The few days for apps comes from beehiiv's import guide.</p>
 </div>
 </div>
@@ -294,51 +328,18 @@ a{color:inherit;text-underline-offset:3px}
 <li>We show the date it's safe to cancel the old host, from the host's rule. On Buzzsprout that's 3 weeks.</li>
 <li>On Free, we warn that publishing pauses above 5,000 downloads in a billing month.</li>
 </ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'5.';counter-reset:r 4">
+<li><b>More than 5,000 downloads a month on Free</b><span class="src s-doc">beehiiv help</span><q>Your old listeners now count. Publishing pauses above 5,000 downloads until you upgrade.</q></li>
+</ol>
 <div class="ans"><b>Download limit, shown here.</b> After the redirect, every listener's download counts toward the plan. A show with more than about 1,200 downloads a week will hit it.</div>
 </div>
 </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-<h2>Edge cases</h2>
-<p class="sub">22 cases, each with the message we show. The tag says where the rule comes from.</p>
-<div class="ec">
-<div><h3>Finding the RSS</h3>
-<ol style="--start:0">
-<li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q>We couldn't find that show. Try its exact name, or paste your RSS.</q></li>
-<li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
-<li><b>The RSS is private or for members only</b><span class="src s-doc">beehiiv help</span><q>This RSS is private. Paste your show's public RSS.</q></li>
-<li><b>The host blocks beehiiv</b><span class="src s-doc">beehiiv help</span><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
-<li><b>The RSS is locked against moving</b><span class="src s-oth">Other hosts</span><q>Your RSS is locked, so no host can import it. Unlock it on Buzzsprout, wait a few minutes, then try again.</q></li>
-<li><b>The RSS was moved, removed or mistyped</b><span class="src s-doc">beehiiv help</span><q>We can't find anything at this address. Check the RSS with your host.</q></li>
-<li><b>The host is down or slow</b><span class="src s-doc">beehiiv help</span><q>Your host isn't answering right now. We'll keep trying and email you when it works.</q></li>
-<li><b>The RSS has no episodes</b><span class="src s-ours">Our proposal</span><q>This RSS has no episodes to import. Is it your podcast's RSS?</q></li>
-</ol></div>
-<div><h3>The show itself</h3>
-<ol style="--start:8">
-<li><b>The show is already on beehiiv</b><span class="src s-doc">beehiiv help</span><q>This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS.</q></li>
-<li><b>No room for another show on the plan</b><span class="src s-doc">beehiiv help</span><q>Your plan has room for 1 show, and you already have one. Lite allows 2, Pro has no limit.</q></li>
-<li><b>A video podcast</b><span class="src s-live">Live wizard</span><q>Video hosting is coming soon. We'll let you know when it's ready.</q></li>
-<li><b>The RSS shows only recent episodes</b><span class="src s-oth">Other hosts</span><q>Your RSS lists 500 episodes, the most SoundCloud shows. Older ones won't come over unless your host lists them.</q></li>
-<li><b>Dynamic ads still on at the old host</b><span class="src s-oth">Other hosts</span><q>Turn off dynamic ads on Buzzsprout first. Otherwise today's ads get stuck in the imported files.</q></li>
-</ol></div>
-<div><h3>Plan limits</h3>
-<ol style="--start:13">
-<li><b>Premium show on the Free plan</b><span class="src s-doc">beehiiv help</span><q>Premium episodes need a paid plan and a paid tier.</q></li>
-<li><b>Dynamic ads on the Free plan</b><span class="src s-doc">beehiiv help</span><q>Dynamic ads need Lite or higher. You can import on Free and upgrade later.</q></li>
-<li><b>More than 5,000 downloads a month on Free</b><span class="src s-doc">beehiiv help</span><q>Your old listeners now count. Publishing pauses above 5,000 downloads until you upgrade.</q></li>
-</ol></div>
-<div><h3>After the import</h3>
-<ol style="--start:16">
-<li><b>Some episodes didn't come over</b><span class="src s-ours">Our proposal</span><q>3 of 312 episodes didn't come over. They're AAC files, and beehiiv hosts MP3 or WAV. Convert them to MP3 and add them before you redirect, or they can disappear from podcast apps.</q></li>
-<li><b>Stats don't move to beehiiv</b><span class="src s-doc">beehiiv help</span><q>Save your Buzzsprout stats now. Some hosts cut access after the redirect.</q></li>
-<li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
-<li><b>The old host is Libsyn</b><span class="src s-oth">Other hosts</span><q>Apple Podcasts may not follow Libsyn's redirect. Also change the RSS in Apple Podcasts Connect.</q></li>
-<li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
-<li><b>No redirect found in 24 hours</b><span class="src s-ours">Our proposal</span><q>We couldn't find your redirect yet. Here's what to check, the steps again and a support link.</q></li>
-</ol></div>
-</div>
-<h3 class="ec-h">Best practices</h3>
+<h2>Best practices</h2>
+<p class="sub">From beehiiv, Apple, Spotify, Transistor and Buzzsprout help pages. Error messages now sit under the step where they happen, each tagged with its source.</p>
 <ul class="bp">
 <li><b>Check the RSS before importing</b>Unlocked, every episode listed, dynamic ads off. Transistor asks for the same three. <a href="https://support.transistor.fm/en/article/how-to-prepare-my-rss-feed-before-importing-to-transistor-6mlt98/">Transistor</a></li>
 <li><b>Email when the import is done</b>Big catalogues take a while, so Transistor emails when it finishes. <a href="https://support.transistor.fm/en/article/importing-your-podcast-from-a-different-provider-fvkczq/">Transistor</a></li>
@@ -346,7 +347,7 @@ a{color:inherit;text-underline-offset:3px}
 <li><b>Keep the old host for 2 to 3 weeks</b>Transistor says about two weeks, Buzzsprout three. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout</a></li>
 <li><b>Files the apps accept</b>Apple's RSS takes MP3 or AAC. Spotify takes MP3 at 96 to 320 kbps, up to 12 hours. <a href="https://podcasters.apple.com/support/893-audio-requirements">Apple</a></li>
 </ul>
-<div class="ans" style="margin-top:18px"><b>Ask beehiiv's team:</b> what an import does with AAC files and with files over 500 MB. Our proposal in case 17: import the rest, then name the skipped episodes before the redirect. New uploads must be MP3 or WAV up to 500 MB, but Apple recommends AAC, so many shows may have it. No help page gives a cap on episode count either.</div>
+<div class="ans" style="margin-top:18px"><b>Ask beehiiv's team:</b> what an import does with AAC files and with files over 500 MB. Our proposal is in step 3: import the rest, then name the skipped episodes before the redirect. New uploads must be MP3 or WAV up to 500 MB, but Apple recommends AAC, so many shows may have it. No help page gives a cap on episode count either.</div>
 </div></section>
 
 <section class="band"><div class="wrap">
