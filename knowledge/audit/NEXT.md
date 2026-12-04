@@ -49,6 +49,10 @@ Move when we can explain one intended user’s job, show the actual difficulty o
 
 The eventual deliverable should follow the actual assignment: three experiments and one functional prototype, with first-time, empty, success and error states, experiment design, guardrails, kill condition, first-release cuts and concrete AI use. Keep the presentation focused enough for the stated session.
 
+## Component library next work
+
+The first [component library website](../../sites/beehiiv-component-library/README.md) was published on 4 December 2026. Next, apply Eugene's first PRD, then extend the library only where that experience needs more components. Verify exact product fonts and tokens, the full current editor, and mobile and entitlement states before claiming faithful coverage of those areas. Keep proposed interactions visibly separate from observed behavior.
+
 ## Bottom line
 
 The captured text and image pass is complete with documented limits, and the project moved from knowledge to solving the case on 1 December 2026. The largest remaining evidence gaps concern firsthand task behavior and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.

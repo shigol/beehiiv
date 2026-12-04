@@ -1,0 +1,238 @@
+[
+  {
+    "id": "host",
+    "title": "Choose an existing podcast host",
+    "file": "references/01_host.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "Centered white dialog over a dimmed application. A close button sits at the upper right and progress dots sit above the question.",
+      "Host names appear as small bordered choices that wrap across several rows. Continue is gray before a selection.",
+      "The footer has a pale background. The screenshot does not establish keyboard behavior or the original CSS dimensions."
+    ],
+    "components": [
+      "Dialog",
+      "Step indicator",
+      "Choice chips",
+      "Disabled button",
+      "Application shell"
+    ]
+  },
+  {
+    "id": "episode-count",
+    "title": "Choose the episode count",
+    "file": "references/02_episodes.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "Four compact count choices appear in one centered row. The 250+ option has a pale pink fill and pink text.",
+      "Back appears as a text action on the left. Continue is a dark filled action on the right.",
+      "The question has muted helper text beneath it. The active progress step is a short dark pill among pale dots."
+    ],
+    "components": [
+      "Dialog",
+      "Step indicator",
+      "Choice chips",
+      "Primary button",
+      "Text button"
+    ]
+  },
+  {
+    "id": "format",
+    "title": "Choose audio or video",
+    "file": "references/03_format.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "Two full-width choice cards contain a leading line icon, a title, a muted description and a trailing square checkbox.",
+      "The instruction says to check all that apply. Both options are unselected in this capture.",
+      "Continue is disabled. This static image does not establish what happens after an audio selection."
+    ],
+    "components": [
+      "Dialog",
+      "Multi-select card",
+      "Checkbox",
+      "Disabled button"
+    ]
+  },
+  {
+    "id": "video-warning",
+    "title": "Selected video and a warning",
+    "file": "references/03b_format_video_warning.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "The selected Video card uses a pink outline, pink icon and filled pink checkbox. The outer ring is visible but its relationship to keyboard focus is unverified.",
+      "An amber warning sits above the choices, with a leading warning icon, title and explanatory text.",
+      "The footer contains Back, an outlined notification action and a dark Continue button.",
+      "This close crop shows component detail more clearly than the full-window images. It does not establish a font family or original CSS size."
+    ],
+    "components": [
+      "Multi-select card",
+      "Checkbox",
+      "Warning notice",
+      "Secondary button",
+      "Primary button",
+      "Dialog footer"
+    ]
+  },
+  {
+    "id": "premium",
+    "title": "Choose whether the podcast is premium",
+    "file": "references/04_premium.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "The dialog presents a question and explanatory text, followed by two simple bordered rows labeled Yes and No.",
+      "Circular trailing controls distinguish these choices from the square controls on the format cards.",
+      "Neither option is selected and Continue is gray in the captured state."
+    ],
+    "components": [
+      "Dialog",
+      "Single-select row",
+      "Radio control",
+      "Helper text",
+      "Disabled button"
+    ]
+  },
+  {
+    "id": "monetization",
+    "title": "Choose advertising methods",
+    "file": "references/05_monetization.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "Three bordered choice cards describe baked-in ads, dynamic ads and no ads.",
+      "Each card has a leading line icon, title, muted description and trailing square control.",
+      "The screen says to check all that apply. The capture does not establish whether contradictory combinations are prevented."
+    ],
+    "components": [
+      "Dialog",
+      "Multi-select card",
+      "Checkbox",
+      "Helper text"
+    ]
+  },
+  {
+    "id": "feed-block",
+    "title": "Choose whether the feed block is used",
+    "file": "references/06_feed_block.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "The title names the beehiiv Podcast Feed block and the description explains the feature in a full sentence.",
+      "Three simple bordered rows offer Yes, No and an explicit uncertainty option.",
+      "Unselected circular controls sit at the right edge. Back and disabled Continue remain in the pale footer."
+    ],
+    "components": [
+      "Dialog",
+      "Single-select row",
+      "Radio control",
+      "Helper text"
+    ]
+  },
+  {
+    "id": "summary-rss",
+    "title": "Review the import and enter an RSS URL",
+    "file": "references/07_summary_rss.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "A pale violet information notice states the ownership or licensing requirement.",
+      "A compact summary pairs muted labels on the left with darker right-aligned values.",
+      "The URL field has a visible label, a placeholder and helper text. The long primary action is disabled while the field is empty.",
+      "The captured placeholder is an example address, not an entered source feed."
+    ],
+    "components": [
+      "Information notice",
+      "Summary list",
+      "Text input",
+      "Field label",
+      "Helper text",
+      "Disabled button"
+    ]
+  },
+  {
+    "id": "next-steps",
+    "title": "Read the next steps",
+    "file": "references/08_whats_next.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "A numbered list uses small pale violet number markers. Redirect setup is emphasized in pink.",
+      "A pale green notice with a circled check appears below the list. One dark action sits at the lower right.",
+      "The success wording suggests publishing is ready, but later captures show publishing remains blocked until redirect setup. Treat this as a documented wording inconsistency."
+    ],
+    "components": [
+      "Step list",
+      "Success notice",
+      "Primary button",
+      "Dialog"
+    ]
+  },
+  {
+    "id": "redirect-checklist",
+    "title": "Finish podcast import",
+    "file": "references/09_show_page_redirect_card.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "The page has a left navigation rail, breadcrumbs, a white show header card and a larger checklist card.",
+      "The show header includes a portrait, a green Live badge, disabled New episode and an outlined Edit details action.",
+      "Completed checklist rows use violet checkmarks and struck-through gray text. The unfinished redirect row is expanded with instructions and an RSS copy field.",
+      "Contains a personal portrait, publication name, show identifier and feed URL. Keep this reference private or redact before broader sharing."
+    ],
+    "components": [
+      "Application shell",
+      "Breadcrumbs",
+      "Header card",
+      "Status badge",
+      "Checklist",
+      "Copy field",
+      "Split button"
+    ]
+  },
+  {
+    "id": "distribution-locked",
+    "title": "Distribution is blocked until redirect setup",
+    "file": "references/10_distribution_locked.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "The current Distribution tab appears as a white raised item within a pale horizontal tab bar.",
+      "A large white bordered panel explains that redirect setup is required before publishing and feed distribution.",
+      "The redirect checklist and copy field remain visible above the tabs.",
+      "Contains the publication name, show identifier and feed URL. The image does not show successful redirect completion."
+    ],
+    "components": [
+      "Tabs",
+      "Blocked state",
+      "Checklist",
+      "Copy field",
+      "Application shell"
+    ]
+  },
+  {
+    "id": "distribution-open",
+    "title": "Distribution after redirect setup",
+    "file": "references/11_distribution_after_redirect.jpg",
+    "sourceType": "Live capture",
+    "captured": "2026-12-04",
+    "notes": [
+      "The first white section contains an RSS copy field and a small last-updated line.",
+      "A second section contains integration rows with colorful service logos, names, muted descriptions and right-aligned actions.",
+      "Spotify and Apple Podcasts have dark sync actions alongside lighter manual-setup actions. A dark notification tooltip is also visible.",
+      "The section reports 0 of 9 connected, but only six integration rows are visible. This review does not claim to inspect all nine.",
+      "Contains the publication name, show identifier and feed URL. The capture is associated with the unlocked state by its source README."
+    ],
+    "components": [
+      "Section card",
+      "Copy field",
+      "Integration row",
+      "Primary button",
+      "Secondary button",
+      "Tooltip",
+      "Tabs"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "beehiiv-component-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An independent, evidence-backed component library for beehiiv experiments.",
+  "scripts": { "check": "node check.mjs" }
+}

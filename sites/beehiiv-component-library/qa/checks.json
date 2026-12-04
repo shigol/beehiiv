@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "componentFamilies": 28,
+  "declaredStates": 42,
+  "referenceImages": 12,
+  "writingPrinciples": 8,
+  "checks": [
+    "unique component IDs",
+    "all declared states render",
+    "text escaping",
+    "reference integrity",
+    "required runtime files",
+    "page language and viewport"
+  ]
+}

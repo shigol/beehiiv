@@ -1,0 +1,196 @@
+{
+  "principles": [
+    {
+      "title": "Say what happens next",
+      "rule": "Proposed rule: start action labels with a concrete verb and name the thing affected. Use Continue only when the next step is obvious.",
+      "example": "Proposed: Check podcast feed",
+      "avoid": "Proceed with processing"
+    },
+    {
+      "title": "Separate progress from completion",
+      "rule": "Proposed rule: distinguish an action starting, finishing, and becoming usable. A completed import does not automatically mean publishing is ready.",
+      "example": "Proposed: Episodes imported. Connect your feed redirect to continue.",
+      "avoid": "You are all set, when a required step remains."
+    },
+    {
+      "title": "Explain the problem and recovery",
+      "rule": "Proposed rule: name the field or condition that prevents progress, then give one useful next step. Keep the draft and entered data.",
+      "example": "Proposed: Enter a valid feed URL, then try again.",
+      "avoid": "Something went wrong."
+    },
+    {
+      "title": "Name the destination",
+      "rule": "Proposed rule: say whether an action affects email, the website, or both. Make irreversible sends explicit.",
+      "example": "Proposed: This update changes the website version. Emails already sent stay the same.",
+      "avoid": "Update everywhere"
+    },
+    {
+      "title": "Use sentence case",
+      "rule": "Proposed rule: write headings and labels in sentence case. Preserve product names and exact labels when reproducing a verified screen.",
+      "example": "Proposed: Review your import",
+      "avoid": "Review Your Import"
+    },
+    {
+      "title": "Put help next to the decision",
+      "rule": "Proposed rule: explain unfamiliar choices beside the control. Show limits before the user commits to an action.",
+      "example": "Proposed: Use the public RSS feed from your current podcast host.",
+      "avoid": "A general help paragraph far from the field."
+    },
+    {
+      "title": "Keep numbers understandable",
+      "rule": "Proposed rule: show units, comparison periods, and metric definitions. Treat an unavailable value differently from zero.",
+      "example": "Proposed: 0 episodes imported · Last checked 4 December, 14:30 GMT+4",
+      "avoid": "A blank dash that could mean zero, loading, or unavailable."
+    },
+    {
+      "title": "Use warmth sparingly",
+      "rule": "Proposed rule: acknowledge useful progress in plain language. Keep errors calm and specific. Do not blame the user or promise an outcome we have not verified.",
+      "example": "Proposed: Your draft is saved. You can return to it later.",
+      "avoid": "Amazing! Your publishing success is guaranteed."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "beehiiv",
+      "meaning": "Use the lowercase brand spelling in our prose."
+    },
+    {
+      "term": "Publication",
+      "meaning": "The publishing property the person is working in. Name it when switching context could cause confusion."
+    },
+    {
+      "term": "Post",
+      "meaning": "A unit of newsletter content. Describe its email and website destinations separately."
+    },
+    {
+      "term": "Draft",
+      "meaning": "Content being prepared. Saving a draft does not mean it has been sent or published."
+    },
+    {
+      "term": "Email audience",
+      "meaning": "The subscribers selected to receive the email version. Their eligibility can change before a scheduled send."
+    },
+    {
+      "term": "Web audience",
+      "meaning": "The people allowed to access the website version of a post."
+    },
+    {
+      "term": "Recipient",
+      "meaning": "A person selected for a particular email send. Do not substitute the publication’s total subscriber count."
+    },
+    {
+      "term": "Segment",
+      "meaning": "A defined group of subscribers used to narrow an audience. Explain whether a control adds or removes that group."
+    },
+    {
+      "term": "Template",
+      "meaning": "A reusable starting point. Distinguish editing this post from changing future posts."
+    },
+    {
+      "term": "Preview",
+      "meaning": "A way to inspect the intended result before publication. A preview is not proof that an email was delivered."
+    },
+    {
+      "term": "Test email",
+      "meaning": "A sample sent for checking the email. Keep it distinct from the audience send."
+    },
+    {
+      "term": "Scheduled",
+      "meaning": "Set to run later. Show the date, time, and timezone. Do not describe scheduling as completed delivery."
+    }
+  ],
+  "patterns": [
+    {
+      "name": "Post stages",
+      "rule": "Keep the familiar stage names. Support direct navigation and omit stages that do not apply.",
+      "example": "Compose · Audience · Email · Web · Review",
+      "provenance": "Exact stage labels in the Compose support text. The implementation rule is our interpretation of the documented flow. https://www.beehiiv.com/support/article/31326914767639-options-on-the-compose-page-of-the-post-flow"
+    },
+    {
+      "name": "Destination choice",
+      "rule": "Make the selected distribution channel visible before asking for recipients.",
+      "example": "Email and web · Email only · Web only",
+      "provenance": "Exact option labels in Audience support text and the inspected image. https://www.beehiiv.com/support/article/13064033042199-options-on-the-audience-page-of-the-post-flow"
+    },
+    {
+      "name": "Save status",
+      "rule": "Distinguish document state from save status. Pair status color with text.",
+      "example": "Draft · Synced",
+      "provenance": "Exact words in the inspected Compose toolbar attachment. Rule proposed for our library. https://beehiivhelp.zendesk.com/hc/article_attachments/42448198298263"
+    },
+    {
+      "name": "Empty state",
+      "rule": "Explain why the area is empty and offer the next relevant action. Do not imply a missing metric is a measured zero.",
+      "example": "Proposed: No episodes yet. Import an existing show or create your first episode.",
+      "provenance": "Our proposed copy, not an observed beehiiv string. Dashboard support describes data appearing after publishing. https://www.beehiiv.com/support/article/18794008882839-account-dashboard-overview"
+    },
+    {
+      "name": "Review and commitment",
+      "rule": "Summarize the audience, destination, and timing before the final action. Keep editing within reach.",
+      "example": "Proposed: Publish to the website now. This will not send an email.",
+      "provenance": "Our proposed copy. Review support describes a summary and separate immediate and later publication options. https://www.beehiiv.com/support/article/31813557023255-options-on-the-review-page-of-the-post-flow"
+    },
+    {
+      "name": "Validation",
+      "rule": "Describe the exact missing requirement and a recoverable next step. Only offer alternatives supported by the feature.",
+      "example": "Proposed: No eligible email recipients. Update the audience or choose website publication.",
+      "provenance": "Our proposed copy. Review support documents an empty selected email audience as a publishing block. https://www.beehiiv.com/support/article/31813557023255-options-on-the-review-page-of-the-post-flow"
+    },
+    {
+      "name": "Search and commands",
+      "rule": "Keep search reachable with a visible control. Do not make keyboard shortcuts the only entry point.",
+      "example": "Proposed: Find a post, subscriber, or page",
+      "provenance": "Our proposed placeholder. Command palette support documents both a top search control and keyboard access. https://www.beehiiv.com/support/article/41261850462487-using-the-beehiiv-command-palette"
+    },
+    {
+      "name": "Sidebar groups",
+      "rule": "Render the section headings as labels. Put interaction on the destinations beneath them.",
+      "example": "Publish · Audience · Monetize · Grow",
+      "provenance": "Exact group labels in navigation support. The article states these headings are not links. https://www.beehiiv.com/support/article/39454763210903-where-to-find-things-in-the-new-side-panel-menu"
+    },
+    {
+      "name": "Unavailable features",
+      "rule": "Explain why the action is unavailable and what must happen next. Do not invent eligibility or upgrade claims.",
+      "example": "Proposed: Complete the feed redirect before creating a new episode.",
+      "provenance": "Proposed copy for the podcast concept. Validate the condition against the target account and the current PRD."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compose and the Visual Editor",
+      "url": "https://www.beehiiv.com/support/article/31326914767639-options-on-the-compose-page-of-the-post-flow",
+      "checked": "2026-12-04",
+      "scope": "Selected article passages and toolbar image inspected. Page updated 2026-10-09. Screenshot capture date unknown. Documentation warns it may differ from the app."
+    },
+    {
+      "title": "Choosing an audience",
+      "url": "https://www.beehiiv.com/support/article/13064033042199-options-on-the-audience-page-of-the-post-flow",
+      "checked": "2026-12-04",
+      "scope": "Article text and one audience screenshot inspected. Page updated 2026-11-30. Screenshot capture date unknown. Documentation warns it may differ from the app."
+    },
+    {
+      "title": "Reviewing and publishing",
+      "url": "https://www.beehiiv.com/support/article/31813557023255-options-on-the-review-page-of-the-post-flow",
+      "checked": "2026-12-04",
+      "scope": "Article text and one scheduling screenshot inspected. Page updated 2026-10-09. Screenshot displays a 2025 example date and is excluded from current visual styling evidence."
+    },
+    {
+      "title": "Side panel navigation",
+      "url": "https://www.beehiiv.com/support/article/39454763210903-where-to-find-things-in-the-new-side-panel-menu",
+      "checked": "2026-12-04",
+      "scope": "Article text inspected. Page updated 2026-07-08. No image inspection for this article."
+    },
+    {
+      "title": "Dashboard overview",
+      "url": "https://www.beehiiv.com/support/article/18794008882839-account-dashboard-overview",
+      "checked": "2026-12-04",
+      "scope": "Article text and one metrics screenshot inspected. Page updated 2026-07-08. Capture date unknown. The written CTOR denominator is inconsistent with the metric name."
+    },
+    {
+      "title": "Command palette",
+      "url": "https://www.beehiiv.com/support/article/41261850462487-using-the-beehiiv-command-palette",
+      "checked": "2026-12-04",
+      "scope": "Article text inspected. Page updated 2026-06-22. No image or live shortcut testing."
+    }
+  ]
+}

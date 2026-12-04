@@ -89,3 +89,9 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [archive/raw/audit](archive/raw/audit/): dated primary-source rechecks.
 - [archive/process/audit-inventory.json](archive/process/audit-inventory.json): complete file inventory of the starting commit.
 - [tools/audit](tools/audit/): reproducible inventory and independent case checks.
+
+## Component library
+
+- [Live component library](https://beehiiv-component-library.evgeny-shigol.chatgpt.site): owner-private web guide with 28 component families, design and content guidance, source captures, and two interactive examples. Published 4 December 2026.
+- [Source and handoff](sites/beehiiv-component-library/README.md): implementation, validation, deployment location, fidelity limits, and next work.
+- [Visual review](archive/process/design-system-visual-review-20261204.md) and [support review](archive/process/design-system-support-review-20261204.md): dated evidence behind this first release. Exact product tokens and the original font family remain unverified.

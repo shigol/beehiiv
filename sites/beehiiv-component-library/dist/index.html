@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore reusable components, visual foundations, writing guidance, and interactive flows for beehiiv experiments.">
+  <title>beehiiv · Component library</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23131927'/%3E%3Cpath d='M12 12h16M10 19h20M13 26h14' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar" id="sidebar" aria-label="Library navigation">
+    <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>beehiiv</strong><span class="brand-divider"></span><span>library</span></a>
+    <div class="sidebar-caption">Eugene’s experiment toolkit</div>
+    <nav id="navigation"></nav>
+    <div class="sidebar-bottom"><div class="release-label">Working library <span>v1.0</span></div><p>Built from product references.<br>Ready for new experiments.</p><a href="#sources">See evidence and coverage</a></div>
+  </aside>
+  <div class="page-shell">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+      <div class="breadcrumb"><span>Design system</span><span aria-hidden="true">/</span><strong id="breadcrumb-current">Overview</strong></div>
+      <button id="search-open" class="search-trigger" aria-label="Search the library"><span data-icon="search"></span><span>Find a component…</span><kbd>⌘ K</kbd></button>
+      <a class="bh-button secondary small top-download" href="library.zip" download><span data-icon="download"></span> Download kit</a>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="page-footer"><span>Independent library for beehiiv experiments</span><span>Reference review · 4 December 2026</span></footer>
+  </div>
+  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title"><div class="dialog-search-top"><span data-icon="search"></span><h2 id="search-title" class="sr-only">Search the library</h2><input id="global-search" type="search" placeholder="Search components, patterns, or guidance" aria-label="Search the library" autocomplete="off"><button class="icon-button" data-close-dialog aria-label="Close search">×</button></div><div id="search-results" class="search-results"></div><div class="search-footer">Search by name or purpose. <kbd>Esc</kbd> to close.</div></dialog>
+  <dialog id="example-dialog" class="example-dialog" aria-labelledby="example-title"><div id="example-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
