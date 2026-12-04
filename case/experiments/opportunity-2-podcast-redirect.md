@@ -7,8 +7,19 @@ Written 4 December 2026 for the board frame "Why migrators don't finish the move
 - Hypothesis 2: the move is too hard, whether the migrator paid or not.
 - The case shows it: about 50 migrators a week pay and still never publish (case, plus our Excel table).
 - One hard step is moving a podcast: import, redirect, then the first new episode.
+- Podcasts are new (April 2026), already 9% of signups, and a product beehiiv keeps investing in. See the next section.
 - Opportunity 2: fix the whole import flow, not just the redirect, and about $600 to $1,500 a month comes from each week's signups.
 - Eugene, 4 December 2026: "We are not fixing the redirect. We are fixing the import itself, the whole flow."
+
+## Why podcasts matter to beehiiv
+
+- **New and already sizeable.** Podcasts launched on 2 April 2026, "included on every plan" ([release](https://product.beehiiv.com/p/podcasts)). The case already puts them at 9% of signups, 900 a week (table 2).
+- **beehiiv says it is moving beyond the newsletter.** The launch note: "When we first launched beehiiv, everything revolved around one thing: your newsletter. Today, that changes." ([release](https://product.beehiiv.com/p/podcasts))
+- **It keeps investing.** Spotify Open Access for podcasts (25 June 2026), an automation that fires when a new episode goes live (30 July, [release](https://product.beehiiv.com/p/upgrade-your-podcast)), podcast ads with dynamic ad insertion across the back catalogue (27 October, [release](https://product.beehiiv.com/p/podcasts-that-pay)), and video podcasts teased (6 November, [release](https://product.beehiiv.com/p/product-roundup-week-of-november-2-2026)).
+- **The CEO bets on creators who do several things.** Tyler Denk: "The most successful creators today are not just newsletter writers, or YouTubers, or podcasters." ([Forever summer](https://mail.bigdeskenergy.com/p/forever-summer))
+- **It earns in more than one way.** Podcasts bring download-based plan limits (Free stops at 5,000 a month) and podcast ads, on top of the plan.
+
+Why it matters: a mover who brings a show is a multi-product customer from day one, in an area beehiiv is actively building. Confidence: high on the facts. Whether podcasts grew after launch week by week is not public; the case gives one typical week.
 
 ## Why the move blocks publishing
 
