@@ -93,6 +93,14 @@ ol.hs li{margin-bottom:4px}
 .tl .ic{display:flex;gap:6px;margin-top:4px}
 .tl li.wt .ic span{background:var(--waitbg);color:var(--wait)}
 .tl .ic span{display:inline-flex;align-items:center;gap:4px;background:var(--okbg);color:var(--ok);border-radius:99px;padding:2px 8px;font-size:12px}
+.api{margin:12px 0 14px;display:grid;gap:8px;max-width:58ch}
+.api div{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:start;background:var(--card);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45}
+.api b{font-size:14px}
+.api .tag{display:inline-block;border-radius:99px;padding:1px 8px;font-size:12px;margin:0 4px 4px 0}
+.api .y{background:var(--okbg);color:var(--ok)}
+.api .w{background:var(--waitbg);color:var(--wait)}
+.api a{color:inherit}
+@media(max-width:520px){.api div{grid-template-columns:1fr;gap:2px}}
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wait);margin-right:6px;animation:p 1.6s ease-out infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--wait) 50%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
@@ -147,6 +155,12 @@ a{color:inherit;text-underline-offset:3px}
 <div class="n">Step 1</div>
 <h3>Find your show</h3>
 <p class="why">The RSS gives us the host, episode count and format. beehiiv's Feed block already searches podcasts by name.</p>
+<div class="api">
+<div><b>Apple Podcasts</b><span><span class="tag y">Returns the RSS</span><span class="tag y">Free, no key</span><span class="tag w">About 20 searches a minute</span><br>Main search. A test for "Lex Fridman" gave the RSS, cover and 506 episodes. <a href="https://performance-partners.apple.com/search-api">Apple docs</a></span></div>
+<div><b>Podcast Index</b><span><span class="tag y">Returns the RSS</span><span class="tag w">Needs a free key</span><br>Backup, and for shows not on Apple. <a href="https://podcastindex-org.github.io/docs-api/">Docs</a></span></div>
+<div><b>Spotify</b><span><span class="tag w">No RSS</span><br>Its show data has no RSS field. We use it only to turn a pasted Spotify link into a show name, then search Apple. <a href="https://developer.spotify.com/documentation/web-api/reference/get-a-show">Spotify docs</a></span></div>
+</div>
+<p class="why">Apple's limit is low for a whole product, so beehiiv should run searches on its servers, cache them, and move to Podcast Index if it hits the limit.</p>
 <p class="why">Seeing their own show is the first win. "Your show keeps playing" answers the first fear: will my show go down?</p>
 <p class="why">A show already on beehiiv is stopped here. A second import can duplicate episodes and break the RSS.</p>
 </div>
