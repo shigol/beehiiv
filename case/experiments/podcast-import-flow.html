@@ -314,34 +314,45 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 
 <div class="step">
+<div class="mstack">
 <div class="m">
 <div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Import a copy of your show</div>
 <div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <div class="big"><b>Your show stays live on Buzzsprout</b> until you redirect the RSS.</div>
 <div class="what">
-<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>309 episodes come over</p>
-<p class="w"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17v.5"/></svg>3 episodes are AAC and will be skipped. Convert them to MP3 to add them later.</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>All 312 episodes come over</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Stats stay on Buzzsprout</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Video stays on Buzzsprout for now</p></div>
-<div class="foot"><span class="bk">Back</span><span class="b">Import 309 episodes</span></div>
+<div class="foot"><span class="bk">Back</span><span class="b">Import my 312 episodes</span></div>
 <div class="fine">By importing, you confirm that you own or have a license to this content.</div>
+</div>
+<div class="m">
+<div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
+<div class="t">Import a copy of your show</div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
+<div class="emsg"><b>3 episodes can't come over</b>They're AAC files, and beehiiv hosts MP3 or WAV. We'll import the other 309. Convert these 3 to MP3 and add them after the import.<span class="b b2">Import 309 episodes</span><u>See the 3 episodes</u></div>
+<div class="cap2">Example: error 3.9</div>
+</div>
 </div>
 <div>
 <div class="n">Step 3</div>
 <h3>Make it clear it's a copy</h3>
 <ol class="req" style="--s:'3.'">
-<li>Short lines: what comes over, what can't, and what stays on the old host.</li>
+<li>Short lines: what comes over, and what stays on the old host.</li>
 <li>What stays uses a grey icon for the thing itself, a chart for stats and a camera for video, not a cross. It's by design, not an error.</li>
 <li>Under the show card, one green line: "Your show stays live on Buzzsprout until you redirect the RSS."</li>
 <li>The title already says "a copy", so the green line doesn't repeat it.</li>
 <li>It frames the list below it, so "stays on Buzzsprout" reads as the plan.</li>
 <li>Stats don't come over. <span class="src s-doc">beehiiv help</span></li>
 <li>The video line shows only for shows with video. <span class="src s-live">Live wizard</span></li>
-<li>Episodes beehiiv can't host are named before the import, not after. The RSS lists each file's type, so we know. <span class="src s-ours">Our proposal</span></li>
-<li>That line is amber with a warning icon: it needs action, unlike stats and video.</li>
-<li>Back keeps the answers. The button counts only what will come over: "Import 309 episodes".</li>
+<li>Back keeps the answers. The button says "Import my 312 episodes".</li>
 </ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'3.';counter-reset:r 8">
+<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC files, and beehiiv hosts MP3 or WAV. We'll import the other 309. Convert these 3 to MP3 and add them after the import.</q></li>
+</ol>
+<div class="ans"><b>Why before the import.</b> The RSS lists each episode's file type, so we know before the click. Saying it here means no surprise afterwards. beehiiv's team should confirm what import does with AAC today.</div>
 <div class="ans"><b>Dropped from this screen.</b> Today's summary table. The person already saw those answers on the screen before.</div>
 <div class="ans"><b>Feed block, handled quietly.</b> If beehiiv's website has one, it switches to the new show at import. What it does today is undocumented, so this is our proposal.</div>
 </div>
