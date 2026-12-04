@@ -79,6 +79,23 @@ The following checks used a fresh Chrome tab at `http://127.0.0.1:4318/`. They m
 
 No unresolved functional blocker was found in those repaired local paths. Publication, final assets and the design checkpoint still require closure before final live approval.
 
+### Local release disposition
+
+**Approved for publication of the repaired local interactions**, bounded to the checks above. The implementation owner will perform and record the published smoke test after deployment. This is not an assertion that the currently published v2 contains these repairs. The cache suffix was subsequently bumped to `20261204.3`; this changes asset selection, not the tested behavior. Model tests were rerun at this checkpoint: 37 passed, zero failed.
+
+Source SHA-256 at this local checkpoint (final host-logo additions and any later deployment changes require their own release record):
+
+```text
+6b6de65f801e5fe6dfdb24e2dedb0bd7e4a24a9c7b021e6902287d6959778fb7  dist/app.js
+655c8e6354e16f0f8b4c6554d9af47ab89e84b86f56f9c7eb4f06ed61fb15a81  dist/model.js
+f9e1043e056d03a5241ce1fce3f476534fb429677816a3f4d15c5df0ceeaae93  dist/prototype.css
+1a606e4fd348dac70dc22286a10a2ce238a353b11244efdfcb12bf7b3dcb8817  dist/index.html
+```
+
 ## Limits
 
 This is a fictional browser-only prototype. No live hosting account, permanent provider redirect, payment, actual episode publication, email or app-account connection was changed. The test does not certify screen-reader behavior, all browsers or all network conditions. Text-selection preservation is browser behavior and cannot be inferred from passing pure-model tests. The pending gate must be closed on the repaired published build, with its release identifier recorded.
+
+## Published revision-3 checkpoint
+
+The owner completed the hosted smoke on `app.js?v=20261204.3`, Sites source `65c44ce212ce14e592a61517435380530a592da3`, deployment `appgdep_6b12d6cf4b3c8191b80fe98dddc4d61d`. Both official host marks loaded. Libsyn search → questions/tooltips → 48-episode review/import → cancel → paused reload → restart → waiting → exact-target unlock passed. Verified success focused main content. Delete cancellation and confirmed deletion/reload passed; neutral no-results recovery and fresh results passed. Captured console warnings/errors were empty. See the deployment receipt and hosted screenshots. No unresolved blocker was observed in these exercised paths; the scope limits above remain.

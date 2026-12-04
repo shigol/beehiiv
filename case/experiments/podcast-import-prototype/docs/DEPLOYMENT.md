@@ -1,4 +1,27 @@
-# Current published prototype · revision 2
+# Current published prototype · revision 3
+
+Published 4 December 2026 at 15:06 UTC. Native Sites returned `succeeded`; the hosted page served `app.js?v=20261204.3`. The existing owner-private audience was preserved.
+
+- [Try the prototype](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site)
+- [Source and developer handoff](https://github.com/shigol/beehiiv/tree/main/case/experiments/podcast-import-prototype)
+- [Design review](../qa/design-round7.md), [product review](../qa/product-round7.md), [QA](../qa/qa-v3.md), [change rationale](../qa/polish-v3.md)
+- [Published search](../qa/screenshots/revision-3/hosted-search.png), [Libsyn deletion](../qa/screenshots/revision-3/hosted-delete-libsyn.png), [neutral no-results state](../qa/screenshots/revision-3/hosted-no-results.png)
+
+| Provenance | Value |
+| --- | --- |
+| GitHub implementation commit | `d3f609b17d68e2c1e87366df03847fb7433812b6` |
+| Sites project | `appgprj_6b12bc9b904c81919690a830e2f7eedc` |
+| Sites source commit | `65c44ce212ce14e592a61517435380530a592da3` |
+| Deployment | `appgdep_6b12d6cf4b3c8191b80fe98dddc4d61d` |
+| Archive | `/tmp/beehiiv-podcast-import-v3.tar.gz` |
+
+Hosted smoke verified both official host assets loaded, automatic search, Libsyn selection, ad tooltip keyboard handling, No ads selection, review, a 48-episode import, Cancel check, paused reload, Check again, normal waiting, exact-target verification and publishing unlock with focus on main content. Delete cancellation preserved the show; confirmed deletion followed by reload returned to an empty Find state. A no-results search used neutral recovery; the final view was left with both matching shows ready to select. The captured warning/error log was empty.
+
+The local design and QA passes covered the actual reported 320/761/780/900px collisions and keyboard/touch paths. The 25-scenario live pass preceded these repairs; focused regressions cover the changed build. These receipts do not claim every possible device or failure is proven bug-free. The design and PM reviews are independent AI perspectives, not beehiiv employee endorsements. All import, redirect and deletion actions remain browser-only simulations.
+
+---
+
+# Revision 2 historical deployment
 
 Published 4 December 2026 at 14:22 UTC. Native Sites deployment succeeded. A subsequent hosted browser pass verified automatic search, the inline workspace, questions, review, 312-episode import, explicit redirect-check feedback, exact-target unlock, all six platform logos, deletion cancellation, confirmed deletion, and a fresh search afterward. The tab was left ready to choose a show. The captured hosted warning/error log was empty.
 
