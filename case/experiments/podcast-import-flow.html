@@ -351,6 +351,28 @@ ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .arr{font-size:12.5px;color:var(--mute);white-space:nowrap}
 .arr::after{content:" \2192"}
 .wgrid.a .wc{font-size:14px}
+.verdict{background:var(--okbg);border-radius:14px;padding:18px 20px;max-width:720px}
+.verdict b{font-size:19px;color:var(--ok)}
+.verdict ul{margin:8px 0 0;padding-left:20px;font-size:15px;line-height:1.5}
+.inputs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.inputs div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.inputs b{display:block;font-size:20px}
+.inputs span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.opt{background:var(--card);border-radius:14px;padding:16px}
+.opt.best{outline:2px solid var(--ok)}
+.ot{font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
+.tag{font-size:11px;font-weight:700;background:var(--ok);color:var(--bg);padding:2px 7px;border-radius:20px}
+.ow{font-size:40px;font-weight:700;line-height:1.1;margin:8px 0 4px}
+.ow small{font-size:14px;font-weight:500;color:var(--mute)}
+.oq{font-size:15px}
+.om{font-size:13px;color:var(--mute);margin:2px 0 8px}
+.oc{font-size:13.5px;border-top:1px solid var(--line);padding-top:8px}
+.setup{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 16px;max-width:760px;margin:0;font-size:15px}
+.setup dt{font-weight:600}
+.setup dd{margin:0}
+.setup a{font-size:12.5px;color:var(--mute);margin-left:4px}
+@media(max-width:820px){.inputs{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr)}.setup{grid-template-columns:minmax(0,1fr)}.setup dd{margin-bottom:6px}}
 .why{margin:10px 0 0;padding-left:22px;max-width:72ch;font-size:16px;line-height:1.5}
 .why li{margin:0 0 8px;padding-left:4px}
 .whysub{margin:6px 0 2px;padding-left:18px;list-style:disc}
@@ -636,52 +658,38 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Do we need an experiment?</h2>
-<p class="lead2">No. We'd ship it. Below is what testing would cost, if beehiiv still wants a test.</p>
+<div class="verdict"><b>Our call: ship it without a test.</b>
+<ul>
+<li>The pain is clear: "New episode" stays locked until beehiiv sees the redirect.</li>
+<li>The new flow removes steps and takes nothing away.</li>
+<li>A test holds half of the migrators back for 6 to 12 weeks.</li>
+</ul></div>
 
-<h3 class="wh">Why we'd ship without one</h3>
-<ol class="why">
-<li>The pain is clear and visible in the product. "New episode" stays locked until beehiiv sees the redirect.</li>
-<li>The new flow removes steps and explains what happens next. It doesn't take anything away from the migrator.</li>
-<li>A test would hold back half of podcast migrators from the better flow for 6 to 12 weeks.</li>
-<li>The guardrails below still run after launch, comparing before and after. If something breaks, we roll back.</li>
-</ol>
-
-<h3 class="wh">If we test: three ways, and how long each takes</h3>
-<p class="small">The inputs, the same for all three:</p>
-<div class="wgrid">
-<div class="wc"><b>Today's rate: 20%</b><br>Podcast migrators who publish a new episode within 14 days. Assumption: the case has no podcast-only number, and only 95 of 900 podcasters publish a week.</div>
-<div class="wc"><b>Lift to catch: 5 points</b><br>From 20% to 25%. Calculators that ask for relative lift want 25%, because 5 is 25% of 20.</div>
-<div class="wc"><b>Groups: 2</b><br>The new flow and today's wizard, half of the migrators each.</div>
-<div class="wc"><b>Daily entrants: about 32</b><br>Both groups together. Eugene's assumption: 225 podcast migrators a week, divided by 7.</div>
-<div class="wc"><b>Plus 14 days</b><br>After the last person joins, so they have time to publish.</div>
+<h3 class="wh">If beehiiv wants a test anyway</h3>
+<div class="inputs">
+<div><b>20% to 25%</b><span>publishing, a 5-point lift. Relative lift: 25%. Assumption: 20% today</span></div>
+<div><b>2 groups</b><span>new flow and today's wizard</span></div>
+<div><b>32 a day</b><span>entering the test. Eugene's assumption: 225 a week</span></div>
+<div><b>+14 days</b><span>for the last people to publish</span></div>
 </div>
-<p class="small" style="margin-top:14px">The time is the people needed in both groups, divided by 32 a day, plus the 14 days.</p>
-<div class="etw"><table class="et"><thead><tr><th>Option</th><th>The question it answers</th><th>People per group</th><th>Time to an answer</th><th>The catch</th></tr></thead><tbody>
-<tr><td><b>Two-sided, classic</b></td><td>Is the new flow better or worse?</td><td>About 1,100</td><td><b>About 12 weeks</b><br>10 weeks of signups, plus 2</td><td>The slowest. It also checks "worse", which we'd treat the same as "no better".</td></tr>
-<tr><td><b>One-sided, classic</b></td><td>Is the new flow better?</td><td>About 860</td><td><b>About 10 weeks</b><br>8 weeks of signups, plus 2</td><td>Can't say "worse", only "not better". The guardrails watch for harm.</td></tr>
-<tr><td><b>Bayesian</b></td><td>What's the chance the new flow is better, and by how much?</td><td>No fixed number. We check every week</td><td><b>About 6 weeks</b> typically, up to 12<br>Stops once the answer is clear</td><td>About 1 in 8 chance of shipping a flow that doesn't help, against 1 in 20 for the classic tests. Cheap here, because the flow does no harm.</td></tr>
-</tbody></table></div>
-<p class="small">Classic tests use 80% power and a 5% chance of a false win. The Bayesian times come from 3,000 simulated runs of the setup below, with a true 5-point rise.</p>
 
-<h3 class="wh">What a Bayesian test is</h3>
-<ol class="why">
-<li>A classic test fixes the number of people up front and gives one answer at the end: the difference is real or it isn't.</li>
-<li>A Bayesian test updates every week. It says, for example, "a 96% chance the new flow is better, most likely by 3 to 8 points."</li>
-<li>We set the bar before we start, and stop as soon as the result crosses it. A clear win ends the test early.</li>
-<li>It fits a decision like ours, "ship if it's probably better and nothing breaks", better than a yes-or-no test.</li>
-</ol>
+<div class="opts">
+<div class="opt"><div class="ot">Two-sided, classic</div><div class="ow">12<small> weeks</small></div><div class="oq">Better or worse?</div><div class="om">1,100 per group</div><div class="oc">Slowest.</div></div>
+<div class="opt"><div class="ot">One-sided, classic</div><div class="ow">10<small> weeks</small></div><div class="oq">Better?</div><div class="om">860 per group</div><div class="oc">Can't say "worse". Guardrails watch for harm.</div></div>
+<div class="opt best"><div class="ot">Bayesian <span class="tag">If we test</span></div><div class="ow">6<small> weeks, up to 12</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">1 in 8 chance of shipping a flow that doesn't help, against 1 in 20.</div></div>
+</div>
+<p class="small">Classic: 80% power, 5% chance of a false win. Bayesian: 3,000 simulated runs of the setup below.</p>
 
-<h3 class="wh">If we ran it: the Bayesian setup</h3>
-<ol class="why">
-<li><b>Who:</b> everyone who starts a podcast import. Half get the new flow, half today's wizard.</li>
-<li><b>Primary metric:</b> the share who publish a non-test post within 14 days of signup. Only a new episode counts; imported episodes don't. This is our case metric, read for podcast migrators.<a href="https://github.com/shigol/beehiiv/blob/main/case/metric.md">Our metric</a></li>
-<li><b>Secondary metrics:</b> the redirect rate within 14 days of the import finishing, which moves first. Days from signup to first post. A second post within 30 days of the first.</li>
-<li><b>Guardrails:</b> onboarding completion. Spam reports and paused accounts. The share still paying at day 90, read early at day 30. Redirects set before the import finished. Support tickets about the move. Downloads on beehiiv in the first 30 days.</li>
-<li><b>Starting belief:</b> none. Both flows start equal, so the data alone decides.</li>
-<li><b>Ship rule:</b> at least a 95% chance the new flow is better, and no guardrail worse.</li>
-<li><b>When we look:</b> every week, from week 4 of signups. Before that, a few lucky weeks could fool us.</li>
-<li><b>When we stop:</b> at week 10 of signups if the bar isn't crossed. Then publishing isn't moving. Read the redirect rate to learn which step still blocks.</li>
-<li><b>Stop at once:</b> if redirects set before the import finished, or support tickets about the move, rise in the new flow.</li>
-</ol>
+<h3 class="wh">The Bayesian setup</h3>
+<p class="sub">A Bayesian test updates every week with the chance the new flow is better, and stops once that chance crosses the bar.</p>
+<dl class="setup">
+<dt>Who</dt><dd>Everyone who starts a podcast import, split half and half.</dd>
+<dt>Primary</dt><dd>Publish a non-test post within 14 days of signup. Imported episodes don't count.<a href="https://github.com/shigol/beehiiv/blob/main/case/metric.md">Our metric</a></dd>
+<dt>Secondary</dt><dd>Redirect rate within 14 days of the import. Days to first post. A second post within 30 days.</dd>
+<dt>Guardrails</dt><dd>Onboarding completion. Spam and paused accounts. Still paying at day 90. Redirects set before the import finished. Support tickets. Downloads in the first 30 days.</dd>
+<dt>Ship</dt><dd>At least a 95% chance the new flow is better, and no guardrail worse.</dd>
+<dt>Look</dt><dd>Weekly, from week 4.</dd>
+<dt>Stop</dt><dd>At week 10 with no answer. At once if early redirects or support tickets rise.</dd>
+</dl>
 </div></section>
 
