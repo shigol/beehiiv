@@ -279,6 +279,26 @@ ol.sr small{display:block;font-size:12px;color:var(--mute);margin-top:1px;overfl
 .cres b{color:var(--wait);flex:none}
 .cres span:nth-child(2){flex:1;color:var(--ink)}
 .cnx-n{font-size:13px;color:var(--mute);margin:8px 0 0}
+.cs{display:grid;gap:14px}
+.cs-l{display:block;font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:5px}
+ol.sr.one{background:var(--sheet);margin:0}
+ol.sr.one>li:before{content:var(--n)}
+ol.sr.w{background:var(--waitbg);border-color:transparent}ol.sr.w b{color:var(--wait)}
+ol.sr.ok{background:var(--okbg);border-color:transparent}ol.sr.ok b{color:var(--ok)}
+ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
+.sa.off{opacity:.45}
+.cs-more{border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;padding:12px 14px 12px 38px;margin-top:-6px;background:var(--sheet)}
+.cs-more>b{font-size:13px}
+.cs-more .tl{margin-top:8px}
+.cs-more>small{display:block;font-size:12.5px;color:var(--mute);margin-top:8px}
+.cs-n{font-size:13px;color:var(--mute);margin:6px 0 0}
+.cnx{max-width:880px}
+.ems{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:12px}
+.em{border:1px dashed var(--line);border-radius:12px;padding:14px;background:var(--sheet);position:relative}
+.em-h{display:flex;gap:8px;align-items:center;color:var(--mute);font-size:12.5px;margin-bottom:8px}
+.em b{display:block;font-size:15px;margin-bottom:4px}
+.em p{font-size:13.5px;color:var(--mute);margin:0;line-height:1.45}
+.em i{position:absolute;top:12px;right:12px;font-style:normal;font-size:11px;font-weight:600;color:var(--wait);background:var(--waitbg);border-radius:99px;padding:2px 8px}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
 .kv p:first-child{border-top:0}
@@ -512,18 +532,21 @@ a{color:inherit;text-underline-offset:3px}
 <div class="plist locked"><div class="pr"><span class="pi" style="background:#1DB954">S</span><span>Spotify</span></div><div class="pr"><span class="pi" style="background:#A54BE0">A</span><span>Apple Podcasts</span></div><div class="pr"><span class="pi" style="background:#E62117">Y</span><span>YouTube</span></div><div class="pr"><span class="pi" style="background:#E8403C">P</span><span>Pocket Casts</span></div><div class="pr"><span class="pi" style="background:#F28C28">O</span><span>Overcast</span></div><div class="pr"><span class="pi" style="background:#00A383">C</span><span>Castro</span></div></div></div></div>
 </div>
 </div>
-<div class="cnx"><div class="cnx-h">After "Check now"</div>
-<div class="ap" style="padding:14px 18px">
-<div class="cres w"><b>Not yet</b><span>Buzzsprout still plays your show. Did you press the Redirect button? We'll keep checking.</span><span class="sa">Check again</span></div>
+<div class="cnx"><div class="cnx-h">The "Check the redirect now" row, in each state</div>
+<div class="cs">
+<div class="cs-i"><span class="cs-l">1. Before they check</span><ol class="sr one " style="--n:'4.'"><li><div><b>Check the redirect now</b><small><span class="pulse"></span>We also check every minute. You can close this page.</small></div><span class="sa pri">Check now</span></li></ol></div>
+<div class="cs-i"><span class="cs-l">2. Right after the click, a few seconds</span><ol class="sr one " style="--n:'4.'"><li><div><b><span class="spin"></span>Checking Buzzsprout…</b><small>We open your Buzzsprout RSS and look for the redirect to beehiiv.</small></div><span class="sa pri off">Checking…</span></li></ol></div>
+<div class="cs-i"><span class="cs-l">3. Not found yet</span><ol class="sr one w" style="--n:'4.'"><li><div><b>Not found yet</b><small>Buzzsprout still plays your show. It usually shows up within an hour.</small></div><span class="sa">Check again</span></li></ol>
+<div class="cs-more"><b>What happens next</b>
 <ol class="tl">
-<li class="cur"><b>Now</b>You set the redirect on Buzzsprout.</li>
-<li><b>Usually within an hour</b>beehiiv sees the redirect. We email you and unlock publishing.</li>
+<li class="cur"><b>Now</b>You've set the redirect on Buzzsprout.</li>
+<li><b>Usually within an hour</b>beehiiv sees it. We email you and unlock publishing.</li>
 <li class="wt"><b>No luck after 24 hours</b>We email you what to check.</li>
 <li><b>Once beehiiv sees the redirect</b>Apple, Spotify and other apps start following it by themselves.</li>
-</ol>
-</div>
-<p class="cnx-n">When we find it, this becomes "Redirect found" and step 6 starts.</p>
-</div>
+</ol><small>Didn't press Buzzsprout's redirect button yet? <u>Open the guide</u></small></div></div>
+<div class="cs-i"><span class="cs-l">4. Found</span><ol class="sr one ok" style="--n:'4.'"><li><div><b>✓ Redirect found</b><small>Your listeners now hear the show from beehiiv. We email you too.</small></div></li></ol>
+<p class="cs-n">The whole page then changes, as shown in step 6: "New episode" unlocks, the count moves to "2 of 3 done", and the podcast apps open.</p></div>
+</div></div>
 <div>
 <div class="n">Step 5</div>
 <h3>Redirect, with a way to check</h3>
@@ -538,7 +561,11 @@ a{color:inherit;text-underline-offset:3px}
 <li>Step 3: paste the RSS and follow the host's own guide, with an "Open the guide" button. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout help</a></li>
 <li>We don't copy the host's steps into beehiiv. Their guide stays correct when their screens change.</li>
 <li>Step 4, "Check the redirect now", has the only dark button. We also check every minute anyway.</li>
-<li>The timeline shows only after "Check now", with the result on top.</li>
+<li class="grp">"Check the redirect now", state by state</li><li>Before: a short line says we check every minute anyway, so the button is optional.</li>
+<li>Right after the click: a spinner and "Checking Buzzsprout…" for a few seconds. The button greys out, so nobody clicks twice.</li>
+<li>Not found yet: the row turns amber, not red. It says the show still plays on Buzzsprout and it usually shows up within an hour.</li>
+<li>Under it, "What happens next" shows the timeline, and a link back to Buzzsprout's guide in case they skipped the last button there.</li>
+<li>Found: the row turns green, "Redirect found". The page then changes into step 6.</li>
 <li>Later, not in v1: a "Do it for me" option, where beehiiv sets the redirect for them.</li>
 <li>We show the host's rule for when it's safe to cancel.</li>
 <li>We show the way back where the host documents one, as Podbean and RSS.com do.</li>
@@ -554,7 +581,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>We say apps follow once beehiiv sees the redirect, with nothing to resubmit.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
-<ol class="req err" style="--s:'5.';counter-reset:r 24">
+<ol class="req err" style="--s:'5.';counter-reset:r 28">
 <li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
 <li><b>The old host is Libsyn</b><span class="src s-oth">Other hosts</span><q>Apple Podcasts may not follow Libsyn's redirect. Also change the RSS in Apple Podcasts Connect.</q></li>
 <li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
@@ -602,6 +629,11 @@ a{color:inherit;text-underline-offset:3px}
 </div></section>
 
 <section class="band"><div class="wrap">
+<h2>Emails the flow promises</h2>
+<p style="max-width:68ch">The flow says "we'll email you" in five places. Each email needs its own design. That's out of scope for this version, because of time. Here they are as placeholders, with a working subject.</p>
+<div class="ems"><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 1</span></div><b>"Your host let us in"</b><p>When an RSS that was blocked or down starts working. Says the import can start, with one button back to it.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 4</span></div><b>"Your episodes are on beehiiv"</b><p>When the import finishes, for people who closed the window. Says the show is still live on the old host, and the next step is the redirect.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 4</span></div><b>"Your import stopped partway"</b><p>When an import stops. Says how many episodes came over, that nothing changed on the old host, and how to try again.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 5</span></div><b>"Redirect found"</b><p>When beehiiv sees the redirect. Says listeners now hear the show from beehiiv, and what to do next: connect apps, publish.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 5</span></div><b>"We haven't seen your redirect yet"</b><p>24 hours after the redirect step with no redirect found. Says what to check, the steps again and a support link.</p><i>Placeholder</i></div></div>
+</div></section>
+<section class="band"><div class="wrap">
 <h2>Best practices</h2>
 <p class="sub">From beehiiv, Apple, Spotify, Transistor and Buzzsprout help pages. Error messages now sit under the step where they happen, each tagged with its source.</p>
 <ul class="bp">
@@ -627,6 +659,6 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Bottom line</h2>
-<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. After the import, a progress bar and a "done" screen point to one next step: the redirect, on a host-specific card with a "Check now" button. Plan needs and the 5,000-download pause on Free show only after the redirect.</p>
+<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. After the import, a progress bar and a "done" screen point to one next step: the redirect, on a host-specific card with a "Check now" button. Plan needs and the 5,000-download pause on Free show only after the redirect. Five emails the flow promises are listed as placeholders, out of scope for this version.</p>
 <p class="small" style="max-width:68ch">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">importing a podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/44480287118103-podcast-monetization-on-beehiiv-overview">podcast monetization</a>, <a href="https://www.beehiiv.com/support/article/44993555085719-understanding-usage-based-billing-for-podcast-downloads">download billing</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">moving away from beehiiv</a>, <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout redirect</a>. Screens: Eugene's Miro frame "Podcast Redirect" and a walk through the wizard on 4 December 2026. The show in the mock-ups is made up.</p>
 </div></section>
