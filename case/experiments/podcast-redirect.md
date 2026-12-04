@@ -79,16 +79,16 @@ The mechanism: without the redirect, an episode published on beehiiv reaches non
 
 Decided with Eugene, 4 December 2026. They follow [our metric](../metric.md), read for podcast movers.
 
-Final set, agreed with Eugene on 4 December 2026. It matches the live page. Each metric counts everyone who starts a podcast import, in the group they were put in, from the day they start the import.
+Final set, agreed with Eugene on 4 December 2026. It matches the live page. X marks numbers only beehiiv has. Each metric counts everyone who starts a podcast import, in the group they were put in, from the day they start the import.
 
 | Role | Metric | How we measure | Today | Goal |
 |---|---|---|---|---|
 | Primary | Publish within 14 days | Share who publish a new episode within 14 days of starting the import. Imports don't count | About 20%. Assumption | +5 points or more |
-| Secondary | Import finished | Share whose episodes all reach beehiiv | beehiiv has it | Up |
-| Secondary | Redirect found | Share whose old RSS points to beehiiv within 14 days | beehiiv has it | Up |
+| Secondary | Import finished | Share whose episodes all reach beehiiv | X% | Up |
+| Secondary | Redirect found | Share whose old RSS points to beehiiv within 14 days | X% | Up |
 | Secondary | Days to first post | Median days from import start to first new episode | Migrators: 3 days from signup (case) | Faster |
-| Secondary | Second episode | Share of first-time publishers who publish again within 30 days | beehiiv has it | Up, or no drop |
-| Guardrail | Support tickets | Tickets about the move per 100 import starters | beehiiv has it | No more than 10% above today's wizard |
+| Secondary | Second episode | Share of first-time publishers who publish again within 30 days | X% | Up, or no drop |
+| Guardrail | Support tickets | Tickets about the move per 100 import starters | X per 100 | No more than 10% above today's wizard |
 | Guardrail | Still paying | Share with an active paid plan at day 90 | Podcast signups: 3.8% pay (case) | No drop |
 
 Left out on purpose: episodes lost (the redirect step only comes after the import, so it can't happen), listeners kept (downloads per show are too noisy at this size), still paying at 6 months (too slow), and a drop-off breakdown (a diagnostic, not a metric). The even split between groups is a setup check, not a metric.
