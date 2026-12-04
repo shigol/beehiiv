@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { SCENARIOS, SHOWS, createState, transition, derived, restoreState } from '../dist/model.js';
+import { SCENARIOS, SHOWS, createState, transition, derived, restoreState, canSearch } from '../dist/model.js';
 
 const apply = (state, ...events) => events.reduce((next, event) => transition(next, event), state);
 function find(scenario = 'happy') {
@@ -236,4 +236,101 @@ test('legacy version-1 progress gets additive defaults and resumes only remainin
   assert.equal(derived(completed).canPublish, false);
   const restored = restoreState(completed); restored.selected.title = 'Edited local object';
   assert.notEqual(completed.selected.title, restored.selected.title);
+});
+
+test('search requires three trimmed Unicode code points, not UTF-16 units or surrounding spaces', () => {
+  for (const query of ['', '  ', 'w', 'we', ' we ', '\twe\n', '😀a', '😀😀']) {
+    assert.equal(canSearch(query), false, JSON.stringify(query));
+    const state = apply(createState(), {type:'QUERY', value:query}, 'SEARCH', 'SEARCH_DONE');
+    assert.equal(state.searchStatus, 'idle'); assert.deepEqual(state.results, []); assert.equal(state.error, null);
+  }
+  for (const query of ['wee', '  wee\n', '😀ab', '東京語']) {
+    assert.equal(canSearch(query), true, JSON.stringify(query));
+    const state = apply(createState(), {type:'QUERY', value:query}, 'SEARCH');
+    assert.equal(state.searchStatus, 'loading');
+  }
+});
+
+test('partial title search filters rather than returning every show for any weekly-like query', () => {
+  const search = query => apply(createState(), {type:'QUERY',value:query}, 'SEARCH', 'SEARCH_DONE');
+  assert.deepEqual(search('wee').results.map(show=>show.id), ['weekly-build','weekly-builder']);
+  assert.deepEqual(search('  BUILDER  ').results.map(show=>show.id), ['weekly-builder']);
+  assert.deepEqual(search('ilder').results.map(show=>show.id), ['weekly-builder']);
+  const noMatch = search('weekly nonexistent');
+  assert.equal(noMatch.error.code, 'no-results'); assert.deepEqual(noMatch.results, []);
+});
+
+test('a stale debounced SEARCH cannot run the new query, and late responses cannot replace newer results', () => {
+  let state = transition(createState(), {type:'QUERY',value:'wee'});
+  const staleDebounce = state.requestId;
+  state = transition(state, {type:'QUERY',value:'builder'});
+  const currentDebounce = state.requestId;
+  state = transition(state, {type:'SEARCH',requestId:staleDebounce});
+  assert.equal(state.searchStatus, 'idle'); assert.equal(state.requestId, currentDebounce);
+  state = transition(state, {type:'SEARCH',requestId:currentDebounce});
+  const firstRequest = state.requestId;
+  state = apply(state, {type:'QUERY',value:'weekly'}, 'SEARCH');
+  const secondRequest = state.requestId;
+  state = transition(state, {type:'SEARCH_DONE',requestId:firstRequest});
+  assert.equal(state.searchStatus, 'loading'); assert.deepEqual(state.results, []);
+  state = transition(state, {type:'SEARCH_DONE',requestId:secondRequest});
+  assert.equal(state.results.length, 2);
+  state = transition(state, {type:'SEARCH_DONE',requestId:firstRequest});
+  assert.equal(state.results.length, 2); assert.equal(state.query, 'weekly');
+});
+
+test('clearing or shortening a query cancels in-flight results and selected-show resolution', () => {
+  for (const shortened of ['', 'w', 'we', '  we  ']) {
+    let state = apply(createState(), {type:'QUERY',value:'weekly'}, 'SEARCH');
+    const pending = state.requestId;
+    state = apply(state, {type:'QUERY',value:shortened}, {type:'SEARCH_DONE',requestId:pending}, 'SEARCH');
+    assert.equal(state.searchStatus, 'idle'); assert.deepEqual(state.results, []); assert.equal(state.selected, null);
+  }
+  let state = apply(createState(), {type:'QUERY',value:'weekly'}, 'SEARCH', 'SEARCH_DONE', {type:'SELECT',id:'weekly-build'});
+  const pending = state.requestId;
+  state = apply(state, {type:'QUERY',value:''}, {type:'RESOLVE',requestId:pending});
+  assert.equal(state.phase, 'find'); assert.equal(state.selected, null); assert.equal(state.checkedShow, false);
+});
+
+test('repeat redirect checks create fresh operations and reject stale successful results', () => {
+  let state = transition(createState('redirect-waiting'), 'CHECK_REDIRECT');
+  const first = state.redirectCheckId;
+  state = transition(state, 'CHECK_REDIRECT');
+  assert.equal(state.redirectChecks, 1); assert.equal(state.redirectCheckId, first);
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:first,status:'waiting'});
+  state = transition(state, 'CHECK_REDIRECT'); const second = state.redirectCheckId;
+  assert.ok(second > first); assert.equal(state.redirectChecks, 2);
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:first,status:'found',target:state.targetFeed});
+  assert.equal(state.redirect, 'checking'); assert.equal(derived(state).canPublish, false);
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:second,status:'waiting'});
+  assert.equal(state.redirect, 'waiting'); assert.equal(state.notifications.length, 0);
+  state = apply(state, 'CHECK_REDIRECT', {type:'RESET',scenario:'redirect-waiting'}, 'CHECK_REDIRECT');
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:second,status:'found',target:state.targetFeed});
+  assert.equal(state.redirect, 'checking'); assert.equal(derived(state).canPublish, false);
+});
+
+test('deleting a completed or interrupted podcast preserves the account plan and invalidates old callbacks', () => {
+  for (const initial of [createState('complete'), finish(importing('interrupted'))]) {
+    initial.plan = 'Lite';
+    const oldBatch = initial.batchId, oldRequest = initial.requestId, oldCheck = initial.redirectCheckId;
+    let state = transition(initial, 'DELETE_PODCAST');
+    assert.equal(state.plan, 'Lite'); assert.equal(state.scenario, 'happy'); assert.equal(state.phase, 'find');
+    assert.equal(state.selected, null); assert.equal(state.imported, 0); assert.equal(state.batchId, null);
+    assert.deepEqual(state.importedIds, []); assert.deepEqual(state.notifications, []);
+    assert.equal(state.redirect, 'idle'); assert.equal(derived(state).canPublish, false);
+    assert.ok(state.requestId > oldRequest); assert.ok(state.redirectCheckId > oldCheck);
+    assert.ok(state.sessionGeneration > initial.sessionGeneration);
+    const clean = cloneForTest(state);
+    state = apply(state, {type:'TICK',batchId:oldBatch,count:312}, {type:'SEARCH_DONE',requestId:oldRequest},
+      {type:'RESOLVE',requestId:oldRequest}, {type:'REDIRECT_RESULT',checkId:oldCheck,status:'found'});
+    assert.deepEqual(state, clean);
+    state = apply(state, {type:'QUERY',value:'weekly'}, 'SEARCH', 'SEARCH_DONE', {type:'SELECT',id:'weekly-build'}, 'RESOLVE', 'NEXT', 'IMPORT');
+    assert.equal(state.phase, 'import'); assert.notEqual(state.batchId, oldBatch);
+    state = transition(state, {type:'TICK',batchId:oldBatch,count:312}); assert.equal(state.imported, 0);
+    state = finish(state); assert.equal(state.imported, 312); assert.equal(state.plan, 'Lite');
+  }
+});
+
+test('delete does not discard an unimported search selection', () => {
+  const state = find(); assert.deepEqual(transition(state, 'DELETE_PODCAST'), state);
 });

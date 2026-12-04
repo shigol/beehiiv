@@ -1,29 +1,49 @@
 # Podcast import implementation guide
 
-Prepared 4 December 2026. This describes the implemented local simulation and the additional contracts a production implementation needs. The PRD is [Podcast import, without the fear](../../podcast-import-flow.html). Exact implementation details are in [model.js](../dist/model.js) and [app.js](../dist/app.js). [Product round 3](../qa/product-round3.md) closes the round-2 findings and records bounded product approval. Final functional QA is a separate gate. The site also includes a [hosted handoff overview](../dist/handoff.html) with links to all 25 scenarios.
+Prepared 4 December 2026. This describes the implemented local simulation and the additional contracts a production implementation needs. The PRD is [Podcast import, without the fear](../../podcast-import-flow.html). Exact implementation details are in [model.js](../dist/model.js) and [app.js](../dist/app.js). [Product round 6](../qa/product-round6.md) records the embedded-workspace source review. Product round 3 and the version-1 QA approval are historical, superseded for this interface. Current-build browser QA and deployment verification are separate gates. The site also includes a [handoff overview](../dist/handoff.html) with links to all 25 scenarios.
+
+**User presentation override:** the primary import now appears inline within the beehiiv-style workspace navigation, header, breadcrumb and footer. The user explicitly requested this after reviewing the modal version. It supersedes only the PRD's modal presentation, not its copy-versus-redirect logic, conditional warnings or downstream scope. Secondary help, host, plan and exclusion dialogs remain focused native dialogs.
 
 **Source baseline update, 4 December 2026:** the flow was implemented against the earlier local PRD. During handoff, the PRD on `origin/main` gained an experiment and metrics section, most recently edited at commit [`30fcef311d9aab79bb6ff07ccde80af31cb2e745`](https://github.com/shigol/beehiiv/commit/30fcef311d9aab79bb6ff07ccde80af31cb2e745), timestamped 13:35:38 UTC. This reviewer read that committed section and the diff against the implementation baseline. The addition does not change the customer flow. The measurement mapping below incorporates it; the original PRD and its experiment choice are unchanged. No statistical or causal claims in that addition were independently validated by this prototype review.
 
 ## Architecture
 
-`index.html` hosts the application and two native dialogs. `app.js` renders escaped markup with the canonical library primitives, delegates input/click events, saves state, and schedules deterministic callbacks. `model.js` exports `SCENARIOS`, `SHOWS`, `createState(scenario)`, `restoreState(raw)`, `transition(previous, event)`, and `derived(state)`. Transitions clone their input and do not access the network, browser, or wall clock. `prototype.css` provides screen-specific layout. `dist/library` is vendored unchanged according to `qa/library-source.json`.
+`index.html` hosts the application, a primary `section#wizard` mounted inside the main workspace, and one native auxiliary dialog. `app.js` renders escaped markup with the canonical library primitives, delegates input/click events, saves state, and schedules deterministic callbacks. `model.js` exports `SCENARIOS`, `SHOWS`, `createState(scenario)`, `restoreState(raw)`, `transition(previous, event)`, `canSearch(query)`, and `derived(state)`. Transitions clone their input and do not access the network, browser, or wall clock. `prototype.css` provides screen-specific layout. `dist/library` is vendored unchanged according to `qa/library-source.json`.
 
 There is no backend, framework build step, account authentication, payment provider, RSS parser, audio processor, or outbound messaging integration. Static hosting must preserve the relative module and stylesheet paths. Serve `dist` as the site root.
+
+Six genuine platform marks are bundled under `dist/assets/platforms`. [The asset receipt](../qa/platform-assets.md) records official website/CDN origins, original dimensions, hashes and rendering limits. This documentation pass verified all six local hashes against that receipt; it did not independently repeat the asset research. Render them in consistent 24-pixel slots with their original proportions and colors, beside visible platform names. They are identity assets, not proof of an account connection or platform endorsement. Fictional podcast cover art remains separate.
 
 ## Customer journey and states
 
 | Phase | Entry and primary action | Completion or recovery |
 |---|---|---|
-| Find | Enter name/link/RSS, search, select a result, confirm identity | Loading becomes results or one error. Selection triggers preflight before advancing. |
+| Find | Enter at least 3 characters of name/link/RSS, receive automatic results, select and confirm identity | Loading becomes results or one error. Selection triggers preflight before advancing. |
 | Questions | Selected-show summary, premium Yes/No, advertising choices | Continue requires an ad answer. Back preserves answers for the same selected source. |
-| Review | Eligible count, exclusions, analytics/video limits, rights statement | Explicit Import creates the batch. Zero eligible episodes disables it. Back edits answers. |
-| Import | Count, progress, close-window option | Success opens the show. A partial failure preserves copied episodes and offers retry for the remaining set. |
+| Review | Eligible count, exclusions, analytics/video limits, rights statement | Explicit Import creates the batch. Zero eligible episodes replace Import with a recovery action. Back edits answers. |
+| Import | Count, progress, Back to podcasts option | Success opens the show when viewing the workflow; if on the list, the completed show becomes available there. A partial failure preserves copied episodes and offers retry for the remaining set. |
 | Show, redirect pending | Copy new RSS, open simulated host, Check now | Only expected-target verification unlocks downstream actions. Missing redirect remains neutral before 24 hours. |
 | Show, redirect found | Two of three setup steps complete | Existing publication and app flows are boundary dialogs. The third checklist item never falsely completes. |
 
-The wizard close button and Escape hide the import without discarding it. Resume reopens the pending phase. Closing during a running import does not stop local ticks while the page remains open. Completion after closing creates a local notification. Closing the browser pauses the simulation; reopening restores its last serialized state and schedules the pending operation again.
+Podcasts/Shows navigation and the breadcrumb open the workspace list without changing the saved migration phase. Resume returns to that phase; completed records use View show. `workspaceList` and `menuOpen` are local view state, separate from the serialized migration model. They persist across rerenders but not reload. The historical model name `dialogOpen` now means primary-workflow visibility, not a modal. Cancel and Back to podcasts hide it without deleting progress. Escape dismisses a secondary dialog or open mobile menu; it does not close the inline primary workflow. Local ticks continue while the page stays open. Completion while the workflow is hidden creates a local notification. Closing the browser pauses the simulation; reopening restores its last serialized state and schedules the pending operation again.
 
-Search is a fixture resolver: strings containing `weekly` or `build` yield the demo directory results; HTTP(S) strings resolve a demo feed. It is not a real search, URL security filter, parser, or evidence of a working host integration. Some scenarios deliberately keep a host/feed fault active across retries until **Simulate blocker resolved** is used. This models an external repair, not an additional customer-facing step.
+Shell controls outside this prototype open honest scope dialogs rather than claiming a real navigation or account action. Command/Control+K and Command/Control+J open the same Search and Ask beehiiv boundaries advertised in the shell. Mobile-menu state survives callbacks and has matching expanded state. Explicit parent/Resume actions focus their destination. Async phase changes only move focus when it belonged to the workflow; unrelated shell interaction is preserved.
+
+### User-added local deletion and restart
+
+The user explicitly added Delete podcast and restart after the original PRD review. On a show, **More podcast options → Delete podcast** opens a confirmation naming the selected show. On the list during a running or interrupted import, **Discard import** opens the corresponding confirmation. Keep podcast / Keep importing is initially focused; Escape or the keep action closes the dialog without dispatching deletion. Normal progress can continue while this confirmation is open, so its consequence uses stable wording rather than an episode count that could become stale.
+
+Confirming dispatches `DELETE_PODCAST`. The model accepts it only for an import/show with a selected record and existing batch. It creates a fresh happy-flow state, preserves the existing plan, clears the show, answers, imported IDs, redirect, notifications and setup, and advances request/check/session generations through the existing reset path. The browser also cancels pending timers and stale UI feedback, resets the list/menu state, persists the fresh state, and focuses the empty search. This local demo has no undo; a new import starts a new operation. Merely opening or canceling the dialog does not discard the show. Unimported selections cannot be deleted through this event.
+
+This is a local demonstration reset, not a production podcast-deletion API or a real change at the source host, website or podcast apps. Before shipping real deletion, define permissions, job cancellation, data retention, linked website blocks, active RSS destinations and external distribution consequences. Do not assume that deleting a live destination after redirect would leave listeners unaffected merely because the demo changes no external service.
+
+### Purposeful motion
+
+The user requested movement that helps explain interaction. The local `move()` helper uses opacity/transform animations and skips them for keyboard input or `prefers-reduced-motion`. It cancels an element's prior animation before starting another. Current choreography is: selected-result indicator 160 ms; auxiliary-dialog entry 180 ms; mobile navigation 200 ms; workflow phase change 220 ms; verified-success entry 240 ms; progress-bar scale 280 ms. Pointer button feedback is short; toast appearance uses opacity/translation. CSS separately removes added transitions for reduced motion and suppresses pointer-only pressed scaling during keyboard use.
+
+State, guards, labels and focus update immediately; no business event waits for animation completion. A spinner is pending feedback, not evidence of success. These durations describe this source, not measured usability gains or an external designer's endorsement. The browser QA receipt must establish actual keyboard/reduced-motion behavior and current layout; model tests cannot do so.
+
+Search begins automatically after at least three trimmed Unicode code points and a 250 ms pause. Names match the fictional titles by case-insensitive substring; HTTP(S) strings resolve a demo feed. Search/resolve callbacks retain request tokens, editing clears previous selection, and composition pauses scheduled lookup work until committed input is available. There is no visible Find button; explicit result selection and This is my show remain required. This is not real directory search, URL validation, RSS parsing or audio analysis. Some scenarios deliberately keep a host/feed fault active across retries until **Simulate blocker resolved** is used. This models an external repair, not an additional customer-facing step.
 
 ## Errors and recovery
 
@@ -38,7 +58,7 @@ Search is a fixture resolver: strings containing `weekly` or `build` yield the d
 | Host unavailable / blocking / migration lock | Retry; host note or unlocking instructions as appropriate | Retry must not silently bypass an unresolved blocker. |
 | Missing advertising answer | Choose a type or None | Premium content never suppresses this required question. |
 | Some unsupported files | Inspect exclusions, import only eligible episodes | Known exclusions are not failed copy attempts and do not enter Retry remaining. |
-| All files unsupported | Import disabled; repair formats/source then recheck | Scenario controls represent that repair. No empty show is created by an import of zero episodes. |
+| All files unsupported | Focused blocker with Use a different RSS, or repair formats/source then recheck | Scenario controls represent that repair. No empty show is created by an import of zero episodes. |
 | Copy interrupted | Retry remaining episodes in the same batch | The fixture fails once at 214/312, then copies 98. Previously copied IDs remain unchanged. |
 | Redirect absent | Keep waiting or recheck | No estimated host propagation time is promised. |
 | Redirect check failed | Retry the detector | Failure is not evidence that the redirect is absent. |
@@ -59,7 +79,7 @@ The browser reads the `beehiiv-podcast-prototype-v1` localStorage key through `r
 | Event | Payload / guard | Meaning |
 |---|---|---|
 | `QUERY` | `value`; find phase | Invalidates source selection, results, checks, and source-bound acknowledgements when changed. |
-| `SEARCH` | Nonempty query, no active lookup | Starts loading and increments `requestId`. |
+| `SEARCH` | At least3 trimmed characters, no active lookup, matching token if supplied | Starts loading and increments `requestId`. Normally dispatched after the 250 ms debounce. |
 | `SEARCH_DONE` | `requestId` captured at start | Resolves only the current loading operation. |
 | `SELECT` | `id` in current results | Sets the selected show, resolves metadata, increments request token. Changed source resets answers. |
 | `RESOLVE` | `requestId` captured at selection | Applies the first unresolved gate, otherwise opens questions. |
@@ -79,8 +99,11 @@ The browser reads the `beehiiv-podcast-prototype-v1` localStorage key through `r
 | `RECOVER_FEED` | Fixture control | Simulates an external fault repair. Does not bypass duplicate/capacity/unknown-host gates. |
 | `CLOSE` / `RESUME` | Local navigation | Hide or reopen pending wizard. |
 | `RESET` | Optional scenario ID | Starts a fresh demo and advances operation generations so old callbacks cannot mutate it. |
+| `DELETE_PODCAST` | Selected record and batch; phase import or show | Clears this local migration, starts the happy fixture, preserves plan, and advances request/check/session generations. UI requires explicit confirmation. |
 
-Async results must carry their captured request/check/batch token. Untokened events are accepted for direct deterministic tests and controls; they are not safe network callback contracts. The browser orchestrator additionally uses an epoch when resetting and clears stale timers. Search/resolve delay is 550 ms, copy ticks 900 ms, redirect results 700 ms. These are demonstration pacing, not performance targets. Each normal copy tick adds 52 fixture episodes.
+Async results must carry their captured request/check/batch token. Untokened events are accepted for direct deterministic tests and controls; they are not safe network callback contracts. The browser orchestrator additionally uses an epoch when resetting and clears stale timers. Search debounce is 250 ms, search/resolve response delay 550 ms, copy ticks 900 ms, and redirect results 1,000 ms. These are demonstration pacing, not performance targets. Each normal copy tick adds 52 fixture episodes.
+
+Manual Check now shows a spinner and disables repeated checks until a result arrives. Its state-specific result is announced through the live toast; the redirect row shows a local last-check clock time. Waiting, failed checks and wrong destinations stay distinct, and only verified found unlocks publication. Automatic checks do not produce a manual-click toast. Last-check display time is not serialized; the durable production verifier needs its own trusted timestamp. Reset clears the toast, timer, displayed time and composition state so feedback cannot leak into another scenario.
 
 Production APIs must not trust a client-emitted `found` event or client-side `canPublish`. The current model accepts `found` without a target as a simulated detector assertion. Real backend verification and authorization must supply a trusted result.
 

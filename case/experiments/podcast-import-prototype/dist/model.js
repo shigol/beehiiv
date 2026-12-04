@@ -3,6 +3,8 @@
  * Counts, hosts, checks and notifications are fictional scenario fixtures.
  * Persistence: JSON.stringify(state), then restoreState(raw) to validate and resume.
  */
+export const canSearch = query => [...String(query ?? '').trim()].length >= 3;
+
 export const SCENARIOS = [
   ['happy', 'Audio and video with detected ads', 'Core flow', '312 episodes. Dynamic ads detected.'],
   ['audio', 'Audio-only show', 'Core flow', '48 audio episodes from Libsyn.'],
@@ -39,7 +41,7 @@ export const SHOWS = Object.freeze([
 const ERRORS = {
   'query-required': ['Find your show', 'Enter your show name, a public podcast link, or its RSS address.', 'Enter a name or RSS'],
   duplicate: ['This show is already on beehiiv', 'Importing it again can duplicate episodes and break the RSS.', 'Open your show'],
-  capacity: ['Make room for another show', 'The example Free account has no room for another show. The Lite upgrade in this prototype is simulated.', 'Upgrade to Lite and import'],
+  capacity: ['Make room for another show', 'Your plan has no room for another show. Upgrade to add this podcast.', 'Upgrade to Lite and import'],
   'unknown-host': ['Check whether your host supports redirects', 'Without a redirect, listeners stay on your old host. Ask your host before you import.', 'Import anyway'],
   youtube: ["YouTube links don't work here", 'Paste the public RSS from your podcast host.', "Where's my RSS?"],
   'no-results': ["We couldn't find that show", 'Try its exact name, or paste your public RSS.', "Where's my RSS?"],
@@ -250,6 +252,12 @@ function completeImport(state) {
 export function transition(previous, input) {
   const event = typeof input === 'string' ? {type: input} : input;
   if (!event || typeof event.type !== 'string') return previous;
+  if(event.type==='DELETE_PODCAST') {
+    if(!previous.selected || !previous.batchId || !['show','import'].includes(previous.phase)) return previous;
+    const fresh=transition(previous,{type:'RESET',scenario:'happy'});
+    fresh.plan=previous.plan;
+    return fresh;
+  }
   if (event.type === 'RESET') {
     const reset = createState(event.scenario || previous.scenario);
     reset.requestId = previous.requestId + 1;
@@ -276,7 +284,7 @@ export function transition(previous, input) {
       break;
     case 'SEARCH':
       if (state.phase !== 'find' || state.searchStatus === 'loading' || state.searchStatus === 'resolving') break;
-      if (!state.query.trim()) { state.error = errorFor('query-required'); break; }
+      if (!canSearch(state.query) || (event.requestId !== undefined && event.requestId !== state.requestId)) break;
       state.requestId++; state.searchStatus = 'loading'; state.results = []; state.error = null;
       break;
     case 'SEARCH_DONE': {
@@ -285,10 +293,11 @@ export function transition(previous, input) {
       if (/^(?:https?:\/\/)?(?:www\.)?(?:youtube\.com|youtu\.be)(?:\/|$)/i.test(query) || unresolved(state, 'youtube')) {
         state.error = errorFor('youtube'); state.searchStatus = 'error'; break;
       }
-      if (unresolved(state, 'no-results') || (!/^https?:\/\//i.test(query) && !query.includes('weekly') && !query.includes('build'))) {
+      const available = state.scenario === 'audio' ? [SHOWS[1]] : SHOWS;
+      const fixtures = /^https?:\/\//i.test(query) ? [available[0]] : available.filter(show => show.title.toLowerCase().includes(query));
+      if (unresolved(state, 'no-results') || !fixtures.length) {
         state.error = errorFor('no-results'); state.searchStatus = 'error'; break;
       }
-      const fixtures = state.scenario === 'audio' ? [SHOWS[1]] : /^https?:\/\//i.test(query) ? [SHOWS[0]] : SHOWS;
       state.results = fixtures.map(show => scenarioShow(state.scenario, show, state.resolvedErrors));
       state.searchStatus = 'results'; break;
     }

@@ -1,5 +1,7 @@
 # Final QA gate
 
+> Historical v1 receipt only. Superseded by the v2 review after user feedback. Its approval does not apply to the revised inline workspace, automatic search, redirect feedback, or platform assets. See `qa-v2.md` for the current gate status.
+
 Date: 4 December 2026. Gate ran after the approval recorded in `design-round3.md`.
 
 **Approved for the bounded, local-simulation prototype scope.** No unresolved blocking defect was found in the rendered paths exercised below. This is not production approval, a full accessibility certification, or proof that every possible input or browser has been tested.
