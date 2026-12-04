@@ -633,3 +633,47 @@ a{color:inherit;text-underline-offset:3px}
 <p class="sub">Out of scope for this version, because of time.</p>
 <div class="etw"><table class="et"><thead><tr><th>#</th><th>Working subject</th><th>Step</th><th>Sent when</th><th>What it says</th></tr></thead><tbody><tr><td class="n">1</td><td><b>"Your episodes are on beehiiv"</b></td><td>4</td><td>The import finishes after they closed the window.</td><td>How many episodes came over. The show is still live on the old host. Next step: the redirect.</td></tr><tr><td class="n">2</td><td><b>"Your import stopped partway"</b></td><td>4</td><td>The import stops before every episode came over.</td><td>How many came over. Nothing changed on the old host. One button to bring over the rest.</td></tr><tr><td class="n">3</td><td><b>"Redirect found"</b></td><td>5</td><td>beehiiv finds the redirect.</td><td>Listeners now hear the show from beehiiv. Publishing is unlocked.</td></tr><tr><td class="n">4</td><td><b>"We haven't seen your redirect yet"</b></td><td>5</td><td>24 hours after the import, with no redirect found.</td><td>What to check, the redirect steps again and a support link.</td></tr></tbody></table></div>
 </div></section>
+
+<section class="band"><div class="wrap">
+<h2>Do we need an experiment?</h2>
+<p class="lead2">No. We'd ship it. Below is what testing would cost, if beehiiv still wants a test.</p>
+
+<h3 class="wh">Why we'd ship without one</h3>
+<ol class="why">
+<li>The pain is clear and visible in the product. "New episode" stays locked until beehiiv sees the redirect,.</li>
+<li>The new flow removes steps and explains what happens next. It doesn't take anything away from the migrator.</li>
+<li>A test would hold back half of podcast migrators from the better flow for 6 to 12 weeks.</li>
+<li>The guardrails below still run after launch, comparing before and after. If something breaks, we roll back.</li>
+</ol>
+
+<h3 class="wh">If we test: three ways, and how long each takes</h3>
+<p class="small">All three catch a 5-point rise in publishing, from about 20% to 25%. Assumption: about 20% of podcast migrators publish today. The case says only 95 of 900 podcasters publish a week. Eugene's assumption: about 225 podcast migrators a week, so each group gets about 112 a week. Every option adds 2 weeks at the end, for the 14-day window.</p>
+<div class="etw"><table class="et"><thead><tr><th>Option</th><th>The question it answers</th><th>People per group</th><th>Time to an answer</th><th>The catch</th></tr></thead><tbody>
+<tr><td><b>Two-sided, classic</b></td><td>Is the new flow better or worse?</td><td>About 1,100</td><td><b>About 12 weeks</b><br>10 weeks of signups, plus 2</td><td>The slowest. It also checks "worse", which we'd treat the same as "no better".</td></tr>
+<tr><td><b>One-sided, classic</b></td><td>Is the new flow better?</td><td>About 860</td><td><b>About 10 weeks</b><br>8 weeks of signups, plus 2</td><td>Can't say "worse", only "not better". The guardrails watch for harm.</td></tr>
+<tr><td><b>Bayesian</b></td><td>What's the chance the new flow is better, and by how much?</td><td>No fixed number. We check every week</td><td><b>About 6 weeks</b> typically, up to 12<br>Stops once the answer is clear</td><td>About 1 in 8 chance of shipping a flow that doesn't help, against 1 in 20 for the classic tests. Cheap here, because the flow does no harm.</td></tr>
+</tbody></table></div>
+<p class="small">Classic tests use 80% power and a 5% chance of a false win. The Bayesian times come from 3,000 simulated runs of the setup below, with a true 5-point rise.</p>
+
+<h3 class="wh">What a Bayesian test is</h3>
+<ol class="why">
+<li>A classic test fixes the number of people up front and gives one answer at the end: the difference is real or it isn't.</li>
+<li>A Bayesian test updates every week. It says, for example, "a 96% chance the new flow is better, most likely by 3 to 8 points."</li>
+<li>We set the bar before we start, and stop as soon as the result crosses it. A clear win ends the test early.</li>
+<li>It fits a decision like ours, "ship if it's probably better and nothing breaks", better than a yes-or-no test.</li>
+</ol>
+
+<h3 class="wh">If we ran it: the Bayesian setup</h3>
+<ol class="why">
+<li><b>Who:</b> everyone who starts a podcast import. Half get the new flow, half today's wizard.</li>
+<li><b>Primary metric:</b> the share who publish a non-test post within 14 days of signup. Only a new episode counts; imported episodes don't. This is our case metric, read for podcast migrators.<a href="https://github.com/shigol/beehiiv/blob/main/case/metric.md">Our metric</a></li>
+<li><b>Secondary metrics:</b> the redirect rate within 14 days of the import finishing, which moves first. Days from signup to first post. A second post within 30 days of the first.</li>
+<li><b>Guardrails:</b> onboarding completion. Spam reports and paused accounts. The share still paying at day 90, read early at day 30. Redirects set before the import finished. Support tickets about the move. Downloads on beehiiv in the first 30 days.</li>
+<li><b>Starting belief:</b> none. Both flows start equal, so the data alone decides.</li>
+<li><b>Ship rule:</b> at least a 95% chance the new flow is better, and no guardrail worse.</li>
+<li><b>When we look:</b> every week, from week 4 of signups. Before that, a few lucky weeks could fool us.</li>
+<li><b>When we stop:</b> at week 10 of signups if the bar isn't crossed. Then publishing isn't moving. Read the redirect rate to learn which step still blocks.</li>
+<li><b>Stop at once:</b> if redirects set before the import finished, or support tickets about the move, rise in the new flow.</li>
+</ol>
+</div></section>
+
