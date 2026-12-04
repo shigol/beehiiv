@@ -1,0 +1,8 @@
+{
+  "name": "podcast-move-prototype",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 4319 --bind 127.0.0.1",
+    "test": "node --test test/model.test.mjs"
+  }
+}

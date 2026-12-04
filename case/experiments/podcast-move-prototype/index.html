@@ -1,0 +1,44 @@
+<title>Podcast move prototype</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="styles.css">
+
+<div class="app" id="app">
+  <aside class="side" id="side" aria-label="Main navigation">
+    <div class="pub"><span class="pub-dot" aria-hidden="true"></span><span class="pub-name">Northwind Notes</span><span id="pub-chev"></span></div>
+    <div class="side-search" id="side-search" aria-hidden="true"></div>
+    <div class="new-split"><button class="new-btn" type="button" data-act="boundary" data-msg="Creating posts is outside this prototype." id="new-btn"></button><button class="new-more" type="button" data-act="boundary" data-msg="Creating posts is outside this prototype." aria-label="More ways to create" id="new-more"></button></div>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <button class="menu-btn" type="button" data-act="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="side" id="menu-btn"></button>
+      <span class="brand-t" id="top-title">Podcasts</span>
+      <button class="collapse" type="button" data-act="boundary" data-msg="Collapsing the sidebar is outside this prototype." aria-label="Collapse sidebar" id="collapse"></button>
+      <div class="promo" aria-hidden="true">Holiday offer: <b>20% off annual</b> ends Sunday</div>
+      <nav class="top-links" aria-label="Account" id="top-links"></nav>
+      <span class="avatar" aria-hidden="true"></span>
+    </header>
+    <div class="scroll" id="scroll">
+      <main class="page" id="page" tabindex="-1"></main>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<dialog class="modal" id="modal" aria-labelledby="m-title" aria-modal="true"></dialog>
+<dialog class="drawer" id="drawer" aria-labelledby="d-title"></dialog>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<div class="sr" id="live" aria-live="polite"></div>
+
+<div class="proto" role="toolbar" aria-label="Prototype controls">
+  <span class="tag"><i aria-hidden="true"></i><span>Prototype. Fictional data, nothing is imported.</span></span>
+  <button type="button" data-act="open-cases">Cases</button>
+  <button type="button" data-act="open-mail">Emails <span class="count num" id="mail-count" hidden>0</span></button>
+  <button type="button" data-act="restart">Restart</button>
+</div>
+
+<script src="model.js"></script>
+<script src="app.js"></script>
