@@ -110,6 +110,10 @@ ol.hs li{margin-bottom:4px}
 .req li{counter-increment:r;padding-left:38px}
 .req li:before{content:var(--s) counter(r);position:absolute;left:0;top:6px;font-size:12.5px;font-weight:600;color:var(--ok);font-variant-numeric:tabular-nums}
 .req a{color:inherit}
+.req li.grp{counter-increment:none;padding:14px 0 3px;border-top:0;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.req li.grp:first-child{padding-top:2px}
+.req li.grp:before{content:none}
+.req li.grp+li{border-top:0}
 .note-s{color:var(--mute);font-size:14px;margin:6px 0 0;max-width:58ch}
 .errh{font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--wait);margin:16px 0 2px}
 .req.err li:before{color:var(--wait)}
@@ -274,19 +278,19 @@ a{color:inherit;text-underline-offset:3px}
 <div class="n">Step 2</div>
 <h3>Confirm, then answer 1 or 2 questions</h3>
 <ol class="req" style="--s:'2.'">
-<li>A title says how much is left: "Two quick questions".</li>
+<li class="grp">The screen</li><li>A title says how much is left: "Two quick questions".</li>
 <li>We show the show's card, read from the RSS.</li>
 <li>We ask only what the RSS can't show: premium episodes and ads.</li>
-<li>"Paying subscribers only" defaults to No, because it's a small minority.</li>
+<li class="grp">Paying subscribers question</li><li>"Paying subscribers only" defaults to No, because it's a small minority.</li>
 <li>85% of independent podcasters don't make money from their show. Of the 15% who do, 48% use paid subscriptions. That's about 7 in 100 (<a href="https://alitu.com/creator/content-creation/the-independent-podcaster-report-2025/">Alitu, 2025, 558 podcasters</a>).</li>
 <li>beehiiv's own wizard answers would give the real share. A wrong No costs one tap.</li>
-<li>We check for dynamic ads during the RSS check. <span class="src s-ours">Our proposal</span></li>
+<li class="grp">Dynamic ads check</li><li>We check for dynamic ads during the RSS check. <span class="src s-ours">Our proposal</span></li>
 <li>We fetch a few 1 MB slices of one episode, twice. It takes seconds, however long the episode.</li>
 <li>Audio differs: "Dynamic" is pre-selected, with "We spotted ads that change on each download".</li>
 <li>Audio the same: nothing is pre-selected. We just ask.</li>
 <li>It can miss a show with only one ad running. Based on <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">our test</a>.</li>
-<li>Plan needs move to the step 4 checklist, where they are a next step, not a gate: "Turn on dynamic ads (Lite)" and, for premium, "Set up a paid tier (paid plan)". <span class="src s-doc">beehiiv help</span></li>
-<li>Back returns to step 1 with the show still picked, so they can choose another.</li>
+<li class="grp">Plans</li><li>Plan needs move to the step 4 checklist, where they are a next step, not a gate: "Turn on dynamic ads (Lite)" and, for premium, "Set up a paid tier (paid plan)". <span class="src s-doc">beehiiv help</span></li>
+<li class="grp">Buttons</li><li>Back returns to step 1 with the show still picked, so they can choose another.</li>
 <li>"Continue" leads to the summary. Nothing is imported yet.</li>
 </ol>
 <div class="ans"><b>Plan limits, shown later.</b> Today the wizard accepts premium and dynamic ads on Free with no warning, and then says nothing. We keep the import open on Free, and say what each feature needs when they turn it on.</div>
@@ -318,16 +322,16 @@ a{color:inherit;text-underline-offset:3px}
 <div class="n">Step 3</div>
 <h3>One summary before the import</h3>
 <ol class="req" style="--s:'3.'">
-<li>Before anything is imported, one screen sums up the show and the answers.</li>
+<li class="grp">What the summary shows</li><li>Before anything is imported, one screen sums up the show and the answers.</li>
 <li>It keeps today's summary table: label on the left, value on the right.</li>
 <li>Host, episodes and format come from the RSS, so they're exact: "312", not "250+".</li>
 <li>Paying subscribers and ads come from step 2.</li>
 <li>The Podcast Feed block row shows only if beehiiv's website has one.</li>
-<li>If the show has video, the video warning shows above the list: "Video hosting is coming soon." We copy the audio only. <span class="src s-live">Live wizard</span></li>
+<li class="grp">Messages</li><li>If the show has video, the video warning shows above the list: "Video hosting is coming soon." We copy the audio only. <span class="src s-live">Live wizard</span></li>
 <li>A short "When you import" list says only good news: all episodes and their IDs come over, the website block switches, and the show keeps playing on the old host. <span class="src s-doc">beehiiv help</span></li>
 <li>What doesn't come over is shown after the import, on the step 4 checklist.</li>
 <li>In small text: "By importing, you confirm that you own or have a license to this content." Today's wizard shows it too. <span class="src s-live">Live wizard</span></li>
-<li>Back returns to step 2 with the answers kept.</li>
+<li class="grp">Buttons</li><li>Back returns to step 2 with the answers kept.</li>
 <li>One main button: "Copy my 312 episodes". It says what happens, a copy, with the real number. "Import" can read like a move that takes the show away from the old host.</li>
 </ol>
 <div class="ans"><b>Kept from today's design.</b> The summary table, the ownership line, Back, and one dark main button. They're clear, and existing users already know them.</div>
@@ -349,13 +353,13 @@ a{color:inherit;text-underline-offset:3px}
 <div class="n">Step 4</div>
 <h3>One checklist instead of "You're all set"</h3>
 <ol class="req" style="--s:'4.'">
-<li>"You're all set" is replaced by one checklist.</li>
+<li class="grp">The checklist</li><li>"You're all set" is replaced by one checklist.</li>
 <li>Each item is marked Done, Now, Next or Optional.</li>
 <li>Nothing is red.</li>
 <li>Each locked item says what unlocks it.</li>
-<li>The first item says what didn't come over and what to do: episodes we couldn't copy, stats and ad campaigns. Only ad-break times carry over. <span class="src s-doc">beehiiv help</span></li>
+<li class="grp">What comes first</li><li>The first item says what didn't come over and what to do: episodes we couldn't copy, stats and ad campaigns. Only ad-break times carry over. <span class="src s-doc">beehiiv help</span></li>
 <li>"Save your stats" comes next. Stats don't move to beehiiv, and some hosts cut access after the redirect.</li>
-<li>Ad breaks are optional, so they can't block the import.</li>
+<li class="grp">Optional items</li><li>Ad breaks are optional, so they can't block the import.</li>
 <li>Plan needs show up here as next steps: "Turn on dynamic ads" with Lite, and "Set up a paid tier" for premium shows.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
@@ -387,16 +391,16 @@ a{color:inherit;text-underline-offset:3px}
 <div class="n">Step 5</div>
 <h3>Redirect, with a way to check</h3>
 <ol class="req" style="--s:'5.'">
-<li>This is the only step outside beehiiv.</li>
+<li class="grp">Setting up the redirect</li><li>This is the only step outside beehiiv.</li>
 <li>The steps are written for the person's own host, with its real button names.</li>
 <li>The beehiiv RSS has a Copy button.</li>
 <li>We show the host's rule for when it's safe to cancel.</li>
 <li>We show the way back where the host documents one, as Podbean and RSS.com do.</li>
-<li>beehiiv checks every minute. The person can close the page.</li>
+<li class="grp">Checking it worked</li><li>beehiiv checks every minute. The person can close the page.</li>
 <li>"Check now" runs a check at once.</li>
 <li>When we find the redirect, we send an email and a notification, and unlock publishing.</li>
 <li>If we find nothing in 24 hours, we send an email and a notification with what to check, the steps again and a support link.</li>
-<li>We say apps follow within a few days, with nothing to resubmit.</li>
+<li class="grp">After it works</li><li>We say apps follow within a few days, with nothing to resubmit.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'5.';counter-reset:r 10">
