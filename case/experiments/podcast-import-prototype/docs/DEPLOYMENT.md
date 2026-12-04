@@ -1,4 +1,20 @@
-# Current published prototype · revision 3
+# Current published prototype · revision 4
+
+Published 4 December 2026 at 15:21 UTC. Same private Site and audience. Runtime release `20261204.4` was confirmed in the hosted browser.
+
+- [Live prototype](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site)
+- [Design review](../qa/design-redirect-confirmation.md), [timing QA](../qa/timed-check-review.md), [rationale](../qa/polish-v4.md)
+- [Published checking state](../qa/screenshots/revision-4/hosted-checking.png)
+
+GitHub implementation: `ae5ac373b6073f22c337c37ec659042b7ddd6069`. Sites source: `5a4b458e7c821932980e992655f29b9a1f4ee577`. Deployment: `appgdep_6b12da73e1748191b36f292b9c81b69a`. Archive: `/tmp/beehiiv-podcast-import-v4.tar.gz`.
+
+The user explicitly requested manual checks that simulate acceptance after 10 seconds. Cancellation invalidates that attempt; Start new check receives a fresh 10 seconds. Step 4 now groups its stable title, current feedback and controls in the same row. The detached future-information section is removed. Production still requires actual redirect verification.
+
+43 model tests pass. Independent local reviews covered timing, reload, cancellation, keyboard focus and 320px layout. Hosted keyboard activation focused Cancel; cancel/restart cleared stale feedback; success was observed 10,059 ms after restarting and unlocked New episode. No host settings were required for this deliberate mockup shortcut. The captured browser warning/error log was empty. The final view was left paused with Start new check available.
+
+---
+
+# Revision 3 historical deployment
 
 Published 4 December 2026 at 15:06 UTC. Native Sites returned `succeeded`; the hosted page served `app.js?v=20261204.3`. The existing owner-private audience was preserved.
 

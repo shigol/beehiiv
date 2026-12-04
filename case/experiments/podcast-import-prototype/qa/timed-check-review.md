@@ -30,3 +30,7 @@ Source review confirmed that the browser scheduler uses the remaining wall-clock
 ## Bounds
 
 This is a fictional local simulation, not evidence that a real provider redirect was configured or verified. Ten seconds is the mock delay; background tab throttling can delay when a browser executes its callback. Legacy and automatic scenario checks intentionally preserve their error/waiting outcomes. No provider account, payment, publication or external feed was changed. This pass targets the changed behavior, not a repetition of all 25 unchanged scenario paths from the previous QA receipt.
+
+## Hosted checkpoint
+
+Owner verified release `20261204.4` after native deployment succeeded. Cancel and Start new check worked, stale cancellation feedback was cleared, pending focus was on Cancel, and automatic success was observed 10,059 ms after restart. Publishing unlocked and focus returned to main content. The captured console warning/error log was empty. See the deployment receipt for exact source and deployment IDs.
