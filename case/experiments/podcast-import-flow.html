@@ -388,6 +388,13 @@ ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .small{font-size:13.5px;color:var(--mute)}
 a{color:inherit;text-underline-offset:3px}
 @media(max-width:820px){.step{grid-template-columns:minmax(0,1fr)}.step>div:last-child{order:-1}.qa{grid-template-columns:minmax(0,1fr)}.step .m{max-width:420px}}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px;font-size:13px;line-height:1.4}
+.opt.on{border:1.5px solid var(--ink)}
+.opt .rd{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--mute);margin-top:2px}
+.opt.on .rd{border:5px solid var(--ink)}
+.opt b{display:block;font-size:14px}
+.opt small{color:var(--mute)}
+.opt .tg{display:inline-block;font-size:11px;font-weight:600;background:var(--okbg);color:var(--ok);border-radius:99px;padding:0 7px;margin-left:6px;vertical-align:1px}
 </style>
 
 <section class="band"><div class="wrap">
@@ -574,6 +581,49 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 </div>
 
+</div>
+</div>
+
+<div class="step">
+<div class="mstack">
+<div class="m">
+<div class="t">Set up your ad breaks</div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes imported</small></div></div>
+<p class="small" style="margin:10px 0 2px;text-align:center">Your dynamic ads need to know where to play. Who should place the breaks?</p>
+<div class="opt on"><span class="rd"></span><div><b>Let beehiiv place them<span class="tg">Recommended</span></b><small>We find natural pauses in all 312 episodes and set the breaks within 24 hours. You can move any break later.</small></div></div>
+<div class="opt"><span class="rd"></span><div><b>I'll place them myself</b><small>Fill in a sheet with your break times, then upload it.</small></div></div>
+<div class="foot"><span class="b" style="max-width:none">Continue</span></div>
+</div>
+<div class="m">
+<div class="t">Ad breaks</div>
+<div class="big"><b>We're placing your ad breaks.</b> Ready by 5 December, 7:40 PM. We'll email you when they're set.</div>
+<div class="note n-wait">Ads start playing once the breaks are set and your redirect is in place.</div>
+</div>
+</div>
+<div>
+<div class="n">Step 4b</div>
+<h3>Ad breaks, only for shows with dynamic ads</h3>
+<ol class="req" style="--s:'4b.'">
+<li class="grp">When we ask</li>
+<li>Only when the answer in step 2 includes "Dynamic". <span class="src s-ours">Eugene's decision</span></li>
+<li>Right after the import finishes, before the redirect step. It never blocks the redirect.</li>
+<li>The default is automatic. If they close it without choosing, beehiiv places the breaks anyway. <span class="src s-ours">Eugene's decision</span></li>
+<li class="grp">Two ways</li>
+<li>"Let beehiiv place them" is pre-selected. beehiiv places the breaks within 24 hours and emails them when it's done.</li>
+<li>"I'll place them myself" opens today's sheet step as it is: a template with every episode, a format check and one upload. <span class="src s-doc">Live product</span></li>
+<li>Either way, they can move any break later, per episode. <span class="src s-doc">Live product</span></li>
+<li class="grp">How beehiiv places the breaks</li>
+<li>A pre-roll after the first 10 seconds, ideally after the intro. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a>, <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
+<li>Mid-rolls by length: none under 12 minutes, one for 12 to 30 minutes, two for longer episodes. <a href="https://help.prx.org/hc/en-us/articles/360025218174-Is-there-a-limit-to-the-number-of-ads-I-can-have-on-my-show">PRX</a>, <a href="https://learn.acast.com/en/articles/15068702-automatically-add-midroll-markers-to-your-episodes">Acast</a></li>
+<li>Each mid-roll goes at a natural pause: a silence, music, or a change of speaker, at the end of a sentence in beehiiv's transcript. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a>, <a href="https://learn.acast.com/en/articles/5342657-mid-roll-markers-are-you-setting-them-correctly">Acast</a></li>
+<li>At least 15 minutes between breaks. If no good pause fits, the episode gets fewer breaks, never a break mid-sentence. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></li>
+<li>A post-roll just before the end. <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
+<li class="grp">Plan</li>
+<li>Dynamic ads need Lite or above. On Free we still set the breaks and say ads play once they upgrade. <span class="src s-doc">beehiiv help</span></li>
+<li class="grp">Later, not in this version</li>
+<li>Breaks exactly where the old host had them. We tested comparing downloads on 7 shows: it found the breaks in 4 and failed when the host served the same ads every time. Each download also counts as a play on the old host. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></li>
+</ol>
+<p class="note-s">"Within 24 hours" is a promise with room to spare. Spotify says its own placement takes up to 3 minutes per hour of audio.</p>
 </div>
 </div>
 
