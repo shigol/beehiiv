@@ -95,7 +95,7 @@ Revised 4 December 2026. The board's opportunity 2 counts only the about 50 migr
 | Podcast signups | 900 | Case, table 2 |
 | Podcast movers | about 225 | Eugene, 4 December 2026: 25% of podcast signups are imports. Not in the case. beehiiv knows the real number from the onboarding answer "I have one" |
 | Publish today | about 45 (20%) | Assumption. The case caps it: only 95 podcasters a week publish at all (table 2), so at most 42% of 225 movers |
-| Stuck at the redirect | 45 to 110 | Eugene: 20 to 50% of movers |
+| Stuck at the redirect | 45 to 113 | Eugene: 20 to 50% of movers |
 | Get through with the fix, half of the stuck | 22 to 56 | Assumption |
 | Value | about $600 to $1,500 a month from each week's signups | $26.90 a month for each extra migrator publisher ([value per publisher](../value-per-publisher.md)) |
 | Migrator publishing | plus 1.5 to 3.8 points (of 1,500) | 22 to 56 divided by 1,500 |

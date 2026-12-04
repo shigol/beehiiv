@@ -144,7 +144,7 @@ Eugene asked for a new copy of the frame "Why migrators don't finish the move" t
 - Section 2 is now "Paid or not, the move is hard", because the podcast import and redirect work on the trial.
 - Section 1 adds a fifth wall: on Free, new episodes can be blocked past 5,000 downloads a month ([beehiiv help](https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719)).
 - Opportunity 2 says it counts payers only, so it is the smallest case.
-- A third row adds podcast movers: about 225 a week (Eugene, 4 December: 25% of the 900 podcast signups are imports, not from the case), 45 to 110 stuck at the redirect (Eugene's 20 to 50%), and opportunity 3, about $600 to $1,500 a month from each week's signups and 1.5 to 3.8 points if half of the stuck publish ([podcast redirect](experiments/podcast-redirect.md)).
+- A third row adds podcast movers: about 225 a week (Eugene, 4 December: 25% of the 900 podcast signups are imports, not from the case), 45 to 113 stuck at the redirect (Eugene's 20 to 50%), and opportunity 3, about $600 to $1,500 a month from each week's signups and 1.5 to 3.8 points if half of the stuck publish ([podcast redirect](experiments/podcast-redirect.md)).
 - The check line and the confidence questions now sit in the same frame, with a podcast question added. The three opportunities overlap and must not be added together.
 
 ## Bottom line
