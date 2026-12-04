@@ -8,6 +8,10 @@ This repo is Eugene's beehiiv knowledge base for the Growth PM case. It is the s
 3. Never re-read the whole repo for a question. `archive/` is raw material: open it only to verify an exact quote or number.
 4. Cite the file you answered from.
 
+## Designing beehiiv features and experiments
+
+For any beehiiv PRD, UI design, interactive prototype, component or interface-copy task, first read [the component library instructions](sites/beehiiv-component-library/CLAUDE.md). This applies even when the output lives under `case/experiments/`. Reuse the library’s components, content rules and dated evidence. GitHub is the canonical source; the hosted library is a preview. Keep observed product behavior, reconstructed styling and proposed changes distinct. The older report theme is not the current application design system.
+
 ## Writing
 1. Lead with specific, non-obvious findings: numbers, dates, quotes, sources. No truisms a seasoned growth PM already knows.
 2. Every claim has a grade (H/M/L, or A-D for conversion) and a source link.

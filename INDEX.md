@@ -92,6 +92,8 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 
 ## Component library
 
+- [Claude entry point](sites/beehiiv-component-library/CLAUDE.md): when to use the GitHub library and how to turn a PRD into a beehiiv-style prototype.
+
 - [Live component library](https://beehiiv-component-library.evgeny-shigol.chatgpt.site): owner-private web guide with 36 component families, 61 states, design and content guidance, source captures, a PRD template, and three interactive examples. Published 4 December 2026.
 - [Source and handoff](sites/beehiiv-component-library/README.md): implementation, validation, deployment location, fidelity limits, and next work.
 - [Visual review](archive/process/design-system-visual-review-20261204.md) and [support review](archive/process/design-system-support-review-20261204.md): dated evidence behind this first release. Exact product tokens and the original font family remain unverified.

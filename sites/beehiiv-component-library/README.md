@@ -1,6 +1,10 @@
 # Component library website
 
-Live: [beehiiv Component Library](https://beehiiv-component-library.evgeny-shigol.chatgpt.site).
+Canonical source: [shigol/beehiiv component library](https://github.com/shigol/beehiiv/tree/main/sites/beehiiv-component-library).
+
+**Claude: start with [CLAUDE.md](CLAUDE.md)** for when to use this library, the files to read, PRD-to-prototype steps, implementation contracts, evidence limits, and validation. The root repository instructions route design tasks here.
+
+Interactive preview: [beehiiv Component Library](https://beehiiv-component-library.evgeny-shigol.chatgpt.site).
 
 Eugene requested an accessible web library without Figma, with a working version within sixty minutes. Version 1 was published on 4 December 2026 at 13:29 Tbilisi time, about twenty-one minutes after the deadline was set. Access remains owner-only through ChatGPT sign-in.
 
@@ -8,7 +12,7 @@ Version 2 contains 36 component families with 61 declared preview states, visual
 
 ## Source and deployment
 
-This directory is the shared knowledge repository’s copy of the implementation. The deployment checkout is `/Users/evgenyshigol/Documents/ChatGPT/Beehiiv-sites/beehiiv-component-library`. It has its own Sites source repository. Keep the two copies synchronized when making changes. Never push the full beehiiv knowledge repository into the Sites source repository.
+This directory in GitHub is the canonical implementation and design context. Make library changes here first. The deployment checkout is `/Users/evgenyshigol/Documents/ChatGPT/Beehiiv-sites/beehiiv-component-library`. It has its own Sites source repository for publication. Treat it as a deployment copy. Compare it with GitHub and preserve any divergent work before synchronizing the reviewed library content. Never push the full beehiiv knowledge repository into the Sites source repository.
 
 The persistent Site identity is in [.openai/hosting.json](.openai/hosting.json). Reuse that ID. Do not create another Site for revisions. New versions must follow the Sites skill, including source synchronization, packaging, and the appropriate private publication tool. Never save source credentials to a file or commit them.
 
@@ -61,4 +65,4 @@ Review receipts: [visual](../../archive/process/design-system-visual-review-2026
 
 ## Bottom line
 
-The hosted second version includes 36 component families, 61 preview states, three interactive examples, visual and content guidance, a PRD template, and bounded evidence. It provides a practical starting point for experiment prototypes, while exact production tokens and broader product coverage remain open.
+The GitHub library includes Claude-specific reuse instructions. The hosted second version includes 36 component families, 61 preview states, three interactive examples, visual and content guidance, a PRD template, and bounded evidence. It provides a practical starting point for experiment prototypes, while exact production tokens and broader product coverage remain open.
