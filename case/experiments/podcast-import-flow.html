@@ -329,6 +329,10 @@ ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .q h3{font-size:16px;margin:0 0 8px;line-height:1.35}
 .q p{margin:0 0 8px;font-size:15px}
 .q .where{font-size:13px;color:var(--mute)}
+.why{margin:10px 0 0;padding-left:22px;max-width:72ch;font-size:16px;line-height:1.5}
+.why li{margin:0 0 8px;padding-left:4px}
+.why li::marker{color:var(--mute);font-size:14px}
+.why a{font-size:13px;color:var(--mute);margin-left:4px}
 .small{font-size:13.5px;color:var(--mute)}
 a{color:inherit;text-underline-offset:3px}
 @media(max-width:820px){.step{grid-template-columns:minmax(0,1fr)}.step>div:last-child{order:-1}.qa{grid-template-columns:minmax(0,1fr)}.step .m{max-width:420px}}
@@ -337,6 +341,18 @@ a{color:inherit;text-underline-offset:3px}
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear</h1>
 <p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show. 4 December 2026.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Why</h2>
+<ol class="why">
+<li>The goal: more new users publish their first post. Publishers convert to paid 8.4 times more often. <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">Case brief</a></li>
+<li>Our focus is people moving from another platform. Each extra one who publishes is worth about $26.90 a month. <a href="https://github.com/shigol/beehiiv/blob/main/case/value-per-publisher.md">Our estimate</a></li>
+<li>A podcaster can't publish a new episode on beehiiv until it finds the redirect. <a href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv</a></li>
+<li>Today the wizard says "You're all set", yet publishing stays locked, and there's no way to check the redirect. <a href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv</a></li>
+<li>The redirect happens on the old host, often next to cancelling. Buzzsprout's button reads "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan". <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout help</a></li>
+<li>So people stall out of fear of losing their listeners, not because of effort. Eugene's estimate: 20 to 50% of podcast movers get stuck here.</li>
+</ol>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -590,23 +606,10 @@ a{color:inherit;text-underline-offset:3px}
 </div></section>
 
 <section class="band"><div class="wrap">
-<h2>Open questions, answered</h2>
-<p class="sub">From beehiiv's help pages and a walk through the live wizard on a Free plan with no paid tier. Nothing was imported.</p>
-<div class="qa">
-<div class="q"><h3>Where does the ad-break upload appear?</h3><p>After the RSS check. Picking "I insert ads dynamically" adds a step, and the wizard says: "Next we'll check your feed, then help you bring over your ad breaks." In your own test run that step didn't appear before "Here's what's next", so it may depend on the RSS.</p><p class="where">In the new flow: an optional task after the redirect, in step 6. Confidence: medium. I couldn't open the step without checking a real RSS.</p></div>
-
-
-<div class="q"><h3>What does beehiiv do with the Feed block answer?</h3><p>No help page says. My guess: it points the block at the beehiiv show, because pages for an external RSS can't be customised and pages for a beehiiv show can.</p><p class="where">In the new flow: step 3, done for the person. Confidence: low, it's a guess.</p></div>
-</div>
-</div></section>
-
-<section class="band"><div class="wrap">
-<h2>Emails to support</h2>
-<p class="sub">Writing and designing these is out of scope for this version, because of time. The flow still needs all of them. "Promised on screen" means a screen already tells the person we'll email them.</p>
-<div class="etw"><table class="et"><thead><tr><th>#</th><th>Working subject</th><th>Step</th><th>Sent when</th><th>What it says</th><th>Status</th></tr></thead><tbody><tr><td class="n">1</td><td><b>"Your host let us in"</b></td><td>Step 1</td><td>An RSS that was blocked or not answering starts working.</td><td>The import can start now. One button back to it.</td><td><span class="st">Promised on screen</span></td></tr><tr><td class="n">2</td><td><b>"Your episodes are on beehiiv"</b></td><td>Step 4</td><td>The import finishes and the person had closed the window.</td><td>How many episodes came over. The show is still live on the old host. Next step: the redirect.</td><td><span class="st">Promised on screen</span></td></tr><tr><td class="n">3</td><td><b>"Your import stopped partway"</b></td><td>Step 4</td><td>The import stops before every episode came over.</td><td>How many came over. Nothing changed on the old host. One button to bring over the rest.</td><td><span class="st sg">Suggested</span></td></tr><tr><td class="n">4</td><td><b>"Redirect found"</b></td><td>Step 5</td><td>beehiiv finds the redirect, whether by its own check or "Check now".</td><td>Listeners now hear the show from beehiiv. Publishing is unlocked. Next: connect podcast apps.</td><td><span class="st">Promised on screen</span></td></tr><tr><td class="n">5</td><td><b>"We haven't seen your redirect yet"</b></td><td>Step 5</td><td>24 hours after the import with no redirect found.</td><td>What to check, the redirect steps again and a support link.</td><td><span class="st">Promised on screen</span></td></tr><tr><td class="n">6</td><td><b>"You can cancel your old host now"</b></td><td>Step 6</td><td>The safe-to-cancel date from the host's rule. On Buzzsprout, 3 weeks after the redirect.</td><td>The old host can be cancelled. Nothing else to do.</td><td><span class="st sg">Suggested</span></td></tr></tbody></table></div>
+<h2>Emails</h2>
+<p class="sub">Out of scope for this version, because of time.</p>
+<div class="etw"><table class="et"><thead><tr><th>#</th><th>Working subject</th><th>Step</th><th>Sent when</th><th>What it says</th></tr></thead><tbody><tr><td class="n">1</td><td><b>"Your host let us in"</b></td><td>1</td><td>An RSS that was blocked or not answering starts working.</td><td>The import can start now, with one button back to it.</td></tr><tr><td class="n">2</td><td><b>"Your episodes are on beehiiv"</b></td><td>4</td><td>The import finishes after they closed the window.</td><td>How many episodes came over. The show is still live on the old host. Next step: the redirect.</td></tr><tr><td class="n">3</td><td><b>"Your import stopped partway"</b></td><td>4</td><td>The import stops before every episode came over.</td><td>How many came over. Nothing changed on the old host. One button to bring over the rest.</td></tr><tr><td class="n">4</td><td><b>"Redirect found"</b></td><td>5</td><td>beehiiv finds the redirect.</td><td>Listeners now hear the show from beehiiv. Publishing is unlocked.</td></tr><tr><td class="n">5</td><td><b>"We haven't seen your redirect yet"</b></td><td>5</td><td>24 hours after the import, with no redirect found.</td><td>What to check, the redirect steps again and a support link.</td></tr></tbody></table></div>
 </div></section>
 <section class="band"><div class="wrap">
-<h2>Bottom line</h2>
-<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. After the import, a progress bar leads to the show's page with one next step: the redirect, with a "Check now" button and a check every minute. After the redirect, everything stays as today. Six emails the flow needs are listed in a table, out of scope for this version: four the screens promise, two we suggest.</p>
 <p class="small" style="max-width:68ch">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">importing a podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/44480287118103-podcast-monetization-on-beehiiv-overview">podcast monetization</a>, <a href="https://www.beehiiv.com/support/article/44993555085719-understanding-usage-based-billing-for-podcast-downloads">download billing</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">moving away from beehiiv</a>, <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout redirect</a>. Screens: Eugene's Miro frame "Podcast Redirect" and a walk through the wizard on 4 December 2026. The show in the mock-ups is made up.</p>
 </div></section>
