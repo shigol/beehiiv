@@ -284,6 +284,9 @@ ol.sr small{display:block;font-size:12px;color:var(--mute);margin-top:1px;overfl
 ol.sr.one{background:var(--sheet);margin:0}
 ol.sr.one>li:before{content:var(--n)}
 ol.sr.w{background:var(--waitbg);border-color:transparent}ol.sr.w b{color:var(--wait)}
+ol.sr.q b{color:var(--ink)}
+.tl.nx b{text-transform:none;letter-spacing:0;font-size:13px}
+.tl.nx li.cur:before{background:var(--sheet);border-color:var(--wait)}
 ol.sr.ok{background:var(--okbg);border-color:transparent}ol.sr.ok b{color:var(--ok)}
 ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .sa.off{opacity:.45}
@@ -538,14 +541,11 @@ a{color:inherit;text-underline-offset:3px}
 <div class="cs">
 <div class="cs-i"><span class="cs-l">1. Before they check</span><ol class="sr one " style="--n:'4.'"><li><div><b>Check the redirect now</b><small><span class="pulse"></span>We also check every minute. You can close this page.</small></div><span class="sa pri">Check now</span></li></ol></div>
 <div class="cs-i"><span class="cs-l">2. Right after the click, a few seconds</span><ol class="sr one " style="--n:'4.'"><li><div><b><span class="spin"></span>Checking Buzzsprout…</b><small>We open your Buzzsprout RSS and look for the redirect to beehiiv.</small></div><span class="sa pri off">Checking…</span></li></ol></div>
-<div class="cs-i"><span class="cs-l">3. Not found yet</span><ol class="sr one w" style="--n:'4.'"><li><div><b>Not found yet</b><small>Buzzsprout still plays your show. It usually shows up within an hour.</small></div><span class="sa">Check again</span></li></ol>
-<div class="cs-more"><b>What happens next</b>
-<ol class="tl">
-<li class="cur"><b>Now</b>You've set the redirect on Buzzsprout.</li>
-<li><b>Usually within an hour</b>beehiiv sees it. We email you and unlock publishing.</li>
-<li class="wt"><b>No luck after 24 hours</b>We email you what to check.</li>
-<li><b>Once beehiiv sees the redirect</b>Apple, Spotify and other apps start following it by themselves.</li>
-</ol><small>Didn't press Buzzsprout's redirect button yet? <u>Open the guide</u></small></div></div>
+<div class="cs-i"><span class="cs-l">3. Not found yet</span><ol class="sr one q" style="--n:'4.'"><li><div><b>Not there yet. That's normal.</b><small>Your show still plays from Buzzsprout. Nothing is broken.</small></div><span class="sa">Check again</span></li></ol>
+<div class="cs-more"><ol class="tl nx">
+<li class="cur"><b>Usually within an hour</b>We find the redirect, email you and unlock publishing. Podcast apps then follow it by themselves.</li>
+<li><b>Still nothing after 24 hours</b>We email you what to check.</li>
+</ol><small>You can close this page. Didn't confirm the redirect on Buzzsprout yet? <u>Open the guide</u></small></div></div>
 <div class="cs-i"><span class="cs-l">4. Found</span><ol class="sr one ok" style="--n:'4.'"><li><div><b>✓ Redirect found</b><small>Your listeners now hear the show from beehiiv. We email you too.</small></div></li></ol>
 <p class="cs-n">The whole page then changes, as shown in step 6: "New episode" unlocks, the count moves to "2 of 3 done", and the podcast apps open.</p></div>
 </div></div>
@@ -569,7 +569,8 @@ a{color:inherit;text-underline-offset:3px}
 <li>The check opens the old RSS and looks for the redirect to beehiiv.</li>
 <li>Before: one line says we check every minute anyway.</li>
 <li>Checking: a spinner and "Checking Buzzsprout…" for a few seconds. The button greys out, so nobody clicks twice.</li>
-<li>Not found yet: the row turns amber, not red. It says the show still plays on Buzzsprout and the redirect usually shows up within an hour. Under it, "What happens next" and a link back to the guide.</li>
+<li>Not found yet: the row stays neutral, not amber or red, because waiting is normal. It says "Not there yet. That's normal." and that the show still plays from Buzzsprout.</li>
+<li>Under it, two lines on what happens next (usually within an hour, and what we do after 24 hours), "You can close this page" and a link back to the guide.</li>
 <li>Found: the row turns green, "Redirect found". We send an email and unlock publishing. The page changes into step 6.</li>
 <li class="grp">What comes next</li>
 <li>"Connect your podcast apps" shows under the redirect, with every app greyed out and one lock line: "Opens after the redirect".</li>
@@ -579,7 +580,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>The way back to the old host, where the host documents one, as Podbean and RSS.com do.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
-<ol class="req err" style="--s:'5.';counter-reset:r 19">
+<ol class="req err" style="--s:'5.';counter-reset:r 20">
 <li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
 <li><b>The old host is Libsyn</b><span class="src s-oth">Other hosts</span><q>Apple Podcasts may not follow Libsyn's redirect. Also change the RSS in Apple Podcasts Connect.</q></li>
 <li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
