@@ -53,3 +53,24 @@ Final source snapshot:
 README, agent instructions, implementation guide and hosted handoff source were updated to describe automatic search after three characters, the explicit inline-workspace override, preserved list/Resume state, meaningful manual-check feedback, genuine bundled destination assets, and the superseded version-1 approvals. All linked local Markdown destinations were checked. All six platform-asset hashes match the existing provenance receipt; asset sourcing/visual inspection remain attributed to that receipt's author. No new deployment or browser-pass claim is made by these documentation edits.
 
 **PM/source disposition: approve the embedded prototype within its documented scope.** This is a new source-level decision, not a reused version-1 gate. Browser QA must still verify the actual focus, navigation, mobile-menu, shortcut, zero-eligible recovery and check-feedback interactions on the served current build. The single embedded screenshot inspected here establishes presentation only. A later runtime change requires the relevant changed-path recheck.
+
+
+## User-added deletion and motion: final source addendum
+
+Reviewed 4 December 2026. The user's later request adds local deletion/restart and purposeful motion beyond the original PRD. This addendum extends the embedded-workspace gate; it does not imply production deletion or a full new audit of unchanged branches.
+
+**Source disposition: approved within the documented local prototype scope. No actionable PM finding remains in these changed paths.** Completed shows expose Delete podcast; running/interrupted imports expose Discard import on the parent list. Both name the show, explain the local effect, require a destructive confirmation, and initially focus Keep podcast / Keep importing. Cancel preserves the migration. The earlier changing-count confirmation issue is repaired: stable wording remains accurate while background import ticks continue.
+
+`DELETE_PODCAST` accepts only an import/show with a selected record and batch. It clears local setup through RESET, preserves the account plan, and advances request, redirect-check and session generations. Browser reset clears its pending timer, stale toasts and view state and focuses an empty search. New imports receive a new batch. This is a local reset, not a specification for safe production deletion after an RSS redirect; the implementation guide identifies that separate integration requirement.
+
+Motion is limited to selection, phase entry, progress, auxiliary dialogs, mobile navigation and verified success. The source guards added movement for keyboard input and reduced-motion preference. State updates and focus do not depend on animation completion; pending feedback remains separate from a verified result. Narrow Sync labels retain their full accessible action names.
+
+The independent QA agent's [current receipt](qa-v2.md) reports 33 model tests passing, completed-show cancel/confirm followed by a fresh 48-episode import, interrupted 214-episode cancel/discard, and reduced-motion/keyboard checks. Plan preservation and stale callback rejection are model evidence; browser deletion used the Free fixture. This reviewer inspected source and that receipt, not the live browser. The receipt also records the rejected mixed-version tab and successful coherent-build retest; deployment still needs its own smoke test.
+
+Reviewed source SHA-256:
+
+- `dist/app.js`: `cbd5c7abced547b6a257d0603b2e1b4e2fc8c02358ebf980ff673d684d1b570d`
+- `dist/model.js`: `1e785814dca49820eeac2621e493b7fc5f5a76f2c2cea9ddfc356ffe8dd8560e`
+- `dist/prototype.css`: `a10f33318674a4a4e1de22d7689d8ac28ad9ab97cc29aad39391093e0a33904c`
+
+README, local CLAUDE instructions, implementation guide and hosted handoff source now describe deletion/restart and motion, including local-only effects, the preserved plan, stale-operation invalidation and production requirements. The implementation guide records the current animation durations as implementation facts, not usability evidence or a designer's endorsement. No hosted-release claim is made by these documentation changes.

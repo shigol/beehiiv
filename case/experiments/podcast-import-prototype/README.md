@@ -2,7 +2,7 @@
 
 [Prototype site](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site) · [Hosted developer overview](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site/handoff.html) · [Review records](qa/)
 
-The current source embeds import inside the workspace menu, header and footer, following the user's explicit revision to the PRD's modal presentation. Older modal screenshots and version-1 approvals are historical evidence. A source change or approval does not establish that the hosted site has been updated; use the current deployment and QA receipts to identify the served build.
+The current source embeds import inside the workspace menu, header and footer, following the user's explicit revision to the PRD's modal presentation. Older modal screenshots and version-1 approvals are historical evidence. Revision 2 is published. See the [deployment receipt](docs/DEPLOYMENT.md) and [current QA receipt](qa/qa-v2.md) for the exact served build and verification limits.
 
 A functional local simulation of the proposed beehiiv podcast import: find a show, confirm its content, copy eligible episodes, recover an interrupted copy, then verify an RSS redirect. Copying episodes and moving listeners are separate steps. Publishing stays locked until redirect verification succeeds.
 

@@ -43,6 +43,8 @@ The user requested movement that helps explain interaction. The local `move()` h
 
 State, guards, labels and focus update immediately; no business event waits for animation completion. A spinner is pending feedback, not evidence of success. These durations describe this source, not measured usability gains or an external designer's endorsement. The browser QA receipt must establish actual keyboard/reduced-motion behavior and current layout; model tests cannot do so.
 
+### Automatic search
+
 Search begins automatically after at least three trimmed Unicode code points and a 250 ms pause. Names match the fictional titles by case-insensitive substring; HTTP(S) strings resolve a demo feed. Search/resolve callbacks retain request tokens, editing clears previous selection, and composition pauses scheduled lookup work until committed input is available. There is no visible Find button; explicit result selection and This is my show remain required. This is not real directory search, URL validation, RSS parsing or audio analysis. Some scenarios deliberately keep a host/feed fault active across retries until **Simulate blocker resolved** is used. This models an external repair, not an additional customer-facing step.
 
 ## Errors and recovery
