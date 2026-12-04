@@ -167,6 +167,17 @@ ol.hs li{margin-bottom:4px}
 .what svg{flex:none;color:var(--ok);margin-top:2px}
 .what.no svg{color:var(--wait)}
 .lk{font-size:13px;color:var(--mute);text-decoration:underline;margin-bottom:6px}
+.cp{display:flex;align-items:center;gap:6px;margin:14px 0 8px}
+.cp-box{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;background:var(--card)}
+.cp-box.live{border-color:var(--ok);background:var(--okbg)}
+.cp-box small{display:block;font-size:11.5px;color:var(--mute)}
+.cp-box b{display:block;font-size:15px;margin:2px 0}
+.cp-box em{font-style:normal;font-size:12px;font-weight:600;color:var(--mute)}
+.cp-box.live em{color:var(--ok)}
+.cp-arrow{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute)}
+.cp-say{font-size:14.5px;font-weight:600;text-align:center;line-height:1.4;margin:6px 0 2px}
+.det{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--mute);margin-top:12px;padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.det u{color:var(--ink)}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
 .kv p:first-child{border-top:0}
@@ -300,41 +311,41 @@ a{color:inherit;text-underline-offset:3px}
 <div class="m">
 <div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Ready to import your show</div>
-<div class="kv">
-<p><span>Show</span><b>The Weekly Build</b></p>
-<p><span>Current host</span><b>Buzzsprout</b></p>
-<p><span>Episodes</span><b>312</b></p>
-<p><span>Format</span><b>Audio and video</b></p>
-<p><span>Paying subscribers only</span><b>No</b></p>
-<p><span>Ads</span><b>Dynamic</b></p>
-<p><span>Podcast Feed block</span><b>Switches to this show</b></p>
+<div class="cp">
+<div class="cp-box live"><small>Listeners hear it from</small><b>Buzzsprout</b><em>Stays live</em></div>
+<div class="cp-arrow">copy<svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h22M18 1l5 5-5 5"/></svg></div>
+<div class="cp-box"><small>A copy on</small><b>beehiiv</b><em>Ready to check</em></div>
 </div>
+<p class="cp-say">Your show keeps playing from Buzzsprout. Nothing changes in podcast apps until you redirect.</p>
+<div class="what"><b>Comes over</b>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>312 episodes as audio, with their episode IDs</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your website's podcast block switches to this show</p></div>
+<div class="what no"><b>Stays on Buzzsprout</b>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4"/><path d="M12 15.5v.5"/></svg>Your stats and download history</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4"/><path d="M12 15.5v.5"/></svg>Your ad campaigns</p></div>
 <div class="note n-wait"><b>Video hosting is coming soon.</b> We'll copy your audio. Keep managing video where it is now.</div>
-<div class="what"><b>When you import</b>
-<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your 312 episodes come over as audio, with their episode IDs</p>
-<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your website's podcast block switches to this show</p>
-<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your show keeps playing on Buzzsprout</p></div>
+<div class="det"><span>The Weekly Build · 312 episodes · Dynamic ads</span><u>Details</u></div>
 <div class="fine">By importing, you confirm that you own or have a license to this content.</div>
 <div class="foot"><span class="bk">Back</span><span class="b">Import my 312 episodes</span></div>
 </div>
 <div>
 <div class="n">Step 3</div>
-<h3>One summary before the import</h3>
+<h3>Make it clear it's a copy</h3>
 <ol class="req" style="--s:'3.'">
-<li class="grp">What the summary shows</li><li>Before anything is imported, one screen sums up the show and the answers.</li>
-<li>It keeps today's summary table: label on the left, value on the right.</li>
-<li>Host, episodes and format come from the RSS, so they're exact: "312", not "250+".</li>
-<li>Paying subscribers and ads come from step 2.</li>
-<li>The Podcast Feed block row shows only if beehiiv's website has one.</li>
-<li class="grp">Messages</li><li>If the show has video, the video warning shows above the list: "Video hosting is coming soon." We copy the audio only. <span class="src s-live">Live wizard</span></li>
-<li>A short "When you import" list says only good news: all episodes and their IDs come over, the website block switches, and the show keeps playing on the old host. <span class="src s-doc">beehiiv help</span></li>
-<li>What doesn't come over is shown after the import, on the step 4 checklist.</li>
-<li>In small text: "By importing, you confirm that you own or have a license to this content." Today's wizard shows it too. <span class="src s-live">Live wizard</span></li>
-<li class="grp">Buttons</li><li>Back returns to step 2 with the answers kept.</li>
+<li class="grp">It's a copy</li><li>The screen's main message: the import is a copy, and the old host keeps serving the show.</li>
+<li>A picture shows both hosts: the old host "Stays live", beehiiv holds "A copy".</li>
+<li>One line under it says it in words: nothing changes in podcast apps until they redirect.</li>
+<li class="grp">What comes over, what stays</li><li>"Comes over": all episodes with their IDs, and the website's podcast block. <span class="src s-doc">beehiiv help</span></li>
+<li>"Stays on the old host": stats and download history, and ad campaigns. <span class="src s-doc">beehiiv help</span></li>
+<li>Saying it before the import means no surprise after it.</li>
+<li>If the show has video, the video warning shows here: "Video hosting is coming soon." We import the audio only. <span class="src s-live">Live wizard</span></li>
+<li class="grp">Show details, kept small</li><li>The show and the answers shrink to one line, with a "Details" link that opens today's summary table.</li>
+<li>Details matter less here than what happens to the show.</li>
+<li class="grp">Buttons</li><li>In small text: "By importing, you confirm that you own or have a license to this content." <span class="src s-live">Live wizard</span></li>
+<li>Back returns to step 2 with the answers kept.</li>
 <li>One main button: "Import my 312 episodes", with the real number.</li>
-<li>The list above it says the show keeps playing on the old host, so "import" doesn't read like a move.</li>
 </ol>
-<div class="ans"><b>Kept from today's design.</b> The summary table, the ownership line, Back, and one dark main button. They're clear, and existing users already know them.</div>
+<div class="ans"><b>Kept from today's design.</b> The summary table, now behind "Details", the ownership line, Back, and one dark main button.</div>
 <div class="ans"><b>Feed block, handled here.</b> beehiiv finds the block on its own site and points it at the new show. What it does today is undocumented, so this is our proposal.</div>
 </div>
 </div>
