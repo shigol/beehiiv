@@ -543,7 +543,8 @@ a{color:inherit;text-underline-offset:3px}
 <li class="grp">Setting the redirect</li>
 <li>We link to the host's Redirect tab and its own guide rather than copy their steps, so it stays correct when their screens change. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout help</a></li>
 <li class="grp">Checking the redirect</li>
-<li>beehiiv checks the old RSS every minute for a redirect to beehiiv. "Check now" runs the same check at once, so it's optional.</li>
+<li>beehiiv checks the old RSS for the redirect on its own every minute, whether or not they click anything. Today it already detects the redirect by itself. <span class="src s-live">Live product</span></li>
+<li>"Check now" is for people who want to know where they stand right away. It runs the same check at once.</li>
 <li>In the first hour, "not found" is normal, so it isn't shown as an error.</li>
 <li>When the redirect is found, we email them and unlock publishing and the podcast apps.</li>
 <li>After 24 hours with no redirect, we email them what to check.</li>
@@ -554,7 +555,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>The way back to the old host, where the host documents one, as Podbean and RSS.com do.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
-<ol class="req err" style="--s:'5.';counter-reset:r 10">
+<ol class="req err" style="--s:'5.';counter-reset:r 11">
 <li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
 <li><b>The old host is Libsyn</b><span class="src s-oth">Other hosts</span><q>Apple Podcasts may not follow Libsyn's redirect. Also change the RSS in Apple Podcasts Connect.</q></li>
 <li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
