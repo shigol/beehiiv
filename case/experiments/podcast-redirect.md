@@ -4,6 +4,8 @@ Rewritten 3 December 2026. The first version described product screens I had not
 
 **Not verified:** the beehiiv app itself. I'm not signed in, so I can't see what the Podcasts dashboard shows when an import finishes. Anything below about that screen is marked "not verified".
 
+**Update, 4 December 2026.** Eugene's live screenshots show more than the help page: a premium question, and "New episode" and Distribution locked until beehiiv finds the redirect. The new flow is designed in [podcast-import-flow.html](podcast-import-flow.html) ([live page](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY)), with the screens in the [archive](../../archive/raw/product/podcast-import-wizard-20261204/README.md).
+
 ## What a podcast mover does today
 
 | Step | Where | What happens | Source |

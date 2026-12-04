@@ -1,0 +1,227 @@
+<title>Podcast import flow</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a design doc read by a PM and a panel
+   IDEA the wizard's own step dots: today's long rail against the new short one
+   PICTURE two rails of screens, today 8 screens then a locked show, new 2 screens then a live checklist
+   COLOUR white ground, ink, green for done and safe, amber for waiting; no red anywhere (Eugene: red is scary)
+   TYPE Geist for both
+   LAYOUT title and the three wins across the top, the two rails full width beneath; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121413);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5d635e,#a3aaa4);--line:light-dark(#e3e6e3,#2b302c);--card:light-dark(#f5f7f5,#1b1f1c);--ok:light-dark(#0f7a4a,#4fd18f);--okbg:light-dark(#e5f4ec,#173226);--wait:light-dark(#a35a00,#ffb44d);--waitbg:light-dark(#fff3df,#3a2a12);--lock:light-dark(#8a918b,#6c736d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 10px;max-width:70ch}
+a{color:inherit;text-underline-offset:2px}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.win{border-top:3px solid var(--ink);padding-top:8px;font-weight:500}
+.win span{display:block;color:var(--mute);font-weight:400;font-size:14px}
+.rail{margin-top:26px}
+.rail h3{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.rail h3 small{color:var(--mute);font-weight:400;font-size:14px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;line-height:1.3;width:118px;min-height:62px}
+.s b{display:block;font-size:12px;color:var(--mute);font-weight:500}
+.s.gone{text-decoration:line-through;color:var(--mute)}
+.s.lock{border-style:dashed;color:var(--lock)}
+.s.ok{background:var(--okbg);border-color:transparent;color:var(--ok)}
+.s.wait{background:var(--waitbg);border-color:transparent;color:var(--wait)}
+.s.wide{width:200px}
+.note{font-size:14px;color:var(--mute);margin-top:6px}
+.hr{border-top:1px solid var(--line)}
+ol.pain{padding-left:20px;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+ol.pain li{padding-left:4px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.step:first-of-type{border-top:0}
+.k{font-size:13px;color:var(--mute);font-weight:500;margin-bottom:2px}
+.why{border-left:3px solid var(--ok);padding-left:12px}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;background:var(--card);border:1px solid var(--line);margin:2px 4px 2px 0}
+.tag.g{background:var(--waitbg);border-color:transparent;color:var(--wait)}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;margin-top:8px}
+.mock .row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}
+.mock .row:last-child{border-bottom:0}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:500;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute)}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:4px}
+@media(max-width:760px){.wins,ol.pain,.step{grid-template-columns:minmax(0,1fr)}.s{width:calc(50% - 4px)}.s.wide{width:100%}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band"><div class="wrap">
+<h1>Podcast import, without the fear</h1>
+<p class="lead">Version 1, 4 December 2026. The goal: more people who start a podcast import finish it, and nobody feels they might lose their show along the way. Everything below is checked against beehiiv's help pages or the live screens on Eugene's Miro frame "Podcast Redirect". Guesses are marked as guesses.</p>
+<div class="wins">
+<div class="win">Fewer steps<span>7 screens before the import today. 2 in the new flow.</span></div>
+<div class="win">Always clear what happens next<span>One checklist from import to first episode.</span></div>
+<div class="win">No "wait, what's going on?"<span>Every lock says why, and how it opens.</span></div>
+</div>
+
+<div class="rail">
+<h3>Today <small>8 wizard screens, then a show where "New episode" is locked</small></h3>
+<div class="steps">
+<div class="s"><b>1</b>Which host?</div>
+<div class="s"><b>2</b>How many episodes?</div>
+<div class="s"><b>3</b>Audio or video?</div>
+<div class="s"><b>4</b>Is it premium?</div>
+<div class="s"><b>5</b>Do you run ads?</div>
+<div class="s"><b>6</b>Do you use the Feed block?</div>
+<div class="s"><b>7</b>Summary, then paste RSS</div>
+<div class="s"><b>8</b>"You're all set"</div>
+<div class="s lock wide"><b>Show page</b>New episode and Distribution locked until the redirect is found</div>
+</div>
+</div>
+<div class="rail">
+<h3>New <small>2 screens, then one checklist that ends when the first episode can go out</small></h3>
+<div class="steps">
+<div class="s wide"><b>1</b>Find your show: name, link or RSS</div>
+<div class="s wide"><b>2</b>Confirm what we found, plus 1 or 2 questions</div>
+<div class="s ok"><b>Done</b>Episodes imported</div>
+<div class="s wait"><b>Now</b>Redirect, with a "Check now" button</div>
+<div class="s ok"><b>Then</b>Publish and distribute, unlocked</div>
+</div>
+<p class="note">Screens 1 to 3 and 6 of today's flow go away because beehiiv can read or check the answers itself. Screen 5 is already skipped when the show is premium.</p>
+</div>
+</div></section>
+
+<section class="band hr"><div class="wrap">
+<h2>Where people think "wait, what's going on?" today</h2>
+<ol class="pain">
+<li><b>The wizard says "You're all set to create and publish all future episodes in beehiiv."</b> The next screen has "New episode" greyed out, and Distribution says you can publish "when your redirect is in place". The promise and the lock contradict each other.</li>
+<li><b>"Set up your redirect" is the only step in pink-red</b> on the "Here's what's next" screen. It reads as an error, at the one step that happens outside beehiiv.</li>
+<li><b>After setting the redirect at the old host, nothing tells you it worked.</b> There's no way to ask beehiiv to check. You wait without knowing if you did it right.</li>
+<li><b>Video only warns while you tick it.</b> "Video hosting is coming soon" shows on the format screen. The summary then says "Audio, Video" with no reminder that video won't move.</li>
+<li><b>Questions don't say what the answer changes.</b> "Is the podcast premium?" gives no reason. The reason, from the help pages, is that premium feeds can't run beehiiv ads, so the ad questions are skipped.</li>
+<li><b>beehiiv asks about its own website.</b> "Do you use the Podcast Feed block?" even offers "I don't know". beehiiv can look at the person's site and see.</li>
+</ol>
+<p class="note">Source: Eugene's live screenshots from 4 December 2026, on the Miro frame. The importing doc (updated 4 November) still lists five questions and leaves out the premium one.</p>
+</div></section>
+
+<section class="band hr"><div class="wrap">
+<h2>The new flow, step by step</h2>
+
+<div class="step">
+<div>
+<div class="k">Step 1</div>
+<h3>Find your show</h3>
+<p>One field: "Search your podcast name, or paste a link or RSS feed address."</p>
+<div class="mock"><div class="row"><span>The Weekly Build</span><span>Buzzsprout</span></div><div class="row"><span>The Weekly Builder</span><span>Libsyn</span></div><span class="btn">This is my show</span></div>
+<p class="note">If they paste a Spotify or YouTube page, which don't contain the feed, we say exactly where their host lists the RSS address.</p>
+</div>
+<div class="why">
+<p><b>Why.</b> The show's RSS feed already holds the host, the number of episodes, and whether episodes are audio or video. That's why we can drop three of today's questions. beehiiv's Feed block can already search podcasts by name, so the search exists.</p>
+<p><b>Edge case caught here:</b> if the feed is already on beehiiv, stop and explain. The help page warns that importing a beehiiv show into a second publication duplicates episodes and breaks the feed.</p>
+<span class="tag">Confidence: high</span><span class="tag g">Guess: host is not always readable for "Other" hosts</span>
+</div>
+</div>
+
+<div class="step">
+<div>
+<div class="k">Step 2</div>
+<h3>Confirm what we found, answer only what the feed can't tell us</h3>
+<div class="mock">
+<div class="row"><span>Episodes</span><span>312</span></div>
+<div class="row"><span>Format</span><span>Audio</span></div>
+<div class="row"><span>Website</span><span>Your Feed block will switch to this show</span></div>
+<div class="row"><span>Are any episodes for paid subscribers only?</span><span>Yes / No</span></div>
+<div class="row"><span>If no: do you run ads?</span><span>Baked in / Dynamic / None</span></div>
+</div>
+<p class="note">Each answer has one line on what it changes. Video shows the "audio moves now, video later" note right here, before the button.</p>
+</div>
+<div class="why">
+<p><b>Why these two questions stay.</b> Whether a show is premium, and whether ads are baked into the audio, can't be read from a public feed. Premium decides whether ads are possible at all.</p>
+<p><b>Why the Feed block question goes.</b> beehiiv can check its own site for a Feed block pointing at this RSS address. What beehiiv does with the answer today isn't documented. <span class="tag g">Guess: it repoints the block after the move</span></p>
+<p><b>A "what stays safe" box before the button.</b> Your old show is untouched until you redirect. Episode IDs are kept, so apps won't re-download. Download history doesn't move, so export it first. Ads from the old host stop, and campaigns must be rebuilt. All from beehiiv's help pages.</p>
+<span class="tag">Confidence: high for the facts</span>
+</div>
+</div>
+
+<div class="step">
+<div>
+<div class="k">Step 3</div>
+<h3>One checklist instead of "You're all set"</h3>
+<div class="mock">
+<div class="row"><span>✓ Feed checked</span><span>Done</span></div>
+<div class="row"><span>✓ 312 episodes imported</span><span>Done</span></div>
+<div class="row"><span>Redirect from Buzzsprout</span><span>Now</span></div>
+<div class="row"><span>Publish your next episode</span><span>Opens after the redirect</span></div>
+</div>
+</div>
+<div class="why">
+<p><b>Why.</b> Eugene's note: show what's done, what's now and what's still blocked, and drop the red. The locked screens (New episode, Distribution) stay locked, but show the distribution apps greyed out with the reason, so people see what they're about to get.</p>
+<span class="tag">Source: Eugene's Miro notes</span>
+</div>
+</div>
+
+<div class="step">
+<div>
+<div class="k">Step 4</div>
+<h3>The redirect card, for their host</h3>
+<ul>
+<li>Where the redirect setting is, with the beehiiv feed address to copy.</li>
+<li>What that host also does when you redirect. Buzzsprout's button also downgrades you to its free plan. Captivate puts it inside "Cancel Show".</li>
+<li>The way back. beehiiv can redirect back to the old host, and Podbean and RSS.com document removing a redirect.</li>
+<li>A <b>Check now</b> button. beehiiv also checks every 60 seconds while the page is open and sends an email when the redirect is found.</li>
+<li>If nothing is found after 24 hours, an email with the same host steps and a support link.</li>
+</ul>
+<span class="btn">Check now</span> <span class="btn ghost">Do it for me (later, not v1)</span>
+</div>
+<div class="why">
+<p><b>Why.</b> This is the only step outside beehiiv, and the one where people fear losing their listeners. The card answers the fear before it comes up. The check removes the blind wait. beehiiv must already detect the redirect, since it unlocks the show when it's found.</p>
+<p><b>To add:</b> 5 of the 20 hosts in the wizard have no redirect guide in the help page (ART19, Castos, Omny Studio, Podigee, Podspace).</p>
+<p><b>The 24-hour nudge should depend on the host.</b> Spotify for Creators says the switch can take up to 7 days.</p>
+<span class="tag">Confidence: high for host facts</span><span class="tag g">Guess: that fear is why people stall</span>
+</div>
+</div>
+
+<div class="step">
+<div>
+<div class="k">Step 5</div>
+<h3>Redirect found: everything unlocks</h3>
+<p>"New episode" and Distribution open, and the Distribution step stays as it is today. The card says when it's safe to cancel the old host, by that host's own rule.</p>
+</div>
+<div class="why">
+<p><b>Why.</b> Cancelling too early is the second irreversible moment. The rules differ a lot: at least a week on Spotify for Creators, three weeks on Buzzsprout, about 30 days on RedCircle, and 45 to 90 days on RSS.com, where redirects stop after you cancel.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band hr"><div class="wrap">
+<h2>More ideas to discuss</h2>
+<div class="scroll"><table>
+<tr><th>Idea</th><th>Why</th></tr>
+<tr><td>Show plan limits before the import, not after</td><td>The Free plan allows 1 show and 5,000 downloads a month. Premium shows and ads need a paid plan. A big show finding this out after importing is a nasty surprise.</td></tr>
+<tr><td>Ask for the ad-break file after the import, as an optional task</td><td>The ads doc says the timestamps file is uploaded "during the import", one row per episode. It's a hard task that shouldn't block the move.</td></tr>
+<tr><td>Remind people to re-enable analytics prefixes</td><td>The prefixes doc says imported shows must turn them on again. People lose tracking without knowing.</td></tr>
+<tr><td>Agent sets the redirect for them (not v1)</td><td>They give access and approve at the host. Eugene wants the button in the design, marked as later.</td></tr>
+</table></div>
+</div></section>
+
+<section class="band hr"><div class="wrap">
+<h2>Open questions</h2>
+<ul>
+<li>Where exactly does the ad-break file upload appear today? No help page says which step.</li>
+<li>What does beehiiv do with the Feed block answer?</li>
+<li>What happens when an imported show on the Free plan passes 5,000 downloads in a month?</li>
+<li>What happens if someone answers "premium" without a paid plan or a paid tier?</li>
+</ul>
+<p class="note">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">Importing your podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">Moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/39459323549591-creating-a-podcast-on-beehiiv">Creating a podcast</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">Premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/41724902743063-using-third-party-podcast-analytics-prefixes">Analytics prefixes</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">Moving away from beehiiv</a>. Host rules: <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout</a>, <a href="https://help.captivate.fm/en/articles/3385348-how-do-i-cancel-a-podcast">Captivate</a>, <a href="https://support.spotify.com/us/creators/article/switching-away-from-spotify-for-creators-with-a-301-redirect/">Spotify for Creators</a>, <a href="https://support.redcircle.com/redirecting-your-podcast-away-from-redcircle">RedCircle</a>, <a href="https://help.rss.com/en/support/solutions/articles/44001245023">RSS.com</a>, <a href="https://help.podbean.com/support/solutions/articles/25000013419-setting-a-301-feed-redirect">Podbean</a>.</p>
+</div></section>
+
+<section class="band hr"><div class="wrap">
+<h2>Bottom line</h2>
+<p>Today a podcast mover answers 7 screens before the import, is told "You're all set", and then finds "New episode" locked until a redirect they can't check. The new flow reads the host, episode count and format from the RSS feed and checks the Feed block itself, so only 1 or 2 questions remain. After the import, one checklist with no red leads to a host-specific redirect card with a "Check now" button, and unlocks publishing when the redirect is found.</p>
+</div></section>
