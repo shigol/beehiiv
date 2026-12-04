@@ -25,10 +25,13 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:22px}
 .num b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}
 .num span{color:var(--mute);font-size:14px}
-.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.shot{flex:0 0 260px;scroll-snap-align:start}
-.shot .img{height:220px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;align-items:flex-start;justify-content:center}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.strip{display:flex;align-items:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shot{flex:0 0 300px;scroll-snap-align:start}
+.shot .img{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.cap{margin-top:8px;font-size:14px;line-height:1.4}
+.cap div{margin-top:6px}
+.cap b{display:block;font-size:12px;color:var(--mute);font-weight:600}
 .shot p{margin:8px 0 0;font-size:14px;line-height:1.4}
 .badge{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;margin-top:10px}
 .b-ok{background:var(--okbg);color:var(--ok)}
@@ -104,17 +107,17 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Today, screen by screen</h2>
-<p class="sub">The live wizard on 4 December 2026. Scroll sideways.</p>
+<p class="sub">Each of today's screens, with what's wrong today and what the new flow does instead. Scroll sideways.</p>
 <div class="strip">
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/01_host.jpg" alt="Host question"></div><span class="badge b-ok">Read from the feed</span><p>Which host? The feed address shows it.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/02_episodes.jpg" alt="Episode count question"></div><span class="badge b-ok">Read from the feed</span><p>How many episodes? We can count them.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/03b_format_video_warning.jpg" alt="Format question with video warning"></div><span class="badge b-ok">Read from the feed</span><p>Audio or video? Each file's type is in the feed. The video warning disappears after this screen.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><p>Premium? A public feed can't show it. Today it says nothing about the paid plan it needs.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><p>Ads? Baked-in ads can't be seen in the feed. Only shown when the show isn't premium.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><p>Feed block? beehiiv can look at its own website. Today it even offers "I don't know".</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><p>The RSS address is asked last. In the new flow it comes first.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><p>"You're all set" with the redirect in pink-red. The next screen has "New episode" locked.</p></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/09_show_page_redirect_card.jpg" alt="Show page with redirect card"></div><span class="badge b-ink">Gets a check button</span><p>The redirect card. There's no way to ask beehiiv whether the redirect worked.</p></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/01_host.jpg" alt="Host question"></div><span class="badge b-ok">Read from the feed</span><div class="cap"><div><b>Today</b>You pick your host from a list of 20.</div><div><b>New flow</b>We read the host from the feed address.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/02_episodes.jpg" alt="Episode count question"></div><span class="badge b-ok">Read from the feed</span><div class="cap"><div><b>Today</b>You guess how many episodes you have.</div><div><b>New flow</b>We count the episodes in the feed.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/03b_format_video_warning.jpg" alt="Format question with video warning"></div><span class="badge b-ok">Read from the feed</span><div class="cap"><div><b>Today</b>You tick audio or video. The video warning shows only on this screen.</div><div><b>New flow</b>We read the file type from the feed, and repeat the video warning before Import.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that a premium show needs a paid plan.</div><div><b>New flow</b>Still asked, because a public feed can't show it. We add a note on the plan it needs.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Still asked, because baked-in ads can't be seen in the feed. We add the plan note.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><div class="cap"><div><b>Today</b>You're asked about beehiiv's own website, with an "I don't know" option.</div><div><b>New flow</b>beehiiv checks its own website.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS address comes last.</div><div><b>New flow</b>The RSS address, or the show's name, comes first.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>One checklist: done, now, next. No red.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/09_show_page_redirect_card.jpg" alt="Show page with redirect card"></div><span class="badge b-ink">Gets a check button</span><div class="cap"><div><b>Today</b>"New episode" is greyed out. You can't ask beehiiv if the redirect worked.</div><div><b>New flow</b>A "Check now" button, a check every minute, and an email when it works.</div></div></div>
 </div>
 </div></section>
 
