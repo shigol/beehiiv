@@ -41,7 +41,7 @@ Why it matters: a mover who brings a show is a multi-product customer from day o
 ## Two key assumptions
 
 1. **Podcast movers are migrators.** Eugene's assumption. Anyone who answers "I have one" in onboarding, for a newsletter or a podcast, is a migrator. The case's row is named "Migrating newsletter from another platform", so the case does not say this.
-2. **A podcast migrator is worth the same as a newsletter migrator, $26.90 a month for each extra publisher.** Eugene's assumption: migration is migration. The case's podcast row is lower (3.8% pay, at $112), but it mixes movers with people starting from scratch.
+2. **A podcast migrator is worth the same as a newsletter migrator, $26.90 a month for each extra publisher.** Eugene's assumption: migration is migration. The case's podcast row is lower (3.8% pay, at $112), but it mixes movers with people starting from scratch. The case does not say whether the 1,500 migrators behind $26.90 include any podcast-first signups. Table 1 splits the 10,000 signups by intent, and table 2 splits the same 10,000 by what they want to create first, but the case never crosses the two. The row's name, "Migrating newsletter from another platform", suggests newsletters only.
 
 ## The calculation, step by step
 
