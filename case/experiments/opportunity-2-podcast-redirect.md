@@ -1,4 +1,4 @@
-# Opportunity 2: podcast movers stuck at the redirect
+# Opportunity 2: fix the whole podcast import flow
 
 Written 4 December 2026 for the board frame "Why migrators don't finish the move, new copy" ([board](https://miro.com/app/board/uXjVEI1dZWQ=/?moveToWidget=3458764692464107203)). Full experiment: [podcast redirect](podcast-redirect.md).
 
@@ -6,10 +6,11 @@ Written 4 December 2026 for the board frame "Why migrators don't finish the move
 
 - Hypothesis 2: the move is too hard, whether the migrator paid or not.
 - The case shows it: about 50 migrators a week pay and still never publish (case, plus our Excel table).
-- One hard step is the podcast redirect.
-- Opportunity 2: fix that step, and about $600 to $1,500 a month comes from each week's signups.
+- One hard step is moving a podcast: import, redirect, then the first new episode.
+- Opportunity 2: fix the whole import flow, not just the redirect, and about $600 to $1,500 a month comes from each week's signups.
+- Eugene, 4 December 2026: "We are not fixing the redirect. We are fixing the import itself, the whole flow."
 
-## Why the redirect blocks publishing
+## Why the move blocks publishing
 
 - A podcast moves in three steps: import, redirect, publish (beehiiv's [import article](https://beehiivhelp.zendesk.com/hc/en-us/articles/39460221594647-Importing-your-podcast-to-beehiiv)).
 - The redirect is the only step done outside beehiiv. The mover sets it on the old host's website.
@@ -32,7 +33,7 @@ Written 4 December 2026 for the board frame "Why migrators don't finish the move
 |---|---|---|---|
 | Podcast signups a week | | 900 | Case, table 2 |
 | Bring an existing show | 900 × 25% | about 225 | Eugene's assumption |
-| Stuck at the redirect | 225 × 20% to 50% | 45 to 113 | Eugene's assumption |
+| Stuck somewhere in the podcast move | 225 × 20% to 50% | 45 to 113 | Eugene's assumption |
 | Get through after the fix | half of 45 to 113 | 22 to 56 | Our assumption |
 | Value of one extra publisher | 23 points × $118 | about $26.90 a month | Our Excel table: 29% of migrator publishers pay, 6% of non-publishers. $118 plan from the case |
 | Money | 22 to 56 × $26.90 | about $600 to $1,500 a month from each week's signups | |
@@ -43,11 +44,11 @@ At the middle, 35% stuck, it is about 39 more publishers, about $1,060 a month a
 ## Where it can be attacked, and the answer
 
 1. **"Are podcast movers migrators?"** Eugene's definition: anyone who answers "I have one" for a newsletter or a podcast in onboarding. The case's row is named "Migrating newsletter". If the panel rejects that, the money stays, and the points become 0.2 to 0.6 of all 10,000 signups.
-2. **"Does 20 to 50% mean all 225, or only those who finish the import?"** The board uses all 225. If it means only those who finish, with the case's 52% onboarding rate for podcasts (470 of 900) as a stand-in, about 117 reach the redirect. Then it is about $315 to $790 a month and 0.8 to 2.0 points.
+2. **"Is 20 to 50% of all 225?"** Yes. The fix covers the whole flow, from the start of the import to the first new episode, so every mover is in scope. A fix aimed only at the redirect would reach fewer: with the case's 52% podcast onboarding rate (470 of 900) as a stand-in, about 117, worth about $315 to $790 a month.
 3. **"Is the top of the range realistic?"** Only 95 podcasters a week publish today (case). 56 more would be about 60% more podcast publishers. Lead with the middle, about $1,060.
 4. **"Is $26.90 right for podcasts?"** It is the newsletter migrator value. In the podcast row only 34 of 900 pay (3.8%), at $112. So it is probably on the high side for podcasts.
 5. **"Can you add it to opportunity 1?"** No. A stuck podcast mover may also be among the 360 who start a post and never publish, or the 50 who pay and never publish.
 
 ## Bottom line
 
-About 225 podcast movers a week (Eugene's assumption, 25% of the case's 900 podcast signups) must set a redirect on the old host before beehiiv unlocks "New episode". If 20 to 50% get stuck there and a fix gets half of them through, that is 22 to 56 more publishers, about $600 to $1,500 a month from each week's signups, and 1.5 to 3.8 points of migrator publishing. If the stuck share applies only to movers who finish the import, the value roughly halves to about $315 to $790.
+About 225 podcast movers a week (Eugene's assumption, 25% of the case's 900 podcast signups) must import their show and set a redirect on the old host before beehiiv unlocks "New episode". If 20 to 50% get stuck somewhere in that move and a fix to the whole import flow gets half of them through, that is 22 to 56 more publishers, about $600 to $1,500 a month from each week's signups, and 1.5 to 3.8 points of migrator publishing. A fix aimed only at the redirect would reach fewer movers, worth about $315 to $790.
