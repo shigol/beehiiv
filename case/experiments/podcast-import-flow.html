@@ -109,6 +109,10 @@ ol.hs li{margin-bottom:4px}
 .req li:before{content:var(--s) counter(r);position:absolute;left:0;top:6px;font-size:12.5px;font-weight:600;color:var(--ok);font-variant-numeric:tabular-nums}
 .req a{color:inherit}
 .note-s{color:var(--mute);font-size:14px;margin:6px 0 0;max-width:58ch}
+.errh{font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--wait);margin:16px 0 2px}
+.req.err li:before{color:var(--wait)}
+.req.err q{display:block;quotes:none;color:var(--mute);font-size:14.5px}
+.req.err q:before,.req.err q:after{content:'"'}
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wait);margin-right:6px;animation:p 1.6s ease-out infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--wait) 50%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
@@ -164,8 +168,19 @@ a{color:inherit;text-underline-offset:3px}
 <li>Creators can find their show by searching by name (tech docs: <a href="https://performance-partners.apple.com/search-api">Apple Podcasts</a>, <a href="https://podcastindex-org.github.io/docs-api/">Podcast Index</a>, <a href="https://developer.spotify.com/documentation/web-api/reference/get-a-show">Spotify</a>), or by adding the RSS.</li>
 <li>Each result shows the cover, name, host and episode count.</li>
 <li>From the RSS we read the host, episode count and format.</li>
-<li>A show already on beehiiv is stopped here, because a second import can duplicate episodes.</li>
 </ol>
+<div class="errh">When something goes wrong</div>
+<ol class="req err" style="--s:'1.';counter-reset:r 3">
+<li><b>No show matches the name.</b><q>We couldn't find that show. Try its exact name, or paste your RSS. Here's where your host keeps it.</q></li>
+<li><b>A YouTube link, which has no RSS.</b><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
+<li><b>The RSS is private or for members only.</b><q>This RSS is private. Paste your show's public RSS.</q></li>
+<li><b>The host blocks beehiiv.</b><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
+<li><b>The RSS was moved, removed or mistyped.</b><q>We can't find anything at this address. Check the RSS with your host.</q></li>
+<li><b>The host is down or slow.</b><q>Your host isn't answering right now. We'll keep trying and email you when it works.</q></li>
+<li><b>The RSS has no audio episodes.</b><q>This RSS has no episodes to import. Is it your podcast's RSS?</q></li>
+<li><b>The show is already on beehiiv.</b><q>This show is already on beehiiv. Importing it again can duplicate episodes.</q></li>
+</ol>
+<p class="note-s">Private, blocked, moved, down and already-on-beehiiv cases come from beehiiv's help pages. The other three are our proposal.</p>
 </div>
 </div>
 
