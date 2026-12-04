@@ -137,7 +137,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that a premium show needs a paid plan.</div><div><b>New flow</b>The RSS can't show it, so we ask. Right on that question we say premium needs a paid plan and a paid tier.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Baked-in ads can't be seen in the RSS, so we ask. We add a note on the plan it needs.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><div class="cap"><div><b>Today</b>You're asked about beehiiv's own website, with an "I don't know" option.</div><div><b>New flow</b>beehiiv checks its own website. If it finds a Podcast feed block, it points the block at the new show and says so. If not, nothing is asked.</div></div></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS comes last.</div><div><b>New flow</b>The RSS, or the show's name, comes first. We show the cover and episode count, and say the old host is untouched.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS comes last.</div><div><b>New flow</b>The RSS, or the show's name, comes first. We show the cover and episode count, and, before Import, say the show keeps playing on the old host.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>One checklist: done, now, next. No red.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/09_show_page_redirect_card.jpg" alt="Show page with redirect card"></div><span class="badge b-ink">Gets a check button</span><div class="cap"><div><b>Today</b>"New episode" is greyed out. You can't ask beehiiv if the redirect worked.</div><div><b>New flow</b>A "Check now" button and a check every minute. An email and a notification when it works, or after 24 hours with next steps.</div></div></div>
 </div>
@@ -156,7 +156,6 @@ a{color:inherit;text-underline-offset:3px}
 <div class="res sel"><div class="cov c1"></div><div>The Weekly Build<small>Buzzsprout, 312 episodes</small></div></div>
 <div class="res"><div class="cov c2"></div><div>The Weekly Builder<small>Libsyn, 48 episodes</small></div></div>
 <div class="note n-ok">Found it: 312 episodes ready to come with you.</div>
-<div class="note n-ok">We only copy them. Your show keeps playing on Buzzsprout.</div>
 <span class="b">This is my show</span>
 </div>
 <div>
@@ -167,7 +166,6 @@ a{color:inherit;text-underline-offset:3px}
 <li>Each result shows the cover, name, host and episode count.</li>
 <li>From the RSS we read the host, episode count and format.</li>
 <li>After they pick, we say: "Found it: 312 episodes ready to come with you."</li>
-<li>We add: "We only copy them. Your show keeps playing on Buzzsprout."</li>
 <li>A show already on beehiiv is stopped here, because a second import can duplicate episodes.</li>
 </ol>
 </div>
@@ -181,7 +179,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="row"><span>Do you run ads?</span><div class="chips"><span class="chip">Baked in</span><span class="chip on">Dynamic</span><span class="chip">None</span></div></div>
 <div class="note n-wait">Dynamic ads need the Lite plan or higher. You can import on Free and upgrade later.</div>
 <div class="note n-ok">Your website's Podcast feed block will switch to this show.</div>
-<div class="note n-ok">Safe: nothing changes on Buzzsprout or for listeners until you redirect. Apps won't re-download old episodes.</div>
+<div class="note n-ok">We only copy your episodes. Your show keeps playing on Buzzsprout.</div>
 <span class="b">Import my show</span>
 </div>
 <div>
@@ -194,7 +192,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>If they pick dynamic ads, we say they need Lite or higher, and can still import on Free.</li>
 <li>If the show has video, we repeat the video warning here.</li>
 <li>If beehiiv's website has a Podcast feed block, we say it will switch to this show.</li>
-<li>We say nothing changes on the old host or for listeners until the redirect.</li>
+<li>Right above the button we say: "We only copy your episodes. Your show keeps playing on Buzzsprout."</li>
 <li>One button: "Import my show".</li>
 </ol>
 <div class="ans"><b>Plan limits, shown here.</b> Premium shows need a paid plan and a paid tier. Dynamic ads need Lite or higher. Today the wizard accepts both on Free with no warning.</div>
