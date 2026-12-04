@@ -190,8 +190,6 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'1.';counter-reset:r 3">
-<li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q>We couldn't find that show. Try its exact name, or paste your RSS.</q></li>
-<li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
 <li><b>The RSS is private or for members only</b><span class="src s-doc">beehiiv help</span><q>This RSS is private. Paste your show's public RSS.</q></li>
 <li><b>The host blocks beehiiv</b><span class="src s-doc">beehiiv help</span><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
 <li><b>The RSS is locked against moving</b><span class="src s-oth">Other hosts</span><q>Your RSS is locked, so no host can import it. Unlock it on Buzzsprout, wait a few minutes, then try again.</q></li>
@@ -201,6 +199,7 @@ a{color:inherit;text-underline-offset:3px}
 <li><b>The show is already on beehiiv</b><span class="src s-doc">beehiiv help</span><q>This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS.</q></li>
 <li><b>No room for another show on the plan</b><span class="src s-doc">beehiiv help</span><q>Your plan has room for 1 show, and you already have one. Lite allows 2, Pro has no limit.</q></li>
 <li><b>A video podcast</b><span class="src s-live">Live wizard</span><q>Video hosting is coming soon. We'll let you know when it's ready.</q></li>
+<li><b>The RSS shows only recent episodes</b><span class="src s-oth">Other hosts</span><q>Your RSS lists 500 episodes, the most SoundCloud shows. Older ones won't come over unless your host lists them.</q></li>
 </ol>
 </div>
 </div>
@@ -262,6 +261,7 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'3.';counter-reset:r 6">
+<li><b>Some episodes didn't come over</b><span class="src s-ours">Our proposal</span><q>3 of 312 episodes didn't come over. They're AAC files, and beehiiv hosts MP3 or WAV. Convert them to MP3 and add them before you redirect, or they can disappear from podcast apps.</q></li>
 <li><b>Stats don't move to beehiiv</b><span class="src s-doc">beehiiv help</span><q>Save your Buzzsprout stats now. Some hosts cut access after the redirect.</q></li>
 </ol>
 <div class="ans"><b>Ad breaks, moved here.</b> Today the wizard brings them over after the RSS check. As an optional task they can't block the import.</div>
@@ -345,7 +345,7 @@ a{color:inherit;text-underline-offset:3px}
 <li><b>Keep the old host for 2 to 3 weeks</b>Transistor says about two weeks, Buzzsprout three. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout</a></li>
 <li><b>Files the apps accept</b>Apple's RSS takes MP3 or AAC. Spotify takes MP3 at 96 to 320 kbps, up to 12 hours. <a href="https://podcasters.apple.com/support/893-audio-requirements">Apple</a></li>
 </ul>
-<div class="ans" style="margin-top:18px"><b>Ask beehiiv's team:</b> what an import does with AAC files and with files over 500 MB. New uploads must be MP3 or WAV up to 500 MB, but Apple recommends AAC, so many shows may have it. No help page gives a cap on episode count either.</div>
+<div class="ans" style="margin-top:18px"><b>Ask beehiiv's team:</b> what an import does with AAC files and with files over 500 MB. Our proposal is in step 3: import the rest, then name the skipped episodes before the redirect. New uploads must be MP3 or WAV up to 500 MB, but Apple recommends AAC, so many shows may have it. No help page gives a cap on episode count either.</div>
 </div></section>
 
 <section class="band"><div class="wrap">
