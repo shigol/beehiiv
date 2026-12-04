@@ -34,6 +34,14 @@ Tested on seven real shows: see [the test](podcast-ad-breaks-test/README.md). It
 2. Some feeds carry their own: Lenny's Substack RSS has a VTT transcript tag on 353 of 372 episodes. The seven dynamic-ads shows tested (Audioboom, Megaphone, Simplecast, Libsyn) have none. Confidence: high.
 3. The transcript only helps choose a good pause. It cannot say where the old host's breaks were.
 
+## Eugene's decision (4 December 2026, 19:34 Tbilisi)
+
+When a show uses dynamic ads, beehiiv asks after the import and before the redirect how to set up the ad breaks. Two choices:
+1. "Let beehiiv do it": beehiiv finds the best places and sets the breaks. The promise is 24 hours.
+2. "I'll do it myself": the sheet flow that exists in the product today.
+
+This replaces the recommendation below for now.
+
 ## Recommendation after the test (4 December 2026)
 
 1. Version 1: beehiiv places the breaks itself on every imported episode. A pre-roll at the start, a post-roll at the end, and mid-rolls at natural pauses found from silence and the transcript, with the count set by episode length (Acast's rule: one for 10 to 20 minutes, two above). The step shows the result and one "Looks good" button. Breaks can be moved later per episode.
