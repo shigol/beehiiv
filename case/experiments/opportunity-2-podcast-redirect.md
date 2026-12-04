@@ -38,6 +38,11 @@ Why it matters: a mover who brings a show is a multi-product customer from day o
 - So the step feels final, and people put it off. This is our reading, not measured.
 - Sources: [host pages](../../archive/raw/product/podcast-redirect-hosts-20261203/README.md).
 
+## Two key assumptions
+
+1. **Podcast movers are migrators.** Eugene's assumption. Anyone who answers "I have one" in onboarding, for a newsletter or a podcast, is a migrator. The case's row is named "Migrating newsletter from another platform", so the case does not say this.
+2. **A podcast migrator is worth the same as a newsletter migrator, $26.90 a month for each extra publisher.** Eugene's assumption: migration is migration. The case's podcast row is lower (3.8% pay, at $112), but it mixes movers with people starting from scratch.
+
 ## The calculation, step by step
 
 | # | Step | Sum | Result | Source |
