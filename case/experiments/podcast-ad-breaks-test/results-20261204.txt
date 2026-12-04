@@ -1,0 +1,27 @@
+== pivot
+4 copies, lengths ['1:21:12', '1:21:09', '1:21:13', '1:21:13']; show without ads 1:18:57
+  mid-roll  at 0:01:21  seen in 4/4 copies, ad length 15-15s
+  mid-roll  at 0:52:40  seen in 4/4 copies, ad length 20-41s
+  mid-roll  at 1:07:26  seen in 4/4 copies, ad length 20-41s
+  mid-roll  at 1:18:26  seen in 2/4 copies, ad length 27-30s
+  post-roll at 1:18:57  seen in 4/4 copies, ad length 30-61s
+== callher
+4 copies, lengths ['1:12:26', '1:07:58', '1:12:16', '1:11:12']; show without ads 1:04:05
+  mid-roll  at 0:00:32  seen in 3/4 copies, ad length 30-49s
+  mid-roll  at 0:01:02  seen in 1/4 copies, ad length 30-30s
+  mid-roll  at 0:14:11  seen in 4/4 copies, ad length 60-162s
+  mid-roll  at 0:28:17  seen in 4/4 copies, ad length 90-172s
+  mid-roll  at 0:48:04  seen in 4/4 copies, ad length 52-118s
+  post-roll at 1:04:05  seen in 1/4 copies, ad length 26-26s
+== restishistory
+4 copies, lengths ['1:11:17', '1:11:23', '1:11:17', '1:11:16']; show without ads 1:10:16
+  mid-roll  at 0:01:14  seen in 2/4 copies, ad length 37-37s
+  mid-roll  at 0:02:07  seen in 2/4 copies, ad length 37-37s
+  post-roll at 1:10:16  seen in 4/4 copies, ad length 23-30s
+== restpolitics
+4 copies, lengths ['0:08:38', '0:08:31', '0:08:37', '0:08:38']; show without ads 0:07:38
+  post-roll at 0:07:38  seen in 4/4 copies, ad length 54-60s
+== libsyn
+4 copies, lengths ['0:14:28', '0:13:57', '0:15:45', '0:13:27']; show without ads 0:13:27
+  pre-roll  at 0:00:00  seen in 4/4 copies, ad length 0-62s
+  post-roll at 0:13:27  seen in 1/4 copies, ad length 76-76s

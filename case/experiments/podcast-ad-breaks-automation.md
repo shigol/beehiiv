@@ -24,6 +24,10 @@ This step shows only to shows that already run dynamic ads, so every one of them
 2. If the comparison finds nothing for an episode, beehiiv places the breaks itself: one at the start and mid-rolls at natural pauses from silence and the transcript, like Acast's back-catalogue feature.
 3. The step only shows the result ("Breaks placed in 372 episodes, 364 where they were on your old host, 8 chosen by beehiiv") with a few episodes on the waveform. No sheet, no upload.
 
+## Test result (4 December 2026)
+
+Tested on seven real shows: see [the test](podcast-ad-breaks-test/README.md). It found break positions in four of seven, failed when every copy had the same ads, and every copy counts as a play on the old host.
+
 ## Bottom line
 
-Ad break positions are not in the RSS, and Acast, Triton and PRX all move them with a GUID-and-times CSV that the old host's support has to export. Acast already places back-catalogue mid-rolls automatically with silence detection (one break for 10 to 20 minutes, two above that). Every show that reaches this step already runs dynamic ads, so comparing two downloads of each episode can recover the old break positions without any customer work, with beehiiv's own placement where that fails.
+Ad break positions are not in the RSS, and Acast, Triton and PRX all move them with a GUID-and-times CSV that the old host's support has to export. Acast already places back-catalogue mid-rolls automatically with silence detection (one break for 10 to 20 minutes, two above that). Every show that reaches this step already runs dynamic ads, so comparing two downloads of each episode can recover the old break positions without any customer work, with beehiiv's own placement where that fails. A test on seven shows found breaks in four and failed where the host served the same ads every time.
