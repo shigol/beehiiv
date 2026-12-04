@@ -77,14 +77,18 @@ The mechanism: without the redirect, an episode published on beehiiv reaches non
 
 ## Metrics
 
+Decided with Eugene, 4 December 2026. They follow [our metric](../metric.md), read for podcast movers.
+
 | Type | Metric | How it's measured |
 |---|---|---|
-| Main | Share of podcast movers who publish a non-test episode within 14 days of signup | The case's metric. A post is an episode (case, table 2). 85% of first posts happen in the first 14 days (case) |
-| Redirect rate (the step we change) | Share of podcast movers whose old feed redirects to their beehiiv feed within 14 days of the import finishing | beehiiv requests the old feed address it already has and sees the redirect. It works the same for both groups, so it can be read for the control group too, without showing them anything |
-| Secondary | Days from import finished to redirect live. Share still paying at day 90 | The same feed check, and billing |
-| Guardrails | Redirects set before the import finished. Support tickets about podcast import. beehiiv downloads in the first 30 days | Episodes and listeners must not be lost |
+| Primary | Share of podcast movers who publish a non-test post within 14 days of signup | The case's metric. Only a new episode counts. Imported episodes do not count (Eugene, 4 December 2026) |
+| Secondary | Redirect rate: share whose old RSS points to beehiiv within 14 days of the import finishing | beehiiv checks the old RSS it already has. Works the same for both groups. It moves before publishing does |
+| Secondary | Days from signup to first post | From our metric |
+| Secondary | A second post within 30 days of the first | From our metric |
+| Guardrails, from our metric | Onboarding completion. Spam reports and paused accounts. Share still paying at day 90, read early at day 30 | Billing and account data |
+| Guardrails, for this flow | Redirects set before the import finished. Support tickets about the move. beehiiv downloads in the first 30 days | Episodes and listeners must not be lost |
 
-Why a redirect rate as well as the main metric: it's the exact step the change targets, beehiiv measures it per mover without asking anyone, and it changes before publishing does. If the redirect rate rises and publishing doesn't, the redirect wasn't the block.
+If the redirect rate rises and publishing doesn't, the redirect wasn't the block.
 
 ## Expected uplift
 
@@ -104,28 +108,28 @@ At the middle of Eugene's range, 35% stuck, it is about 39 more publishers and a
 
 One limit sits right after the redirect. On the Free plan, publishing new episodes can be blocked at 5,000 downloads in a billing period ([beehiiv help](https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719-Understanding-usage-based-billing-for-podcast-downloads)). Once the redirect is live, the old listeners' downloads count on beehiiv. So a mover with a sizeable show may meet a paid wall at their first new episode. Why it matters: some of the gain may need the mover to pay, which ties this experiment to the price question too. Confidence: high that the limit exists, low on how many movers it hits.
 
-## Why the main metric isn't a plain A/B test
+## Test design
 
-Standard formula for comparing two shares: 5% chance of a false alarm (two-sided), 80% chance of catching a real effect.
+Decided with Eugene, 4 December 2026: an A/B test on the whole import flow, one-sided, able to catch a 5-point lift in publishing.
 
-n per group = (1.96 × √(2p̄(1−p̄)) + 0.84 × √(p₁(1−p₁) + p₂(1−p₂)))² ÷ (p₂ − p₁)²
+- **Who:** everyone who starts a podcast import. Half get the new flow, half today's wizard.
+- **Smallest lift we must catch:** 5 points, from about 20% to 25%. The 20% is an assumption: the case says only 95 of 900 podcasters publish a week (table 2), so movers are at most 42%.
+- **One-sided:** the test asks only "is the new flow better?". That needs fewer people than asking "better or worse?". We ship only on a win, so "worse" and "no better" lead to the same decision. Harm is watched by the guardrails.
+- **Settings:** 5% chance of a false win, 80% chance of catching a real 5-point lift.
+- **Sample size:** about 860 movers per group, 1,720 in all.
+- **Length:** at about 225 movers a week (Eugene's assumption), about 8 weeks of signups, plus the 14-day window. The answer comes about 10 weeks after launch.
+- **Expected effect:** about 12 points (28 more publishers out of 225). So 5 points leaves a wide margin if we are too hopeful.
 
-p₁ is today's share, p₂ the share we hope for, and p̄ their average. Run time is both groups together, divided by movers a week, plus the time to see the result.
+| Version of the test | People per group | Weeks of signups at 225 a week |
+|---|---:|---:|
+| One-sided, 5 points (chosen) | 860 | 7.7 |
+| Two-sided, 5 points | 1,094 | 9.7 |
+| Two-sided, 10 points | 294 | 2.6 |
+| 5% relative lift (20% to 21%) | 25,600 | over 4 years, not possible |
 
-| Metric | Smallest lift we want to see | People per group | At 100 movers a week | At 225 |
-|---|---|---:|---:|---:|
-| Publishing (main) | 20% to 30% | 294 | 6 weeks | 2.6 weeks |
-| Publishing (main) | 20% to 25% | 1,094 | 22 weeks | 10 weeks |
-| Redirect rate | 65% to 80% | 138 | 3 weeks | 1.2 weeks |
-| Redirect rate | 65% to 75% | 329 | 7 weeks | 3 weeks |
+Formula for comparing two shares: n per group = (z_α × √(2p̄(1−p̄)) + 0.84 × √(p₁(1−p₁) + p₂(1−p₂)))² ÷ (p₂ − p₁)², with z_α = 1.645 one-sided. p₁ is today's share, p₂ the target, p̄ their average.
 
-Add 2 weeks to each, for the 14-day window.
-
-So: at 225 movers a week, a plain A/B test on publishing is possible, about 5 weeks for a 10-point lift. At 100 a week it takes about 8 weeks, and a 5-point lift takes most of a year. The redirect rate reads faster in every case.
-
-**What we do:**
-1. A/B test the in-product card and check, half of movers each. Read the redirect rate first, then publishing on the same groups. The control group still has the public help article, so we test the card, not the guides.
-2. If movers are far fewer than 100 a week, switch the card on host by host and compare each host before and after.
+If movers turn out far fewer than 225 a week, the test gets longer in proportion. beehiiv knows the real number from the onboarding answer "I have one".
 
 ## What happens next, decided before we start
 
@@ -149,4 +153,4 @@ So: at 225 movers a week, a plain A/B test on publishing is possible, about 5 we
 
 ## Bottom line
 
-Podcast movers do every step inside beehiiv except the redirect, which they set at the old host. On several hosts that step comes with a downgrade (Buzzsprout), a loss of stats (Acast) or a "Cancel Show" button (Captivate), and waiting rules range from 7 days to 90. beehiiv's wizard already knows each mover's host, but the help shows everyone the same 15 links, and 5 of the 20 hosts in the wizard have none. Sized on its own, not as part of the payers in opportunity 2, it is worth about $600 to $1,500 a month from each week's signups and 1.5 to 3.8 points of migrator publishing, on about 225 movers a week (Eugene: 25% of podcast signups are imports) with 20 to 50% stuck. At 225 movers a week, an A/B test on publishing needs 294 a group for 20% to 30%, about 5 weeks with the 14-day window, and the redirect rate reads faster.
+Podcast movers do every step inside beehiiv except the redirect, which they set at the old host. On several hosts that step comes with a downgrade (Buzzsprout), a loss of stats (Acast) or a "Cancel Show" button (Captivate), and waiting rules range from 7 days to 90. beehiiv's wizard already knows each mover's host, but the help shows everyone the same 15 links, and 5 of the 20 hosts in the wizard have none. Sized on its own, not as part of the payers in opportunity 2, it is worth about $600 to $1,500 a month from each week's signups and 1.5 to 3.8 points of migrator publishing, on about 225 movers a week (Eugene: 25% of podcast signups are imports) with 20 to 50% stuck. The test is a one-sided A/B on the whole import flow, sized to catch a 5-point lift in publishing: about 860 movers a group, an answer about 10 weeks after launch.
