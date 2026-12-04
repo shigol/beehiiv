@@ -51,3 +51,7 @@ The user explicitly requested a mock check that succeeds after 10 seconds. Manua
 Cancel clears the deadline, invalidates the token and pauses polling. Start new check always receives a fresh full 10 seconds. Reload during a pending check preserves its original deadline and waits only the remaining time; no result is accepted before that deadline. Deleting or resetting invalidates the operation. Legacy saves have no timed-demo deadline.
 
 Step 4 keeps a stable Confirm the redirect title. Its status and action are left-aligned within that same numbered row. Pending shows one spinner/status and Cancel, which receives keyboard focus on a manual start. There is no separate two-column future-information section or duplicate disabled checking action.
+
+### Customer reassurance restored
+
+User-specified product copy on 4 December: check every 60 seconds; redirects usually take up to 24 hours; email next steps if still unconfirmed then. Keep this reassurance inside step 4 during idle, checking and waiting. The 10-second acceptance is only a mockup timing shortcut and belongs in developer notes, not customer-facing step copy. Paused checks must say paused. This is the user's proposed service promise, not independently verified host timing. The static prototype still sends no emails; production needs background polling and email delivery.

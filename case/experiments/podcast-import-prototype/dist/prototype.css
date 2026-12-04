@@ -143,3 +143,5 @@ html[data-input=keyboard] #toast{transition:none}
 
 /* Step four is one task: title, feedback and action share a single axis. */
 .redirect-steps>.check-row{display:block;padding-bottom:20px}.check-row .redirect-copy{min-width:0}.check-row.attention .redirect-copy>strong{color:var(--bh-ink)}.check-row.attention .redirect-copy>p{color:var(--bh-warning)}.check-controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px}.check-controls .bh-button{min-height:38px;font-size:13px;padding:8px 14px}.check-status{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--bh-ink)}.check-controls .text-button{font-size:13px;min-height:38px}.check-controls .check-spinner{width:16px;height:16px}
+
+.check-row .redirect-copy>p{max-width:68ch}

@@ -1,4 +1,4 @@
-import {createState, restoreState, transition, derived, canSearch, SCENARIOS, redirectOperation} from './model.js?v=20261204.4';
+import {createState, restoreState, transition, derived, canSearch, SCENARIOS, redirectOperation} from './model.js?v=20261204.5';
 import {escapeHTML as e, icon as sharedIcon, button as b, badge} from './library/ui.js';
 
 const extraIcons={home:'<path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/>',sparkles:'<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z M20 2v4m-2-2h4"/>',minus:'<path d="M5 12h14"/>'};
@@ -142,10 +142,11 @@ function wizardContent() {
 }
 function redirectPanel() {
   const checking=state.redirect==='checking',host=state.selected.host;
+  const reassurance='We check every 60 seconds. Redirects usually take up to 24 hours. If yours hasn’t connected by then, we’ll email you with next steps.';
   const descriptions={
-    idle:state.redirectPaused?'Previous check canceled. Start a new check when you’re ready.':'Check that your old RSS points to beehiiv.',
-    checking:'Demo: confirmation after 10 seconds. Cancel to start over.',
-    waiting:'Your show is still live on '+host+'. Check when your redirect is ready.',
+    idle:state.redirectPaused?'Checks paused. Start a new check when you’re ready.':reassurance,
+    checking:reassurance,
+    waiting:reassurance,
     overdue:'Your redirect is still missing. Review the destination on '+host+'.',
     error:'We couldn’t complete the check. Try again.',
     'wrong-target':'Your old RSS points elsewhere. Update it to your beehiiv RSS.'
