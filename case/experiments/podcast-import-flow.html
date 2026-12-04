@@ -390,14 +390,15 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req err" style="--s:'1.';counter-reset:r 2">
 <li><b>The show is already on beehiiv</b><span class="src s-doc">beehiiv help</span><q class="plain">"This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS." Button: "Open your show".</q></li>
 <li><b>No room for another show on the plan</b><span class="src s-doc">beehiiv help</span><q class="plain">"Bring The Weekly Build in as your second show. Lite hosts 2 shows and 15,000 downloads a month, and unlocks dynamic ads." Button: "Upgrade to Lite and import". We keep their answers.</q></li>
+<li><b>The host has no redirect we know of</b><span class="src s-ours">Our proposal</span><q class="plain">"We don't know if your host lets you redirect your RSS. Without a redirect, listeners stay on your old host. Ask your host before you import." Button: "Copy note for my host". Link: "Import anyway".</q></li>
 </ol>
 <div class="errg">The search or link didn't work</div>
-<ol class="req err" style="--s:'1.';counter-reset:r 4">
+<ol class="req err" style="--s:'1.';counter-reset:r 5">
 <li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q class="plain">"YouTube links don't work here. Paste the RSS from your podcast host." Link: "Where's my RSS?"</q></li>
 <li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q class="plain">"We couldn't find that show. Try its exact name, or paste your RSS." Link: "Where's my RSS?", with the spot for each host, for example Buzzsprout: Directories, then RSS Feed.</q></li>
 </ol>
 <div class="errg">We can't use the RSS</div>
-<ol class="req err" style="--s:'1.';counter-reset:r 6">
+<ol class="req err" style="--s:'1.';counter-reset:r 7">
 <li><b>The RSS was moved, removed or mistyped</b><span class="src s-doc">beehiiv help</span><q class="plain">"We can't find anything at this address. Check the RSS with your host." Link: "Where's my RSS?"</q></li>
 <li><b>The host is down or slow</b><span class="src s-doc">beehiiv help</span><q class="plain">"Your host isn't answering right now. Nothing to do. We'll keep trying and email you when it works."</q></li>
 <li><b>The host blocks beehiiv</b><span class="src s-doc">beehiiv help</span><q class="plain">"Your host is blocking us. Send them this note." Button: "Copy note for my host", a ready-made email asking them to let beehiiv's importer in.</q></li>
@@ -565,7 +566,6 @@ a{color:inherit;text-underline-offset:3px}
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'5.';counter-reset:r 10">
 <li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
-<li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
 <li><b>No redirect found in 24 hours</b><span class="src s-ours">Our proposal</span><q>We couldn't find your redirect yet. Here's what to check, the steps again and a support link.</q></li>
 </ol>
 <p class="note-s">"Usually within an hour" is Eugene's estimate. No doc says how fast each host serves the redirect. Buzzsprout's help page gives no time either, only "keep the account at least three weeks".</p>
