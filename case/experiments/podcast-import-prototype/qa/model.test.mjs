@@ -1,0 +1,239 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { SCENARIOS, SHOWS, createState, transition, derived, restoreState } from '../dist/model.js';
+
+const apply = (state, ...events) => events.reduce((next, event) => transition(next, event), state);
+function find(scenario = 'happy') {
+  let state = apply(createState(scenario), {type: 'QUERY', value: 'The Weekly Build'}, 'SEARCH', 'SEARCH_DONE');
+  if (state.results.length) state = apply(state, {type: 'SELECT', id: state.results[0].id}, 'RESOLVE');
+  return state;
+}
+function importing(scenario = 'happy') {
+  let state = find(scenario);
+  if (!state.ads) state = transition(state, {type: 'CHOOSE_ADS', value: 'none'});
+  return apply(state, 'NEXT', 'IMPORT');
+}
+function finish(state) {
+  for (let attempt = 0; attempt < 20 && state.phase === 'import' && !state.failed; attempt++) state = transition(state, 'TICK');
+  return state;
+}
+
+test('all requested scenarios have unique identifiers and JSON-safe initial state', () => {
+  assert.equal(SCENARIOS.length, 25);
+  assert.equal(new Set(SCENARIOS.map(item => item.id)).size, 25);
+  for (const scenario of SCENARIOS) assert.deepEqual(JSON.parse(JSON.stringify(createState(scenario.id))), createState(scenario.id));
+});
+
+test('happy flow imports only after explicit IMPORT, once per unique episode', () => {
+  let state = find();
+  assert.equal(state.phase, 'questions'); assert.equal(state.ads, 'dynamic'); assert.equal(state.imported, 0);
+  state = transition(state, 'NEXT'); assert.equal(state.phase, 'review'); assert.equal(state.imported, 0);
+  state = transition(state, 'IMPORT'); const batch = state.batchId;
+  state = transition(state, 'IMPORT'); assert.equal(state.batchId, batch);
+  state = finish(state); assert.equal(state.phase, 'show'); assert.equal(state.imported, 312);
+  assert.equal(new Set(state.importedIds).size, 312); assert.equal(derived(state).canPublish, false);
+  assert.equal(derived(state).checklistDone, 1); assert.equal(state.sourceUnchanged, true);
+});
+
+test('Back preserves show and questions, premium retains the advertising answer', () => {
+  let state = apply(find('undetected'), 'NEXT'); assert.equal(state.error.code, 'ads-required');
+  state = apply(state, {type: 'CHOOSE_ADS', value: 'baked'}, {type: 'CHOOSE_PREMIUM', value: true}, 'NEXT', 'BACK');
+  assert.equal(state.ads, 'baked'); assert.equal(state.premium, true);
+  state = apply(state, 'BACK'); assert.equal(state.selected.id, SHOWS[0].id);
+  state = apply(state, {type: 'SELECT', id: SHOWS[0].id}, 'RESOLVE'); assert.equal(state.ads, 'baked');
+});
+
+test('premium still requires advertising confirmation and accepts mixed ads', () => {
+  let state = apply(find('premium'), 'NEXT'); assert.equal(state.error.code, 'ads-required');
+  state = apply(state, {type: 'CHOOSE_ADS', value: 'both'}, 'NEXT', 'IMPORT');
+  assert.equal(state.phase, 'import'); assert.equal(state.ads, 'both');
+});
+
+test('a different selected feed resets earlier preflight acknowledgements', () => {
+  let state = apply(find('unknown-host'), 'IMPORT_ANYWAY', 'BACK');
+  assert.equal(state.resolvedErrors.includes('unknown-host'), true);
+  state = apply(state, {type: 'SELECT', id: SHOWS[1].id}, 'RESOLVE');
+  assert.equal(state.error.code, 'unknown-host'); assert.equal(state.resolvedErrors.includes('unknown-host'), false);
+});
+
+test('only the first eligibility error applies and recovery respects priority', () => {
+  let state = createState('happy'); state.issues = ['blocked', 'unknown-host', 'capacity', 'duplicate'];
+  state = apply(state, {type: 'QUERY', value: 'weekly'}, 'SEARCH', 'SEARCH_DONE', {type: 'SELECT', id: SHOWS[0].id}, 'RESOLVE');
+  assert.equal(state.error.code, 'duplicate'); assert.equal(transition(state, 'UPGRADE').plan, 'Free');
+  assert.equal(transition(state, 'RECOVER_FEED').error.code, 'duplicate');
+  state.resolvedErrors.push('duplicate'); state.searchStatus = 'resolving'; state = transition(state, 'RESOLVE');
+  assert.equal(state.error.code, 'capacity'); state = transition(state, 'UPGRADE'); assert.equal(state.error.code, 'unknown-host');
+  state = transition(state, 'IMPORT_ANYWAY'); assert.equal(state.error.code, 'blocked');
+  state = transition(state, 'RECOVER_FEED'); assert.equal(state.phase, 'questions'); assert.equal(state.error, null);
+});
+
+test('plan upgrade and unknown-host acknowledgement do not start an import', () => {
+  let state = transition(find('capacity'), 'UPGRADE'); assert.equal(state.plan, 'Lite'); assert.equal(state.phase, 'questions'); assert.equal(state.batchId, null);
+  state = transition(find('unknown-host'), 'IMPORT_ANYWAY'); assert.equal(state.phase, 'questions'); assert.equal(state.imported, 0);
+});
+
+test('search errors, feed blockers, and stale results are bounded', () => {
+  for (const scenario of ['youtube', 'no-results']) {
+    const state = find(scenario); assert.equal(state.error.code, scenario); assert.equal(state.selected, null);
+  }
+  for (const scenario of ['missing', 'unavailable', 'blocked', 'private', 'locked', 'empty']) {
+    let state = find(scenario); assert.equal(state.error.code, scenario); assert.equal(state.checkedShow, false);
+    state = transition(state, 'RECOVER_FEED'); assert.equal(state.phase, 'questions'); assert.ok(state.selected.episodes > 0);
+  }
+  let state = apply(createState(), {type: 'QUERY', value: 'weekly'}, 'SEARCH'); const requestId = state.requestId;
+  state = transition(state, {type: 'QUERY', value: 'another'});
+  state = transition(state, {type: 'SEARCH_DONE', requestId}); assert.equal(state.results.length, 0);
+});
+
+test('unsupported files are excluded before import rather than failed imports', () => {
+  let state = importing('unsupported'); assert.equal(derived(state).importable, 309); assert.equal(derived(state).excluded, 3);
+  state = finish(state); assert.equal(state.imported, 309); assert.equal(state.failed, false); assert.equal(derived(state).remaining, 0);
+  state = importing('all-unsupported'); assert.equal(state.phase, 'review'); assert.equal(state.error.code, 'all-unsupported'); assert.equal(state.batchId, null);
+  state = transition(state, 'RECOVER_FEED'); state = transition(state, 'IMPORT'); assert.equal(state.phase, 'import');
+});
+
+test('interrupted import retries exactly the remainder and keeps the same batch', () => {
+  let state = finish(importing('interrupted')); const batch = state.batchId;
+  assert.equal(state.imported, 214); assert.equal(derived(state).remaining, 98); assert.equal(state.failed, true);
+  const ids = [...state.importedIds]; state = transition(state, 'RETRY_IMPORT'); state = finish(state);
+  assert.equal(state.batchId, batch); assert.equal(state.imported, 312); assert.deepEqual(state.importedIds.slice(0, 214), ids);
+  assert.equal(new Set(state.importedIds).size, 312); assert.equal(state.notifications.filter(item => item.type === 'import-interrupted').length, 1);
+});
+
+test('background completion survives close and serialization and logs one completion notification', () => {
+  let state = apply(importing(), 'TICK', 'CLOSE'); state = JSON.parse(JSON.stringify(state)); state = finish(state);
+  assert.equal(state.phase, 'show'); assert.equal(state.dialogOpen, false);
+  assert.equal(state.notifications.filter(item => item.type === 'import-complete').length, 1);
+  state = apply(state, 'TICK', 'RESUME'); assert.equal(state.notifications.length, 1);
+});
+
+test('feed block is updated only when copying completes', () => {
+  let state = importing('feed-block'); assert.equal(state.feedBlockUpdated, false);
+  state = finish(state); assert.equal(state.feedBlockUpdated, true);
+});
+
+test('redirect does not unlock merely because the user confirms their host action', () => {
+  let state = createState('redirect-waiting'); state = transition(state, 'HOST_CONFIRMED'); assert.equal(derived(state).canPublish, false);
+  state = apply(state, 'CHECK_REDIRECT', 'REDIRECT_RESULT'); assert.equal(derived(state).canPublish, true);
+  assert.equal(derived(state).checklistDone, 2); assert.equal(state.notifications.filter(item => item.type === 'redirect-found').length, 1);
+  state = apply(state, 'CHECK_REDIRECT', 'REDIRECT_RESULT'); assert.equal(state.notifications.length, 1);
+});
+
+test('redirect wait has a 24-hour boundary and reminder is idempotent', () => {
+  let state = createState('redirect-waiting');
+  state = apply(state, {type: 'ADVANCE_TIME', minutes: 1439}, 'REDIRECT_RESULT');
+  assert.equal(state.redirect, 'waiting'); assert.equal(state.notifications.length, 0);
+  state = transition(state, {type: 'ADVANCE_TIME', minutes: 1});
+  state = transition(state, 'REDIRECT_RESULT'); assert.equal(state.redirect, 'overdue');
+  state = transition(state, {type: 'ADVANCE_TIME', minutes: 1440}); assert.equal(state.notifications.length, 1);
+});
+
+test('unavailable and wrong-target redirect checks remain locked until valid detection', () => {
+  let state = apply(createState('redirect-error'), 'CHECK_REDIRECT', 'REDIRECT_RESULT'); assert.equal(state.redirect, 'error'); assert.equal(derived(state).canPublish, false);
+  state = apply(state, 'RECOVER_FEED', 'HOST_CONFIRMED', 'CHECK_REDIRECT', 'REDIRECT_RESULT'); assert.equal(derived(state).canPublish, true);
+  state = apply(createState('wrong-target'), 'CHECK_REDIRECT', 'REDIRECT_RESULT'); assert.equal(state.redirect, 'wrong-target');
+  state = apply(state, 'HOST_CONFIRMED', 'CHECK_REDIRECT', 'REDIRECT_RESULT'); assert.equal(derived(state).canPublish, true);
+});
+
+test('transition is pure and reset clears previous import, redirect, answers and notifications', () => {
+  const original = createState(); const snapshot = cloneForTest(original);
+  transition(original, {type: 'QUERY', value: 'weekly'}); assert.deepEqual(original, snapshot);
+  const reset = transition(createState('complete'), {type: 'RESET', scenario: 'happy'});
+  const {requestId, redirectCheckId, sessionGeneration, ...rest} = reset;
+  const {requestId: initialRequest, redirectCheckId: initialCheck, sessionGeneration: initialSession, ...initial} = createState();
+  assert.deepEqual(rest, initial); assert.equal(reset.batchId, null); assert.equal(reset.redirect, 'idle');
+});
+const cloneForTest = value => JSON.parse(JSON.stringify(value));
+
+test('clearing all advertising choices removes a prior detection and blocks continuation', () => {
+  let state = find(); assert.equal(state.ads, 'dynamic');
+  state = transition(state, {type: 'CHOOSE_ADS', value: null}); assert.equal(state.ads, null);
+  state = transition(state, 'NEXT'); assert.equal(state.phase, 'questions'); assert.equal(state.error.code, 'ads-required');
+  state = apply(state, 'BACK', {type: 'SELECT', id: SHOWS[0].id}, 'RESOLVE'); assert.equal(state.ads, null);
+});
+
+test('editing the query clears selection and invalidates preflight acknowledgement', () => {
+  let state = apply(find('unknown-host'), 'IMPORT_ANYWAY', 'BACK');
+  state = transition(state, {type: 'QUERY', value: 'https://example.com/a-different-feed.xml'});
+  assert.equal(state.selected, null); assert.equal(state.checkedShow, false); assert.equal(state.resolvedErrors.includes('unknown-host'), false);
+});
+
+test('reset does not recycle request tokens or batch identifiers', () => {
+  let state = apply(createState(), {type: 'QUERY', value: 'weekly'}, 'SEARCH'); const staleRequest = state.requestId;
+  state = apply(state, 'RESET', {type: 'QUERY', value: 'weekly'}, 'SEARCH');
+  assert.notEqual(state.requestId, staleRequest);
+  state = transition(state, {type: 'SEARCH_DONE', requestId: staleRequest}); assert.equal(state.searchStatus, 'loading');
+  let original = importing(); const oldBatch = original.batchId;
+  let next = apply(original, 'RESET', {type: 'QUERY', value: 'weekly'}, 'SEARCH', 'SEARCH_DONE', {type: 'SELECT', id: SHOWS[0].id}, 'RESOLVE', 'NEXT', 'IMPORT');
+  assert.notEqual(next.batchId, oldBatch);
+  next = transition(next, {type: 'TICK', batchId: oldBatch, count: 312}); assert.equal(next.imported, 0);
+});
+
+test('a reported redirect to the wrong target cannot unlock publication', () => {
+  let state = apply(createState('redirect-waiting'), 'CHECK_REDIRECT');
+  state = transition(state, {type: 'REDIRECT_RESULT', status: 'found', target: 'https://example.com/not-the-new-show.xml'});
+  assert.equal(state.redirect, 'wrong-target'); assert.equal(derived(state).canPublish, false);
+  state = transition(state, 'CHECK_REDIRECT');
+  state = transition(state, {type: 'REDIRECT_RESULT', status: 'found', target: state.targetFeed});
+  assert.equal(derived(state).canPublish, true);
+});
+
+test('automatic redirect polling continues after 24 hours and accumulates partial minutes', () => {
+  let state = createState('redirect-overdue'); const checks = state.redirectChecks;
+  state = transition(state, {type: 'ADVANCE_TIME', minutes: 1}); assert.equal(state.redirect, 'checking');
+  assert.equal(state.redirectChecks, checks + 1); state = transition(state, 'REDIRECT_RESULT'); assert.equal(state.redirect, 'overdue');
+  state = createState('redirect-waiting');
+  state = transition(state, {type: 'ADVANCE_TIME', minutes: 0.5}); assert.equal(state.redirect, 'waiting');
+  state = transition(state, {type: 'ADVANCE_TIME', minutes: 0.5}); assert.equal(state.redirect, 'checking');
+});
+
+test('recovering unsupported formats persists when revisiting the same selected show', () => {
+  let state = importing('all-unsupported');
+  state = apply(state, 'RECOVER_FEED', 'BACK', 'BACK', {type: 'SELECT', id: SHOWS[0].id}, 'RESOLVE', 'NEXT');
+  assert.equal(derived(state).importable, 312); assert.equal(state.error, null);
+  state = transition(state, 'IMPORT'); assert.equal(state.phase, 'import');
+});
+
+test('opening an existing show preserves the chosen record and does not simulate a new import or confirmed redirect', () => {
+  let state = apply(createState('duplicate'), {type: 'QUERY', value: 'weekly'}, 'SEARCH', 'SEARCH_DONE', {type: 'SELECT', id: SHOWS[1].id}, 'RESOLVE');
+  assert.equal(state.error.code, 'duplicate');
+  state = transition(state, 'OPEN_EXISTING');
+  assert.equal(state.selected.id, 'weekly-builder'); assert.equal(state.selected.title, 'The Weekly Builder');
+  assert.equal(state.imported, 48); assert.equal(state.importGeneration, 0); assert.equal(state.importOrigin, 'existing');
+  assert.equal(state.batchId, 'weekly-builder:existing-record'); assert.equal(state.phase, 'show');
+  assert.equal(state.redirect, 'waiting'); assert.equal(derived(state).canPublish, false); assert.equal(state.notifications.length, 0);
+  const unchanged = apply(state, 'IMPORT', 'TICK'); assert.equal(unchanged.imported, 48); assert.equal(unchanged.importGeneration, 0);
+});
+
+test('restore rejects malformed and inconsistent saves without throwing', () => {
+  for (const raw of [null, undefined, '', '{', [], {}, {version: 2}, {...createState('complete'), selected: null},
+    {...createState(), issues: null}, {...createState(), results: [null]}, {...createState(), notifications: [null]},
+    {...createState(), requestId: -1}, {...createState('complete'), imported: 313},
+    {...createState('complete'), importedIds: ['duplicate', 'duplicate']},
+    {...createState('complete'), targetFeed: 'https://example.com/another-show.xml'},
+    {...createState(), redirect: 'found'}, {...createState(), phase: 'import'}]) {
+    assert.equal(restoreState(raw), null);
+  }
+});
+
+test('all scenario saves and pending operations restore without changing valid state', () => {
+  const states = SCENARIOS.map(item => createState(item.id));
+  states.push(apply(createState(), {type: 'QUERY', value: 'weekly'}, 'SEARCH'));
+  states.push(apply(createState(), {type: 'QUERY', value: 'weekly'}, 'SEARCH', 'SEARCH_DONE', {type: 'SELECT', id: SHOWS[0].id}));
+  states.push(find(), transition(find(), 'NEXT'), transition(importing(), 'TICK'), finish(importing('interrupted')));
+  states.push(transition(createState('redirect-waiting'), 'CHECK_REDIRECT'));
+  for (const state of states) assert.deepEqual(restoreState(JSON.stringify(state)), state);
+});
+
+test('legacy version-1 progress gets additive defaults and resumes only remaining episodes', () => {
+  const legacy = transition(importing(), 'TICK'); const batch = legacy.batchId;
+  for (const key of ['sessionGeneration', 'importOrigin', 'targetFeed', 'lastRedirectCheckAt', 'importedIds']) delete legacy[key];
+  const state = restoreState(legacy);
+  assert.ok(state); assert.equal(state.imported, 52); assert.equal(state.batchId, batch);
+  assert.equal(state.importOrigin, 'copy'); assert.equal(state.importedIds.length, 52);
+  assert.equal(derived(state).remaining, 260);
+  const completed = finish(state); assert.equal(completed.imported, 312); assert.equal(completed.batchId, batch);
+  assert.equal(derived(completed).canPublish, false);
+  const restored = restoreState(completed); restored.selected.title = 'Edited local object';
+  assert.notEqual(completed.selected.title, restored.selected.title);
+});

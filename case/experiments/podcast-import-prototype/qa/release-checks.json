@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "runtime_files": {
+    "dist/app.js": "0c5de855055dadbe4dffa253473396aef68365f6d93e9d4a7e360b5f0a74a94e",
+    "dist/cover-blue.svg": "5d74fc6dd0777eacbb2388f5ef8ed757f4a6250af92d50085fdc0f5a8058993e",
+    "dist/cover-orange.svg": "680a5c0c469463507947af7c12e14ec8462a1916bf573f3f19cc40d072142745",
+    "dist/handoff.html": "a192b572c9e29425849d780b19bd2b1e5155c1153ff3361808e0d1d8fca51718",
+    "dist/index.html": "909e010449de2c8434668c58fe1afb81849da0de9c6da19d212c9d4085357cd2",
+    "dist/library/newsletter-catalog.js": "ef79a38cbfe989ff07b73760e4fdafcaa1619700dd55ae1a1398b5a477d28962",
+    "dist/library/styles.css": "049118906eb12c1a6460c38155a9ff9c9d21afae3ee6f695fcd88e75eb15d2fd",
+    "dist/library/tokens.css": "a5ccc2c2fa23ee4233109674d50777a25a21ad102f8528d8b06a9f899c3f035b",
+    "dist/library/ui.js": "52d64bcbd7f1b309bd9a85d7a44b9215c30301c0abde5c3ef0ee0d0cb8fcd732",
+    "dist/model.js": "7cfed70b209e90a570d2808de6970d3c18540f8ba974f9e1d1a53e075b286788",
+    "dist/prototype.css": "d0b29a110cfb5beeb2b4a7c832c6be2f4a15c263990655e485942cd0ea9c2585"
+  },
+  "model_tests": {
+    "passed": 26,
+    "failed": 0,
+    "command": "npm test"
+  },
+  "checks": [
+    "JavaScript module syntax",
+    "Vendored library hashes match canonical receipt",
+    "Static HTML asset links resolve",
+    "git diff --check"
+  ],
+  "browser_evidence": [
+    "qa/browser-error-walkthrough.json",
+    "qa/design-round3.md",
+    "qa/product-round3.md"
+  ],
+  "limits": [
+    "Exact production tokens and font unverified",
+    "No real RSS, payments, imports, redirect or email delivery",
+    "Native clipboard denial not forced; fallback source-reviewed"
+  ],
+  "final_qa": "See final QA receipt in this folder."
+}

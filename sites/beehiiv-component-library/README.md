@@ -57,7 +57,7 @@ Review receipts: [visual](../../archive/process/design-system-visual-review-2026
 
 ## Next work
 
-1. Apply the first PRD to this library and identify missing components from the actual experiment.
+1. The first PRD is implemented in the [podcast import prototype](../../case/experiments/podcast-import-prototype/README.md). It reuses the library unchanged and documents proposed flow-specific layouts separately. Continue with production service integration and the open handoff questions there.
 2. Verify the original product font family and measured tokens using an authorized inspectable product session.
 3. Inspect rich-text block interactions, current timing and error dialogs, and editor empty states before claiming a complete editor recreation. The five authoring stage surfaces have now been inspected live.
 4. Extend plan, permission, mobile, and error-state evidence. Keep unobserved behavior marked as proposed.

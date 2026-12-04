@@ -1,0 +1,46 @@
+[
+  {
+    "scenario": "youtube",
+    "message": "YouTube links don't work here\n\nPaste the public RSS from your podcast host.\n\nWhere's my RSS?"
+  },
+  {
+    "scenario": "no-results",
+    "message": "We couldn't find that show\n\nTry its exact name, or paste your public RSS.\n\nWhere's my RSS?"
+  },
+  {
+    "scenario": "missing",
+    "message": "We can't find anything at this address\n\nCheck the public RSS address with your host.\n\nPaste a different RSS"
+  },
+  {
+    "scenario": "unavailable",
+    "message": "Your host isn't answering right now\n\nNothing changed on your old host. Try again in a few minutes.\n\nTry again"
+  },
+  {
+    "scenario": "blocked",
+    "message": "Your host is blocking us\n\nAsk your host to allow the importer to read your public RSS.\n\nCopy note for my host\nTry again"
+  },
+  {
+    "scenario": "private",
+    "message": "This RSS is private\n\nPaste your show's public RSS.\n\nPaste a different RSS"
+  },
+  {
+    "scenario": "locked",
+    "message": "Your RSS is locked\n\nUnlock migration at your current host, wait a few minutes, and try again.\n\nTry again\nHow to unlock my RSS"
+  },
+  {
+    "scenario": "empty",
+    "message": "This RSS has no episodes to import\n\nCheck that this is your podcast's RSS.\n\nPaste a different RSS"
+  },
+  {
+    "scenario": "unknown-host",
+    "message": "Check whether your host supports redirects\n\nWithout a redirect, listeners stay on your old host. Ask your host before you import.\n\nImport anyway\nCopy note for my host"
+  },
+  {
+    "scenario": "capacity",
+    "message": "Make room for another show\n\nThe example Free account has no room for another show. The Lite upgrade in this prototype is simulated.\n\nView upgrade"
+  },
+  {
+    "scenario": "duplicate",
+    "message": "This show is already on beehiiv\n\nImporting it again can duplicate episodes and break the RSS.\n\nOpen your show"
+  }
+]

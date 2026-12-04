@@ -1,0 +1,12 @@
+{
+  "source": "shigol/beehiiv/sites/beehiiv-component-library/dist",
+  "files": {
+    "tokens.css": "a5ccc2c2fa23ee4233109674d50777a25a21ad102f8528d8b06a9f899c3f035b",
+    "styles.css": "049118906eb12c1a6460c38155a9ff9c9d21afae3ee6f695fcd88e75eb15d2fd",
+    "ui.js": "52d64bcbd7f1b309bd9a85d7a44b9215c30301c0abde5c3ef0ee0d0cb8fcd732",
+    "newsletter-catalog.js": "ef79a38cbfe989ff07b73760e4fdafcaa1619700dd55ae1a1398b5a477d28962"
+  },
+  "policy": "Vendored unchanged for self-contained deployment. Canonical design library remains in GitHub.",
+  "knowledge_base_commit": "2a6dd01aeb549682c7ee6d702b5332d774590a57",
+  "retrieved_at": "2026-12-04"
+}

@@ -1,0 +1,136 @@
+# Podcast import implementation guide
+
+Prepared 4 December 2026. This describes the implemented local simulation and the additional contracts a production implementation needs. The PRD is [Podcast import, without the fear](../../podcast-import-flow.html). Exact implementation details are in [model.js](../dist/model.js) and [app.js](../dist/app.js). [Product round 3](../qa/product-round3.md) closes the round-2 findings and records bounded product approval. Final functional QA is a separate gate. The site also includes a [hosted handoff overview](../dist/handoff.html) with links to all 25 scenarios.
+
+**Source baseline update, 4 December 2026:** the flow was implemented against the earlier local PRD. During handoff, the PRD on `origin/main` gained an experiment and metrics section, most recently edited at commit [`30fcef311d9aab79bb6ff07ccde80af31cb2e745`](https://github.com/shigol/beehiiv/commit/30fcef311d9aab79bb6ff07ccde80af31cb2e745), timestamped 13:35:38 UTC. This reviewer read that committed section and the diff against the implementation baseline. The addition does not change the customer flow. The measurement mapping below incorporates it; the original PRD and its experiment choice are unchanged. No statistical or causal claims in that addition were independently validated by this prototype review.
+
+## Architecture
+
+`index.html` hosts the application and two native dialogs. `app.js` renders escaped markup with the canonical library primitives, delegates input/click events, saves state, and schedules deterministic callbacks. `model.js` exports `SCENARIOS`, `SHOWS`, `createState(scenario)`, `restoreState(raw)`, `transition(previous, event)`, and `derived(state)`. Transitions clone their input and do not access the network, browser, or wall clock. `prototype.css` provides screen-specific layout. `dist/library` is vendored unchanged according to `qa/library-source.json`.
+
+There is no backend, framework build step, account authentication, payment provider, RSS parser, audio processor, or outbound messaging integration. Static hosting must preserve the relative module and stylesheet paths. Serve `dist` as the site root.
+
+## Customer journey and states
+
+| Phase | Entry and primary action | Completion or recovery |
+|---|---|---|
+| Find | Enter name/link/RSS, search, select a result, confirm identity | Loading becomes results or one error. Selection triggers preflight before advancing. |
+| Questions | Selected-show summary, premium Yes/No, advertising choices | Continue requires an ad answer. Back preserves answers for the same selected source. |
+| Review | Eligible count, exclusions, analytics/video limits, rights statement | Explicit Import creates the batch. Zero eligible episodes disables it. Back edits answers. |
+| Import | Count, progress, close-window option | Success opens the show. A partial failure preserves copied episodes and offers retry for the remaining set. |
+| Show, redirect pending | Copy new RSS, open simulated host, Check now | Only expected-target verification unlocks downstream actions. Missing redirect remains neutral before 24 hours. |
+| Show, redirect found | Two of three setup steps complete | Existing publication and app flows are boundary dialogs. The third checklist item never falsely completes. |
+
+The wizard close button and Escape hide the import without discarding it. Resume reopens the pending phase. Closing during a running import does not stop local ticks while the page remains open. Completion after closing creates a local notification. Closing the browser pauses the simulation; reopening restores its last serialized state and schedules the pending operation again.
+
+Search is a fixture resolver: strings containing `weekly` or `build` yield the demo directory results; HTTP(S) strings resolve a demo feed. It is not a real search, URL security filter, parser, or evidence of a working host integration. Some scenarios deliberately keep a host/feed fault active across retries until **Simulate blocker resolved** is used. This models an external repair, not an additional customer-facing step.
+
+## Errors and recovery
+
+| Situation | Expected customer route | Simulation / production distinction |
+|---|---|---|
+| Empty search | Enter a show name or public RSS | No lookup begins. |
+| Already hosted on beehiiv | Open the selected existing show; never start a duplicate import | The repaired fixture preserves the selected identity and explicitly shows a pending redirect. Production must load the record's actual saved migration state. |
+| No show capacity | Inspect upgrade, cancel or simulate upgrade, return to preflight | Demo upgrade changes local plan only. Production checkout can fail or be abandoned and must revalidate capacity. |
+| Unknown redirect host | Read warning, copy host note, deliberately import anyway | Import does not prove this host can redirect. Acknowledgement belongs to that source. |
+| YouTube / no match | Explain why, offer RSS help and another search | A video-channel link is not a podcast feed. |
+| Missing / private / empty feed | Replace with a valid public feed | Scenarios keep their deliberate error until external repair is simulated. |
+| Host unavailable / blocking / migration lock | Retry; host note or unlocking instructions as appropriate | Retry must not silently bypass an unresolved blocker. |
+| Missing advertising answer | Choose a type or None | Premium content never suppresses this required question. |
+| Some unsupported files | Inspect exclusions, import only eligible episodes | Known exclusions are not failed copy attempts and do not enter Retry remaining. |
+| All files unsupported | Import disabled; repair formats/source then recheck | Scenario controls represent that repair. No empty show is created by an import of zero episodes. |
+| Copy interrupted | Retry remaining episodes in the same batch | The fixture fails once at 214/312, then copies 98. Previously copied IDs remain unchanged. |
+| Redirect absent | Keep waiting or recheck | No estimated host propagation time is promised. |
+| Redirect check failed | Retry the detector | Failure is not evidence that the redirect is absent. |
+| Redirect to another target | Correct the target at the host and check again | A redirect alone is insufficient; it must reach the expected show feed. |
+| No redirect at 24 hours | Troubleshooting and one reminder event | The clock starts at import completion. Manual checks and reopen do not reset it. |
+| Clipboard denied/unavailable | Select and copy the exposed text manually | No false Copied confirmation. |
+
+Preflight precedence in the model is duplicate, capacity, unknown host, missing, unavailable, blocked, private, locked, empty. YouTube and no-results are discovery failures before a show can be resolved. Production cannot check duplicate identity before obtaining enough trustworthy identity information; this ordering is a display rule for known facts, not a mandate for unsafe network ordering.
+
+## State and event contracts
+
+State is JSON-safe and versioned (`version: 1`). Major fields include phase/dialog visibility, query/results/selected show, search status/request token, checked source, premium/ad answers and manual override, resolved fixture issues, plan, batch/generation, imported IDs/count, redirect status/check token/target, demo clock, and notification records.
+
+The browser reads the `beehiiv-podcast-prototype-v1` localStorage key through `restoreState(raw)` when no explicit scenario link is supplied. It accepts a serialized string or object, creates a separate validated state, ignores unknown fields, and returns `null` for malformed or inconsistent snapshots. Validation covers fixture identity, types, phase prerequisites, expected destination, episode accounting, and completion/redirect consistency. Version-1 snapshots missing additive fields receive defaults, including reconstructing the deterministic imported IDs from a valid saved count. Valid pending request and batch tokens survive restoration, then `schedule()` restarts the pending local callback. Invalid saves and storage-access errors fall back to a fresh fixture. A failed storage write does not stop the current in-memory session, but reload may lose that unsaved progress. This is corruption tolerance for fictional local data, not authentication or authorization.
+
+`derived(state)` computes eligible and excluded counts, remaining copies, progress, import completion, redirect overdue, checklist count, and `canPublish`. Import completion requires a nonempty batch and all eligible episodes copied without a current failure. `canPublish` also requires the show phase and redirect `found`; it is an import-level lock, not production entitlement authorization.
+
+| Event | Payload / guard | Meaning |
+|---|---|---|
+| `QUERY` | `value`; find phase | Invalidates source selection, results, checks, and source-bound acknowledgements when changed. |
+| `SEARCH` | Nonempty query, no active lookup | Starts loading and increments `requestId`. |
+| `SEARCH_DONE` | `requestId` captured at start | Resolves only the current loading operation. |
+| `SELECT` | `id` in current results | Sets the selected show, resolves metadata, increments request token. Changed source resets answers. |
+| `RESOLVE` | `requestId` captured at selection | Applies the first unresolved gate, otherwise opens questions. |
+| `CHOOSE_PREMIUM` | Boolean `value`; questions | Records answer. |
+| `CHOOSE_ADS` | `baked`, `dynamic`, `both`, `none`, or `null`; questions | Records deliberate choice including a cleared answer. |
+| `NEXT` / `BACK` | Current phase guards | Review validates required answers; Back never starts an import. |
+| `UPGRADE` | Capacity error active | Simulates Lite, reruns preflight, does not import. |
+| `IMPORT_ANYWAY` | Unknown-host warning active | Acknowledges uncertainty for the source and reruns preflight. |
+| `OPEN_EXISTING` | Duplicate error and selected show | Opens that fictional existing record with a pending redirect. Marks `importOrigin: existing`; does not increment the import generation or emit a new completion notification. |
+| `IMPORT` | Review, checked show, ad answer, eligible count >0, no batch or remaining blocker | Creates a batch and enters import. Repeated invocation does not create another. |
+| `TICK` | Captured `batchId`; optional nonnegative `count` | Adds unique sequential fixture episode IDs, fails once in interruption fixture, or completes. |
+| `RETRY_IMPORT` | Import failed | Keeps batch and copied IDs, resumes the remainder. |
+| `CHECK_REDIRECT` | Import done, not already checking/found | Increments `redirectCheckId`, enters checking, records check time. |
+| `REDIRECT_RESULT` | Captured `checkId`; optional `status`, `target` | Accepts waiting/found/error/wrong-target. A supplied mismatching target forces wrong-target. |
+| `HOST_CONFIRMED` | Boolean `value` | Simulates host configuration; does not itself unlock publication. |
+| `ADVANCE_TIME` | Finite nonnegative `minutes` | Advances local time, schedules due polling, creates one overdue event. |
+| `RECOVER_FEED` | Fixture control | Simulates an external fault repair. Does not bypass duplicate/capacity/unknown-host gates. |
+| `CLOSE` / `RESUME` | Local navigation | Hide or reopen pending wizard. |
+| `RESET` | Optional scenario ID | Starts a fresh demo and advances operation generations so old callbacks cannot mutate it. |
+
+Async results must carry their captured request/check/batch token. Untokened events are accepted for direct deterministic tests and controls; they are not safe network callback contracts. The browser orchestrator additionally uses an epoch when resetting and clears stale timers. Search/resolve delay is 550 ms, copy ticks 900 ms, redirect results 700 ms. These are demonstration pacing, not performance targets. Each normal copy tick adds 52 fixture episodes.
+
+Production APIs must not trust a client-emitted `found` event or client-side `canPublish`. The current model accepts `found` without a target as a simulated detector assertion. Real backend verification and authorization must supply a trusted result.
+
+## Notifications and analytics
+
+Local notification records have `id`, `type`, `subject`, `body`, and `atMinute`. They are deduplicated by batch plus type. Four event types are represented: `import-complete` when the window was closed at completion, `import-interrupted`, `redirect-found`, and `redirect-overdue`. These records are previews, not a transactional email outbox. No send, delivery, bounce, unsubscribe, or retry status is implemented.
+
+The PRD promises messages inside the journey but puts email implementation out of scope in its email section. The bounded decision is in-product event previews now; production messaging is an explicit dependency. The updated PRD defines outcome metrics, but does not supply an exact analytics event schema. Proposed production analytics should separately record discovery, resolved source, blocking reason, confirmed answers, committed import, copied/excluded/failed counts, retries, completion, redirect checks and confirmation, and first real publication. Deduplicate operation events by stable operation ID; avoid private feed URLs, credentials, or content in analytics. A copied-show count is not proof that listeners moved or that the customer received value.
+
+### Updated PRD metrics mapped to production events
+
+The following metric names and roles come from the PRD at `30fcef3`. Event names and join contracts are **proposed implementation details**, not existing beehiiv telemetry. The prototype emits none of these production analytics events. Its local notification records and scenario timings must never be ingested as customer outcomes.
+
+| PRD role and metric | Proposed production evidence and calculation | Definition or interpretation boundary |
+|---|---|---|
+| Primary: Publish within 14 days | Join `podcast_import_started` to a server-confirmed `podcast_episode_published` for the same migrated show. Count each eligible starter once when a new episode with `origin != imported` is published no later than 14 days after its start timestamp. Divide by the defined starter cohort after its full 14-day window matures. | Opening the editor, enabling New episode, copying episodes, or confirming redirect is not publication. Keep the import-start anchor fixed through retries and reloads. |
+| Secondary: Import finished | `podcast_import_committed` records source/eligible/excluded counts; `podcast_import_completed` records unique copied IDs/count and remaining eligible failures. Compare completion rates over the defined starter cohort. | The PRD says all episodes, while its flow deliberately permits exclusions. Record both eligible-copy completion and full-source-copy completion. A 309-of-312 eligible copy must not be labeled all 312 copied. The metric owner must choose which completion definition is reported. |
+| Secondary: Redirect found | First server-verified `podcast_redirect_verified` with the expected destination, joined to the fixed import start and counted within 14 days. Deduplicate repeated successful checks. | An operator's host-setting confirmation is insufficient. Verification does not establish that every podcast app or listener has refreshed. |
+| Guardrail: Even split, if a randomized test runs | `podcast_import_experiment_assigned` records unit ID, experiment/version, variant, assigned time, eligibility, and intended allocation. Audit assignment counts and exposure joins daily. | The intended split is 50/50; ordinary random variation does not imply a broken test. Use a pre-specified sample-ratio-mismatch check. This guardrail does not apply to the PRD's nonrandomized rollout choice. |
+| Guardrail: Episodes lost | Compare `podcast_redirect_verified.observed_at` with durable episode completeness at that time. Emit `podcast_migration_integrity_violation` when the redirect is already live and required content is incomplete. Track unresolved episodes separately. | The PRD defines this as redirect-before-completion: a migration-integrity risk, not direct proof of lost episodes. A backend must detect an externally installed early redirect; the UI lock cannot prevent one. Define treatment of intentionally excluded episodes before using this alert. |
+| Guardrail: Listeners kept | Aggregate validated, deduplicated production download events for the imported show over the agreed first-30-day window. Retain host, source, and observation-period metadata for any comparison. | Download volume is a proxy, not a unique-listener retention measure. The PRD does not fix whether the 30-day clock starts at import or redirect. Specify the anchor, filtering standard, and comparable source-host baseline before interpreting a drop. |
+| Guardrail: Support tickets | Join migration-tagged `support_ticket_created` records to the agreed imported-show cohort; report ticket count per 100 defined imports weekly. Preserve ticket IDs to avoid duplicate ingestion. | Define whether imports means starters or completed imports, and whether multiple tickets from one migration count separately. The PRD does not specify those choices or a numerical stop threshold. |
+| Watch-only guardrail: Still paying | Join a server billing snapshot, `publication_plan_status_observed`, to the eligible cohort at day 30 and day 90; report the agreed paid-active status, with day 90 as the final window. | Do not treat this rare outcome as the decision metric. The cited 3.8% case figure concerns podcast signups, not this import cohort or day-90 retention; it is not a validated baseline for this metric. |
+
+Before instrumentation is frozen, define **import start and the analysis unit** once for both old and proposed experiences. The PRD says everyone who starts an import but does not map that phrase to a precise UI event. The local model's `IMPORT` event starts copying only after review; silently using that downstream event for experiment enrollment could exclude users who drop out of discovery or questions. A proposed contract is a stable migration-attempt ID at the first meaningful import-flow entry, with account/publication/show IDs attached when known, and a separate copy-commit event. The product and data owners must settle that contract consistently with assignment and deduplication; retries, reopens, repeated clicks, and duplicate-existing-show visits must not create extra observations. Publication and experiment assignment units must be chosen to avoid treating correlated attempts as independent people.
+
+Every metric event should carry a server timestamp, stable event ID, attempt ID, known publication/show IDs, source-flow version, and experiment assignment when applicable. Keep imported episode origin immutable. Analyze only cohorts with complete follow-up or use a stated censoring method; do not compare matured and unmatured 14/30/90-day windows as if equal. No real publication, downloads, support, or billing events can be measured by the static prototype's downstream boundary dialogs.
+
+The updated source recommends shipping without a test and comparing before/after; it also describes an optional randomized design. This handoff preserves that choice without endorsing causal attribution from a before/after change. The 20% baseline, traffic assumptions, lift target, test duration, and simulated false-win figures in the PRD are source assumptions or reported calculations, not validated product facts. Rollout measurement still needs comparable cohorts, concurrent-change notes, and explicit harm thresholds. Do not convert a functioning prototype or higher completion proxy into evidence of incremental publication or retention.
+
+## Fixtures and deliberate decisions
+
+There are 25 scenario IDs: `happy`, `audio`, `undetected`, `premium`, `baked`, `feed-block`, `duplicate`, `capacity`, `unknown-host`, `youtube`, `no-results`, `missing`, `unavailable`, `blocked`, `private`, `locked`, `empty`, `unsupported`, `all-unsupported`, `interrupted`, `redirect-waiting`, `redirect-overdue`, `redirect-error`, `wrong-target`, and `complete`.
+
+The Weekly Build has 312 episodes, Buzzsprout attribution, and audio/video metadata. The Weekly Builder has 48 audio episodes and Libsyn attribution. Names, creators, episode titles, artwork, URLs, and counts are fictional. The unsupported fixture excludes three AAC episodes, producing 309 eligible. The interruption fixture preserves 214 and retries 98. The all-unsupported, check-failure, and wrong-target cases are proposed defensive extensions. Exact production format compatibility needs verification; the fixture is not a universal codec specification.
+
+The capacity dialog's Lite allowance of two shows and 15,000 monthly downloads comes from the PRD and is marked a planning fixture. Premium/dynamic feature labels likewise require current entitlement validation. No current pricing, actual subscription, or actual download usage is represented.
+
+The bounded product decisions are: ask both content questions; permit mixed ad types; make detection a suggestion; block zero eligible imports; separate excluded and failed episodes; keep unknown-host import deliberate; replace email claims with local preview events; use correct-target redirect verification; avoid a universal propagation-time promise; and keep post-redirect existing flows as explicit boundaries. See round 1 for the full decision ledger. These are proposal choices, not observations that beehiiv currently ships them.
+
+## Production requirements before implementation is ready to ship
+
+1. **Discovery and source access.** Integrate licensed directory search and RSS parsing. Resolve stable feed/show identity across aliases and redirects. Validate public URLs server-side, prevent SSRF/private-network access, bound redirects and response sizes, and handle malformed feeds, timeouts, auth, rate limits, and directory outages. Recheck the preflight snapshot before committing if eligibility changes.
+2. **Ownership and content.** Define ownership checks and permissions separately from the rights statement. Inspect formats and enclosures, metadata, artwork, video, premium references, and GUIDs. Public RSS cannot prove private-archive completeness. Define the proposed repeated audio-slice heuristic with privacy, cost, timeout, and false-detection limits; an unavailable heuristic must not block manual answers.
+3. **Durable import.** Server-side jobs need an immutable preflight snapshot, idempotency key, stable episode identities, per-episode outcomes, durable progress and retry, and safe concurrent-tab behavior. Persist actual failures separately from known exclusions. Handle failure before the first copy, total source loss, quota changes, and reauthorization. LocalStorage and browser timers are not replacements.
+4. **Website feed block.** Resolve the exact existing block(s) tied to the old show, update only after a usable copy, and make updates idempotent. The fixture uses two booleans and cannot model several blocks, permission conflicts, or update failures. A block-update failure must not erase a successful import and needs its own retry path.
+5. **Redirect verifier.** Define acceptable HTTP redirect semantics, expected target normalization, chains/loops, timeouts, intermediary cache behavior, and evidence timestamps. Do not mistake an unavailable check for no redirect. Run durable polling after the browser closes; preserve completion-anchored overdue timing. Surface the last trustworthy status.
+6. **Host guidance.** Use verified, dated instructions per host. The PRD substantiates Buzzsprout's three-week account-retention guidance only. Unknown hosts require uncertainty and support guidance, not an invented universal deadline. Verification does not mean every podcast app has refreshed.
+7. **Entitlements and downstream handoff.** Validate show capacity transactionally. Route feature activation to real premium/dynamic entitlement checks and real billing errors. Pass the actual imported show ID and verified state to the existing episode editor and distribution setup. Import-level unlocking cannot authorize paid capabilities. Confirm the three unnamed destination slots before expanding the six named examples.
+8. **Messaging, privacy, and operations.** Create a durable deduplicated notification outbox with preferences and delivery status if email enters scope. Define support diagnostics and secure logs. Do not store private feed tokens in analytics. Provide storage/session-loss recovery and account permissions.
+9. **Accessibility and reliability.** Verify keyboard and screen-reader operation, async status announcements without excessive interruptions, error focus, viewport zoom, reduced motion, narrow layouts, reload, multi-tab changes, and intermittent connectivity. Add integration and end-to-end tests for these real services, beyond the model suite.
+
+The local demonstration is intended to make the proposal reviewable and implementable. Its fictional counts and deterministic timing are not a load test or an estimate of production reliability.

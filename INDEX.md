@@ -100,3 +100,9 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [Visual review](archive/process/design-system-visual-review-20261204.md) and [support review](archive/process/design-system-support-review-20261204.md): dated evidence behind this first release. Exact product tokens and the original font family remain unverified.
 
 - [Newsletter live review](archive/process/design-system-newsletter-live-20261204.md) and [newsletter support image review](archive/process/design-system-newsletter-support-20261204.md): five live authoring stage surfaces and thirteen additional individually inspected support images for library version 2.
+
+## Podcast import prototype
+
+- [Working experience and developer handoff](case/experiments/podcast-import-prototype/README.md): the podcast PRD implemented with the shared library, including 25 local scenarios, error recovery, redirect verification, and Claude instructions.
+- [Live prototype](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site) and [implementation overview](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site/handoff.html): owner-private previews. GitHub remains the canonical source.
+- [Review and QA records](case/experiments/podcast-import-prototype/qa/): independent AI design and product reviews, repair cycles, model checks, and browser evidence. These are prototype checks, not beehiiv endorsements or proof of exact production tokens.
