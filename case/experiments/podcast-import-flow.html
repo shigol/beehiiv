@@ -139,6 +139,12 @@ ol.hs li{margin-bottom:4px}
 .cmp div{border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--mute)}
 .cmp b{display:block;color:var(--ink);font-size:12px}
 .fine{font-size:11.5px;color:var(--mute);margin-top:10px;text-align:center}
+.mstack{display:grid;gap:16px}
+.emsg{background:var(--waitbg);color:var(--wait);border-radius:10px;padding:12px;margin-top:10px;font-size:13px;line-height:1.45}
+.emsg b{display:block;font-size:14px;margin-bottom:2px}
+.emsg .b2{margin-top:10px}
+.emsg u{display:block;text-align:center;margin-top:8px;color:var(--wait)}
+.cap2{font-size:11.5px;color:var(--mute);text-align:center;margin-top:10px}
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wait);margin-right:6px;animation:p 1.6s ease-out infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--wait) 50%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
@@ -178,6 +184,7 @@ a{color:inherit;text-underline-offset:3px}
 <p class="sub">Five screens, from finding the show to the next episode. Amber boxes hold the answers to the open questions.</p>
 
 <div class="step">
+<div class="mstack">
 <div class="m">
 <div class="dots"><i class="on"></i><i></i></div>
 <div class="t">Which podcast are you moving?</div>
@@ -186,6 +193,14 @@ a{color:inherit;text-underline-offset:3px}
 <div class="res sel"><div class="cov c1"></div><div>The Weekly Build<small>Buzzsprout, 312 episodes</small></div></div>
 <div class="res"><div class="cov c2"></div><div>The Weekly Builder<small>Libsyn, 48 episodes</small></div></div>
 <span class="b">This is my show</span>
+</div>
+<div class="m">
+<div class="dots"><i class="on"></i><i></i></div>
+<div class="t">Which podcast are you moving?</div>
+<div class="field">https://feeds.buzzsprout.com/1234567.rss</div>
+<div class="emsg"><b>Your host is blocking us</b>Buzzsprout won't let beehiiv read your RSS yet. Send them this note. We'll keep trying and email you when it works.<span class="b b2">Copy note for my host</span><u>Paste a different RSS</u></div>
+<div class="cap2">Example: error 1.10</div>
+</div>
 </div>
 <div>
 <div class="n">Step 1</div>
