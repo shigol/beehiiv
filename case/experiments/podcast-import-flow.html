@@ -91,6 +91,7 @@ ol.hs li{margin-bottom:4px}
 .tl li:last-child{padding-bottom:0}
 .tl li:before{content:"";position:absolute;left:0;top:3px;width:12px;height:12px;border-radius:50%;background:var(--sheet);border:2px solid var(--line)}
 .tl li.ok:before{background:var(--ok);border-color:var(--ok)}
+.tl li.cur:before{background:var(--wait);border-color:var(--wait)}
 .tl li.wt:before{background:var(--waitbg);border-color:var(--wait)}
 .tl b{display:block;color:var(--ink);font-size:12px;letter-spacing:.02em;text-transform:uppercase}
 .tl .ic{display:flex;gap:6px;margin-top:4px}
@@ -210,13 +211,13 @@ ol.hs li{margin-bottom:4px}
 .ap-head .cov{width:52px;height:52px}
 .ap-ti{flex:1}.ap-ti b{display:block;font-size:17px}.ap-ti small{color:var(--mute);font-size:12.5px}
 .ap-btn{background:var(--btn);color:var(--btnink);border-radius:8px;padding:7px 12px;font-weight:600;font-size:13px;white-space:nowrap}
-.ap-btn.off{opacity:.35}
+.ap-btn.off{opacity:.35;display:inline-flex;gap:6px;align-items:center}
 .ap-btn2{border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:13px;white-space:nowrap}
 .ap-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:14px}
-.ap-h{font-weight:600;margin-bottom:8px}
+.ap-h{font-weight:600;margin-bottom:8px;display:flex;justify-content:space-between}.ap-h span{font-weight:400;font-size:12.5px;color:var(--mute)}
 .ap-it{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
 .ap-it .d{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:10px;margin-top:1px}
-.ap-it.done{color:var(--mute)}.ap-it.done .d{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.ap-it.done{color:var(--mute);padding:7px 0;font-size:13.5px}.ap-it.done .d{background:var(--ok);border-color:var(--ok);color:var(--bg)}
 .ap-it .d.now{border-color:var(--wait);background:var(--waitbg)}
 .ap-body{flex:1;min-width:0}.ap-body>b{display:block}.ap-body>small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}
 .ap-two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:6px}
@@ -224,18 +225,21 @@ ol.hs li{margin-bottom:4px}
 .ap-later{margin-top:10px;font-size:12.5px;color:var(--mute);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;display:inline-block}
 .ap-chk{font-size:12.5px;color:var(--wait)}
 .ap-it.next{color:var(--mute)}.ap-it.next .ap-body>b{color:var(--ink)}
+.ap-ok small{display:block;font-weight:400;color:var(--ink);margin-top:2px}
 .ap-ok{background:var(--okbg);color:var(--ok);border-radius:10px;padding:10px 12px;margin-top:14px;font-size:13.5px;font-weight:600}
 .plist{margin-top:10px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.plist.locked{opacity:.55}
+.plist.locked{opacity:.5;pointer-events:none}
+.lk2{display:inline-flex!important;gap:5px;align-items:center}
 .pr{display:flex;align-items:center;gap:10px;padding:8px 12px;border-top:1px solid var(--line);font-size:13.5px}
+.pr.more{justify-content:center;color:var(--mute);font-size:12.5px}
 .pr:first-child{border-top:0}
 .pr>span:nth-child(2){flex:1}
-.pi{width:22px;height:22px;border-radius:6px;flex:none}
+.pi{width:22px;height:22px;border-radius:6px;flex:none;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .pr em{font-style:normal;font-size:12px;color:var(--mute);display:inline-flex;gap:5px;align-items:center}
-.pr i{font-style:normal;font-size:12px;font-weight:600;border-radius:7px;padding:5px 10px}
+.pr i{white-space:nowrap;font-style:normal;font-size:12px;font-weight:600;border-radius:7px;padding:5px 10px}
 .pr i.pb{background:var(--btn);color:var(--btnink)}
 .pr i.pb2{border:1px solid var(--line)}
-@media(max-width:820px){.ap-two{grid-template-columns:minmax(0,1fr)}.ap-head{flex-wrap:wrap}.ap{padding:14px}}
+@media(max-width:820px){.ap-two{grid-template-columns:minmax(0,1fr)}.ap-head{flex-wrap:wrap}.ap-ti{flex:1 1 calc(100% - 70px);min-width:0}.ap-head .ap-btn,.ap-head .ap-btn2{flex:1;text-align:center;justify-content:center}.ap{padding:14px}.pr{flex-wrap:wrap}.pr>span:nth-child(2){flex:1 1 110px}}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
 .kv p:first-child{border-top:0}
@@ -452,10 +456,10 @@ a{color:inherit;text-underline-offset:3px}
 <div class="step wide">
 <div class="ap">
 <div class="ap-top"><span>Podcasts</span><span>›</span><span>The Weekly Build</span></div>
-<div class="ap-head"><div class="cov c1"></div><div class="ap-ti"><b>The Weekly Build</b><small>312 episodes · still live on Buzzsprout</small></div><span class="ap-btn off">New episode</span><span class="ap-btn2">Edit details</span></div>
+<div class="ap-head"><div class="cov c1"></div><div class="ap-ti"><b>The Weekly Build</b><small>312 episodes · still live on Buzzsprout</small></div><span class="ap-btn off" title="After the redirect"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> New episode</span><span class="ap-btn2">Edit details</span></div>
 <div class="ap-ok">✓ All 312 episodes imported. Your show is still live on Buzzsprout.</div>
 <div class="ap-card">
-<div class="ap-h">Finish moving your show</div>
+<div class="ap-h">Finish moving your show<span>1 of 3 done</span></div>
 <div class="ap-it done"><span class="d">✓</span>Import 312 episodes</div>
 <div class="ap-it cur"><span class="d now"></span><div class="ap-body"><b>Redirect your RSS from Buzzsprout</b>
 <div class="ap-two"><div>
@@ -465,13 +469,13 @@ a{color:inherit;text-underline-offset:3px}
 <div class="ap-later">Do it for me (later, not in v1)</div>
 </div><div>
 <ol class="tl">
-<li class="ok"><b>Now</b>You save the redirect on Buzzsprout.</li>
-<li class="ok"><b>Usually minutes</b>We find it and email you.</li>
+<li class="cur"><b>Now</b>You save the redirect on Buzzsprout.</li>
+<li><b>Usually minutes</b>We find it and email you.</li>
 <li class="wt"><b>No luck after 24 hours</b>We email you what to check.</li>
 <li><b>Over the next few days</b>Apple, Spotify and other apps follow by themselves.</li>
 </ol></div></div></div></div>
-<div class="ap-it next"><span class="d"></span><div class="ap-body"><b>Connect your podcast apps</b><small>Next. Opens after the redirect.</small>
-<div class="plist locked"><div class="pr"><span class="pi" style="background:#1DB954"></span><span>Spotify</span><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>After the redirect</em></div><div class="pr"><span class="pi" style="background:#A54BE0"></span><span>Apple Podcasts</span><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>After the redirect</em></div><div class="pr"><span class="pi" style="background:#E62117"></span><span>YouTube</span><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>After the redirect</em></div><div class="pr"><span class="pi" style="background:#E8403C"></span><span>Pocket Casts</span><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>After the redirect</em></div><div class="pr"><span class="pi" style="background:#F28C28"></span><span>Overcast</span><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>After the redirect</em></div><div class="pr"><span class="pi" style="background:#00A383"></span><span>Castro</span><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>After the redirect</em></div></div></div></div>
+<div class="ap-it next"><span class="d"></span><div class="ap-body"><b>Connect your podcast apps</b><small class="lk2"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Opens after the redirect. Spotify, Apple Podcasts and 7 more.</small>
+<div class="plist locked"><div class="pr"><span class="pi" style="background:#1DB954">S</span><span>Spotify</span></div><div class="pr"><span class="pi" style="background:#A54BE0">A</span><span>Apple Podcasts</span></div><div class="pr"><span class="pi" style="background:#E62117">Y</span><span>YouTube</span></div><div class="pr"><span class="pi" style="background:#E8403C">P</span><span>Pocket Casts</span></div><div class="pr"><span class="pi" style="background:#F28C28">O</span><span>Overcast</span></div><div class="pr"><span class="pi" style="background:#00A383">C</span><span>Castro</span></div></div></div></div>
 </div>
 </div>
 <div>
@@ -479,8 +483,8 @@ a{color:inherit;text-underline-offset:3px}
 <h3>Redirect, with a way to check</h3>
 <ol class="req" style="--s:'5.'">
 <li class="grp">A full beehiiv page</li><li>From here on, the person works on the show's own page in beehiiv, not in a pop-up. It starts from today's show page. <span class="src s-live">Live product</span></li>
-<li>"New episode" stays greyed out until the redirect is found, as today.</li>
-<li>"Complete your podcast import" becomes "Finish moving your show", with one current item at a time.</li>
+<li>"New episode" stays greyed out until the redirect is found, as today, now with a lock icon so it's clear why.</li>
+<li>"Complete your podcast import" becomes "Finish moving your show", with one current item at a time and a count: "1 of 3 done".</li>
 <li class="grp">Setting up the redirect</li><li>This is the only step outside beehiiv.</li>
 <li>The steps are written for the person's own host, with its real button names.</li>
 <li>The beehiiv RSS has a Copy button.</li>
@@ -491,7 +495,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>When we find the redirect, we send an email and a notification, and unlock publishing.</li>
 <li>If we find nothing in 24 hours, we send an email and a notification with what to check, the steps again and a support link.</li>
 <li class="grp">What comes next</li><li>"Connect your podcast apps" shows under the redirect, as the next step.</li>
-<li>All podcast apps are listed under it, greyed out, each marked "After the redirect".</li>
+<li>All podcast apps are listed under it, greyed out, with one lock line: "Opens after the redirect".</li>
 <li>Today these apps sit on a separate Distribution tab that just says it's locked. <span class="src s-live">Live product</span></li>
 <li>We say apps follow within a few days, with nothing to resubmit.</li>
 </ol>
@@ -510,15 +514,15 @@ a{color:inherit;text-underline-offset:3px}
 <div class="ap">
 <div class="ap-top"><span>Podcasts</span><span>›</span><span>The Weekly Build</span></div>
 <div class="ap-head"><div class="cov c1"></div><div class="ap-ti"><b>The Weekly Build</b><small>312 episodes · now on beehiiv</small></div><span class="ap-btn">New episode</span><span class="ap-btn2">Edit details</span></div>
-<div class="ap-ok">✓ Redirect found. Your listeners now hear the show from beehiiv. Keep Buzzsprout until 25 December.</div>
+<div class="ap-ok">✓ Redirect found. Your listeners now hear the show from beehiiv.<small>Keep your Buzzsprout account until 25 December, then you can cancel it.</small></div>
 <div class="ap-card">
-<div class="ap-h">Finish moving your show</div>
+<div class="ap-h">Finish moving your show<span>2 of 3 done</span></div>
 <div class="ap-it done"><span class="d">✓</span>Import 312 episodes</div>
 <div class="ap-it done"><span class="d">✓</span>Redirect your RSS from Buzzsprout</div>
 <div class="ap-it cur"><span class="d now"></span><div class="ap-body"><b>Connect your podcast apps</b><small>0 of 9 connected. Your show already plays there through the redirect.</small>
-<div class="plist"><div class="pr"><span class="pi" style="background:#1DB954"></span><span>Spotify</span><i class="pb">Sync with Spotify</i></div><div class="pr"><span class="pi" style="background:#A54BE0"></span><span>Apple Podcasts</span><i class="pb">Sync with Apple Podcasts</i></div><div class="pr"><span class="pi" style="background:#E62117"></span><span>YouTube</span><i class="pb2">Set up</i></div><div class="pr"><span class="pi" style="background:#E8403C"></span><span>Pocket Casts</span><i class="pb2">Set up</i></div><div class="pr"><span class="pi" style="background:#F28C28"></span><span>Overcast</span><i class="pb2">Set up</i></div><div class="pr"><span class="pi" style="background:#00A383"></span><span>Castro</span><i class="pb2">Set up</i></div></div></div></div>
+<div class="plist"><div class="pr"><span class="pi" style="background:#1DB954">S</span><span>Spotify</span><i class="pb">Sync with Spotify</i></div><div class="pr"><span class="pi" style="background:#A54BE0">A</span><span>Apple Podcasts</span><i class="pb">Sync with Apple Podcasts</i></div><div class="pr"><span class="pi" style="background:#E62117">Y</span><span>YouTube</span><i class="pb2">Set up</i></div><div class="pr"><span class="pi" style="background:#E8403C">P</span><span>Pocket Casts</span><i class="pb2">Set up</i></div><div class="pr"><span class="pi" style="background:#F28C28">O</span><span>Overcast</span><i class="pb2">Set up</i></div><div class="pr"><span class="pi" style="background:#00A383">C</span><span>Castro</span><i class="pb2">Set up</i></div><div class="pr more">Show 3 more</div></div></div></div>
 </div>
-<div class="note n-wait">On the Free plan, publishing pauses above 5,000 downloads in a billing month. Your old listeners now count.</div>
+<div class="note n-wait">On the Free plan, publishing pauses above 5,000 downloads in a billing month. Your old listeners now count. <u>See plans</u></div>
 </div>
 <div>
 <div class="n">Step 6</div>
@@ -526,11 +530,11 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'6.'">
 <li>The same show page, after the redirect is found.</li>
 <li>A green line says the redirect worked and until when to keep the old host.</li>
-<li>"New episode" unlocks.</li>
+<li>"New episode" unlocks. The count moves to "2 of 3 done".</li>
 <li>"Connect your podcast apps" becomes the current item. The apps unlock, with today's buttons: "Sync with Spotify", "Sync with Apple Podcasts", "Set up". <span class="src s-live">Live product</span></li>
 <li>It also says the show already plays in those apps through the redirect, so connecting isn't urgent.</li>
 <li>We show the date it's safe to cancel the old host, from the host's rule. On Buzzsprout that's 3 weeks.</li>
-<li>On Free, we warn that publishing pauses above 5,000 downloads in a billing month.</li>
+<li>On Free, we warn that publishing pauses above 5,000 downloads in a billing month, with a "See plans" link.</li>
 <li>Optional tasks show here, after the redirect: bring over ad breaks, turn on dynamic ads (Lite), set up a paid tier (paid plan).</li>
 <li>They never block publishing.</li>
 </ol>
