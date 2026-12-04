@@ -240,6 +240,26 @@ ol.hs li{margin-bottom:4px}
 .pr i.pb{background:var(--btn);color:var(--btnink)}
 .pr i.pb2{border:1px solid var(--line)}
 @media(max-width:820px){.ap-two{grid-template-columns:minmax(0,1fr)}.ap-head{flex-wrap:wrap}.ap-ti{flex:1 1 calc(100% - 70px);min-width:0}.ap-head .ap-btn,.ap-head .ap-btn2{flex:1;text-align:center;justify-content:center}.ap{padding:14px}.pr{flex-wrap:wrap}.pr>span:nth-child(2){flex:1 1 110px}}
+.rs{margin-top:10px}
+.rs small{display:block;font-size:12px;font-weight:600;color:var(--mute);margin-bottom:5px}
+.rs .copy{margin-top:0}
+.rs .ap-btn{display:inline-flex;gap:6px;align-items:center}
+.rs em{display:block;font-style:normal;font-size:12px;color:var(--mute);margin-top:5px}
+.rs p{margin:0;font-size:13.5px;line-height:1.45}
+.cn{font-size:12.5px;font-weight:600;color:var(--ink)}
+.ap-row{justify-content:space-between}
+.cnx{max-width:880px;margin-top:14px}
+.cnx-h{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin-bottom:8px}
+.cnx-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cnx-c{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--sheet);font-size:13px;line-height:1.4}
+.cnx-c b{display:flex;gap:6px;align-items:center;margin-bottom:3px}
+.cnx-c span{color:var(--mute)}
+.cnx-c.w{background:var(--waitbg)}.cnx-c.w b{color:var(--wait)}
+.cnx-c.ok{background:var(--okbg)}.cnx-c.ok b{color:var(--ok)}
+.spin{width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;display:inline-block;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+@media(max-width:820px){.cnx-row{grid-template-columns:minmax(0,1fr)}}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
 .kv p:first-child{border-top:0}
@@ -461,23 +481,30 @@ a{color:inherit;text-underline-offset:3px}
 <div class="ap-card">
 <div class="ap-h">Finish moving your show<span>1 of 3 done</span></div>
 <div class="ap-it done"><span class="d">✓</span>Import 312 episodes</div>
-<div class="ap-it cur"><span class="d now"></span><div class="ap-body"><b>Redirect your RSS from Buzzsprout</b>
+<div class="ap-it cur"><span class="d now"></span><div class="ap-body"><b>Set the redirect on Buzzsprout</b>
 <div class="ap-two"><div>
-<ol class="hs"><li>Open Buzzsprout's redirect page</li><li>Paste your beehiiv RSS</li><li>Tick the box and press "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan"</li></ol>
-<div class="copy"><span>https://rss.beehiiv.com/podcasts/01a24008-979f.xml</span><b>Copy</b></div>
-<div class="ap-row"><span class="ap-btn">Check now</span><span class="ap-chk"><span class="pulse"></span>Checking every minute</span></div>
+<div class="rs"><small>Copy your beehiiv RSS</small><div class="copy"><span>https://rss.beehiiv.com/podcasts/01a24008-979f.xml</span><b>Copy</b></div></div>
+<div class="rs"><small>Then open Buzzsprout's Redirect tab</small><span class="ap-btn">Open Buzzsprout <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><em>Settings, then Podcast Settings, then Redirect</em></div>
+<div class="rs"><small>On that page</small><p>Paste the RSS and follow the steps. Tick the confirmation box and press "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan".</p></div>
+<div class="ap-row"><span class="ap-chk"><span class="pulse"></span>We check for the redirect every minute</span><u class="cn">Check now</u></div>
 <div class="ap-later">Do it for me (later, not in v1)</div>
 </div><div>
 <ol class="tl">
-<li class="cur"><b>Now</b>You save the redirect on Buzzsprout.</li>
-<li><b>Usually minutes</b>We find it and email you.</li>
+<li class="cur"><b>Now</b>You set the redirect on Buzzsprout.</li>
+<li><b>Usually within an hour</b>beehiiv sees the redirect. We email you and unlock publishing.</li>
 <li class="wt"><b>No luck after 24 hours</b>We email you what to check.</li>
-<li><b>Over the next few days</b>Apple, Spotify and other apps follow by themselves.</li>
+<li><b>Once beehiiv sees the redirect</b>Apple, Spotify and other apps start following it by themselves.</li>
 </ol></div></div></div></div>
 <div class="ap-it next"><span class="d"></span><div class="ap-body"><b>Connect your podcast apps</b><small class="lk2"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Opens after the redirect. Spotify, Apple Podcasts and 7 more.</small>
 <div class="plist locked"><div class="pr"><span class="pi" style="background:#1DB954">S</span><span>Spotify</span></div><div class="pr"><span class="pi" style="background:#A54BE0">A</span><span>Apple Podcasts</span></div><div class="pr"><span class="pi" style="background:#E62117">Y</span><span>YouTube</span></div><div class="pr"><span class="pi" style="background:#E8403C">P</span><span>Pocket Casts</span></div><div class="pr"><span class="pi" style="background:#F28C28">O</span><span>Overcast</span></div><div class="pr"><span class="pi" style="background:#00A383">C</span><span>Castro</span></div></div></div></div>
 </div>
 </div>
+<div class="cnx"><div class="cnx-h">What "Check now" shows</div>
+<div class="cnx-row">
+<div class="cnx-c"><b><span class="spin"></span>Checking Buzzsprout…</b><span>We open your old RSS and look for the redirect to beehiiv. A few seconds.</span></div>
+<div class="cnx-c w"><b>Not yet</b><span>Buzzsprout still plays your show. Did you press the Redirect button? We'll keep checking every minute.</span></div>
+<div class="cnx-c ok"><b>✓ Redirect found</b><span>Publishing is unlocked. We also email you.</span></div>
+</div></div>
 <div>
 <div class="n">Step 5</div>
 <h3>Redirect, with a way to check</h3>
@@ -486,27 +513,31 @@ a{color:inherit;text-underline-offset:3px}
 <li>"New episode" stays greyed out until the redirect is found, as today, now with a lock icon so it's clear why.</li>
 <li>"Complete your podcast import" becomes "Finish moving your show", with one current item at a time and a count: "1 of 3 done".</li>
 <li class="grp">Setting up the redirect</li><li>This is the only step outside beehiiv.</li>
-<li>The steps are written for the person's own host, with its real button names.</li>
-<li>The beehiiv RSS has a Copy button.</li>
+<li>Copy comes first: the beehiiv RSS with a Copy button.</li>
+<li>Then an "Open Buzzsprout" button opens the host in a new tab, with where to click: Settings, Podcast Settings, Redirect. <span class="src s-oth">Buzzsprout help</span></li>
+<li>Then one line for what to do there, with the host's real button name. Buzzsprout calls the checkbox "the confirmation box". <span class="src s-oth">Buzzsprout help</span></li>
+<li>No 1, 2, 3 list. It reads as copy, open, paste.</li>
 <li>We show the host's rule for when it's safe to cancel.</li>
 <li>We show the way back where the host documents one, as Podbean and RSS.com do.</li>
 <li class="grp">Checking it worked</li><li>beehiiv checks every minute. The person can close the page.</li>
-<li>"Check now" runs a check at once.</li>
+<li>"Check now" is a small optional link. The check runs on its own anyway.</li>
+<li>It shows three states: checking, not yet, found. The strip under the page shows each one.</li>
+<li>The check opens the old RSS and looks for the redirect to beehiiv.</li>
 <li>When we find the redirect, we send an email and a notification, and unlock publishing.</li>
 <li>If we find nothing in 24 hours, we send an email and a notification with what to check, the steps again and a support link.</li>
 <li class="grp">What comes next</li><li>"Connect your podcast apps" shows under the redirect, as the next step.</li>
 <li>All podcast apps are listed under it, greyed out, with one lock line: "Opens after the redirect".</li>
 <li>Today these apps sit on a separate Distribution tab that just says it's locked. <span class="src s-live">Live product</span></li>
-<li>We say apps follow within a few days, with nothing to resubmit.</li>
+<li>We say apps follow once beehiiv sees the redirect, with nothing to resubmit.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
-<ol class="req err" style="--s:'5.';counter-reset:r 16">
+<ol class="req err" style="--s:'5.';counter-reset:r 21">
 <li><b>The person wants to cancel the old host too early</b><span class="src s-oth">Other hosts</span><q>Keep Buzzsprout for at least 3 weeks, or listeners can lose the show.</q></li>
 <li><b>The old host is Libsyn</b><span class="src s-oth">Other hosts</span><q>Apple Podcasts may not follow Libsyn's redirect. Also change the RSS in Apple Podcasts Connect.</q></li>
 <li><b>The host isn't on beehiiv's list</b><span class="src s-ours">Our proposal</span><q>Ask your host to set a 301 redirect to this RSS. We'll check every minute.</q></li>
 <li><b>No redirect found in 24 hours</b><span class="src s-ours">Our proposal</span><q>We couldn't find your redirect yet. Here's what to check, the steps again and a support link.</q></li>
 </ol>
-<p class="note-s">"Usually minutes" is our target, since we check every minute. No doc says how fast each host serves the redirect. The few days for apps comes from beehiiv's import guide.</p>
+<p class="note-s">"Usually within an hour" is Eugene's estimate. No doc says how fast each host serves the redirect. Buzzsprout's help page gives no time either, only "keep the account at least three weeks".</p>
 </div>
 </div>
 
