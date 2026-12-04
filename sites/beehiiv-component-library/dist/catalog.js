@@ -1,3 +1,4 @@
+import {newsletterCatalog} from './newsletter-catalog.js';
 /** The catalog describes scope honestly: visual reconstruction and proposed behavior. */
 const observed='Observed pattern';
 const proposed='Proposed extension';
@@ -6,6 +7,7 @@ const sourceLive='Live app inspection · 4 December 2026';
 const sourceSupport='Support reference · checked 4 December 2026';
 const item=(id,name,category,description,states,source,guidance,copy,provenance=observed)=>({id,name,category,description,states,source,guidance,copy,provenance});
 export const catalog=[
+  ...newsletterCatalog,
 item('buttons','Primary buttons','Actions','The main action for a page or step.',['Default','Disabled'],sourcePodcast,['Use one clear primary action within a decision area.','Keep the dark fill for primary actions. Pink identifies selections in the podcast wizard.','Explain what is missing when a required action is disabled.'],'Start with a verb. Use “Continue” for an obvious next step.'),
 item('secondary-buttons','Secondary buttons','Actions','Supporting actions beside the primary action.',['Default'],sourceLive,['Use a white surface and thin border.','Keep the primary action visually stronger.','Use text with an icon when the action needs explanation.'],'Use “Preview” or “Edit post” instead of a vague label.'),
 item('icon-buttons','Icon buttons','Actions','Compact controls with an accessible name.',['Default'],sourceLive,['Use for familiar actions such as search or filters.','Provide a name for assistive technology.','Keep a visible focus indicator and a comfortable target.'],'Name the action, such as “More options”.'),

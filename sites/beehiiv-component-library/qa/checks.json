@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "componentFamilies": 28,
-  "declaredStates": 42,
+  "componentFamilies": 36,
+  "declaredStates": 61,
   "referenceImages": 12,
   "writingPrinciples": 8,
   "checks": [

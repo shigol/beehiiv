@@ -14,10 +14,11 @@ Then open `http://localhost:4317`. A server is needed because the page uses Java
 
 ## What is included
 
-- 28 component families, with interactive examples and usage guidance.
+- 36 component families, with interactive examples and usage guidance.
 - Reconstructed color, type, spacing, shape, and icon conventions.
 - A podcast import simulation with branching, validation, failure, retry, and a redirect checklist.
 - A post-list example with search, status filtering, previews, and fictional draft creation.
+- A simplified newsletter authoring simulation with destination-specific stages, preserved edits, preview, review and local scheduling.
 - Eight proposed writing principles, a glossary, and contextual examples.
 - Twelve inspected product captures and a bounded source record.
 
@@ -47,7 +48,7 @@ const dispose = mountFlow(document.querySelector('#flow'));
 
 ## Source and confidence
 
-Source review date: 4 December 2026. The twelve podcast captures were individually inspected. Live observation also covered the dashboard, post list, draft overview, and podcast summary. Support research checked the current editor, audience, review, navigation, dashboard, and command-palette documentation, with selected image inspection.
+Source review date: 4 December 2026. The twelve podcast captures were individually inspected. Live observation also covered the dashboard, post list, draft overview, and podcast summary. Live inspection additionally covered Compose, Audience, Email, Web and Review. Thirteen additional support screenshots were individually inspected for v2; see `docs/` for exact provenance and capture-date limits. Support research checked the current editor, audience, review, navigation, dashboard, and command-palette documentation, with selected image inspection.
 
 The observed patterns establish appearance in those sources. They do not establish exact production tokens or all account states. Colors, dimensions, font choice, timings, responsive breakpoints, and unobserved interaction states are reconstruction choices. The library uses a system sans-serif substitute. Original beehiiv fonts and source components have not been recovered.
 
@@ -67,4 +68,14 @@ Reference screenshots include the user’s account context. Keep them private wh
 
 ## What remains to verify
 
-Exact production fonts and tokens, the full current Visual Editor, mobile product layouts, all plan and permission states, and behavior not visible in the reviewed sources. Independent AI reviews are not user testing or an accessibility certification.
+Exact application fonts and tokens, full rich-text Visual Editor behavior, mobile product layouts, all plan and permission states, and behavior not visible in the reviewed sources. Independent AI reviews are not user testing or an accessibility certification.
+
+## Newsletter authoring
+
+Include `newsletter.css` and import `mountNewsletter` from `newsletter.js`. Mount it in a container and call the returned cleanup function before removing it. It is a simplified simulation with fictional data. State persists across stages while mounted; leaving the example or reloading resets it. Rich-text blocks, real recipients, server uploads, real experiments and actual publishing are outside its scope. Thumbnail selection uses a local file preview.
+
+`design-brief-template.json` is a reusable PRD intake and review template. It records task, evidence, branches, states, content, experiment definitions and review questions. It does not invent missing product facts.
+
+## Accessibility changes in v2
+
+Secondary text, placeholders and control borders have stronger contrast. Tooltips are hoverable and Escape-dismissable. Search has visible focus; closing menus and mobile navigation restores focus where needed. These are deliberate reconstruction decisions, not extracted production behavior. See `docs/accessibility-review-v2.md` for the bounded source audit.

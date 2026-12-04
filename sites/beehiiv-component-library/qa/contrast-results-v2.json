@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Primary text",
+    "foreground": "#141925",
+    "background": "#ffffff",
+    "ratio": 17.565709006030055,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Primary button text",
+    "foreground": "#ffffff",
+    "background": "#141925",
+    "ratio": 17.565709006030055,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Muted text on white",
+    "foreground": "#626875",
+    "background": "#ffffff",
+    "ratio": 5.590562007814469,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Muted text on page",
+    "foreground": "#626875",
+    "background": "#f8f9fb",
+    "ratio": 5.306926537701078,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Subtle text on white",
+    "foreground": "#68707d",
+    "background": "#ffffff",
+    "ratio": 4.997128897679311,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Subtle text on page",
+    "foreground": "#68707d",
+    "background": "#f8f9fb",
+    "ratio": 4.7436010766607275,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Placeholder text",
+    "foreground": "#68707d",
+    "background": "#ffffff",
+    "ratio": 4.997128897679311,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Pink text on white",
+    "foreground": "#bc3978",
+    "background": "#ffffff",
+    "ratio": 5.256916273312625,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Pink selected text",
+    "foreground": "#bc3978",
+    "background": "#fff5fa",
+    "ratio": 4.9298331049680515,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Violet text on white",
+    "foreground": "#7040c8",
+    "background": "#ffffff",
+    "ratio": 6.448971115829577,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Violet badge text",
+    "foreground": "#7040c8",
+    "background": "#f4f0fc",
+    "ratio": 5.747663805436882,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Info token on info surface",
+    "foreground": "#5148b5",
+    "background": "#f0f0ff",
+    "ratio": 6.322270604103582,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Actual info text",
+    "foreground": "#423d94",
+    "background": "#f0f0ff",
+    "ratio": 7.999535285815657,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Success text",
+    "foreground": "#247756",
+    "background": "#e9f7ef",
+    "ratio": 4.9414849719680625,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Warning token on warning surface",
+    "foreground": "#94620b",
+    "background": "#fffae8",
+    "ratio": 5.008988911179778,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Actual warning text",
+    "foreground": "#7d590b",
+    "background": "#fffae8",
+    "ratio": 6.07768528228697,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Error text",
+    "foreground": "#b33640",
+    "background": "#fff1f2",
+    "ratio": 5.43316771428496,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Ordinary badge text",
+    "foreground": "#535a66",
+    "background": "#f1f2f5",
+    "ratio": 6.207388908060569,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Tooltip white text",
+    "foreground": "#ffffff",
+    "background": "#141925",
+    "ratio": 17.565709006030055,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Default focus ring on white",
+    "foreground": "#8051da",
+    "background": "#ffffff",
+    "ratio": 5.112970074054023,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Default focus ring on page",
+    "foreground": "#8051da",
+    "background": "#f8f9fb",
+    "ratio": 4.853565086039777,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Podcast focus ring on white",
+    "foreground": "#bc3978",
+    "background": "#ffffff",
+    "ratio": 5.256916273312625,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Progress fill against track",
+    "foreground": "#7040c8",
+    "background": "#eee8fb",
+    "ratio": 5.3959710141985235,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Input boundary on white",
+    "foreground": "#7b8390",
+    "background": "#ffffff",
+    "ratio": 3.824137796046242,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Input boundary on page",
+    "foreground": "#7b8390",
+    "background": "#f8f9fb",
+    "ratio": 3.630121323275915,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Selected pink border on white",
+    "foreground": "#bc3978",
+    "background": "#ffffff",
+    "ratio": 5.256916273312625,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Selected pink border on pink surface",
+    "foreground": "#bc3978",
+    "background": "#fff5fa",
+    "ratio": 4.9298331049680515,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Disabled button text",
+    "foreground": "#7b808a",
+    "background": "#e1e3e7",
+    "ratio": 3.0854249887604195,
+    "threshold": null,
+    "result": "EXEMPT",
+    "scope": "EXEMPT"
+  },
+  {
+    "name": "Disabled input text",
+    "foreground": "#8b919c",
+    "background": "#f2f3f5",
+    "ratio": 2.8536757725024944,
+    "threshold": null,
+    "result": "EXEMPT",
+    "scope": "EXEMPT"
+  },
+  {
+    "name": "Newsletter canvas note",
+    "foreground": "#626875",
+    "background": "#ffffff",
+    "ratio": 5.590562007814469,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Newsletter audience helper",
+    "foreground": "#626875",
+    "background": "#f0f1f4",
+    "ratio": 4.949910886786293,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Newsletter selected channel text",
+    "foreground": "#7040c8",
+    "background": "#f4f0fc",
+    "ratio": 5.747663805436882,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Newsletter review icon",
+    "foreground": "#bc3978",
+    "background": "#ffffff",
+    "ratio": 5.256916273312625,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Newsletter off switch track",
+    "foreground": "#7b8390",
+    "background": "#ffffff",
+    "ratio": 3.824137796046242,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Newsletter search preview title",
+    "foreground": "#244f9e",
+    "background": "#ffffff",
+    "ratio": 7.815026795998164,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "CURRENT"
+  },
+  {
+    "name": "Proposed secondary text on white",
+    "foreground": "#68707d",
+    "background": "#ffffff",
+    "ratio": 4.997128897679311,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "PROPOSED"
+  },
+  {
+    "name": "Proposed secondary text on page",
+    "foreground": "#68707d",
+    "background": "#f8f9fb",
+    "ratio": 4.7436010766607275,
+    "threshold": 4.5,
+    "result": "PASS",
+    "scope": "PROPOSED"
+  },
+  {
+    "name": "Proposed input border on white",
+    "foreground": "#7b8390",
+    "background": "#ffffff",
+    "ratio": 3.824137796046242,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "PROPOSED"
+  },
+  {
+    "name": "Proposed input border on page",
+    "foreground": "#7b8390",
+    "background": "#f8f9fb",
+    "ratio": 3.630121323275915,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "PROPOSED"
+  },
+  {
+    "name": "Proposed selected border on white",
+    "foreground": "#bc3978",
+    "background": "#ffffff",
+    "ratio": 5.256916273312625,
+    "threshold": 3,
+    "result": "PASS",
+    "scope": "PROPOSED"
+  }
+]

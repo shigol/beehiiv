@@ -1,0 +1,55 @@
+{
+  "title": "Experiment design brief",
+  "version": 2,
+  "status": "Reusable template; replace all example values",
+  "prd": {
+    "problem": "What prevents the user from reaching their outcome?",
+    "user": "Who encounters this, and in which context?",
+    "entry": "Where does the flow begin?",
+    "outcome": "What should the user be able to finish?",
+    "scope": "Which screens and behavior are included?",
+    "nonGoals": "What is deliberately excluded?"
+  },
+  "evidence": {
+    "currentBehavior": "Link to dated live observations or original support evidence.",
+    "unknowns": [],
+    "hypotheses": []
+  },
+  "experience": {
+    "steps": [],
+    "components": [],
+    "newPatterns": [],
+    "content": {
+      "primaryAction": "Verb plus object",
+      "success": "Completed outcome and any remaining step",
+      "error": "Problem and practical recovery"
+    },
+    "states": [
+      "first use",
+      "empty",
+      "loading",
+      "validation",
+      "failure and retry",
+      "success",
+      "unavailable"
+    ],
+    "branchRules": [],
+    "backNavigation": "State to preserve when the user returns.",
+    "planAndPermissions": []
+  },
+  "experiment": {
+    "hypothesis": "A falsifiable user-outcome claim, not a claimed fact.",
+    "primaryMetric": "Define numerator, denominator, population and window.",
+    "guardrails": [],
+    "assignmentUnit": "Define how users enter a treatment.",
+    "abandonIf": "Evidence that would make us reject this direction."
+  },
+  "review": {
+    "product": "Does the flow finish the user task and respect eligibility?",
+    "design": "Does every pattern match a current reference or have a labeled reason to differ?",
+    "content": "Can the user tell what happens next and recover from failure?",
+    "engineering": "Can the prototype preserve state and expose boundaries honestly?",
+    "accessibility": "Check keyboard, visible focus, contrast, labels, reflow and dialog focus.",
+    "evidence": "Keep dates, source IDs, assumptions and unresolved questions beside claims."
+  }
+}

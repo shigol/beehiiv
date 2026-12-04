@@ -1,10 +1,16 @@
 /* Reconstruction values, not extracted beehiiv production tokens.
    Source: live app observations and December 4, 2026 podcast captures.
-   Font, pixel dimensions, and interaction timings are implementation choices. */
+   Font, pixel dimensions, and interaction timings are implementation choices.
+   Accessibility adjustments below are library choices, not observed beehiiv tokens.
+   Original reconstruction: subtle #8b919c, placeholder #949aa5; pale card
+   border #e3e5e9 and pink evidence border #e57cae remain separately available. */
 :root {
   --bh-ink: #141925;
   --bh-muted: #626875;
-  --bh-subtle: #8b919c;
+  --bh-subtle: #68707d;
+  --bh-placeholder: #68707d;
+  --bh-input-border: #7b8390;
+  --bh-selection-border: #bc3978;
   --bh-border: #e3e5e9;
   --bh-bg: #f8f9fb;
   --bh-surface: #ffffff;

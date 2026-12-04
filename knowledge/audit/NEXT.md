@@ -51,10 +51,12 @@ The eventual deliverable should follow the actual assignment: three experiments 
 
 ## Component library next work
 
-The first [component library website](../../sites/beehiiv-component-library/README.md) was published on 4 December 2026. Next, apply Eugene's first PRD, then extend the library only where that experience needs more components. Verify exact product fonts and tokens, the full current editor, and mobile and entitlement states before claiming faithful coverage of those areas. Keep proposed interactions visibly separate from observed behavior.
+The second version of the [component library website](../../sites/beehiiv-component-library/README.md) was published on 4 December 2026. Next, apply Eugene's first PRD, then extend the library only where that experience needs more components. Live observation now covers the five newsletter authoring stage surfaces. Next verify exact application fonts and tokens, rich-text block interactions, current timing and error dialogs, and mobile and entitlement states before claiming faithful coverage of those areas. The contrast and targeted keyboard pass is complete; assistive-technology and cross-browser testing remain open. Keep proposed interactions visibly separate from observed behavior.
 
 ## Bottom line
 
 The captured text and image pass is complete with documented limits, and the project moved from knowledge to solving the case on 1 December 2026. The largest remaining evidence gaps concern firsthand task behavior and precise metric definitions. Further browsing is useful when it can change a decision; more pages alone do not prove expertise.
 
 The completed pricing and fee calculator adds tested scenario arithmetic; actual invoice reconciliation remains a distinct evidence step.
+
+The second library release completes a focused contrast and keyboard pass. Exact application tokens, broader editor behavior and entitlement coverage remain open.

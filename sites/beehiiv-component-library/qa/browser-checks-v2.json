@@ -1,0 +1,46 @@
+{
+  "reviewed": "2026-12-04",
+  "kind": "Targeted browser and source checks, not exhaustive certification",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "browserChecks": [
+    "All five newsletter stages fit 390px without document-wide horizontal overflow; desktop Compose and Audience inspected.",
+    "Web-only omits Email; Email-only omits Web; combined path contains both.",
+    "Title survives back and direct stage navigation; derived subject and slug update until manually overridden.",
+    "Missing title returns to Compose with inline error. Empty email audience returns to Audience.",
+    "Invalid schedule time shows error; future-time simulation has a pending outcome and explicitly no real job.",
+    "Immediate combined simulation completes; website-only result excludes email outcome.",
+    "Cancelling during the pending simulation keeps the draft; reopening restores enabled timing controls.",
+    "Validated scheduling parameters are snapshotted and date/timing fields disabled during pending completion.",
+    "Reset works in the same mount; preview closes with focus returned to Preview.",
+    "Meta fields enforce 200/500 maximum lengths; recommendation lengths are distinct.",
+    "Menu and menu-dialog Escape restore focus to Post actions; closed menu aria-expanded=false.",
+    "Tooltip Escape hides it; mobile navigation Escape returns focus to its toggle.",
+    "Clearing component filters restores search focus and all 36 cards.",
+    "Cmd-K does not open a second search modal over an existing dialog.",
+    "Four newsletter review disclosures render expanded; no page overflow.",
+    "No console errors or warnings captured in tested routes."
+  ],
+  "sourceChecks": [
+    "36 unique component families",
+    "61 declared preview states render",
+    "primitive text escaping",
+    "12 reference assets exist",
+    "token JSON matches CSS",
+    "33 current required contrast pairs pass",
+    "JavaScript syntax"
+  ],
+  "limits": [
+    "No live account edits, send, publish or scheduling were performed.",
+    "Native image selection is local; no server upload.",
+    "Not an exact-token comparison, assistive-technology audit, cross-browser matrix or complete editor recreation."
+  ]
+}

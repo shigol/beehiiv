@@ -56,6 +56,12 @@ The [Substack creator journey](../segments/SUBSTACK-MIGRATION-JOURNEY.md) checks
 
 The 4 December [component library](../../sites/beehiiv-component-library/README.md) adds a focused review outside the original inventory. All twelve December 4 podcast captures were individually inspected. Six current support pages were checked through bounded text research, with four image attachments inspected. One scheduling attachment contained a 2025 example date and was excluded from current styling evidence. A live session inspected the dashboard, post list, draft overview, and podcast summary without editing product data. See the [visual receipt](../../archive/process/design-system-visual-review-20261204.md) and [support receipt](../../archive/process/design-system-support-review-20261204.md). The library's browser QA checks its implementation, not every original product state. Exact product tokens, font family, mobile layouts, and unobserved states remain open.
 
+## Component library version 2 receipt · 4 December 2026
+
+The [live newsletter review](../../archive/process/design-system-newsletter-live-20261204.md) covers Compose, Audience, Email, Web and Review in one existing draft without changing content or settings. The [support review](../../archive/process/design-system-newsletter-support-20261204.md) adds thirteen individually inspected image attachments and carries forward one earlier Audience image. Source update dates and image capture dates remain distinct. Historical Email styling and the conflicting legacy Style panel were not promoted to current evidence. A publication H2 font was identified, but application fonts and exact tokens remain unverified. Separate independent design and product reviews found and repaired contrast, focus-return and scheduling-state defects. These are focused new receipts, not another complete archive pass.
+
 ## Bottom line
 
 The repository is fully indexed, all original Markdown has full-text receipts, and the curated knowledge has been challenged against its sources. The captured Markdown and individual-image pass is complete, with the structured-artifact and media limits below. This is one complete captured-content pass with targeted contradiction and decision reviews, not three complete rereads or independent verification of every assertion.
+
+The component-library follow-up adds five current newsletter stage observations and thirteen additional support-image inspections, with separate implementation QA. It does not expand the original archive-review claim.
