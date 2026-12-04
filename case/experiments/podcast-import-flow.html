@@ -54,6 +54,7 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .m .st{color:var(--mute);text-align:center;font-size:13px;margin-bottom:12px}
 .field{border:1px solid var(--line);border-radius:8px;padding:9px 11px;display:flex;gap:8px;align-items:center}
 .field svg{flex:none}
+.res.pin{margin:4px 0 6px;background:var(--card)}
 .res{display:flex;gap:10px;align-items:center;padding:8px;border-radius:8px}
 .res.sel{background:var(--card)}
 .cov{width:36px;height:36px;border-radius:7px;flex:none}
@@ -282,7 +283,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="m">
 <div class="dots"><b class="x">×</b><i></i><i class="on"></i><i></i></div>
 <div class="t" style="margin-bottom:12px">How do you monetize your podcast?</div>
-<div class="res"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <div class="q2"><span>Any episodes only for paying subscribers?</span><div class="seg"><i>Yes</i><i class="on">No</i></div></div>
 <div class="q2"><span>Do you run ads?</span><div class="seg"><i>Baked in</i><i class="on">Dynamic</i><i>None</i></div>
 <small class="hint">We spotted ads that change on each download.</small></div>
@@ -294,6 +295,7 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'2.'">
 <li class="grp">The screen</li><li>The title names the topic of both questions: "How do you monetize your podcast?" Today's wizard calls this step "Monetization". <span class="src s-live">Live wizard</span></li>
 <li>We show the show's card, read from the RSS.</li>
+<li>The same card stays on every step after this, so they always see which show they're moving. After the redirect it says "now on beehiiv".</li>
 <li>We ask only what the RSS can't show: premium episodes and ads.</li>
 <li class="grp">Paying subscribers question</li><li>"Paying subscribers only" defaults to No, because it's a small minority.</li>
 <li>85% of independent podcasters don't make money from their show. Of the 15% who do, 48% use paid subscriptions. That's about 7 in 100 (<a href="https://alitu.com/creator/content-creation/the-independent-podcaster-report-2025/">Alitu, 2025, 558 podcasters</a>).</li>
@@ -314,6 +316,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="m">
 <div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Import a copy of your show</div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <div class="what">
 <p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>All 312 episodes come over</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 6l12 12M18 6 6 18"/></svg>Stats stay on Buzzsprout</p>
@@ -341,6 +344,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="step">
 <div class="m">
 <div class="t" style="text-align:left">Finish moving The Weekly Build</div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <div class="ck"><div class="dot d-ok">✓</div><span>309 of 312 episodes imported<small>3 AAC episodes need MP3. Stats and ad campaigns stay on Buzzsprout.</small></span><em>Done</em></div>
 <div class="ck now"><div class="dot d-now"></div><span>Save your Buzzsprout stats</span><em>Now</em></div>
 <div class="ck"><div class="dot d-next"></div><span>Redirect from Buzzsprout</span><em>Next</em></div>
@@ -373,6 +377,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="step">
 <div class="m">
 <div class="t" style="text-align:left">Redirect from Buzzsprout</div>
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <ol class="hs"><li>Open Buzzsprout's redirect page</li><li>Paste your beehiiv RSS</li><li>Tick the box and press "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan"</li></ol>
 <div class="copy"><span>https://rss.beehiiv.com/podcasts/01a24008-979f.xml</span><b>Copy</b></div>
 <div class="note n-wait">Buzzsprout moves you to its free plan when your billing cycle ends. Keep the account for at least 3 weeks.</div>
@@ -414,6 +419,7 @@ a{color:inherit;text-underline-offset:3px}
 
 <div class="step">
 <div class="m">
+<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, now on beehiiv</small></div></div>
 <div class="ck"><div class="dot d-ok">✓</div><span>Redirect found</span><em>Done</em></div>
 <span class="b">New episode</span>
 <div class="note n-ok">Distribution is open. Safe to cancel Buzzsprout after 25 December.</div>
