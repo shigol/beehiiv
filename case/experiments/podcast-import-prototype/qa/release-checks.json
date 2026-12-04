@@ -34,5 +34,22 @@
     "No real RSS, payments, imports, redirect or email delivery",
     "Native clipboard denial not forced; fallback source-reviewed"
   ],
-  "final_qa": "See final QA receipt in this folder."
+  "final_qa": "qa/qa-final.md: approved within documented prototype scope",
+  "hosted_smoke": {
+    "status": "passed",
+    "url": "https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site",
+    "date": "2026-12-04",
+    "checks": [
+      "Find a show, selection gating, questions and review",
+      "312-episode background import",
+      "Exact destination confirmation and redirect detection",
+      "Publishing unlock after verified redirect",
+      "Hosted handoff loads with 25 scenario links",
+      "No captured JavaScript errors",
+      "Reset to initial fixture and leave preview open"
+    ],
+    "screenshot": "qa/screenshots/14-hosted-review.jpg"
+  },
+  "sites_source_commit": "d7a9f39f2c8eac459462e46490e1b31d3c358461",
+  "runtime_matches_deployed_source": true
 }
