@@ -27,8 +27,8 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .num span{color:var(--mute);font-size:14px}
 .strip{display:flex;align-items:flex-start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
 .shot{flex:0 0 300px;scroll-snap-align:start}
-.shot .img{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-.shot img{display:block;width:100%;height:auto}
+.shot .img{height:240px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+.shot img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 .cap{margin-top:8px;font-size:14px;line-height:1.4}
 .cap div{margin-top:6px}
 .cap b{display:block;font-size:12px;color:var(--mute);font-weight:600}
@@ -97,7 +97,7 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear</h1>
-<p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show. Version 2, 4 December 2026.</p>
+<p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show. 4 December 2026.</p>
 <div class="nums">
 <div class="num"><b>2</b><span>screens before the import starts, down from 7</span></div>
 <div class="num"><b>4 of 6</b><span>questions answered without asking</span></div>
@@ -107,13 +107,13 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Today, screen by screen</h2>
-<p class="sub">Each of today's screens, with what's wrong today and what the new flow does instead. Scroll sideways.</p>
+<p class="sub">Each live screen, what's wrong with it, and what replaces it. Scroll sideways.</p>
 <div class="strip">
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/01_host.jpg" alt="Host question"></div><span class="badge b-ok">Read from the feed</span><div class="cap"><div><b>Today</b>You pick your host from a list of 20.</div><div><b>New flow</b>We read the host from the feed address.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/02_episodes.jpg" alt="Episode count question"></div><span class="badge b-ok">Read from the feed</span><div class="cap"><div><b>Today</b>You guess how many episodes you have.</div><div><b>New flow</b>We count the episodes in the feed.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/03b_format_video_warning.jpg" alt="Format question with video warning"></div><span class="badge b-ok">Read from the feed</span><div class="cap"><div><b>Today</b>You tick audio or video. The video warning shows only on this screen.</div><div><b>New flow</b>We read the file type from the feed, and repeat the video warning before Import.</div></div></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that a premium show needs a paid plan.</div><div><b>New flow</b>Still asked, because a public feed can't show it. We add a note on the plan it needs.</div></div></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Still asked, because baked-in ads can't be seen in the feed. We add the plan note.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that a premium show needs a paid plan.</div><div><b>New flow</b>A public feed can't show it, so we ask. We add a note on the plan it needs.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Baked-in ads can't be seen in the feed, so we ask. We add a note on the plan it needs.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><div class="cap"><div><b>Today</b>You're asked about beehiiv's own website, with an "I don't know" option.</div><div><b>New flow</b>beehiiv checks its own website.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS address comes last.</div><div><b>New flow</b>The RSS address, or the show's name, comes first.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>One checklist: done, now, next. No red.</div></div></div>
@@ -123,7 +123,7 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>The new flow</h2>
-<p class="sub">Five screens from start to the first new episode. Amber boxes show where an answer to an open question goes into the flow.</p>
+<p class="sub">Five screens, from finding the show to the next episode. Amber boxes hold the answers to the open questions.</p>
 
 <div class="step">
 <div class="m">
@@ -138,8 +138,8 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 1</div>
 <h3>Find your show</h3>
-<p class="why">The feed gives us the host, the episode count and the format, so three questions go. beehiiv's Feed block already searches podcasts by name.</p>
-<p class="why">A show already on beehiiv is stopped here, because a second import duplicates episodes and breaks the feed.</p>
+<p class="why">The feed gives us the host, episode count and format. beehiiv's Feed block already searches podcasts by name.</p>
+<p class="why">A show already on beehiiv is stopped here. A second import can duplicate episodes and break the feed.</p>
 </div>
 </div>
 
@@ -150,15 +150,16 @@ a{color:inherit;text-underline-offset:3px}
 <div class="row"><span>Any episodes for paying subscribers only?</span><div class="chips"><span class="chip">Yes</span><span class="chip on">No</span></div></div>
 <div class="row"><span>Do you run ads?</span><div class="chips"><span class="chip">Baked in</span><span class="chip on">Dynamic</span><span class="chip">None</span></div></div>
 <div class="note n-wait">Dynamic ads need the Lite plan or higher. You can import on Free and upgrade later.</div>
-<div class="note n-ok">Safe: your show stays on Buzzsprout until you redirect. Apps won't re-download old episodes.</div>
+<div class="note n-ok">Your website's Podcast feed block will switch to this show.</div>
+<div class="note n-ok">Safe: nothing changes on Buzzsprout or for listeners until you redirect. Apps won't re-download old episodes.</div>
 <span class="b">Import my show</span>
 </div>
 <div>
 <div class="n">Step 2</div>
 <h3>Confirm, then answer 1 or 2 questions</h3>
-<p class="why">Premium and baked-in ads are the only things a public feed can't show. Every answer says what it changes.</p>
-<div class="ans"><b>Plan limits, shown here.</b> Premium shows and dynamic ads need a paid plan. Today the wizard accepts both on Free with no warning.</div>
-<div class="ans"><b>Feed block, handled here.</b> beehiiv finds the block on its own site and says it will point it at the new show.</div>
+<p class="why">A public feed can't show premium episodes or baked-in ads, so only those are asked.</p>
+<div class="ans"><b>Plan limits, shown here.</b> Premium shows need a paid plan and a paid tier. Dynamic ads need Lite or higher. Today the wizard accepts both on Free with no warning.</div>
+<div class="ans"><b>Feed block, handled here.</b> beehiiv finds the block on its own site and points it at the new show. What it does today is undocumented, so this is our proposal.</div>
 </div>
 </div>
 
@@ -166,16 +167,16 @@ a{color:inherit;text-underline-offset:3px}
 <div class="m">
 <div class="t" style="text-align:left">Finish moving The Weekly Build</div>
 <div class="ck"><div class="dot d-ok">✓</div><span>312 episodes imported</span><em>Done</em></div>
-<div class="ck now"><div class="dot d-now"></div><span>Redirect from Buzzsprout</span><em>Now</em></div>
+<div class="ck now"><div class="dot d-now"></div><span>Save your Buzzsprout stats</span><em>Now</em></div>
+<div class="ck"><div class="dot d-next"></div><span>Redirect from Buzzsprout</span><em>Next</em></div>
 <div class="ck"><div class="dot d-next"></div><span>Publish your next episode</span><em>After redirect</em></div>
 <div class="ck"><div class="dot d-next"></div><span>Bring over ad breaks</span><em>Optional</em></div>
-<div class="ck"><div class="dot d-next"></div><span>Download your Buzzsprout stats</span><em>Before you cancel</em></div>
 </div>
 <div>
 <div class="n">Step 3</div>
 <h3>One checklist instead of "You're all set"</h3>
-<p class="why">It shows what's done, what's now and what's next. Nothing is red. Locked items say what unlocks them.</p>
-<div class="ans"><b>Ad breaks, moved here.</b> Today they're step 9 of the wizard, right after the RSS field. As an optional task they no longer block the import.</div>
+<p class="why">Done, now, next. Nothing is red, and each locked item says what unlocks it. Stats come first, because they don't move to beehiiv and some hosts cut access after the redirect.</p>
+<div class="ans"><b>Ad breaks, moved here.</b> Today the wizard brings them over after the feed check. As an optional task they can't block the import.</div>
 </div>
 </div>
 
@@ -192,8 +193,8 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 4</div>
 <h3>Redirect, with a way to check</h3>
-<p class="why">This is the only step outside beehiiv and the scariest one. The card is written for the person's own host. If nothing is found in 24 hours, beehiiv emails the steps again with a support link.</p>
-<p class="why">The way back is shown too: beehiiv can redirect the feed back to the old host.</p>
+<p class="why">The only step outside beehiiv. The card is written for the person's own host. It shows the way back where the host documents one, as Podbean and RSS.com do.</p>
+<p class="why">If nothing is found in 24 hours, beehiiv emails the steps again with a support link.</p>
 </div>
 </div>
 
@@ -202,12 +203,12 @@ a{color:inherit;text-underline-offset:3px}
 <div class="ck"><div class="dot d-ok">✓</div><span>Redirect found</span><em>Done</em></div>
 <span class="b">New episode</span>
 <div class="note n-ok">Distribution is open. Safe to cancel Buzzsprout after 25 December.</div>
-<div class="note n-wait">On the Free plan, publishing pauses above 5,000 downloads a month. Your old listeners now count.</div>
+<div class="note n-wait">On the Free plan, publishing pauses above 5,000 downloads in a billing month. Your old listeners now count.</div>
 </div>
 <div>
 <div class="n">Step 5</div>
 <h3>Publish your next episode</h3>
-<p class="why">Publishing and Distribution unlock as soon as the redirect is found. The cancel date follows the host's own rule.</p>
+<p class="why">Publishing and Distribution unlock when the redirect is found. The cancel date follows the host's rule, three weeks on Buzzsprout.</p>
 <div class="ans"><b>Download limit, shown here.</b> After the redirect, every listener's download counts toward the plan. A show with more than about 1,200 downloads a week will hit it.</div>
 </div>
 </div>
@@ -215,17 +216,17 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Open questions, answered</h2>
-<p class="sub">From beehiiv's help pages and a second walk through the live wizard on a Free plan with no paid tier. Nothing was imported.</p>
+<p class="sub">From beehiiv's help pages and a walk through the live wizard on a Free plan with no paid tier. Nothing was imported.</p>
 <div class="qa">
-<div class="q"><h3>Where does the ad-break upload appear?</h3><p>Right after the RSS field. With "I insert ads dynamically" the wizard grows to 9 steps and says: "Next we'll check your feed, then help you bring over your ad breaks."</p><p class="where">In the new flow: an optional task on the checklist. Confidence: high for the order. I didn't open step 9 itself.</p></div>
+<div class="q"><h3>Where does the ad-break upload appear?</h3><p>After the feed check. Picking "I insert ads dynamically" adds a step, and the wizard says: "Next we'll check your feed, then help you bring over your ad breaks." In your own test run that step didn't appear before "Here's what's next", so it may depend on the feed.</p><p class="where">In the new flow: an optional task on the checklist. Confidence: medium. I couldn't open the step without checking a real feed.</p></div>
 <div class="q"><h3>What happens above 5,000 downloads on Free?</h3><p>New episodes are paused until you upgrade. Old episodes and distribution keep working. The count covers all shows and resets on the billing day.</p><p class="where">In the new flow: step 5, right after the redirect. Confidence: high, from the billing help page.</p></div>
 <div class="q"><h3>What if someone says "premium" without a paid plan?</h3><p>The wizard accepts it with no warning, skips the ads question and ends on "Submit for import". Premium podcasts need a paid plan and at least one paid tier. What the import then does with those episodes isn't documented.</p><p class="where">In the new flow: step 2. Confidence: high for the wizard, low for what happens after.</p></div>
 <div class="q"><h3>What does beehiiv do with the Feed block answer?</h3><p>No help page says. My guess: it points the block at the beehiiv show, because pages for an external feed can't be customised and pages for a beehiiv show can.</p><p class="where">In the new flow: step 2, done for the person. Confidence: low, it's a guess.</p></div>
 </div>
 </div></section>
 
-<section class="band"><div class="wrap" style="max-width:760px">
+<section class="band"><div class="wrap">
 <h2>Bottom line</h2>
-<p>Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the feed, checks the Feed block itself, and asks only about premium and ads. A checklist with no red leads to a host-specific redirect card with a "Check now" button. Two plan limits are shown where they bite: paid plans for premium and dynamic ads before the import, and the 5,000-download pause on Free after the redirect.</p>
-<p class="small">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">importing a podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/44480287118103-podcast-monetization-on-beehiiv-overview">podcast monetization</a>, <a href="https://www.beehiiv.com/support/article/44993555085719-understanding-usage-based-billing-for-podcast-downloads">download billing</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">moving away from beehiiv</a>, <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout redirect</a>. Screens: Eugene's Miro frame "Podcast Redirect" and a second walk on 4 December 2026. The show in the mock-ups is made up.</p>
+<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the feed, checks the Feed block itself, and asks only about premium and ads. A checklist with no red leads to a host-specific redirect card with a "Check now" button. Two plan limits are shown where they bite: paid plans for premium and dynamic ads before the import, and the 5,000-download pause on Free after the redirect.</p>
+<p class="small" style="max-width:68ch">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">importing a podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/44480287118103-podcast-monetization-on-beehiiv-overview">podcast monetization</a>, <a href="https://www.beehiiv.com/support/article/44993555085719-understanding-usage-based-billing-for-podcast-downloads">download billing</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">moving away from beehiiv</a>, <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout redirect</a>. Screens: Eugene's Miro frame "Podcast Redirect" and a walk through the wizard on 4 December 2026. The show in the mock-ups is made up.</p>
 </div></section>
