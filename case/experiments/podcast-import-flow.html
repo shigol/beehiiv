@@ -46,7 +46,8 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .ans{background:var(--waitbg);border-radius:10px;padding:10px 12px;font-size:14.5px;margin-top:10px;max-width:58ch}
 .ans b{color:var(--wait)}
 .m{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 10px 28px -16px rgba(0,0,0,.25);font-size:14px}
-.m .dots{display:flex;gap:4px;justify-content:center;margin-bottom:12px}
+.m .dots{position:relative;display:flex;gap:4px;justify-content:center;margin-bottom:12px}
+.m .dots .x{position:absolute;right:0;top:-7px;font-size:18px;font-weight:400;color:var(--mute);line-height:1}
 .m .dots i{width:6px;height:6px;border-radius:9px;background:var(--line)}
 .m .dots i.on{width:18px;background:var(--ink)}
 .m .t{font-weight:600;font-size:16px;text-align:center;margin-bottom:4px}
@@ -148,8 +149,10 @@ ol.hs li{margin-bottom:4px}
 .emsg .b2{margin-top:10px}
 .emsg u{display:block;text-align:center;margin-top:8px;color:var(--wait)}
 .cap2{font-size:11.5px;color:var(--mute);text-align:center;margin-top:10px}
-.q2{padding:12px 0 0}
-.q2>span{display:block;font-size:13.5px;margin-bottom:7px}
+.q2{padding:18px 0 0}
+.res+.q2{margin-top:10px;border-top:1px solid var(--line)}
+.q2+.foot{margin-top:22px}
+.q2>span{display:block;font-size:13.5px;font-weight:600;margin-bottom:8px}
 .seg{display:flex;background:var(--card);border-radius:9px;padding:3px;gap:2px}
 .seg i{flex:1;font-style:normal;text-align:center;font-size:13px;padding:6px 4px;border-radius:7px;color:var(--mute)}
 .seg i.on{background:var(--sheet);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
@@ -209,7 +212,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="step">
 <div class="mstack">
 <div class="m">
-<div class="dots"><i class="on"></i><i></i><i></i></div>
+<div class="dots"><b class="x">×</b><i class="on"></i><i></i><i></i></div>
 <div class="t">Which podcast are you moving?</div>
 <div class="st">Search by name, or paste a link or the RSS</div>
 <div class="field"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>The Weekly Build</div>
@@ -218,7 +221,7 @@ a{color:inherit;text-underline-offset:3px}
 <span class="b">This is my show</span>
 </div>
 <div class="m">
-<div class="dots"><i class="on"></i><i></i><i></i></div>
+<div class="dots"><b class="x">×</b><i class="on"></i><i></i><i></i></div>
 <div class="t">Which podcast are you moving?</div>
 <div class="field">https://feeds.buzzsprout.com/1234567.rss</div>
 <div class="emsg"><b>Your host is blocking us</b>Buzzsprout won't let beehiiv read your RSS yet. Send them this note. We'll keep trying and email you when it works.<span class="b b2">Copy note for my host</span><u>Paste a different RSS</u></div>
@@ -259,7 +262,9 @@ a{color:inherit;text-underline-offset:3px}
 
 <div class="step">
 <div class="m">
-<div class="dots"><i></i><i class="on"></i><i></i></div>
+<div class="dots"><b class="x">×</b><i></i><i class="on"></i><i></i></div>
+<div class="t">Two quick questions</div>
+<div class="st">The RSS can't tell us these. You'll see them again before anything is copied.</div>
 <div class="res"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <div class="q2"><span>Any episodes only for paying subscribers?</span><div class="seg"><i>Yes</i><i class="on">No</i></div></div>
 <div class="q2"><span>Do you run ads?</span><div class="seg"><i>Baked in</i><i class="on">Dynamic</i><i>None</i></div>
@@ -270,6 +275,9 @@ a{color:inherit;text-underline-offset:3px}
 <div class="n">Step 2</div>
 <h3>Confirm, then answer 1 or 2 questions</h3>
 <ol class="req" style="--s:'2.'">
+<li>A title says how much is left: "Two quick questions".</li>
+<li>A line under it says why we ask: the RSS can't tell us these.</li>
+<li>It also says they'll see the answers again before the import, so a wrong tap isn't scary.</li>
 <li>We show the show's card, read from the RSS.</li>
 <li>We ask only what the RSS can't show: premium episodes and ads.</li>
 <li>"Paying subscribers only" defaults to No, because it's a small minority.</li>
@@ -290,7 +298,7 @@ a{color:inherit;text-underline-offset:3px}
 
 <div class="step">
 <div class="m">
-<div class="dots"><i></i><i></i><i class="on"></i></div>
+<div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Ready to copy your show</div>
 <div class="kv">
 <p><span>Show</span><b>The Weekly Build</b></p>
