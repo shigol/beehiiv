@@ -134,6 +134,7 @@ ol.hs li{margin-bottom:4px}
 .ec q:before,.ec q:after{content:'"'}
 .src{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 7px;margin-left:6px;vertical-align:1px;font-weight:500}
 .s-doc{background:var(--okbg);color:var(--ok)}
+a.src{text-decoration:none}
 .s-live{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .s-ours{background:var(--waitbg);color:var(--wait)}
 .s-oth{background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -424,7 +425,7 @@ a{color:inherit;text-underline-offset:3px}
 <h3>Confirm, then answer 1 or 2 questions</h3>
 <ol class="req" style="--s:'2.'">
 <li class="grp">Questions</li>
-<li>We ask only what the RSS can't tell us: premium episodes and ads. Today's wizard asks more. <span class="src s-live">Live wizard</span></li>
+<li>We ask only what the RSS can't tell us: premium episodes and ads. Today's wizard asks more. <a class="src s-live" href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv, 4 Dec</a></li>
 <li>"Paying subscribers only" defaults to No. About 7 in 100 independent podcasters sell paid subscriptions (<a href="https://alitu.com/creator/content-creation/the-independent-podcaster-report-2025/">Alitu, 2025, 558 podcasters</a>). A wrong No costs one tap.</li>
 <li class="grp">Dynamic ads check</li>
 <li>While we read the RSS, we download a few 1 MB slices of one episode, twice. It takes seconds. <span class="src s-ours">Our proposal</span></li>
@@ -472,7 +473,7 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'3.'">
 <li>Importing makes a copy. The show stays live on the old host until the RSS is redirected.</li>
 <li>Episodes come over. Stats and video stay on the old host. <span class="src s-doc">beehiiv help</span></li>
-<li>The video line shows only for shows with video. <span class="src s-live">Live wizard</span></li>
+<li>The video line shows only for shows with video. <a class="src s-live" href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv, 4 Dec</a></li>
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'3.';counter-reset:r 3">
@@ -548,18 +549,18 @@ a{color:inherit;text-underline-offset:3px}
 <h3>Redirect, with a way to check</h3>
 <ol class="req" style="--s:'5.'">
 <li class="grp">The show page</li>
-<li>Today's "Complete your podcast import" checklist becomes the guide for the whole move. <span class="src s-live">Live product</span></li>
-<li>Publishing stays locked until the redirect is found, as today. <span class="src s-live">Live product</span></li>
+<li>Today's "Complete your podcast import" checklist becomes the guide for the whole move. <a class="src s-live" href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv, 4 Dec</a></li>
+<li>Publishing stays locked until the redirect is found, as today. <a class="src s-live" href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv, 4 Dec</a></li>
 <li class="grp">Setting the redirect</li>
 <li>We link to the host's Redirect tab and its own guide rather than copy their steps, so it stays correct when their screens change. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout help</a></li>
 <li class="grp">Checking the redirect</li>
-<li>beehiiv checks the old RSS for the redirect on its own every minute, whether or not they click anything. Today it already detects the redirect by itself. <span class="src s-live">Live product</span></li>
+<li>beehiiv checks the old RSS for the redirect on its own every minute, whether or not they click anything. Today it already detects the redirect by itself. <a class="src s-live" href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv, 4 Dec</a></li>
 <li>"Check now" is for people who want to know where they stand right away. It runs the same check at once.</li>
 <li>For the first 24 hours, a check that finds no redirect counts as waiting, not as a failure. The redirect can take time to show up, so we don't show an error or send a warning.</li>
 <li>When the redirect is found, we email them and unlock publishing and the podcast apps.</li>
 <li>After 24 hours with no redirect, we email them what to check.</li>
 <li class="grp">Podcast apps</li>
-<li>The apps show here, locked until the redirect. Today they sit on a separate Distribution tab. <span class="src s-live">Live product</span></li>
+<li>The apps show here, locked until the redirect. Today they sit on a separate Distribution tab. <a class="src s-live" href="https://github.com/shigol/beehiiv/tree/main/archive/raw/product/podcast-import-wizard-20261204">Seen in beehiiv, 4 Dec</a></li>
 <li class="grp">Later, not in this version</li>
 <li>"Do it for me": beehiiv sets the redirect for them.</li>
 </ol>
