@@ -179,8 +179,8 @@ ol.hs li{margin-bottom:4px}
 .cp-say{font-size:14.5px;font-weight:600;text-align:center;line-height:1.4;margin:6px 0 2px}
 .det{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--mute);margin-top:12px;padding:8px 10px;border:1px solid var(--line);border-radius:8px}
 .det u{color:var(--ink)}
-.big{background:var(--okbg);border-radius:10px;padding:14px;margin:12px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
-.big b{display:block;font-size:16px;color:var(--ok);margin-bottom:3px}
+.big{background:var(--okbg);border-radius:8px;padding:9px 12px;margin:8px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
+.big b{color:var(--ok)}
 .what p.x svg{color:var(--mute)}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
@@ -317,12 +317,12 @@ a{color:inherit;text-underline-offset:3px}
 <div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Import a copy of your show</div>
 <div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
+<div class="big"><b>Only a copy.</b> Your show stays live on Buzzsprout until you redirect the RSS.</div>
 <div class="what">
 <p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>All 312 episodes come over</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>Stats stay on Buzzsprout</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>Video stays on Buzzsprout for now</p></div>
 <div class="foot"><span class="bk">Back</span><span class="b">Import my 312 episodes</span></div>
-<div class="big"><b>This step only makes a copy.</b>Your show stays on Buzzsprout, and listeners keep hearing it from there. It moves to beehiiv only when you redirect the RSS, in a later step.</div>
 <div class="fine">By importing, you confirm that you own or have a license to this content.</div>
 </div>
 <div>
@@ -331,9 +331,8 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'3.'">
 <li>Three short lines: what comes over, and what stays on the old host.</li>
 <li>What stays has a neutral pin icon, not a red or grey cross. It's by design, not an error.</li>
-<li>Under the button, a green note explains it: this step only makes a copy.</li>
-<li>The show stays on the old host, and listeners keep hearing it from there.</li>
-<li>It moves to beehiiv only after the RSS redirect, in a later step.</li>
+<li>Under the show card, one green line: "Only a copy. Your show stays live on Buzzsprout until you redirect the RSS."</li>
+<li>It frames the list below it, so "stays on Buzzsprout" reads as the plan.</li>
 <li>Stats don't come over. <span class="src s-doc">beehiiv help</span></li>
 <li>The video line shows only for shows with video. <span class="src s-live">Live wizard</span></li>
 <li>Back keeps the answers. The button says "Import my 312 episodes".</li>
