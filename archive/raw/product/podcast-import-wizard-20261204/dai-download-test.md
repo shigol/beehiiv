@@ -14,3 +14,7 @@ Pod Save America: the two files differ in about 25 MB of audio, from byte 64,572
 SmartLess came back identical twice. The URL still passes through Simplecast's "stitcher" server, so it may simply have had no campaign to serve to this machine.
 
 What it means: an importer that follows the RSS gets whatever ads the host stitches in at that moment, and saves them into the file. There is no public "clean source file" in the RSS. Whether beehiiv's importer has another route to clean files is not documented. Transistor's import guide says to turn dynamic ads off first, "or they'll be baked into the audio files we import."
+
+## Follow-up: a small slice is enough (same day)
+
+Asked for the same 1 MB slice (bytes 85,000,000 to 85,999,999) of the Pod Save America episode twice, with an HTTP range request. The server honoured it (status 206). Each request took about 3 seconds. The two slices differed (md5 851a7377576f against 08145045aecb). So the check doesn't need the whole file: a few small slices spread across one episode are enough, whatever the episode's length.

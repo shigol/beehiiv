@@ -268,7 +268,7 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'2.'">
 <li>We show the show's card, read from the RSS.</li>
 <li>We ask only what the RSS can't show: premium episodes and ads.</li>
-<li>During the RSS check we download one episode twice. If the audio differs, "Dynamic" is pre-selected, with "We spotted ads that change on each download". If it's the same, nothing is pre-selected and we just ask. It raises the chance of catching dynamic ads, but can miss a show with only one ad running. <span class="src s-ours">Our proposal</span>, based on <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">our test</a></li>
+<li>During the RSS check we fetch a few 1 MB slices of one episode, twice, from the start, middle and end. That takes seconds, however long the episode is. If the audio differs, "Dynamic" is pre-selected, with "We spotted ads that change on each download". If it's the same, nothing is pre-selected and we just ask. It raises the chance of catching dynamic ads, but can miss a show with only one ad running. <span class="src s-ours">Our proposal</span>, based on <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">our test</a></li>
 <li>Nothing on this screen blocks the import or talks about plans. Every choice works on Free.</li>
 <li>Plan needs move to the step 3 checklist, where they are a next step, not a gate: "Turn on dynamic ads (Lite)" and, for premium, "Set up a paid tier (paid plan)". <span class="src s-doc">beehiiv help</span></li>
 <li>If the show has video, we repeat the video warning here.</li>
