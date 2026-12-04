@@ -4,7 +4,7 @@ Claude walked the live import wizard in Eugene's browser on the Free plan with L
 
 | File | What it shows |
 |---|---|
-| 01_host.png | 20 hosts plus Other. Substack is not in the list, so "Other" was picked |
+| 01_host.jpg | 20 hosts plus Other. Substack is not in the list, so "Other" was picked |
 | 02_episodes.jpg | 250+ picked |
 | 03_format.jpg | Audio picked |
 | 04_premium.jpg | No picked |
