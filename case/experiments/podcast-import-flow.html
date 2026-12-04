@@ -104,7 +104,10 @@ ol.hs li{margin-bottom:4px}
 .req{margin:6px 0 10px;padding:0;list-style:none;max-width:58ch}
 .req li{position:relative;padding:5px 0 5px 20px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.45}
 .req li:first-child{border-top:0}
-.req li:before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:2px;background:var(--ok)}
+.req{counter-reset:r}
+.req li{counter-increment:r;padding-left:38px}
+.req li:before{content:var(--s) counter(r);position:absolute;left:0;top:6px;font-size:12.5px;font-weight:600;color:var(--ok);font-variant-numeric:tabular-nums}
+.req a{color:inherit}
 .note-s{color:var(--mute);font-size:14px;margin:6px 0 0;max-width:58ch}
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wait);margin-right:6px;animation:p 1.6s ease-out infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--wait) 50%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
@@ -159,14 +162,14 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 1</div>
 <h3>Find your show</h3>
-<ul class="req">
+<ol class="req" style="--s:'1.'">
 <li>Creators can find their show by searching by name (tech docs: <a href="https://performance-partners.apple.com/search-api">Apple Podcasts</a>, <a href="https://podcastindex-org.github.io/docs-api/">Podcast Index</a>, <a href="https://developer.spotify.com/documentation/web-api/reference/get-a-show">Spotify</a>), or by adding the RSS.</li>
 <li>Each result shows the cover, name, host and episode count.</li>
 <li>From the RSS we read the host, episode count and format.</li>
 <li>After they pick, we say: "Found it: 312 episodes ready to come with you."</li>
 <li>We add: "We only copy them. Your show keeps playing on Buzzsprout."</li>
 <li>A show already on beehiiv is stopped here, because a second import can duplicate episodes.</li>
-</ul>
+</ol>
 </div>
 </div>
 
@@ -184,7 +187,7 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 2</div>
 <h3>Confirm, then answer 1 or 2 questions</h3>
-<ul class="req">
+<ol class="req" style="--s:'2.'">
 <li>We show the show's card, read from the RSS.</li>
 <li>We ask only what the RSS can't show: premium episodes and ads.</li>
 <li>If they pick premium, we say it needs a paid plan and a paid tier.</li>
@@ -193,7 +196,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>If beehiiv's website has a Podcast feed block, we say it will switch to this show.</li>
 <li>We say nothing changes on the old host or for listeners until the redirect.</li>
 <li>One button: "Import my show".</li>
-</ul>
+</ol>
 <div class="ans"><b>Plan limits, shown here.</b> Premium shows need a paid plan and a paid tier. Dynamic ads need Lite or higher. Today the wizard accepts both on Free with no warning.</div>
 <div class="ans"><b>Feed block, handled here.</b> beehiiv finds the block on its own site and points it at the new show. What it does today is undocumented, so this is our proposal.</div>
 </div>
@@ -211,14 +214,14 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 3</div>
 <h3>One checklist instead of "You're all set"</h3>
-<ul class="req">
+<ol class="req" style="--s:'3.'">
 <li>"You're all set" is replaced by one checklist.</li>
 <li>Each item is marked Done, Now, Next or Optional.</li>
 <li>Nothing is red.</li>
 <li>Each locked item says what unlocks it.</li>
 <li>"Save your stats" comes first. Stats don't move to beehiiv, and some hosts cut access after the redirect.</li>
 <li>Ad breaks are optional, so they can't block the import.</li>
-</ul>
+</ol>
 <div class="ans"><b>Ad breaks, moved here.</b> Today the wizard brings them over after the RSS check. As an optional task they can't block the import.</div>
 </div>
 </div>
@@ -242,7 +245,7 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 4</div>
 <h3>Redirect, with a way to check</h3>
-<ul class="req">
+<ol class="req" style="--s:'4.'">
 <li>This is the only step outside beehiiv.</li>
 <li>The steps are written for the person's own host, with its real button names.</li>
 <li>The beehiiv RSS has a Copy button.</li>
@@ -253,7 +256,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>When we find the redirect, we send an email and a notification, and unlock publishing.</li>
 <li>If we find nothing in 24 hours, we send an email and a notification with what to check, the steps again and a support link.</li>
 <li>We say apps follow within a few days, with nothing to resubmit.</li>
-</ul>
+</ol>
 <p class="note-s">"Usually minutes" is our target, since we check every minute. No doc says how fast each host serves the redirect. The few days for apps comes from beehiiv's import guide.</p>
 </div>
 </div>
@@ -268,12 +271,12 @@ a{color:inherit;text-underline-offset:3px}
 <div>
 <div class="n">Step 5</div>
 <h3>Publish your next episode</h3>
-<ul class="req">
+<ol class="req" style="--s:'5.'">
 <li>Publishing and Distribution unlock when the redirect is found.</li>
 <li>"New episode" is the main button.</li>
 <li>We show the date it's safe to cancel the old host, from the host's rule. On Buzzsprout that's 3 weeks.</li>
 <li>On Free, we warn that publishing pauses above 5,000 downloads in a billing month.</li>
-</ul>
+</ol>
 <div class="ans"><b>Download limit, shown here.</b> After the redirect, every listener's download counts toward the plan. A show with more than about 1,200 downloads a week will hit it.</div>
 </div>
 </div>
