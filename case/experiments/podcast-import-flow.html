@@ -347,7 +347,7 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>The new flow</h2>
-<p class="sub">Six steps, from finding the show to the next episode. Amber boxes hold the answers to the open questions.</p>
+<p class="sub">Six steps, from finding the show to the next episode.</p>
 
 <div class="step">
 <div class="mstack">
@@ -466,10 +466,10 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'3.';counter-reset:r 3">
-<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC. Convert them to MP3 and add them later. Link: See which.</q><span class="hint">It doesn't block the import. The other episodes still come over.</span></li>
+<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC. Convert them to MP3 and add them later. Link: See which.</q><span class="hint">The RSS lists each file type, so we know before the click. It doesn't block the import.</span></li>
 </ol>
-<div class="ans"><b>Why before the import.</b> The RSS lists each episode's file type, so we know before the click. Saying it here means no surprise afterwards. beehiiv's team should confirm what import does with AAC today.</div>
-<div class="ans"><b>Dropped from this screen.</b> Today's summary table. The person already saw those answers on the screen before.</div>
+
+
 <div class="ans"><b>Feed block, handled quietly.</b> If beehiiv's website has one, it switches to the new show at import. What it does today is undocumented, so this is our proposal.</div>
 </div>
 </div>
@@ -531,7 +531,7 @@ a{color:inherit;text-underline-offset:3px}
 <li><b>Still nothing after 24 hours</b>We email you what to check.</li>
 </ol><small>You can close this page. Didn't confirm the redirect on Buzzsprout yet? <u>Open the guide</u></small></div></div>
 <div class="cs-i"><span class="cs-l">4. Found</span><ol class="sr one ok" style="--n:'4.'"><li><div><b>✓ Redirect found</b><small>Your listeners now hear the show from beehiiv. We email you too.</small></div></li></ol>
-<p class="cs-n">The whole page then changes, as shown in step 6: "New episode" unlocks, the count moves to "2 of 3 done", and the podcast apps open.</p></div>
+<p class="cs-n">Then the page changes into step 6.</p></div>
 </div></div>
 <div>
 <div class="n">Step 5</div>
@@ -545,7 +545,7 @@ a{color:inherit;text-underline-offset:3px}
 <li class="grp">Checking the redirect</li>
 <li>beehiiv checks the old RSS for the redirect on its own every minute, whether or not they click anything. Today it already detects the redirect by itself. <span class="src s-live">Live product</span></li>
 <li>"Check now" is for people who want to know where they stand right away. It runs the same check at once.</li>
-<li>In the first hour, "not found" is normal, so it isn't shown as an error.</li>
+<li>For the first 24 hours, a check that finds no redirect counts as waiting, not as a failure. The redirect can take time to show up, so we don't show an error or send a warning.</li>
 <li>When the redirect is found, we email them and unlock publishing and the podcast apps.</li>
 <li>After 24 hours with no redirect, we email them what to check.</li>
 <li class="grp">Podcast apps</li>
@@ -599,12 +599,12 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h2>Emails the flow promises</h2>
-<p style="max-width:68ch">The flow says "we'll email you" in five places. Each email needs its own design. That's out of scope for this version, because of time. Here they are as placeholders, with a working subject.</p>
+<p style="max-width:68ch">The flow promises an email in five places. Writing them is out of scope for this version, because of time. Each has a working subject.</p>
 <div class="ems"><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 1</span></div><b>"Your host let us in"</b><p>When an RSS that was blocked or down starts working. Says the import can start, with one button back to it.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 4</span></div><b>"Your episodes are on beehiiv"</b><p>When the import finishes, for people who closed the window. Says the show is still live on the old host, and the next step is the redirect.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 4</span></div><b>"Your import stopped partway"</b><p>When an import stops. Says how many episodes came over, that nothing changed on the old host, and how to try again.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 5</span></div><b>"Redirect found"</b><p>When beehiiv sees the redirect. Says listeners now hear the show from beehiiv, and what to do next: connect apps, publish.</p><i>Placeholder</i></div><div class="em"><div class="em-h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Step 5</span></div><b>"We haven't seen your redirect yet"</b><p>24 hours after the redirect step with no redirect found. Says what to check, the steps again and a support link.</p><i>Placeholder</i></div></div>
 </div></section>
 <section class="band"><div class="wrap">
 <h2>Best practices</h2>
-<p class="sub">From beehiiv, Apple, Spotify, Transistor and Buzzsprout help pages. Error messages now sit under the step where they happen, each tagged with its source.</p>
+<p class="sub">From beehiiv, Apple, Spotify, Transistor and Buzzsprout help pages.</p>
 <ul class="bp">
 <li><b>Check the RSS before importing</b>Unlocked, every episode listed, dynamic ads off. Transistor asks for the same three. <a href="https://support.transistor.fm/en/article/how-to-prepare-my-rss-feed-before-importing-to-transistor-6mlt98/">Transistor</a></li>
 <li><b>Email when the import is done</b>Big catalogues take a while, so Transistor emails when it finishes. <a href="https://support.transistor.fm/en/article/importing-your-podcast-from-a-different-provider-fvkczq/">Transistor</a></li>
@@ -622,12 +622,12 @@ a{color:inherit;text-underline-offset:3px}
 <div class="q"><h3>Where does the ad-break upload appear?</h3><p>After the RSS check. Picking "I insert ads dynamically" adds a step, and the wizard says: "Next we'll check your feed, then help you bring over your ad breaks." In your own test run that step didn't appear before "Here's what's next", so it may depend on the RSS.</p><p class="where">In the new flow: an optional task after the redirect, in step 6. Confidence: medium. I couldn't open the step without checking a real RSS.</p></div>
 <div class="q"><h3>What happens above 5,000 downloads on Free?</h3><p>New episodes are paused until you upgrade. Old episodes and distribution keep working. The count covers all shows and resets on the billing day.</p><p class="where">In the new flow: step 6, right after the redirect. Confidence: high, from the billing help page.</p></div>
 <div class="q"><h3>What if someone says "premium" without a paid plan?</h3><p>The wizard accepts it with no warning, skips the ads question and ends on "Submit for import". Premium podcasts need a paid plan and at least one paid tier. What the import then does with those episodes isn't documented.</p><p class="where">In the new flow: step 2. Confidence: high for the wizard, low for what happens after.</p></div>
-<div class="q"><h3>What does beehiiv do with the Feed block answer?</h3><p>No help page says. My guess: it points the block at the beehiiv show, because pages for an external RSS can't be customised and pages for a beehiiv show can.</p><p class="where">In the new flow: step 2, done for the person. Confidence: low, it's a guess.</p></div>
+<div class="q"><h3>What does beehiiv do with the Feed block answer?</h3><p>No help page says. My guess: it points the block at the beehiiv show, because pages for an external RSS can't be customised and pages for a beehiiv show can.</p><p class="where">In the new flow: step 3, done for the person. Confidence: low, it's a guess.</p></div>
 </div>
 </div></section>
 
 <section class="band"><div class="wrap">
 <h2>Bottom line</h2>
-<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. After the import, a progress bar and a "done" screen point to one next step: the redirect, on a host-specific card with a "Check now" button. Plan needs and the 5,000-download pause on Free show only after the redirect. Five emails the flow promises are listed as placeholders, out of scope for this version.</p>
+<p style="max-width:68ch">Today a mover answers up to 7 screens, is told "You're all set", and then finds "New episode" locked behind a redirect they can't check. The new flow reads 3 answers from the RSS, checks the Feed block itself, and asks only about premium and ads. After the import, a progress bar leads to the show's page with one next step: the redirect, with a "Check now" button and a check every minute. Plan needs and the 5,000-download pause on Free show only after the redirect. Five emails the flow promises are listed as placeholders, out of scope for this version.</p>
 <p class="small" style="max-width:68ch">Sources: <a href="https://www.beehiiv.com/support/article/39460221594647-importing-your-podcast-to-beehiiv">importing a podcast</a>, <a href="https://www.beehiiv.com/support/article/44479745846295-moving-your-podcast-to-beehiiv-with-existing-ads">moving with existing ads</a>, <a href="https://www.beehiiv.com/support/article/44480287118103-podcast-monetization-on-beehiiv-overview">podcast monetization</a>, <a href="https://www.beehiiv.com/support/article/44993555085719-understanding-usage-based-billing-for-podcast-downloads">download billing</a>, <a href="https://www.beehiiv.com/support/article/42678894045079-creating-a-gated-premium-podcast-on-beehiiv">premium podcasts</a>, <a href="https://www.beehiiv.com/support/article/36316069641495-featuring-a-podcast-feed-in-advanced-website-builder">Feed block</a>, <a href="https://www.beehiiv.com/support/article/42122854137623-how-to-migrate-your-podcast-away-from-beehiiv">moving away from beehiiv</a>, <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout redirect</a>. Screens: Eugene's Miro frame "Podcast Redirect" and a walk through the wizard on 4 December 2026. The show in the mock-ups is made up.</p>
 </div></section>
