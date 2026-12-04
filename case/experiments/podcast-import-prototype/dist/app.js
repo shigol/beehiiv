@@ -1,4 +1,4 @@
-import {createState, restoreState, transition, derived, canSearch, SCENARIOS} from './model.js?v=20261204.3';
+import {createState, restoreState, transition, derived, canSearch, SCENARIOS, redirectOperation} from './model.js?v=20261204.4';
 import {escapeHTML as e, icon as sharedIcon, button as b, badge} from './library/ui.js';
 
 const extraIcons={home:'<path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/>',sparkles:'<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z M20 2v4m-2-2h4"/>',minus:'<path d="M5 12h14"/>'};
@@ -45,6 +45,7 @@ function dispatch(event, {focus=true}={}) {
   const wasChecking=state.redirect==='checking';
   const returnCheckFocus=type==='REDIRECT_RESULT'&&checkStartedByUser&&document.activeElement===document.body;
   state = transition(state, event);
+  if(type==='CHECK_REDIRECT'&&state.redirect==='checking') {clearTimeout(toastTimer);document.querySelector('#toast').classList.remove('visible');document.querySelector('#toast').textContent='';}
   if(type==='REDIRECT_RESULT' && wasChecking && state.redirect!=='checking') {
     lastCheckTime=new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit',second:'2-digit'});
     if(checkStartedByUser) {
@@ -54,6 +55,7 @@ function dispatch(event, {focus=true}={}) {
   }
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* Non-persistent mode still works. */ }
   render((focus || wasInWorkflow) && oldPhase !== state.phase);
+  if(type==='CHECK_REDIRECT'&&state.redirect==='checking'&&checkStartedByUser&&!aux.open) document.querySelector('[data-action=cancel-check]')?.focus({preventScroll:true});
   if(type==='SELECT'&&state.searchStatus==='resolving'&&wasInWorkflow) document.querySelector('.loading-line')?.focus({preventScroll:true});
   if(type==='RETRY_IMPORT'&&state.phase==='import'&&!state.failed) document.querySelector('#wizard-title')?.focus({preventScroll:true});
   if(type==='TICK'&&state.phase==='import') move(document.querySelector('.import-track i'),[{transform:`scaleX(${oldProgress/100})`},{transform:`scaleX(${derived(state).progress/100})`}],280);
@@ -77,10 +79,10 @@ function schedule() {
   else if (state.searchStatus === 'loading') { key=`search:${state.requestId}`; event={type:'SEARCH_DONE',requestId:state.requestId}; }
   else if (state.searchStatus === 'resolving') { key=`resolve:${state.requestId}`; event={type:'RESOLVE',requestId:state.requestId}; }
   else if (state.phase === 'import' && !state.failed) { key=`import:${state.batchId}:${state.imported}`; event={type:'TICK',batchId:state.batchId}; delay=900; }
-  else if (state.redirect === 'checking') { key=`redirect:${state.redirectCheckId}`; event={type:'REDIRECT_RESULT',checkId:state.redirectCheckId}; delay=1000; }
+  else if (state.redirect === 'checking') { key=`redirect:${state.redirectCheckId}`; ({event,delay}=redirectOperation(state,Date.now())); }
   if (key === timerKey) return;
   clearTimeout(timer); timerKey=key;
-  if (key) { const currentEpoch=epoch; timer=setTimeout(() => { timerKey=''; if(currentEpoch===epoch) dispatch(event,{focus:false}); }, delay); }
+  if (key) { const currentEpoch=epoch; timer=setTimeout(() => { timerKey=''; if(currentEpoch===epoch) dispatch({...event,at:Date.now()},{focus:false}); }, delay); }
 }
 setInterval(() => { if (derived(state).importDone && state.redirect !== 'found') dispatch({type:'ADVANCE_TIME',minutes:1},{focus:false}); }, 60000);
 
@@ -140,17 +142,18 @@ function wizardContent() {
 }
 function redirectPanel() {
   const checking=state.redirect==='checking',host=state.selected.host;
-  const labels={
-    idle:state.redirectPaused?['Checks paused','Start a new check when you’re ready.']:['Check the redirect now','We also check every minute while this prototype is open.'],
-    checking:['Checking '+host+'…','Looking for a redirect to your beehiiv RSS.'],
-    waiting:["Not there yet. That’s normal.",'Your show is still playing on '+host+'. We’ll keep checking.'],
-    overdue:['Still not found after 24 hours',`Check the destination at ${host}, then try again.`],
-    error:['We couldn’t check your redirect','Try again. A failed check doesn’t mean your redirect is missing.'],
-    'wrong-target':['Your RSS points to a different feed','Replace its destination with your beehiiv RSS.']
+  const descriptions={
+    idle:state.redirectPaused?'Previous check canceled. Start a new check when you’re ready.':'Check that your old RSS points to beehiiv.',
+    checking:'Demo: confirmation after 10 seconds. Cancel to start over.',
+    waiting:'Your show is still live on '+host+'. Check when your redirect is ready.',
+    overdue:'Your redirect is still missing. Review the destination on '+host+'.',
+    error:'We couldn’t complete the check. Try again.',
+    'wrong-target':'Your old RSS points elsewhere. Update it to your beehiiv RSS.'
   };
-  const [title,body]=labels[state.redirect]||labels.idle;
+  const attention=['overdue','error','wrong-target'].includes(state.redirect);
+  const checkStep=`<li class="check-row ${attention?'attention':''}"><div class="redirect-copy"><strong>Confirm the redirect</strong><p>${e(descriptions[state.redirect]||descriptions.idle)}</p><div class="check-controls">${checking?`<span class="check-status" role="status"><span class="spinner check-spinner" aria-hidden="true"></span>Checking ${e(host)}…</span>${b('Cancel',{variant:'secondary',action:'cancel-check'})}`:b(state.redirectPaused?'Start new check':attention?'Try again':'Check redirect',{action:'check'})}${attention?textButton('Get help','redirect-help'):''}</div></div></li>`;
   const row=(title,body,action,cls='')=>`<li class="${cls}"><div class="redirect-copy"><strong>${title}</strong>${body?`<p>${body}</p>`:''}${cls.includes('check-row')&&lastCheckTime&&!checking?`<small class="last-checked">Last checked at ${e(lastCheckTime)}</small>`:''}</div><div class="redirect-action">${action}</div></li>`;
-  return `<ol class="redirect-steps">${row('Copy your beehiiv RSS',`<input class="rss-display" readonly aria-label="Your new beehiiv RSS" value="${e(feed())}">`,b('Copy RSS',{variant:'secondary',action:'copy-feed',iconName:'copy'}))}${row('Open redirect settings on '+hostBrand(host),host==='Independent host'?'Redirect support for this host is unconfirmed.':'Keep your old hosting account active.',b('Open '+host,{variant:'secondary',action:'host',iconName:'external'}))}${row(host==='Independent host'?'Ask your host about redirects':'Follow '+e(host)+'’s guide',host==='Independent host'?'Ask whether they support a permanent RSS redirect.':'Paste your new RSS and confirm the redirect.',b(host==='Independent host'?'Copy note for my host':'Open the guide',{variant:'secondary',action:host==='Independent host'?'host-note':'guide',iconName:host==='Independent host'?'copy':'book'}))}${row(e(title),e(body),(checking?'<span class="spinner check-spinner" aria-hidden="true"></span>':'')+b(checking?'Checking…':state.redirect==='idle'&&!state.redirectPaused?'Check now':'Check again',{variant:state.redirect==='idle'?'':'secondary',action:'check',disabled:checking})+(checking?b('Cancel check',{variant:'ghost',action:'cancel-check'}):'')+(['overdue','error','wrong-target'].includes(state.redirect)?textButton('Get help','redirect-help'):''),'check-row '+(['error','wrong-target','overdue'].includes(state.redirect)?'attention':''))}</ol>${state.redirect==='waiting'?'<div class="redirect-followup"><p><strong>When it connects</strong><span>We’ll notify you here and unlock publishing.</span></p><p><strong>After 24 hours</strong><span>If it’s still waiting, we’ll share what to check.</span></p></div>':''}`;
+  return `<ol class="redirect-steps">${row('Copy your beehiiv RSS',`<input class="rss-display" readonly aria-label="Your new beehiiv RSS" value="${e(feed())}">`,b('Copy RSS',{variant:'secondary',action:'copy-feed',iconName:'copy'}))}${row('Open redirect settings on '+hostBrand(host),host==='Independent host'?'Redirect support for this host is unconfirmed.':'Keep your old hosting account active.',b('Open '+host,{variant:'secondary',action:'host',iconName:'external'}))}${row(host==='Independent host'?'Ask your host about redirects':'Follow '+e(host)+'’s guide',host==='Independent host'?'Ask whether they support a permanent RSS redirect.':'Paste your new RSS and confirm the redirect.',b(host==='Independent host'?'Copy note for my host':'Open the guide',{variant:'secondary',action:host==='Independent host'?'host-note':'guide',iconName:host==='Independent host'?'copy':'book'}))}${checkStep}</ol>`;
 }
 function platforms() {
   const d=derived(state);
@@ -247,8 +250,8 @@ document.addEventListener('click',async event=>{
   else if(a==='import') dispatch('IMPORT');
   else if(a==='retry-import') dispatch('RETRY_IMPORT');
   else if(a==='tooltip') {const wrap=el.closest('.tooltip-wrap');wrap.classList.remove('tooltip-dismissed');wrap.classList.toggle('tooltip-open');}
-  else if(a==='cancel-check') {checkStartedByUser=false;dispatch('CANCEL_REDIRECT');document.querySelector('[data-action=check]')?.focus({preventScroll:true});toast('Checks paused. Start a new check when you’re ready.');}
-  else if(a==='check') {checkStartedByUser=true;dispatch('CHECK_REDIRECT');}
+  else if(a==='cancel-check') {checkStartedByUser=false;dispatch('CANCEL_REDIRECT');document.querySelector('[data-action=check]')?.focus({preventScroll:true});toast('Check canceled. Start again when you’re ready.');}
+  else if(a==='check') {checkStartedByUser=true;dispatch({type:'CHECK_REDIRECT',demoStartedAt:Date.now()});}
   else if(a==='scenarios') showControls();
   else if(a.startsWith('scenario:')) reset(a.slice(9));
   else if(a==='reset') reset(state.scenario);
@@ -269,7 +272,7 @@ document.addEventListener('click',async event=>{
   }
   else if(a==='confirm-delete') {reset('happy','DELETE_PODCAST');document.querySelector('#show-query')?.focus();toast('Podcast deleted. Start a new import.');}
   else if(a==='details') openAux('Show details',`${selectedShow()}<dl class="definition-list"><div><dt>Creator</dt><dd>${e(state.selected.author)}</dd></div><div><dt>Premium episodes</dt><dd>${state.premium?'Yes':'No'}</dd></div><div><dt>Advertising</dt><dd>${e(({baked:'Baked-in',dynamic:'Dynamic',both:'Baked-in and dynamic',none:'None'})[state.ads]||'None')}</dd></div></dl><p class="fine-note" style="margin-top:24px">Editing show details belongs to beehiiv’s existing flow. This demo ends at that handoff.</p>`);
-  else if(a==='save-host') {const value=document.querySelector('#host-target').value.trim();if(value!==feed()) {document.querySelector('#host-validation').textContent='Paste the exact beehiiv RSS shown on your show page.';document.querySelector('#host-target').setAttribute('aria-invalid','true');document.querySelector('#host-target').focus();} else {closeAux();dispatch({type:'HOST_CONFIRMED',value:true});checkStartedByUser=true;dispatch('CHECK_REDIRECT');}}
+  else if(a==='save-host') {const value=document.querySelector('#host-target').value.trim();if(value!==feed()) {document.querySelector('#host-validation').textContent='Paste the exact beehiiv RSS shown on your show page.';document.querySelector('#host-target').setAttribute('aria-invalid','true');document.querySelector('#host-target').focus();} else {closeAux();dispatch({type:'HOST_CONFIRMED',value:true});checkStartedByUser=true;dispatch({type:'CHECK_REDIRECT',demoStartedAt:Date.now()});}}
   else if(a==='import-anyway') dispatch('IMPORT_ANYWAY');
   else if(a==='upgrade') openAux('Make room for your show',`<p>This PRD’s example Lite plan supports 2 shows and 15,000 monthly downloads. These are planning fixtures, not a current price quote.</p><p>The next button simulates the plan change and returns to your import. No payment or subscription is created.</p>`,b('Cancel',{variant:'secondary',action:'aux-close'})+b('Simulate Lite upgrade',{action:'confirm-upgrade'}));
   else if(a==='confirm-upgrade') {closeAux();dispatch('UPGRADE');}

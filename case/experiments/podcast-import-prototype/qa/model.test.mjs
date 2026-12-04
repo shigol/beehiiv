@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { SCENARIOS, SHOWS, createState, transition, derived, restoreState, canSearch } from '../dist/model.js';
+import { SCENARIOS, SHOWS, createState, transition, derived, restoreState, canSearch, redirectOperation } from '../dist/model.js';
 
 const apply = (state, ...events) => events.reduce((next, event) => transition(next, event), state);
 function find(scenario = 'happy') {
@@ -385,4 +385,96 @@ test('cancel is bounded to an in-flight check and paused fields validate for leg
   assert.equal(restoreState({...legacy,redirectPaused:'true'}), null);
   const reset = apply(createState('redirect-waiting'), 'CHECK_REDIRECT', 'CANCEL_REDIRECT', 'RESET');
   assert.equal(reset.redirectPaused, false);
+});
+
+
+test('manual redirect check remains locked until the exact ten-second deadline', () => {
+  const started = 1_800_000_000_000;
+  const pending = transition(createState('redirect-waiting'), {type:'CHECK_REDIRECT',demoStartedAt:started});
+  assert.equal(pending.redirectDemoDeadline, started + 10000);
+  const operation = redirectOperation(pending, started);
+  assert.equal(operation.delay, 10000);
+  assert.equal(operation.event.target, pending.targetFeed);
+  for (const at of [undefined, started, started + 9999]) {
+    const early = transition(pending, {...operation.event, at});
+    assert.deepEqual(early, pending);
+    assert.equal(derived(early).canPublish, false);
+  }
+  const done = transition(pending, {...operation.event,at:started + 10000});
+  assert.equal(done.redirect, 'found'); assert.equal(done.redirectDemoDeadline, null);
+  assert.equal(derived(done).canPublish, true);
+  assert.equal(done.notifications.filter(n=>n.type==='redirect-found').length, 1);
+  assert.deepEqual(transition(done, {...operation.event,at:started + 10001}), done);
+});
+
+test('a reloaded timed check waits only the remainder and an expired one finishes immediately', () => {
+  const pending = transition(createState('redirect-waiting'), {type:'CHECK_REDIRECT',demoStartedAt:1000});
+  const resumed = restoreState(JSON.stringify(pending));
+  assert.deepEqual(resumed, pending);
+  assert.equal(redirectOperation(resumed, 6000).delay, 5000);
+  assert.equal(redirectOperation(resumed, 10999).delay, 1);
+  assert.equal(redirectOperation(resumed, 11000).delay, 0);
+  const expired = redirectOperation(resumed, 21000);
+  assert.equal(expired.delay, 0);
+  assert.equal(transition(resumed, {...expired.event,at:21000}).redirect, 'found');
+});
+
+test('canceling at the last millisecond aborts success and restart receives ten fresh seconds', () => {
+  const pending = transition(createState('redirect-waiting'), {type:'CHECK_REDIRECT',demoStartedAt:1000});
+  const oldResult = {...redirectOperation(pending, 10999).event,at:11000};
+  let canceled = transition(pending, 'CANCEL_REDIRECT');
+  assert.equal(canceled.redirectDemoDeadline, null);
+  assert.equal(redirectOperation(canceled, 11000), null);
+  canceled = restoreState(JSON.stringify(canceled));
+  assert.equal(canceled.redirectPaused, true);
+  assert.deepEqual(transition(canceled, oldResult), canceled);
+  let restarted = transition(canceled, {type:'CHECK_REDIRECT',demoStartedAt:10999});
+  assert.equal(redirectOperation(restarted, 10999).delay, 10000);
+  assert.equal(restarted.redirectDemoDeadline, 20999);
+  assert.deepEqual(transition(restarted, oldResult), restarted);
+  const nextResult = redirectOperation(restarted, 11000).event;
+  assert.equal(transition(restarted, {...nextResult,at:20998}).redirect, 'checking');
+  restarted = transition(restarted, {...nextResult,at:20999});
+  assert.equal(restarted.redirect, 'found'); assert.equal(restarted.imported, 312);
+});
+
+test('manual success overrides error fixtures but automatic and legacy checks retain those fixtures', () => {
+  for (const [scenario, expected] of [['redirect-waiting','waiting'],['redirect-error','error'],['wrong-target','wrong-target']]) {
+    const manual = transition(createState(scenario), {type:'CHECK_REDIRECT',demoStartedAt:0});
+    const op = redirectOperation(manual, 10000);
+    assert.equal(transition(manual, {...op.event,at:10000}).redirect, 'found');
+    const automatic = transition(createState(scenario), 'CHECK_REDIRECT');
+    const legacy = {...automatic}; delete legacy.redirectDemoDeadline;
+    const restored = restoreState(legacy);
+    assert.equal(restored.redirectDemoDeadline, null);
+    const poll = redirectOperation(restored, 10000);
+    assert.equal(poll.delay, 1000); assert.equal(poll.event.status, undefined);
+    assert.equal(transition(restored, poll.event).redirect, expected);
+  }
+});
+
+test('time advancement and repeated activation cannot shorten or restart a pending manual check', () => {
+  const pending = transition(createState('redirect-waiting'), {type:'CHECK_REDIRECT',demoStartedAt:1000});
+  const repeated = transition(pending, {type:'CHECK_REDIRECT',demoStartedAt:5000});
+  assert.deepEqual(repeated, pending);
+  const advanced = transition(repeated, {type:'ADVANCE_TIME',minutes:1440});
+  assert.equal(advanced.redirect, 'checking');
+  assert.equal(advanced.redirectCheckId, pending.redirectCheckId);
+  assert.equal(advanced.redirectDemoDeadline, 11000);
+  const result = redirectOperation(advanced, 10999).event;
+  assert.equal(transition(advanced, {...result,at:10999}).redirect, 'checking');
+  assert.equal(transition(advanced, {...result,at:11000}).redirect, 'found');
+});
+
+test('timed check storage rejects invalid or inconsistent deadlines and reset invalidates its result', () => {
+  const pending = transition(createState('redirect-waiting'), {type:'CHECK_REDIRECT',demoStartedAt:1000});
+  for (const redirectDemoDeadline of [-1, '11000']) {
+    assert.equal(restoreState({...pending,redirectDemoDeadline}), null);
+  }
+  assert.equal(restoreState({...pending,redirect:'waiting'}), null);
+  assert.equal(restoreState({...pending,redirectPaused:true}), null);
+  const event = {...redirectOperation(pending, 11000).event,at:11000};
+  const reset = transition(pending, {type:'RESET',scenario:'redirect-waiting'});
+  assert.deepEqual(transition(reset, event), reset);
+  assert.equal(reset.redirectDemoDeadline, null);
 });

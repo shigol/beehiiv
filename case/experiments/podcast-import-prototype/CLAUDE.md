@@ -43,3 +43,11 @@ After UI changes, verify the affected path in the browser at desktop and narrow 
 Update README, implementation notes, and review records when behavior or scope changes. Mark proposed decisions and production gaps explicitly. Resolve actionable findings, then ask the relevant reviewer to inspect the repaired behavior; do not declare a whole-product approval from an unrelated earlier receipt.
 
 Publish only the `dist` contents as the static site. GitHub remains the source of truth. Before an authorized push, review the diff, run required checks, pull with rebase as the repository instructs, and push without force. Preserve other contributors' files.
+
+## Manual redirect demo override · 4 December 2026
+
+The user explicitly requested a mock check that succeeds after 10 seconds. Manual Check redirect (including the check after simulated host settings) now records a wall-clock deadline and emits a simulated expected-target success at that deadline. This is a presentation shortcut, not real verification. Automatic scenario polling retains its waiting/error behavior.
+
+Cancel clears the deadline, invalidates the token and pauses polling. Start new check always receives a fresh full 10 seconds. Reload during a pending check preserves its original deadline and waits only the remaining time; no result is accepted before that deadline. Deleting or resetting invalidates the operation. Legacy saves have no timed-demo deadline.
+
+Step 4 keeps a stable Confirm the redirect title. Its status and action are left-aligned within that same numbered row. Pending shows one spinner/status and Cancel, which receives keyboard focus on a manual start. There is no separate two-column future-information section or duplicate disabled checking action.

@@ -174,3 +174,11 @@ The bounded product decisions are: ask both content questions; permit mixed ad t
 9. **Accessibility and reliability.** Verify keyboard and screen-reader operation, async status announcements without excessive interruptions, error focus, viewport zoom, reduced motion, narrow layouts, reload, multi-tab changes, and intermittent connectivity. Add integration and end-to-end tests for these real services, beyond the model suite.
 
 The local demonstration is intended to make the proposal reviewable and implementable. Its fictional counts and deterministic timing are not a load test or an estimate of production reliability.
+
+## Manual redirect demo override · 4 December 2026
+
+The user explicitly requested a mock check that succeeds after 10 seconds. Manual Check redirect (including the check after simulated host settings) now records a wall-clock deadline and emits a simulated expected-target success at that deadline. This is a presentation shortcut, not real verification. Automatic scenario polling retains its waiting/error behavior.
+
+Cancel clears the deadline, invalidates the token and pauses polling. Start new check always receives a fresh full 10 seconds. Reload during a pending check preserves its original deadline and waits only the remaining time; no result is accepted before that deadline. Deleting or resetting invalidates the operation. Legacy saves have no timed-demo deadline.
+
+Step 4 keeps a stable Confirm the redirect title. Its status and action are left-aligned within that same numbered row. Pending shows one spinner/status and Cancel, which receives keyboard focus on a manual start. There is no separate two-column future-information section or duplicate disabled checking action.

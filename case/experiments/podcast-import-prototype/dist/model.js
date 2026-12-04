@@ -111,7 +111,7 @@ export function createState(scenario = 'happy') {
     detectedDynamic: !['undetected', 'audio', 'baked', 'premium'].includes(scenario),
     feedBlock: scenario === 'feed-block', feedBlockUpdated: false, imported: 0, importedIds: [],
     excluded: 0, failed: false, hasInterrupted: false, batchId: null, importGeneration: 0, importOrigin: null,
-    redirect: 'idle', redirectPaused: false, redirectChecks: 0, redirectCheckId: 0, hostConfirmed: false, lastRedirectCheckAt: null, targetFeed: null,
+    redirect: 'idle', redirectPaused: false, redirectDemoDeadline: null, redirectChecks: 0, redirectCheckId: 0, hostConfirmed: false, lastRedirectCheckAt: null, targetFeed: null,
     redirectStartedAt: null, clockMinutes: 0, notifications: [], plan: 'Free', resolvedErrors: [],
     issues: [...(ELIGIBILITY.includes(scenario) ? [scenario] : []), ...(['youtube', 'no-results'].includes(scenario) ? [scenario] : [])],
     connectedApps: [], sourceUnchanged: true
@@ -182,6 +182,7 @@ export function restoreState(raw) {
       if (!integer(state[key])) return null;
     }
     if (!number(state.clockMinutes)) return null;
+    if (state.redirectDemoDeadline !== null && (!number(state.redirectDemoDeadline) || state.redirect !== 'checking' || state.redirectPaused)) return null;
     for (const key of ['redirectStartedAt', 'lastRedirectCheckAt']) {
       if (state[key] !== null && (!number(state[key]) || state[key] > state.clockMinutes)) return null;
     }
@@ -385,17 +386,20 @@ export function transition(previous, input) {
     case 'CHECK_REDIRECT':
       if (!derived(state).importDone || state.redirect === 'found' || state.redirect === 'checking') break;
       state.redirect = 'checking'; state.redirectPaused = false; state.error = null; state.redirectChecks++; state.redirectCheckId++;
+      state.redirectDemoDeadline = Number.isFinite(event.demoStartedAt) && event.demoStartedAt >= 0 ? event.demoStartedAt + 10000 : null;
       state.lastRedirectCheckAt = state.clockMinutes;
       break;
     case 'CANCEL_REDIRECT':
       if (state.redirect !== 'checking') break;
-      state.redirect = 'idle'; state.redirectPaused = true; state.error = null;
+      state.redirect = 'idle'; state.redirectPaused = true; state.redirectDemoDeadline = null; state.error = null;
       // Invalidate the in-flight detector response. The next explicit check gets
       // another token; elapsed time alone must not silently resume a canceled check.
       state.redirectCheckId++;
       break;
     case 'REDIRECT_RESULT': {
       if (state.redirect !== 'checking' || (event.checkId !== undefined && event.checkId !== state.redirectCheckId)) break;
+      if (state.redirectDemoDeadline !== null && (!Number.isFinite(event.at) || event.at < state.redirectDemoDeadline)) break;
+      state.redirectDemoDeadline = null;
       let status = event.status;
       if (!['waiting', 'found', 'error', 'wrong-target'].includes(status)) {
         status = state.scenario === 'redirect-error' && !state.resolvedErrors.includes('redirect-error') ? 'error'
@@ -458,4 +462,14 @@ export function transition(previous, input) {
     default: return previous;
   }
   return state;
+}
+
+// The presentation-only manual check is time-based; normal scenario polling keeps
+// its explicit waiting/error fixtures. The browser supplies the clock.
+export function redirectOperation(state, now) {
+  if (state.redirect !== 'checking') return null;
+  const demo = state.redirectDemoDeadline !== null;
+  return {delay: demo ? Math.max(0, state.redirectDemoDeadline - now) : 1000,
+    event: {type:'REDIRECT_RESULT', checkId:state.redirectCheckId,
+      ...(demo ? {status:'found',target:state.targetFeed} : {})}};
 }
