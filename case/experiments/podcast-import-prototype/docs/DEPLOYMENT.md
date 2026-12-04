@@ -1,4 +1,14 @@
-# Current published prototype · revision 4
+# Current published prototype · revision 5
+
+Published 4 December 2026 at 15:26 UTC. Restores the user-requested reassurance directly inside step 4, during idle, checking and waiting: checks every 60 seconds, redirects usually taking up to 24 hours, and email with next steps if still unconfirmed. The 10-second mock acceptance remains unchanged; its instructions are removed from customer-facing copy. Paused checks still explicitly say paused. This is proposed product messaging; the static prototype sends no emails.
+
+Hosted visual verification confirmed the full reassurance above Checking Buzzsprout and Cancel, within the same numbered row. [Screenshot](../qa/screenshots/revision-5/hosted-reassurance.png). JavaScript syntax and diff checks passed. No model changes or new model tests were required.
+
+GitHub implementation: `acd6d51`. Sites source: `a73e06196b72226b36b7fc73be7e6817c5dedf3d`. Deployment: `appgdep_6b12db9978788191b65ef217e095533e`. Release: `20261204.5`. Same private audience and [live URL](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site).
+
+---
+
+# Revision 4 historical deployment
 
 Published 4 December 2026 at 15:21 UTC. Same private Site and audience. Runtime release `20261204.4` was confirmed in the hosted browser.
 
