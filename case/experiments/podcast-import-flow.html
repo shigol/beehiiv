@@ -182,6 +182,10 @@ ol.hs li{margin-bottom:4px}
 .big{background:var(--okbg);border-radius:8px;padding:9px 12px;margin:8px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
 .big b{color:var(--ok)}
 .what p.x svg{color:var(--mute)}
+.iw{display:flex;gap:8px;align-items:flex-start;background:var(--waitbg);color:var(--wait);border-radius:8px;padding:8px 10px;margin:2px 0 8px;font-size:12.5px;line-height:1.4}
+.iw svg{flex:none;margin-top:2px}
+.what .iw b{display:block;font-size:13.5px;text-transform:none;letter-spacing:0;color:var(--wait);margin:0 0 2px}
+.iw u{color:var(--wait);font-weight:600}
 .what p.w,.what p.w svg{color:var(--wait)}
 .kv{background:var(--card);border-radius:10px;margin-top:12px;padding:2px 14px}
 .kv p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
@@ -331,7 +335,14 @@ a{color:inherit;text-underline-offset:3px}
 <div class="dots"><b class="x">×</b><i></i><i></i><i class="on"></i></div>
 <div class="t">Import a copy of your show</div>
 <div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
-<div class="emsg"><b>3 episodes can't come over</b>They're AAC files, and beehiiv hosts MP3 or WAV. We'll import the other 309. Convert these 3 to MP3 and add them after the import.<span class="b b2">Import 309 episodes</span><u>See the 3 episodes</u></div>
+<div class="big"><b>Your show stays live on Buzzsprout</b> until you redirect the RSS.</div>
+<div class="what">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>309 episodes come over</p>
+<div class="iw"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17v.5"/></svg><div><b>3 episodes can't come over</b>They're AAC files, and beehiiv hosts MP3 or WAV. Convert them and add them after the import. <u>See the 3 episodes</u></div></div>
+<p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Stats stay on Buzzsprout</p>
+<p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Video stays on Buzzsprout for now</p></div>
+<div class="foot"><span class="bk">Back</span><span class="b">Import 309 episodes</span></div>
+<div class="fine">By importing, you confirm that you own or have a license to this content.</div>
 <div class="cap2">Example: error 3.9</div>
 </div>
 </div>
@@ -350,7 +361,7 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'3.';counter-reset:r 8">
-<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC files, and beehiiv hosts MP3 or WAV. We'll import the other 309. Convert these 3 to MP3 and add them after the import.</q></li>
+<li><b>Some episodes can't come over</b><span class="src s-ours">Our proposal</span><q>3 episodes can't come over. They're AAC files, and beehiiv hosts MP3 or WAV. Convert them and add them after the import. See the 3 episodes.</q><span class="hint">Shown inline under "309 episodes come over". The rest of the screen stays, and the button changes to "Import 309 episodes". It doesn't block the import.</span></li>
 </ol>
 <div class="ans"><b>Why before the import.</b> The RSS lists each episode's file type, so we know before the click. Saying it here means no surprise afterwards. beehiiv's team should confirm what import does with AAC today.</div>
 <div class="ans"><b>Dropped from this screen.</b> Today's summary table. The person already saw those answers on the screen before.</div>
