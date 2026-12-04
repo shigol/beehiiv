@@ -111,6 +111,8 @@ ol.hs li{margin-bottom:4px}
 .note-s{color:var(--mute);font-size:14px;margin:6px 0 0;max-width:58ch}
 .errh{font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--wait);margin:16px 0 2px}
 .req.err li:before{color:var(--wait)}
+.errg{font-size:13px;font-weight:600;color:var(--ink);margin:10px 0 0}
+.req.err q.plain:before,.req.err q.plain:after{content:none}
 .req.err .src{margin-left:6px}
 .req.err q{display:block;quotes:none;color:var(--mute);font-size:14.5px}
 .req.err q:before,.req.err q:after{content:'"'}
@@ -189,17 +191,24 @@ a{color:inherit;text-underline-offset:3px}
 <li>From the RSS we read the host, episode count and format.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
+<div class="errg">Checked before the search</div>
 <ol class="req err" style="--s:'1.';counter-reset:r 3">
-<li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q>We couldn't find that show. Try its exact name, or paste your RSS.</q></li>
-<li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q>YouTube links don't work here. Paste the RSS from your podcast host.</q></li>
-<li><b>The RSS is private or for members only</b><span class="src s-doc">beehiiv help</span><q>This RSS is private. Paste your show's public RSS.</q></li>
-<li><b>The host blocks beehiiv</b><span class="src s-doc">beehiiv help</span><q>Your host is blocking us. Ask them to allow beehiiv-podcast-importer, then try again.</q></li>
-<li><b>The RSS is locked against moving</b><span class="src s-oth">Other hosts</span><q>Your RSS is locked, so no host can import it. Unlock it on Buzzsprout, wait a few minutes, then try again.</q></li>
-<li><b>The RSS was moved, removed or mistyped</b><span class="src s-doc">beehiiv help</span><q>We can't find anything at this address. Check the RSS with your host.</q></li>
-<li><b>The host is down or slow</b><span class="src s-doc">beehiiv help</span><q>Your host isn't answering right now. We'll keep trying and email you when it works.</q></li>
-<li><b>The RSS has no episodes</b><span class="src s-ours">Our proposal</span><q>This RSS has no episodes to import. Is it your podcast's RSS?</q></li>
-<li><b>The show is already on beehiiv</b><span class="src s-doc">beehiiv help</span><q>This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS.</q></li>
-<li><b>No room for another show on the plan</b><span class="src s-doc">beehiiv help</span><q>Bring The Weekly Build in as your second show. Lite hosts 2 shows and 15,000 downloads a month, and unlocks dynamic ads. Button: "Upgrade to Lite and import". We keep your answers, so you pick up right here.</q></li>
+<li><b>No room for another show on the plan</b><span class="src s-doc">beehiiv help</span><q class="plain">Checked when import opens. "Bring The Weekly Build in as your second show. Lite hosts 2 shows and 15,000 downloads a month, and unlocks dynamic ads." Button: "Upgrade to Lite and import". We keep their answers.</q></li>
+<li><b>The show is already on beehiiv</b><span class="src s-doc">beehiiv help</span><q class="plain">"This show is already on beehiiv. Importing it again can duplicate episodes and break the RSS." Button: "Open your show".</q></li>
+</ol>
+<div class="errg">The search or link didn't work</div>
+<ol class="req err" style="--s:'1.';counter-reset:r 5">
+<li><b>No show matches the name</b><span class="src s-ours">Our proposal</span><q class="plain">"We couldn't find that show. Try its exact name, or paste your RSS." Link: "Where's my RSS?", with the spot for each host, for example Buzzsprout: Directories, then RSS Feed.</q></li>
+<li><b>A YouTube link</b><span class="src s-ours">Our proposal</span><q class="plain">"YouTube links don't work here. Paste the RSS from your podcast host." Link: "Where's my RSS?"</q></li>
+</ol>
+<div class="errg">We can't use the RSS</div>
+<ol class="req err" style="--s:'1.';counter-reset:r 7">
+<li><b>The RSS is private or for members only</b><span class="src s-doc">beehiiv help</span><q class="plain">"This RSS is private. Paste your show's public RSS." Link: where their host keeps it.</q></li>
+<li><b>The RSS is locked against moving</b><span class="src s-oth">Other hosts</span><q class="plain">"Your RSS is locked, so no host can import it. Unlock it, wait a few minutes, then try again." Link: that setting on their host.</q></li>
+<li><b>The host blocks beehiiv</b><span class="src s-doc">beehiiv help</span><q class="plain">"Your host is blocking us. Send them this note." Button: "Copy note for my host", a ready-made email asking them to let beehiiv's importer in.</q></li>
+<li><b>The RSS was moved, removed or mistyped</b><span class="src s-doc">beehiiv help</span><q class="plain">"We can't find anything at this address. Check the RSS with your host." Link: "Where's my RSS?"</q></li>
+<li><b>The host is down or slow</b><span class="src s-doc">beehiiv help</span><q class="plain">"Your host isn't answering right now. Nothing to do. We'll keep trying and email you when it works."</q></li>
+<li><b>The RSS has no episodes</b><span class="src s-ours">Our proposal</span><q class="plain">"This RSS has no episodes to import. Is it your podcast's RSS?" Button: "Paste a different RSS".</q></li>
 </ol>
 </div>
 </div>
