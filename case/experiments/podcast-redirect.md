@@ -30,6 +30,17 @@ Eugene's view is that 20 to 50% of podcast movers get stuck here. The host pages
 | RedCircle | Wait about 30 days before deleting the show | [RedCircle](https://support.redcircle.com/redirecting-your-podcast-away-from-redcircle) |
 | Transistor | The redirect stays "permanently and for free, even after you cancel" | [Transistor](https://support.transistor.fm/en/article/how-to-forward-your-transistor-podcast-feed-301-redirect-1r1j8lj/) |
 
+**Can a mover undo the redirect?** (checked 4 December 2026)
+
+| Host | Undo | Source |
+|---|---|---|
+| Podbean | Yes. Delete the address in the "Redirect to a New Feed" field | [Podbean](https://help.podbean.com/support/solutions/articles/25000013419-setting-a-301-feed-redirect) |
+| Spotify for Creators | Not documented. The page only covers adding the redirect, and warns that uploaded videos are not kept after you move | [Spotify](https://support.spotify.com/us/creators/article/switching-away-from-spotify-for-creators-with-a-301-redirect/) |
+| Buzzsprout | Not documented. The same button also schedules a downgrade to the free plan | [Buzzsprout](https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout) |
+| RSS.com | Yes, it has a page on removing a redirect | [RSS.com](https://help.rss.com/en/support/solutions/articles/44002122366-how-to-delete-remove-the-redirect-of-my-podcast-) |
+
+Even where a host lets you remove it, apps that already followed the redirect keep the new address. The dependable way back is a second redirect, from beehiiv to the old host, which beehiiv supports ([moving away from beehiiv](https://beehiivhelp.zendesk.com/hc/en-us/articles/42122854137623)). Confidence: medium, from general podcast-app behaviour, not tested.
+
 On top of that, beehiiv does not import download history: "tracking starts fresh from your import date forward" (beehiiv article).
 
 Why it matters: the redirect is the moment a mover risks losing their stats, their listeners and their old account, with a different waiting rule on every host. That fits Eugene's lens that people stall on fear of irreversible loss, not on effort. Confidence: medium. The host pages are facts. That this is why movers stall is our reading, not measured.
