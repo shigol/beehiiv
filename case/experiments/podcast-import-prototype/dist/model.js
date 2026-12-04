@@ -111,7 +111,7 @@ export function createState(scenario = 'happy') {
     detectedDynamic: !['undetected', 'audio', 'baked', 'premium'].includes(scenario),
     feedBlock: scenario === 'feed-block', feedBlockUpdated: false, imported: 0, importedIds: [],
     excluded: 0, failed: false, hasInterrupted: false, batchId: null, importGeneration: 0, importOrigin: null,
-    redirect: 'idle', redirectChecks: 0, redirectCheckId: 0, hostConfirmed: false, lastRedirectCheckAt: null, targetFeed: null,
+    redirect: 'idle', redirectPaused: false, redirectChecks: 0, redirectCheckId: 0, hostConfirmed: false, lastRedirectCheckAt: null, targetFeed: null,
     redirectStartedAt: null, clockMinutes: 0, notifications: [], plan: 'Free', resolvedErrors: [],
     issues: [...(ELIGIBILITY.includes(scenario) ? [scenario] : []), ...(['youtube', 'no-results'].includes(scenario) ? [scenario] : [])],
     connectedApps: [], sourceUnchanged: true
@@ -175,7 +175,7 @@ export function restoreState(raw) {
       || !['Free', 'Lite'].includes(state.plan)
       || ![null, 'copy', 'existing'].includes(state.importOrigin)) return null;
     for (const key of ['dialogOpen', 'premium', 'adsChosen', 'checkedShow', 'detectedDynamic', 'feedBlock',
-      'feedBlockUpdated', 'failed', 'hasInterrupted', 'hostConfirmed', 'sourceUnchanged']) {
+      'feedBlockUpdated', 'failed', 'hasInterrupted', 'hostConfirmed', 'sourceUnchanged', 'redirectPaused']) {
       if (typeof state[key] !== 'boolean') return null;
     }
     for (const key of ['sessionGeneration', 'requestId', 'imported', 'excluded', 'importGeneration', 'redirectChecks', 'redirectCheckId']) {
@@ -384,8 +384,15 @@ export function transition(previous, input) {
       break;
     case 'CHECK_REDIRECT':
       if (!derived(state).importDone || state.redirect === 'found' || state.redirect === 'checking') break;
-      state.redirect = 'checking'; state.error = null; state.redirectChecks++; state.redirectCheckId++;
+      state.redirect = 'checking'; state.redirectPaused = false; state.error = null; state.redirectChecks++; state.redirectCheckId++;
       state.lastRedirectCheckAt = state.clockMinutes;
+      break;
+    case 'CANCEL_REDIRECT':
+      if (state.redirect !== 'checking') break;
+      state.redirect = 'idle'; state.redirectPaused = true; state.error = null;
+      // Invalidate the in-flight detector response. The next explicit check gets
+      // another token; elapsed time alone must not silently resume a canceled check.
+      state.redirectCheckId++;
       break;
     case 'REDIRECT_RESULT': {
       if (state.redirect !== 'checking' || (event.checkId !== undefined && event.checkId !== state.redirectCheckId)) break;
@@ -411,7 +418,7 @@ export function transition(previous, input) {
       const minutes = Number(event.minutes);
       if (!Number.isFinite(minutes) || minutes < 0) break;
       state.clockMinutes += minutes;
-      if (!derived(state).importDone || state.redirect === 'found') break;
+      if (!derived(state).importDone || state.redirect === 'found' || state.redirectPaused) break;
       if (state.clockMinutes - state.redirectStartedAt >= 1440) {
         notification(state, 'redirect-overdue', "We haven't seen your redirect yet", 'Check the target feed at your old host. Your show remains there until the redirect is confirmed.');
         if (!['error', 'wrong-target', 'checking'].includes(state.redirect)) state.redirect = 'overdue';

@@ -334,3 +334,55 @@ test('deleting a completed or interrupted podcast preserves the account plan and
 test('delete does not discard an unimported search selection', () => {
   const state = find(); assert.deepEqual(transition(state, 'DELETE_PODCAST'), state);
 });
+
+test('canceling a pending redirect rejects its late success and preserves copied episodes', () => {
+  let state = transition(createState('redirect-waiting'), 'CHECK_REDIRECT');
+  const pending = state.redirectCheckId;
+  const ids = [...state.importedIds];
+  state = transition(state, 'CANCEL_REDIRECT');
+  assert.equal(state.redirect, 'idle'); assert.equal(state.redirectPaused, true);
+  assert.ok(state.redirectCheckId > pending); assert.equal(state.error, null);
+  assert.equal(state.imported, 312); assert.deepEqual(state.importedIds, ids);
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:pending,status:'found',target:state.targetFeed});
+  assert.equal(state.redirect, 'idle'); assert.equal(derived(state).canPublish, false);
+  assert.equal(state.notifications.length, 0);
+});
+
+test('a canceled redirect stays paused through elapsed time and storage restore without reminders', () => {
+  let state = apply(createState('redirect-waiting'), 'CHECK_REDIRECT', 'CANCEL_REDIRECT');
+  const checks = state.redirectChecks, token = state.redirectCheckId;
+  state = transition(state, {type:'ADVANCE_TIME',minutes:2880});
+  state = restoreState(JSON.stringify(state));
+  assert.ok(state); assert.equal(state.redirectPaused, true); assert.equal(state.redirect, 'idle');
+  state = transition(state, {type:'ADVANCE_TIME',minutes:1440});
+  assert.equal(state.clockMinutes, 4320); assert.equal(state.redirectChecks, checks);
+  assert.equal(state.redirectCheckId, token); assert.equal(state.notifications.length, 0);
+  assert.equal(derived(state).canPublish, false);
+});
+
+test('explicit restart after cancellation uses a fresh check and only the correct destination unlocks', () => {
+  let state = transition(createState('redirect-waiting'), 'CHECK_REDIRECT');
+  const oldCheck = state.redirectCheckId;
+  state = apply(state, 'CANCEL_REDIRECT', 'HOST_CONFIRMED', 'CHECK_REDIRECT');
+  const restartedCheck = state.redirectCheckId;
+  assert.equal(state.redirectPaused, false); assert.ok(restartedCheck > oldCheck);
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:oldCheck,status:'found',target:state.targetFeed});
+  assert.equal(state.redirect, 'checking'); assert.equal(derived(state).canPublish, false);
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:restartedCheck,status:'found',target:'https://example.com/wrong.xml'});
+  assert.equal(state.redirect, 'wrong-target'); assert.equal(derived(state).canPublish, false);
+  state = transition(state, 'CHECK_REDIRECT');
+  state = transition(state, {type:'REDIRECT_RESULT',checkId:state.redirectCheckId,status:'found',target:state.targetFeed});
+  assert.equal(derived(state).canPublish, true);
+  assert.equal(state.notifications.filter(n=>n.type==='redirect-found').length, 1);
+});
+
+test('cancel is bounded to an in-flight check and paused fields validate for legacy storage', () => {
+  for (const initial of [createState(), createState('redirect-waiting'), createState('complete')]) {
+    assert.deepEqual(transition(initial, 'CANCEL_REDIRECT'), initial);
+  }
+  const legacy = createState('redirect-waiting'); delete legacy.redirectPaused;
+  assert.equal(restoreState(legacy).redirectPaused, false);
+  assert.equal(restoreState({...legacy,redirectPaused:'true'}), null);
+  const reset = apply(createState('redirect-waiting'), 'CHECK_REDIRECT', 'CANCEL_REDIRECT', 'RESET');
+  assert.equal(reset.redirectPaused, false);
+});

@@ -20,6 +20,7 @@ Paths below are relative to this directory.
 | Write labels, help, errors and outcomes | `dist/writing-guide.json` |
 | Structure a new PRD | `dist/design-brief-template.json` |
 | Reuse the podcast demo | `dist/flow.js` |
+| Continue the full podcast-import PRD prototype | `../../case/experiments/podcast-import-prototype/CLAUDE.md` and its `docs/IMPLEMENTATION.md` |
 | Reuse the newsletter demo | `dist/newsletter.js` and `dist/newsletter.css` |
 | Verify a podcast visual | `dist/evidence.json` and the specific image it names |
 | Verify newsletter structure | `dist/docs/live-newsletter-review.md` and `dist/docs/newsletter-evidence-v2.md` |
@@ -38,6 +39,8 @@ Paths below are relative to this directory.
 7. Test the changed behavior in a browser and record the result. Deliver a working artifact, the component map, the important deliberate differences, and the remaining evidence gaps. Save useful decisions with the experiment so another Claude session can continue.
 
 For a new standalone experiment, use a descriptive folder under `case/experiments/` with its own entry page and concise README. Preserve existing experiment paths and structure when extending work already in progress. Keep experiment-specific content and business logic outside the reusable gallery. Promote a new pattern into the library only when it is useful beyond one screen.
+
+The full podcast-import prototype has later user overrides: inline workspace presentation, static RSS guidance, tooltip ad definitions, cancellable redirect checks that stay paused until explicitly restarted, and local deletion/restart. Read that experiment's current instructions before reusing its flow. These are experiment contracts, not claims about the existing beehiiv product or automatic changes to the gallery's older `flow.js`. No shared runtime migration is implied by this documentation entry.
 
 ## Implementation contracts
 

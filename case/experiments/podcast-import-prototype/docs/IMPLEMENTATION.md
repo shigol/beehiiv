@@ -33,6 +33,8 @@ Shell controls outside this prototype open honest scope dialogs rather than clai
 
 The user explicitly added Delete podcast and restart after the original PRD review. On a show, **More podcast options → Delete podcast** opens a confirmation naming the selected show. On the list during a running or interrupted import, **Discard import** opens the corresponding confirmation. Keep podcast / Keep importing is initially focused; Escape or the keep action closes the dialog without dispatching deletion. Normal progress can continue while this confirmation is open, so its consequence uses stable wording rather than an episode count that could become stale.
 
+Version 3 uses compact **Delete podcast** / **Discard import** confirmation labels. The dialog still names the show, states that imported episodes/setup are removed, identifies the originals retained on the source host, and labels the operation as clearing this browser's demo data. Confirmation returns to an empty search; it does not need an extra restart action.
+
 Confirming dispatches `DELETE_PODCAST`. The model accepts it only for an import/show with a selected record and existing batch. It creates a fresh happy-flow state, preserves the existing plan, clears the show, answers, imported IDs, redirect, notifications and setup, and advances request/check/session generations through the existing reset path. The browser also cancels pending timers and stale UI feedback, resets the list/menu state, persists the fresh state, and focuses the empty search. This local demo has no undo; a new import starts a new operation. Merely opening or canceling the dialog does not discard the show. Unimported selections cannot be deleted through this event.
 
 This is a local demonstration reset, not a production podcast-deletion API or a real change at the source host, website or podcast apps. Before shipping real deletion, define permissions, job cancellation, data retention, linked website blocks, active RSS destinations and external distribution consequences. Do not assume that deleting a live destination after redirect would leave listeners unaffected merely because the demo changes no external service.
@@ -47,6 +49,18 @@ State, guards, labels and focus update immediately; no business event waits for 
 
 Search begins automatically after at least three trimmed Unicode code points and a 250 ms pause. Names match the fictional titles by case-insensitive substring; HTTP(S) strings resolve a demo feed. Search/resolve callbacks retain request tokens, editing clears previous selection, and composition pauses scheduled lookup work until committed input is available. There is no visible Find button; explicit result selection and This is my show remain required. This is not real directory search, URL validation, RSS parsing or audio analysis. Some scenarios deliberately keep a host/feed fault active across retries until **Simulate blocker resolved** is used. This models an external repair, not an additional customer-facing step.
 
+Rerenders preserve the search field's selection start, end and direction, so a pending lookup cannot turn replacement typing into insertion. The user explicitly requested non-clickable RSS guidance; the static helper supersedes the PRD's contextual help-link presentation. Header Help still opens bounded RSS instructions. No-results is a neutral empty state rather than an invalid-input warning.
+
+### Paid content and ad definitions
+
+The question is **Any paid subscriber-only episodes?** The paid distinction is required because the answer maps to `premium` and downstream plan advice. Baked-in and dynamic ads remain independent checkboxes; both can be selected, and No ads is exclusive. Separate info buttons expose short definitions through tooltips on hover/focus or click, with Escape dismissal. Opening a definition must not toggle an answer. Suggested marks a provisional dynamic-ad choice until a manual choice is made. These are local UI semantics; no real audio analysis is performed.
+
+### Cancel and restart a redirect check
+
+The user added cancellation after the original PRD. While checking, **Cancel check** dispatches `CANCEL_REDIRECT`, increments the check token, returns to idle and sets `redirectPaused`. The UI says **Checks paused** and offers **Check again**. Pending callbacks are rejected and the browser cancels its scheduled result. Imported episodes, host settings and the publishing lock remain intact.
+
+The pause survives local reload. Time can advance while paused, but automatic checks and new overdue reminders do not run. An explicit `CHECK_REDIRECT`, including saving a simulated host redirect, clears the pause and starts a fresh token. Only a matching verified result unlocks publishing. This is an explicit user override of the PRD's uninterrupted minute polling; production must define the corresponding persisted server-job cancellation contract.
+
 ## Errors and recovery
 
 | Situation | Expected customer route | Simulation / production distinction |
@@ -55,7 +69,7 @@ Search begins automatically after at least three trimmed Unicode code points and
 | Already hosted on beehiiv | Open the selected existing show; never start a duplicate import | The repaired fixture preserves the selected identity and explicitly shows a pending redirect. Production must load the record's actual saved migration state. |
 | No show capacity | Inspect upgrade, cancel or simulate upgrade, return to preflight | Demo upgrade changes local plan only. Production checkout can fail or be abandoned and must revalidate capacity. |
 | Unknown redirect host | Read warning, copy host note, deliberately import anyway | Import does not prove this host can redirect. Acknowledgement belongs to that source. |
-| YouTube / no match | Explain why, offer RSS help and another search | A video-channel link is not a podcast feed. |
+| YouTube / no match | Explain the problem or empty result; edit the name/link using static RSS guidance | A video-channel link is not a podcast feed. Header Help remains available; static contextual guidance is the user's override. |
 | Missing / private / empty feed | Replace with a valid public feed | Scenarios keep their deliberate error until external repair is simulated. |
 | Host unavailable / blocking / migration lock | Retry; host note or unlocking instructions as appropriate | Retry must not silently bypass an unresolved blocker. |
 | Missing advertising answer | Choose a type or None | Premium content never suppresses this required question. |
@@ -94,10 +108,11 @@ The browser reads the `beehiiv-podcast-prototype-v1` localStorage key through `r
 | `IMPORT` | Review, checked show, ad answer, eligible count >0, no batch or remaining blocker | Creates a batch and enters import. Repeated invocation does not create another. |
 | `TICK` | Captured `batchId`; optional nonnegative `count` | Adds unique sequential fixture episode IDs, fails once in interruption fixture, or completes. |
 | `RETRY_IMPORT` | Import failed | Keeps batch and copied IDs, resumes the remainder. |
-| `CHECK_REDIRECT` | Import done, not already checking/found | Increments `redirectCheckId`, enters checking, records check time. |
+| `CHECK_REDIRECT` | Import done, not already checking/found | Clears `redirectPaused`, increments `redirectCheckId`, enters checking, records check time. |
+| `CANCEL_REDIRECT` | An active check | Sets idle/paused and advances the check token; late results cannot unlock publishing. |
 | `REDIRECT_RESULT` | Captured `checkId`; optional `status`, `target` | Accepts waiting/found/error/wrong-target. A supplied mismatching target forces wrong-target. |
 | `HOST_CONFIRMED` | Boolean `value` | Simulates host configuration; does not itself unlock publication. |
-| `ADVANCE_TIME` | Finite nonnegative `minutes` | Advances local time, schedules due polling, creates one overdue event. |
+| `ADVANCE_TIME` | Finite nonnegative `minutes` | Advances local time. When not paused/found, schedules due polling and creates one overdue event. |
 | `RECOVER_FEED` | Fixture control | Simulates an external fault repair. Does not bypass duplicate/capacity/unknown-host gates. |
 | `CLOSE` / `RESUME` | Local navigation | Hide or reopen pending wizard. |
 | `RESET` | Optional scenario ID | Starts a fresh demo and advances operation generations so old callbacks cannot mutate it. |

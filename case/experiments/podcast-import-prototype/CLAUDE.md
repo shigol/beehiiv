@@ -18,16 +18,20 @@ Use the genuine bundled platform marks in `dist/assets/platforms` under the prov
 - Import copies content. It does not install a redirect or move every podcast app immediately.
 - Duplicate detection and capacity gate the import; premium and dynamic-ad feature entitlements are checked when those features are activated later.
 - Keep both premium and advertising questions. Allow mixed baked-in and dynamic ads; None is exclusive. A detection suggestion never overrides a manual correction.
+- The premium question must retain the paid-subscriber meaning. Ad definitions use separately focusable info tooltips; support pointer, touch and keyboard access and Escape dismissal without changing the selected answer.
 - Preserve answers when going Back to the same show. A different source invalidates old checks and acknowledgements.
 - Keep preflight exclusions separate from episodes that failed during an import. Zero eligible episodes blocks import. Retry preserves the batch and copied episode IDs.
 - Search automatically after at least three trimmed characters and a 250 ms pause; preserve composition, caret and source-selection invalidation. Selecting a result must still precede confirmation.
+- Preserve the full search text selection, including range and direction, through async renders. The user explicitly requested static, non-clickable RSS guidance; do not restore a contextual link merely to match the older PRD.
 - Podcasts/Shows and the breadcrumb return to the list without discarding migration state. Resume returns to the saved step; View show opens the completed record. Scenario reset is a separate destructive demo control, not navigation.
 - Preserve shell focus and mobile-menu state during asynchronous updates. Focus the destination on explicit route changes; do not pull focus out of unrelated workspace controls when background work completes.
 - Only a verified redirect to the expected feed unlocks publishing. A user's statement that they saved settings is insufficient. Waiting, failed verification, wrong destination, and overdue waiting are distinct states.
 - A manual redirect check must show pending feedback and an explicit result. Keep the spinner, disabled check action, result message and last-check time; scenario reset must clear old feedback.
+- The user added Cancel check: invalidate its pending token and pause automatic polling and new overdue reminders. Preserve the pause across reload; only an explicit new check resumes it. Keep Checks paused visible and publishing locked. This overrides uninterrupted polling in the original PRD.
 - Notifications are local event previews, not proof of sent or delivered email.
 - Existing publishing, distribution, settings, billing, and account connections are downstream boundaries. Make their buttons explain that boundary; never claim they completed.
 - The user authorized local Delete podcast / Discard import and restart. Keep confirmation, name the affected show, initially focus Keep, preserve the account plan, and invalidate pending operation tokens. Use stable confirmation wording because progress can advance while the dialog is open. No real remote deletion is included.
+- Keep the compact deletion dialog's named identity, removed local episodes/setup, retained source originals and browser-only scope beside the action. Delete podcast / Discard import confirms; Keep podcast / Keep importing cancels.
 - Purposeful movement may communicate selection, progression, progress or a result. Honor reduced-motion and keyboard-use guards, keep state/actions immediate, and do not use animation as proof of completion. Browser-test motion separately from model invariants.
 
 ## Tests and review
