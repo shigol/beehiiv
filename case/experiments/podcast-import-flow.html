@@ -441,6 +441,9 @@ a{color:inherit;text-underline-offset:3px}
 .lv-high{background:light-dark(#fde2e1,#3d1b1a);color:light-dark(#a3221b,#ff9a94)}
 .lv-medium{background:var(--waitbg);color:var(--wait)}
 .lv-low{background:var(--okbg);color:var(--ok)}
+.rk.risks td:first-child{width:1%;white-space:nowrap;font-weight:400}
+.rk.risks td:nth-child(2){font-weight:600;width:24%}
+@media(max-width:820px){.rk.risks td:first-child{width:auto}}
 </style>
 
 <section class="band"><div class="wrap">
@@ -818,18 +821,18 @@ a{color:inherit;text-underline-offset:3px}
 <section class="band"><div class="wrap">
 <h2>Risks and open questions</h2>
 <p class="sub">What isn't fully settled yet, and what we do about it.</p>
-<table class="rk"><thead><tr><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span> Plans and trial</td><td>Help says dynamic ads need Lite or above. Eugene's understanding: the trial runs on Lite, so it's on. Our earlier notes said the trial is the Free plan. Which tier unlocks what is not confirmed.</td><td>Confirm feature gating by tier and trial with beehiiv before build.</td></tr>
-<tr><td><span class="lv lv-high">High</span> The 24-hour promise</td><td>Unproven at scale. Spotify takes up to 3 minutes per hour of audio, so 300 one-hour episodes is about 15 hours of processing.</td><td>Work out the queue for big back catalogues before we promise it.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span> Ad revenue pauses for up to 24 hours</td><td>Old-host ads stop at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a> Ours start once the breaks are set.</td><td>Accepted. We say "up to 24 hours" in step 2, before they import.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span> Our spots earn less than theirs</td><td>Some shows sold sponsors fixed positions on the old host.</td><td>The checkbox for doing it by hand, and every break stays editable.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span> Transcripts for imported episodes</td><td>Help says transcripts are made after upload. It doesn't say if imports get them.</td><td>Confirm with engineering. Without one, place by silence only.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span> Redirect timing</td><td>"Usually within an hour" is an assumption. No host documents it.</td><td>Measure the time from import to redirect after launch.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span> Hosts we don't know</td><td>Where each host keeps its RSS and redirect setting is checked only for Buzzsprout.</td><td>Check the top hosts before build. Others get the general guide.</td></tr>
-<tr><td><span class="lv lv-low">Low</span> Double ads</td><td>A host can blend a sponsor mention into the conversation, with no clear start or end. AI reading the transcript may miss it.</td><td>The 2-minute rule above. They can move any break.</td></tr>
-<tr><td><span class="lv lv-low">Low</span> Old ads inside imported files</td><td>A host that inserts ads at download time leaves that day's ads in the copy. <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">Our test</a></td><td>Accepted. Eugene's decision: they count as part of the episode.</td></tr>
-<tr><td><span class="lv lv-low">Low</span> Dynamic ads check misses shows</td><td>Two of seven shows gave the same file on every download.</td><td>It only pre-selects. The person picks the answer.</td></tr>
-<tr><td><span class="lv lv-low">Low</span> Downloads count as plays</td><td>The ads check downloads slices of an episode from the old host.</td><td>Keep it to a few 1 MB slices of one episode.</td></tr>
+<table class="rk risks"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td>Plans and trial</td><td>Help says dynamic ads need Lite or above. Eugene's understanding: the trial runs on Lite, so it's on. Our earlier notes said the trial is the Free plan. Which tier unlocks what is not confirmed.</td><td>Confirm feature gating by tier and trial with beehiiv before build.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td>The 24-hour promise</td><td>Unproven at scale. Spotify takes up to 3 minutes per hour of audio, so 300 one-hour episodes is about 15 hours of processing.</td><td>Work out the queue for big back catalogues before we promise it.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Ad revenue pauses for up to 24 hours</td><td>Old-host ads stop at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a> Ours start once the breaks are set.</td><td>Accepted. We say "up to 24 hours" in step 2, before they import.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Our spots earn less than theirs</td><td>Some shows sold sponsors fixed positions on the old host.</td><td>The checkbox for doing it by hand, and every break stays editable.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Transcripts for imported episodes</td><td>Help says transcripts are made after upload. It doesn't say if imports get them.</td><td>Confirm with engineering. Without one, place by silence only.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Redirect timing</td><td>"Usually within an hour" is an assumption. No host documents it.</td><td>Measure the time from import to redirect after launch.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Hosts we don't know</td><td>Where each host keeps its RSS and redirect setting is checked only for Buzzsprout.</td><td>Check the top hosts before build. Others get the general guide.</td></tr>
+<tr><td><span class="lv lv-low">Low</span></td><td>Double ads</td><td>A host can blend a sponsor mention into the conversation, with no clear start or end. AI reading the transcript may miss it.</td><td>The 2-minute rule above. They can move any break.</td></tr>
+<tr><td><span class="lv lv-low">Low</span></td><td>Old ads inside imported files</td><td>A host that inserts ads at download time leaves that day's ads in the copy. <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">Our test</a></td><td>Accepted. Eugene's decision: they count as part of the episode.</td></tr>
+<tr><td><span class="lv lv-low">Low</span></td><td>Dynamic ads check misses shows</td><td>Two of seven shows gave the same file on every download.</td><td>It only pre-selects. The person picks the answer.</td></tr>
+<tr><td><span class="lv lv-low">Low</span></td><td>Downloads count as plays</td><td>The ads check downloads slices of an episode from the old host.</td><td>Keep it to a few 1 MB slices of one episode.</td></tr>
 </tbody></table>
 </div></section>
 
