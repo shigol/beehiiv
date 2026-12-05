@@ -148,7 +148,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <ul class="l why-l">
 <li>Every podcast mover needs it.</li>
 <li>It unlocks publishing: new episodes stay locked in beehiiv until the redirect is detected.</li>
-<li>It's the step people fear. It sits next to cancel and downgrade buttons and is hard to undo.</li>
+<li>It's the step people fear. It sits next to cancel and downgrade buttons, and listeners take days to follow, so a mistake shows late.</li>
 <li>Easy to do, hard to trust. The agent's value here is trust, not saved effort.</li>
 </ul></div>
 <div class="nx"><span class="pri">Priority 2</span><b>The ad breaks</b>
@@ -174,8 +174,8 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>Risks</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
 <tr><td><span class="lv lv-high">High</span></td><td><b>The host blocks the agent, so it can't do the step.</b></td><td>The agent shows the migrator where to click.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Hosts differ and change their pages, so the agent gets lost.</b></td><td>Start with the top 10 hosts, 83% of podcasts (<a class="src" style="margin:0" href="https://www.listennotes.com/podcast-stats/">Listen Notes</a>). Add a host each time the agent gets lost.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>The agent clicks cancel or downgrade. On Buzzsprout, Captivate and Acast they sit next to the redirect.</b> <span class="c c-h">Priority 1</span></td><td>The agent never cancels, deletes or downgrades. The approval says what the button also does.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Hosts differ and change their pages, so the agent gets lost.</b></td><td>Start with the top 10 hosts: 83% of the podcasts on the top 100 hosts (<a class="src" style="margin:0" href="https://www.listennotes.com/podcast-stats/">Listen Notes</a>). Add a host each time the agent gets lost.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>The agent clicks cancel or downgrade. On Buzzsprout and Captivate they sit next to the redirect.</b> <span class="c c-h">Priority 1</span></td><td>The agent never cancels, deletes or downgrades. The approval says what the button also does.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>Migrators fear we take their login.</b></td><td>The migrator signs in themselves. beehiiv never sees or stores the password, and says so.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>The migrator's AI assistant can't use a browser, so the agent can't act.</b><br><span class="rk-sub">It needs a browser extension or AI browser, often a paid AI plan, and a desktop. 57% sign up on mobile (case).</span></td><td>v1 counts how many can. The rest keep today's flow.</td></tr>
 </tbody></table></div>
@@ -183,7 +183,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <div class="bl" style="margin-top:22px"><b>Why this isn't an A/B test yet</b>
 <ol class="l" style="margin:8px 0 0">
-<li><b>Too few people.</b> About 225 podcast movers a week bring a show (Eugene's assumption: 25% of 900 podcast signups, case). Only those on a desktop, with a browser agent, who say yes, can use it. If 1 in 4 can, that's about 56 a week. To see a lift of 5 points, an A/B needs about 1,200 people in each group: about 10 months.</li>
+<li><b>Too few people.</b> About 225 podcast movers a week bring a show (Eugene's assumption: 25% of the 900 podcast signups, case). Even if all of them could use the agent, an A/B sized like experiment 1's (one-sided, +5 points, from an assumed 20% to 25%) needs about 860 in each group: about 10 weeks. Only those on a desktop, with a browser agent, who say yes can use it, so the real wait is several times longer.</li>
 <li><b>It changes every week.</b> We add hosts and fix steps as we learn. An A/B needs the same product for the whole test.</li>
 <li><b>The question is different.</b> Right now we ask "can the agent do it?", not "how much does it lift?". Every single move answers the first question.</li>
 <li><b>We test it later.</b> Once the agent covers enough of the move, we can A/B it, for example behind a "Do it for me" button.</li>
