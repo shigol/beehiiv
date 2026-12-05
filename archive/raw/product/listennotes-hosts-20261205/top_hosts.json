@@ -1,0 +1,402 @@
+[
+{
+"host": "anchor.fm",
+"count": 2021656
+},
+{
+"host": "buzzsprout.com",
+"count": 258563
+},
+{
+"host": "spreaker.com",
+"count": 151200
+},
+{
+"host": "podbean.com",
+"count": 146063
+},
+{
+"host": "soundcloud.com",
+"count": 125314
+},
+{
+"host": "libsyn.com",
+"count": 104407
+},
+{
+"host": "rss.com",
+"count": 86396
+},
+{
+"host": "feedburner.com",
+"count": 57933
+},
+{
+"host": "acast.com",
+"count": 54256
+},
+{
+"host": "podomatic.com",
+"count": 43110
+},
+{
+"host": "transistor.fm",
+"count": 37450
+},
+{
+"host": "ivoox.com",
+"count": 34722
+},
+{
+"host": "apple.com",
+"count": 30875
+},
+{
+"host": "captivate.fm",
+"count": 29612
+},
+{
+"host": "megaphone.fm",
+"count": 29324
+},
+{
+"host": "simplecast.com",
+"count": 28905
+},
+{
+"host": "omnycontent.com",
+"count": 26073
+},
+{
+"host": "ximalaya.com",
+"count": 22470
+},
+{
+"host": "podigee.io",
+"count": 21993
+},
+{
+"host": "ausha.co",
+"count": 21700
+},
+{
+"host": "firstory.me",
+"count": 19432
+},
+{
+"host": "soundon.fm",
+"count": 18574
+},
+{
+"host": "redcircle.com",
+"count": 18522
+},
+{
+"host": "substack.com",
+"count": 15297
+},
+{
+"host": "mave.digital",
+"count": 13172
+},
+{
+"host": "audioboom.com",
+"count": 10928
+},
+{
+"host": "xyzfm.space",
+"count": 10422
+},
+{
+"host": "hubhopper.com",
+"count": 10103
+},
+{
+"host": "podcaster.de",
+"count": 9619
+},
+{
+"host": "castos.com",
+"count": 8651
+},
+{
+"host": "blogtalkradio.com",
+"count": 8212
+},
+{
+"host": "riverside.fm",
+"count": 8078
+},
+{
+"host": "pinecast.com",
+"count": 7588
+},
+{
+"host": "squarespace.com",
+"count": 7386
+},
+{
+"host": "castbox.fm",
+"count": 6002
+},
+{
+"host": "subsplash.com",
+"count": 5973
+},
+{
+"host": "ssenhosting.com",
+"count": 5920
+},
+{
+"host": "islamhouse.com",
+"count": 5847
+},
+{
+"host": "art19.com",
+"count": 5809
+},
+{
+"host": "librivox.org",
+"count": 5665
+},
+{
+"host": "kajabi.com",
+"count": 5446
+},
+{
+"host": "pod.co",
+"count": 5331
+},
+{
+"host": "riverside.com",
+"count": 4401
+},
+{
+"host": "letscast.fm",
+"count": 4398
+},
+{
+"host": "podserve.fm",
+"count": 4326
+},
+{
+"host": "hearthis.at",
+"count": 4320
+},
+{
+"host": "blubrry.com",
+"count": 3682
+},
+{
+"host": "amazonaws.com",
+"count": 3621
+},
+{
+"host": "whooshkaa.com",
+"count": 3545
+},
+{
+"host": "lizhi.fm",
+"count": 3213
+},
+{
+"host": "audiomeans.fr",
+"count": 3105
+},
+{
+"host": "podcastics.com",
+"count": 3045
+},
+{
+"host": "promodj.com",
+"count": 2927
+},
+{
+"host": "stand.fm",
+"count": 2893
+},
+{
+"host": "fireside.fm",
+"count": 2864
+},
+{
+"host": "pdrl.fm",
+"count": 2841
+},
+{
+"host": "podcast.net",
+"count": 2657
+},
+{
+"host": "podster.fm",
+"count": 2642
+},
+{
+"host": "sermon.net",
+"count": 2579
+},
+{
+"host": "podcasts.com",
+"count": 2275
+},
+{
+"host": "sounder.fm",
+"count": 2270
+},
+{
+"host": "seesaa.net",
+"count": 2238
+},
+{
+"host": "zencastr.com",
+"count": 2211
+},
+{
+"host": "podcastle.ai",
+"count": 2202
+},
+{
+"host": "lepodcast.fr",
+"count": 2149
+},
+{
+"host": "pod.space",
+"count": 2118
+},
+{
+"host": "podpoint.com",
+"count": 2085
+},
+{
+"host": "djpod.com",
+"count": 2032
+},
+{
+"host": "wordpress.com",
+"count": 2020
+},
+{
+"host": "springcast.fm",
+"count": 1992
+},
+{
+"host": "talkshoe.com",
+"count": 1872
+},
+{
+"host": "async.com",
+"count": 1855
+},
+{
+"host": "podcastgarden.com",
+"count": 1785
+},
+{
+"host": "amperwave.net",
+"count": 1693
+},
+{
+"host": "shoutengine.com",
+"count": 1689
+},
+{
+"host": "iono.fm",
+"count": 1653
+},
+{
+"host": "blubrry.net",
+"count": 1638
+},
+{
+"host": "cloversites.com",
+"count": 1602
+},
+{
+"host": "dr.dk",
+"count": 1542
+},
+{
+"host": "podfm.ru",
+"count": 1516
+},
+{
+"host": "nowsprouting.com",
+"count": 1516
+},
+{
+"host": "faithcomesbyhearing.com",
+"count": 1460
+},
+{
+"host": "radiotalk.jp",
+"count": 1455
+},
+{
+"host": "bbci.co.uk",
+"count": 1422
+},
+{
+"host": "podcastmachine.com",
+"count": 1418
+},
+{
+"host": "rthk.hk",
+"count": 1390
+},
+{
+"host": "zencast.fm",
+"count": 1360
+},
+{
+"host": "podplaystudio.com",
+"count": 1323
+},
+{
+"host": "ccma.cat",
+"count": 1243
+},
+{
+"host": "open.ac.uk",
+"count": 1237
+},
+{
+"host": "alitu.com",
+"count": 1225
+},
+{
+"host": "sermonaudio.com",
+"count": 1218
+},
+{
+"host": "feedpress.me",
+"count": 1186
+},
+{
+"host": "saooti.com",
+"count": 1181
+},
+{
+"host": "streamguys1.com",
+"count": 1155
+},
+{
+"host": "podspot.de",
+"count": 1139
+},
+{
+"host": "wistia.com",
+"count": 1119
+},
+{
+"host": "jellycast.com",
+"count": 1079
+},
+{
+"host": "accessmedia.nz",
+"count": 1062
+},
+{
+"host": "hipcast.com",
+"count": 1056
+}
+]
