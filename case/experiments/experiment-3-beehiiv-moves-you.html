@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experiment 3: beehiiv moves you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a short experiment brief Eugene presents; the case's list, nothing else
+   IDEA the reader cap is a lock; experiment 2 moves it from before the first post to after the trial
+   PICTURE a today-against-new strip for experiment 2, a who-does-each-step grid for experiment 3
+   COLOUR white, ink, green for open, amber for locked or waiting, red only for High risk
+   TYPE Geist; LAYOUT one column, same tables and labels as the podcast import PRD */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111312);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5a605b,#a7aea8);--line:light-dark(#e2e5e2,#2d322e);--card:light-dark(#f4f6f4,#1a1e1b);--sheet:light-dark(#fff,#202522);--ok:light-dark(#0c6b40,#62d89c);--okbg:light-dark(#e2f3e9,#16301f);--wait:light-dark(#8a4c00,#ffbd60);--waitbg:light-dark(#fff0d8,#3a2a12);--bad:light-dark(#a3221b,#ff9a94);--badbg:light-dark(#fde2e1,#3d1b1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px)}.band+.band{border-top:1px solid var(--line)}
+.wrap{max-width:960px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:0 0 4px}
+h3{font-size:16px;margin:26px 0 8px}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin:0}
+.sub{color:var(--mute);margin:0 0 6px}
+.small{font-size:13.5px;color:var(--mute);margin:6px 0 0}
+.src{font-size:12.5px;color:var(--mute);margin-left:4px;white-space:nowrap}
+ul.l,ol.l{margin:0;padding-left:20px;max-width:70ch}.l li{margin-bottom:5px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:12px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:20px;padding:2px 9px;vertical-align:5px;margin-left:6px}
+.t-mid{background:var(--waitbg);color:var(--wait)}.t-big{background:var(--ink);color:var(--bg)}.t-safe{background:var(--okbg);color:var(--ok)}
+.hyp{background:var(--card);border-radius:14px;padding:16px 20px;font-size:18px;margin-top:14px;max-width:760px}
+.hyp b{display:block;font-size:12.5px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.jr{margin-top:14px}.jr h4{margin:0 0 6px;font-size:13px;color:var(--mute);font-weight:600}
+.js{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.st{border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:14px;background:var(--sheet)}
+.st small{display:block;font-size:12px;color:var(--mute)}
+.st.lock{background:var(--waitbg);border-color:transparent;color:var(--wait);font-weight:600}
+.st.open{background:var(--okbg);border-color:transparent;color:var(--ok);font-weight:600}
+.ar{color:var(--mute)}
+.lift{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:6px}
+.lift b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}.lift span{font-size:13px;color:var(--mute)}
+.tw{overflow-x:auto;margin-top:8px;border:1px solid var(--line);border-radius:12px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th{text-align:left;font-size:12px;font-weight:600;color:var(--mute);padding:9px 12px;border-bottom:1px solid var(--line)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
+.role{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;color:#1a1a1a}
+.rp{background:#a0c4fb}.rs{background:#c6dcff}.rg{background:#f8d3af}
+.lv,.c{display:inline-block;font-size:11.5px;font-weight:600;border-radius:99px;padding:2px 8px;white-space:nowrap}
+.lv-high,.c-n{background:var(--badbg);color:var(--bad)}.lv-medium,.c-p{background:var(--waitbg);color:var(--wait)}.c-y{background:var(--okbg);color:var(--ok)}.c-h{background:var(--card);color:var(--ink)}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:8px 12px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 0 3px 7em}.stack td::before{content:attr(data-l);float:left;width:6.5em;margin-left:-7em;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+.dz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
+.dz div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.dz b{display:block;font-size:20px}.dz span{font-size:12.5px;color:var(--mute);display:block;line-height:1.35}
+.dz .hl{outline:2px solid var(--ok);border-color:transparent}
+.gate{border:2px solid var(--wait);background:var(--waitbg);border-radius:14px;padding:16px 20px;margin:18px 0 8px}
+.gate h3{margin:4px 0 6px;font-size:20px}.gate-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--wait)}
+.gate-foot{font-size:13.5px;font-weight:600;color:var(--wait);margin-top:6px}
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:10px;counter-reset:q}
+.seq div{border-radius:12px;padding:14px 16px;background:var(--sheet);border:1px solid var(--line);position:relative}
+.seq div:not(:last-child)::after{content:"→";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:var(--mute);font-size:16px}
+.seq div.g{background:var(--okbg);border-color:transparent}.seq div.w{background:var(--waitbg);border-color:transparent}
+.seq i{counter-increment:q;font-style:normal;font-size:12px;font-weight:600;color:var(--mute);display:block;margin-bottom:6px}.seq i::before{content:"Step " counter(q)}.seq.tl i::before{content:none}
+.seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:6px}.seq span{display:block;font-size:13.5px;color:var(--ink,#333);line-height:1.4}
+@media(max-width:900px){.seq{grid-template-columns:1fr;gap:10px}.seq div::after{display:none}}
+@media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<section class="band"><div class="wrap">
+<h1>Experiment 3: beehiiv moves you</h1>
+<p class="lead">The big swing for opportunity 2: migrators are asked to pay before they see the move work, and some stop. Here beehiiv does the move, and the migrator only presses send.</p>
+</div></section>
+
+<section class="band" id="e3"><div class="wrap">
+<h2>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h2>
+
+<div class="hyp"><b>Hypothesis</b>If beehiiv does the move and the migrator only presses send, more migrators publish within 14 days.</div>
+
+<h3>Insight</h3>
+<ul class="l">
+<li>Users who finish onboarding with the beehiiv MCP (beehiiv through an AI assistant) are 3 times more likely to publish. (case) Part of that is keen people choosing the MCP.</li>
+<li>Every good migration story we found had a person helping. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
+<li>Today's MCP cannot import readers. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
+</ul>
+
+<h3>What we change, v1</h3>
+<p class="sub">Moves from Substack, free newsletters only. Paid readers, podcasts and domains come later.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Step</th><th>Today's MCP</th><th>v1 agent</th><th>Migrator</th></tr></thead><tbody>
+<tr><td><b>Look and template</b></td><td><span class="c c-y">Yes, by hand</span></td><td>Copies it from the old site</td><td>Approves</td></tr>
+<tr><td><b>Old posts</b></td><td><span class="c c-p">One by one</span></td><td>Runs the posts importer</td><td></td></tr>
+<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export</td></tr>
+<tr><td><b>First post</b></td><td><span class="c c-y">Yes, on the trial</span></td><td>Drafts it</td><td><span class="c c-h">Presses send</span></td></tr>
+</tbody></table></div>
+<p class="small">Lists over 2,500 need experiment 2's Pro trial.</p>
+
+<h3>Expected lift</h3>
+<div class="lift">
+<div><b>54</b><span>more publishers a week</span></div>
+<div><b>$1,450</b><span>a month from each week's signups</span></div>
+<div><b>+3.6 points</b><span>of migrators</span></div>
+</div>
+<p class="small">Our placeholder, for Eugene to set: 15% of the 360 on the board, at $26.90 each. Don't add it to experiment 2. They reach the same people.</p>
+
+<h3>Metrics</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>We plan with 39%, as in experiment 2</td><td>Fewer than 18 of 30 in the trial run</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Migrator's minutes</b> spent on the move</td><td>New</td><td>Never</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Steps the agent finished</b> without help</td><td>New</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Sent without a press.</b> Any email the migrator didn't send</td><td>New</td><td>Any one</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b></td><td>beehiiv has it</td><td>As in experiment 2</td></tr>
+</tbody></table></div>
+
+<h3>Experiment design</h3>
+<p class="sub">Not an A/B yet. First a trial run with no build.</p>
+<ol class="l">
+<li>A beehiiv person plays the agent, using Claude with the beehiiv MCP and beehiiv's own importers.</li>
+<li>30 new migrators from Substack, invited at signup.</li>
+<li>Pass: 18 or more publish within 14 days. At 39%, that happens by luck about 2 times in 100.</li>
+<li>About 4 weeks to fill, plus 14 days.</li>
+<li>If it passes, build the agent, then run an A/B with experiment 2's metrics.</li>
+</ol>
+
+<h3>Engineering proof of concept</h3>
+<ol class="l">
+<li>Make the posts importer and the reader importer callable from the MCP, behind a flag.</li>
+<li>Move 5 staff test newsletters from Substack with them.</li>
+<li>Log each step: done, done with help, or failed.</li>
+</ol>
+
+<h3>Open questions for engineering, before we start</h3>
+<ol class="l">
+<li>Imports are slow jobs. How does the agent see progress and errors?</li>
+<li>Does the agent run inside beehiiv, or in the migrator's own assistant? Who pays for the AI use?</li>
+<li>Substack's terms ban sharing a login, so beehiiv can't log in to Substack. Is the migrator's own export upload enough for v1? <a class="src" href="https://substack.com/tos">Substack terms</a></li>
+<li>How does the server make sure only the migrator can send, whatever the agent does?</li>
+<li>Can an import be undone if the agent picks the wrong file?</li>
+<li>How do we stop agent-run imports from being used on bought lists?</li>
+<li>How do we tag moves made by the agent, so they show in the funnel?</li>
+</ol>
+
+<h3>Risks</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td>An agent mistake repeated across many moves</td><td>Checks between steps. Only the migrator sends</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Keen people say yes, so the trial run looks better than reality</td><td>The A/B after the build</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>A person per move costs too much to keep</td><td>Measure minutes per move in the trial run</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="bottom"><div class="wrap">
+<p class="small" style="margin-top:14px">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a>, <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/trust-and-safety-20261205/README.md">help articles saved 5 December 2026</a>. Written 5 December 2026.</p>
+</div></section>
+</body></html>

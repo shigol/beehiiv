@@ -67,8 +67,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <section class="band"><div class="wrap">
 <h1>Opportunity 2: let migrators move before they pay</h1>
-<p class="lead">Migrators are asked to pay before they see the move work, and some stop. Two experiments let them move first: a medium bet and a big swing.</p>
-<nav class="toc"><a href="#e2">Experiment 2: reverse trial on Pro</a><a href="#e3">Experiment 3: beehiiv moves you</a></nav>
+<p class="lead">Migrators are asked to pay before they see the move work, and some stop. Experiment 2 lets them move first, and pay on day 15. Experiment 3, the big swing, is in <a href="https://claude.ai/artifact/B22RvFxqPtT3XMtr4UEq24">its own document</a>.</p>
 </div></section>
 
 <section class="band" id="e2"><div class="wrap">
@@ -197,81 +196,6 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <p class="small">Two-sided would need 6,550 per group: about 2 more weeks.</p>
 <p class="small">80% power, 5% chance of a false win, planned with 39% today. We design for the smallest lift worth having: if the real lift is bigger, it shows sooner.</p>
 
-</div></section>
-
-<section class="band" id="e3"><div class="wrap">
-<h2>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h2>
-
-<div class="hyp"><b>Hypothesis</b>If beehiiv does the move and the migrator only presses send, more migrators publish within 14 days.</div>
-
-<h3>Insight</h3>
-<ul class="l">
-<li>Users who finish onboarding with the beehiiv MCP (beehiiv through an AI assistant) are 3 times more likely to publish. (case) Part of that is keen people choosing the MCP.</li>
-<li>Every good migration story we found had a person helping. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
-<li>Today's MCP cannot import readers. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
-</ul>
-
-<h3>What we change, v1</h3>
-<p class="sub">Moves from Substack, free newsletters only. Paid readers, podcasts and domains come later.</p>
-<div class="tw"><table class="stack"><thead><tr><th>Step</th><th>Today's MCP</th><th>v1 agent</th><th>Migrator</th></tr></thead><tbody>
-<tr><td><b>Look and template</b></td><td><span class="c c-y">Yes, by hand</span></td><td>Copies it from the old site</td><td>Approves</td></tr>
-<tr><td><b>Old posts</b></td><td><span class="c c-p">One by one</span></td><td>Runs the posts importer</td><td></td></tr>
-<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export</td></tr>
-<tr><td><b>First post</b></td><td><span class="c c-y">Yes, on the trial</span></td><td>Drafts it</td><td><span class="c c-h">Presses send</span></td></tr>
-</tbody></table></div>
-<p class="small">Lists over 2,500 need experiment 2's Pro trial.</p>
-
-<h3>Expected lift</h3>
-<div class="lift">
-<div><b>54</b><span>more publishers a week</span></div>
-<div><b>$1,450</b><span>a month from each week's signups</span></div>
-<div><b>+3.6 points</b><span>of migrators</span></div>
-</div>
-<p class="small">Our placeholder, for Eugene to set: 15% of the 360 on the board, at $26.90 each. Don't add it to experiment 2. They reach the same people.</p>
-
-<h3>Metrics</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>We plan with 39%, as in experiment 2</td><td>Fewer than 18 of 30 in the trial run</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Migrator's minutes</b> spent on the move</td><td>New</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Steps the agent finished</b> without help</td><td>New</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Sent without a press.</b> Any email the migrator didn't send</td><td>New</td><td>Any one</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b></td><td>beehiiv has it</td><td>As in experiment 2</td></tr>
-</tbody></table></div>
-
-<h3>Experiment design</h3>
-<p class="sub">Not an A/B yet. First a trial run with no build.</p>
-<ol class="l">
-<li>A beehiiv person plays the agent, using Claude with the beehiiv MCP and beehiiv's own importers.</li>
-<li>30 new migrators from Substack, invited at signup.</li>
-<li>Pass: 18 or more publish within 14 days. At 39%, that happens by luck about 2 times in 100.</li>
-<li>About 4 weeks to fill, plus 14 days.</li>
-<li>If it passes, build the agent, then run an A/B with experiment 2's metrics.</li>
-</ol>
-
-<h3>Engineering proof of concept</h3>
-<ol class="l">
-<li>Make the posts importer and the reader importer callable from the MCP, behind a flag.</li>
-<li>Move 5 staff test newsletters from Substack with them.</li>
-<li>Log each step: done, done with help, or failed.</li>
-</ol>
-
-<h3>Open questions for engineering, before we start</h3>
-<ol class="l">
-<li>Imports are slow jobs. How does the agent see progress and errors?</li>
-<li>Does the agent run inside beehiiv, or in the migrator's own assistant? Who pays for the AI use?</li>
-<li>Substack's terms ban sharing a login, so beehiiv can't log in to Substack. Is the migrator's own export upload enough for v1? <a class="src" href="https://substack.com/tos">Substack terms</a></li>
-<li>How does the server make sure only the migrator can send, whatever the agent does?</li>
-<li>Can an import be undone if the agent picks the wrong file?</li>
-<li>How do we stop agent-run imports from being used on bought lists?</li>
-<li>How do we tag moves made by the agent, so they show in the funnel?</li>
-</ol>
-
-<h3>Risks</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td>An agent mistake repeated across many moves</td><td>Checks between steps. Only the migrator sends</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Keen people say yes, so the trial run looks better than reality</td><td>The A/B after the build</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>A person per move costs too much to keep</td><td>Measure minutes per move in the trial run</td></tr>
-</tbody></table></div>
 </div></section>
 
 <section class="band" id="bottom"><div class="wrap">
