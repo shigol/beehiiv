@@ -834,7 +834,6 @@ a{color:inherit;text-underline-offset:3px}
 <table class="rk"><thead><tr><th>Feature</th><th>What it does</th></tr></thead><tbody>
 <tr><td>"Do it for me"</td><td>beehiiv sets the redirect on the old host for them. The first step towards a migrate-for-you agent.</td></tr>
 <tr><td>Breaks where they were</td><td>Ad breaks go exactly where the old host had them. Our test found them in only 4 of 7 shows, so not yet. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></td></tr>
-<tr><td>More hosts</td><td>Every host on the Listen Notes top 100 list, with its RSS and redirect steps. Today the wizard knows 20.</td></tr>
 <tr><td>Video comes over</td><td>Video episodes move to beehiiv too. Today they stay on the old host.</td></tr>
 </tbody></table>
 </div></section>
@@ -848,7 +847,7 @@ a{color:inherit;text-underline-offset:3px}
 <tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted.</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td>Our spots earn less</td><td>The creator placed their old breaks by hand, knowing their show. Our breaks may land where listeners skip, or move a spot a sponsor already paid for.</td><td>Opt-out, and every break is editable.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td>Redirect timing</td><td>"Within an hour" is our assumption.</td><td>Measure after launch.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Post-MVP: support every host on that list.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Support every host on that list, with its RSS and redirect steps.</td></tr>
 <tr><td><span class="lv lv-low">Low</span></td><td>Two ads in a row</td><td>Many hosts read a sponsor message as part of the episode. If our break lands right next to it, listeners hear two ads back to back. AI may miss a sponsor message the host mixed into the conversation.</td><td>Accepted. They can move any break.</td></tr>
 </tbody></table>
 </div></section>
