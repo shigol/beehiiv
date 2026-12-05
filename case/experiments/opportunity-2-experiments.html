@@ -51,6 +51,11 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .dz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
 .dz div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.dz b{display:block;font-size:20px}.dz span{font-size:12.5px;color:var(--mute);display:block;line-height:1.35}
 .dz .hl{outline:2px solid var(--ok);border-color:transparent}
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:8px;counter-reset:q}
+.seq div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--sheet);position:relative}
+.seq div::before{counter-increment:q;content:counter(q);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--okbg);color:var(--ok);font-weight:700;font-size:13px;margin-bottom:8px}
+.seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}.seq span{display:block;font-size:13px;color:var(--mute);line-height:1.4}
+@media(max-width:900px){.seq{grid-template-columns:1fr}}
 @media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
@@ -134,12 +139,13 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 
 <h3>What we change</h3>
-<ol class="l">
-<li>Only migrators get it: new accounts that pick "Migrating newsletter from another platform". Pro starts when they begin an import from another platform, so saying "migrating" alone doesn't unlock it.</li>
-<li>Pro's limits and all its features work for 14 days: readers, domain, redirects, paid subscriptions.</li>
-<li>Before day 15, they are reminded what they'll lose and what it costs to keep it.</li>
-<li>On day 15 they pick a plan, or drop to Free. On Free the list stays, but a post can only go to 2,500 readers.</li>
-</ol>
+<div class="seq">
+<div><b>Find migrators</b><span>New accounts that pick "Migrating newsletter from another platform" in onboarding.</span></div>
+<div><b>Start Pro at their first import</b><span>The real Pro plan for 14 days, with no card. Saying "migrating" alone doesn't start it.</span></div>
+<div><b>Open every wall</b><span>The whole list, paid tiers, paying readers, their own domain and redirects.</span></div>
+<div><b>Remind before day 15</b><span>What stops working, and what it costs to keep it.</span></div>
+<div><b>Day 15: pay, or drop to Free</b><span>They pick Pro or Lite. On Free the list stays, but a post reaches only 2,500 readers.</span></div>
+</div>
 
 <h3>Expected lift</h3>
 <p class="sub" style="margin:0">The opportunity 2 sizing on the board.</p>
