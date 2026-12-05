@@ -74,7 +74,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h2>Experiment 2: a full reverse trial on Pro <span class="tag t-mid">Medium bet</span></h2>
 
 <h3>The problem</h3>
-<p class="sub">On the trial, a migrator hits five walls, as on the board's migrator journey. Each one is lifted only by paying, before anything has worked.</p>
+<p class="sub">On the trial, a migrator hits five walls (the board's migrator journey). Each one lifts only by paying, before anything has worked.</p>
 <ol class="l">
 <li><b>Can't create paid tiers.</b> The newsletter can't be set up as it was.</li>
 <li><b>Paid posts import free to read.</b> With no paid tier, old paid posts land open to everyone.</li>
@@ -82,14 +82,14 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li><b>Paying readers can't move.</b> Their income stays on the old platform.</li>
 <li><b>Can't use their own web address or keep old links.</b> No custom domain and no redirects.</li>
 </ol>
-<p class="small">The pricing page promised them a free Pro trial. These walls show up one by one, mid-move. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
+<p class="small">The pricing page promised a free Pro trial. The walls show up one by one, mid-move. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
 
 <h3>Why it's set up this way today</h3>
 <ol class="l">
 <li>beehiiv charges by readers: the more readers, the higher the plan. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/pricing-20261205/README.md">Pricing</a></li>
 <li>Free is limited to 2,500 readers. Past that, you pay.</li>
 <li>The trial is the Free plan with some Pro features added, so the same limit applies. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a></li>
-<li>Migrators bring big lists, so they hit the limit in the middle of the move, when they most want to finish. 16.7% of migrators pay, against 4.5% of all signups (case). The limit likely drives part of that.</li>
+<li>Migrators bring big lists, so they hit the limit mid-move, when they most want to finish. 16.7% of migrators pay, against 4.5% of all signups (case). The limit likely drives part of that.</li>
 </ol>
 
 <h3>What I suggest</h3>
@@ -116,23 +116,23 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </tbody></table></div>
 <p class="small">Pricing page, 27 and 30 November 2026. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/revenue/pricing-compare-table.md">Plan table</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/revenue/price-ladder-2026-11-30.md">Prices</a> The median migrator sends to 4,800 readers, so 5,000 is their price tier. (case)</p>
 <ol class="l" style="margin-top:10px">
-<li><b>It removes all the friction, so we learn the most.</b> If a migrator with every gate open still doesn't publish, no smaller trial will help.</li>
+<li><b>It removes all the friction, so we learn the most.</b> If a migrator with every wall open still doesn't publish, no smaller trial will help.</li>
 <li><b>It covers every move.</b> Lite allows 10 redirects. A move from anywhere but Substack needs one for every old link.</li>
-<li><b>It gives a second chance to pay.</b> On day 15, a migrator who finds Pro too expensive can pick Lite instead of dropping to Free. After a Lite trial, there is no cheaper paid plan to offer.</li>
+<li><b>It gives a second chance to pay.</b> On day 15, a migrator who finds Pro too expensive can pick Lite instead of Free. A Lite trial would leave no cheaper paid plan to offer.</li>
 </ol>
 
 <h3>Risks of a full reverse trial</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "conversion to paid" and "revenue per signup". If either is clearly below control at day 30, or below it at day 90, we stop.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they must. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "conversion to paid" and "revenue per signup". If either is clearly below control at day 30, or below it at day 90, we stop.</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td><b>Too few are stopped by the walls</b></td><td>The case can't show how many migrators stop at a wall. If few do, the lift is small.</td><td>The go or no-go check below, before anything is built.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today you pay to email more than 2,500 people. With the trial, it's free for 14 days and needs no card. That's tempting for anyone who wants to send one mass email and leave.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts that get too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "conversion to paid" shows if people leave at the price. If it's clearly below control at day 30, or below it at day 90, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today, emailing more than 2,500 people costs money. On the trial it's free for 14 days, with no card: tempting for a one-off mass email.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts with too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "conversion to paid". If it's clearly below control at day 30, or below it at day 90, we stop.</td></tr>
 </tbody></table></div>
 
 <h3>What we change</h3>
 <div class="seq">
 <div><i></i><b>Spot migrators</b><span>In onboarding they say they're moving from another platform: a newsletter or a podcast.</span></div>
-<div class="g"><i></i><b>Pro starts at import</b><span>Real Pro for 14 days, no card. Only once they start an import of posts, readers or episodes.</span></div>
+<div class="g"><i></i><b>Pro starts at import</b><span>Real Pro for 14 days, no card, from their first import of posts, readers or episodes.</span></div>
 <div class="g"><i></i><b>Every wall opens</b><span>Full list, paid tiers, paying readers, domain, redirects.</span></div>
 <div><i></i><b>Reminder</b><span>Before day 15: what stops, and the price to keep it.</span></div>
 <div class="w"><i></i><b>Day 15</b><span>Pay for Pro or Lite. Or drop to Free: the list stays, posts reach 2,500.</span></div>
@@ -140,10 +140,10 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="bl" style="margin-top:14px"><b>Why 14 days, not longer?</b>
 <ol class="l" style="margin:8px 0 0">
 <li><b>One change at a time.</b> Today's trial is already 14 days. If we also made it longer, we couldn't tell whether the open walls or the extra days made the difference.</li>
-<li><b>It covers the days when people publish.</b> 85% of first posts happen in the first 14 days. After day 14, fewer than 5% of users ever publish (case, all new users). Migrators are faster: a median of 3 days to the first post.</li>
+<li><b>It covers the days when people publish.</b> 85% of first posts happen in the first 14 days, and after day 14 fewer than 5% of users ever publish (case, all new users). Migrators are faster: a median of 3 days.</li>
 <li><b>Every extra day delays payment.</b> A longer trial pushes payment back and makes the day-30 money check weaker.</li>
 </ol>
-<p style="margin:8px 0 0"><b>What we give up:</b> moving paying readers or a custom domain can take longer. It doesn't stop the first post, but some migrators may reach day 15 with the move only half done.</p>
+<p style="margin:8px 0 0"><b>What we give up:</b> moving paying readers or a custom domain can take longer. It doesn't block the first post, but some may reach day 15 with the move half done.</p>
 </div>
 
 <h3>Metrics</h3>
@@ -177,8 +177,8 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="gate-tag">Go or no-go, before anything is built</div>
 <h3>First, a check with no build</h3>
 <ol class="l">
-<li>beehiiv counts, from its own data, the migrators who hit any of the five walls and then never paid or published. The case has no data on this.</li>
-<li>Only they can gain. If they are too few to give about 36 more publishers a week, <b>we stop here</b>.</li>
+<li>beehiiv counts the migrators who hit any of the five walls and then never paid or published. The case has no data on this.</li>
+<li>Only they can gain. If there are too few to give about 36 more publishers a week, <b>we stop here</b>.</li>
 </ol>
 <div class="gate-foot">One query, about a week. It can save the whole build.</div>
 </div>
@@ -187,7 +187,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li>New migrators, split at random: the Pro trial, or today's trial as control. It starts at 10% for 2 weeks, then goes half and half.</li>
 <li>Everyone else keeps today's trial.</li>
 <li>If it wins, all new migrators get it.</li>
-<li>Other new users don't need it. They start with small lists and nothing to move, so the walls rarely stop them.</li>
+<li>Other new users don't need it: they start with small lists and nothing to move, so the walls rarely stop them.</li>
 </ol>
 <h3>Size and length</h3>
 <div class="dz" style="grid-template-columns:repeat(3,minmax(0,1fr))">
@@ -196,10 +196,10 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="hl"><b>13 weeks</b><span>to the decision. Publishing is read at week 11. One-sided</span></div>
 </div>
 <div class="seq tl" style="margin-top:14px">
-<div><i>Weeks 1 to 2</i><b>Start at 10%</b><span>About 300 get the trial. Checks that imports, sends and spam are fine.</span></div>
+<div><i>Weeks 1 to 2</i><b>Start at 10%</b><span>About 300 get the trial. We check that imports, sends and spam are fine.</span></div>
 <div class="g"><i>Weeks 3 to 9</i><b>Half and half</b><span>Until each group has 5,160 migrators.</span></div>
-<div class="g"><i>Weeks 10 to 11</i><b>Main read</b><span>14 days for the last ones to publish. Publishing is read.</span></div>
-<div class="w"><i>About week 13</i><b>Decide</b><span>Day 30 for the last ones. Ship if publishing is clearly up and money shows no clear drop.</span></div>
+<div class="g"><i>Weeks 10 to 11</i><b>Main read</b><span>The last ones get their 14 days to publish. Then we read publishing.</span></div>
+<div class="w"><i>About week 13</i><b>Decide</b><span>The last ones reach day 30. Ship if publishing is clearly up and money shows no clear drop.</span></div>
 <div><i>After we ship</i><b>Money, confirmed</b><span>10% of migrators keep today's trial. If money is below them at day 90, we roll back.</span></div>
 </div>
 <p class="small">Two-sided would need 6,550 per group: about 2 more weeks.</p>
