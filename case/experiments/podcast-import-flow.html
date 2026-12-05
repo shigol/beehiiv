@@ -451,7 +451,7 @@ a{color:inherit;text-underline-offset:3px}
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear and friction</h1>
 <p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show, and without manual work. Updated 5 December 2026.</p>
-<nav class="toc" aria-label="Contents"><a href="#why">Why</a><a href="#today">Today</a><a href="#flow">The new flow</a><a href="#emails">Emails</a><a href="#ad-breaks">Ad breaks</a><a href="#test">Test</a><a href="#risks">Risks</a></nav>
+<nav class="toc" aria-label="Contents"><a href="#why">Why</a><a href="#today">Today</a><a href="#flow">The new flow</a><a href="#emails">Emails</a><a href="#ad-breaks">Ad breaks</a><a href="#test">Experiment</a><a href="#risks">Risks</a></nav>
 </div></section>
 
 <section class="band" id="why"><div class="wrap">
@@ -782,35 +782,35 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band" id="test"><div class="wrap">
 <h2>Do we need an experiment?</h2>
-<div class="verdict"><b>Our call: ship it without a test.</b>
+<div class="verdict"><b>Our call: ship it without an experiment.</b>
 <ul>
 <li>The pain is clear: "New episode" stays locked until beehiiv sees the redirect.</li>
 <li>The new flow removes steps and takes nothing away.</li>
-<li>A test holds half of the migrators back for 6 to 12 weeks.</li>
+<li>An experiment holds half of the migrators back for 6 to 12 weeks.</li>
 </ul></div>
 
-<h3 class="wh">Metrics, with a test or without</h3>
-<p class="small">Without a test, we compare these before and after launch.</p>
-<div class="etw"><table class="et mt"><thead><tr><th>Role</th><th>Metric</th><th>How we measure</th><th>Today</th><th>Goal</th></tr></thead><tbody><tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>Share who publish a new episode within 14 days of starting the import. Imports don't count</td><td>About 20%. Assumption</td><td>Up. The test can see +5 points</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Import finished</b></td><td>Share whose episodes all reach beehiiv</td><td>X%</td><td>Up</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Redirect found</b></td><td>Share whose old RSS points to beehiiv within 14 days</td><td>X%</td><td>Up</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>Median days from import start to first new episode</td><td>Migrators: 3 days from signup (case)</td><td>Fewer</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Support tickets</b></td><td>Tickets about the move per 100 import starters</td><td>X per 100</td><td>Fewer</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Second episode</b></td><td>Share of first-time publishers who publish again within 30 days</td><td>X%</td><td>No drop</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying</b></td><td>Share with an active paid plan at day 90</td><td>Podcast signups: 3.8% pay (case)</td><td>No drop</td></tr></tbody></table></div>
+<h3 class="wh">Metrics, with an experiment or without</h3>
+<p class="small">Without an experiment, we compare these before and after launch.</p>
+<div class="etw"><table class="et mt"><thead><tr><th>Role</th><th>Metric</th><th>How we measure</th><th>Today</th><th>Goal</th></tr></thead><tbody><tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>Share who publish a new episode within 14 days of starting the import. Imports don't count</td><td>About 20%. Assumption</td><td>Up. The experiment can see +5 points</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Import finished</b></td><td>Share whose episodes all reach beehiiv</td><td>X%</td><td>Up</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Redirect found</b></td><td>Share whose old RSS points to beehiiv within 14 days</td><td>X%</td><td>Up</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>Median days from import start to first new episode</td><td>Migrators: 3 days from signup (case)</td><td>Fewer</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Support tickets</b></td><td>Tickets about the move per 100 import starters</td><td>X per 100</td><td>Fewer</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Second episode</b></td><td>Share of first-time publishers who publish again within 30 days</td><td>X%</td><td>No drop</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying</b></td><td>Share with an active paid plan at day 90</td><td>Podcast signups: 3.8% pay (case)</td><td>No drop</td></tr></tbody></table></div>
 
-<h3 class="wh">If beehiiv wants a test anyway</h3>
+<h3 class="wh">If beehiiv wants an experiment anyway</h3>
 <div class="inputs">
 <div><b>20%</b><span>today's primary metric. Assumption</span></div>
 <div><b>+5 points</b><span>lift to catch, to 25%. As a relative lift: 25%</span></div>
 <div><b>2 groups</b><span>new flow and today's wizard</span></div>
-<div><b>32 a day</b><span>entering the test. Eugene's assumption: 225 a week</span></div>
+<div><b>32 a day</b><span>entering the experiment. Eugene's assumption: 225 a week</span></div>
 <div><b>+14 days</b><span>for the last people to publish</span></div>
 </div>
 
 <div class="opts">
 <div class="opt"><div class="ot">Two-sided, classic</div><div class="ow">12<small> weeks</small></div><div class="oq">Better or worse?</div><div class="om">1,100 per group</div><div class="oc">Slowest.</div></div>
 <div class="opt"><div class="ot">One-sided, classic</div><div class="ow">10<small> weeks</small></div><div class="oq">Better?</div><div class="om">860 per group</div><div class="oc">Can't say "worse". Guardrails watch for harm.</div></div>
-<div class="opt best"><div class="ot">Bayesian <span class="tag">If we test</span></div><div class="ow">6<small> weeks, up to 12</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">Riskier. If the new flow doesn't help, 1 in 8 tests still say "ship". Classic tests: 1 in 20.</div></div>
+<div class="opt best"><div class="ot">Bayesian <span class="tag">If we experiment</span></div><div class="ow">6<small> weeks, up to 12</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">Riskier. If the new flow doesn't help, 1 in 8 experiments still say "ship". Classic experiments: 1 in 20.</div></div>
 </div>
 <p class="small">Classic: 80% power, 5% chance of a false win. Bayesian: 3,000 simulated runs of the setup below.</p>
 
 <h3 class="wh">The Bayesian setup</h3>
-<p class="sub">A Bayesian test updates every week with the chance the new flow is better, and stops once that chance crosses the bar.</p>
+<p class="sub">A Bayesian experiment updates every week with the chance the new flow is better, and stops once that chance crosses the bar.</p>
 <dl class="setup">
 <dt>Who</dt><dd>Everyone who starts a podcast import, split half and half.</dd>
 <dt>Metrics</dt><dd>The table above.</dd>
