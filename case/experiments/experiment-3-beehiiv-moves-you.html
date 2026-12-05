@@ -66,14 +66,22 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
-<h1>Experiment 3: beehiiv moves you</h1>
-<p class="lead">The big swing for opportunity 2: migrators are asked to pay before they see the move work, and some stop. Here beehiiv does the move, and the migrator only presses send.</p>
+<h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h1>
+<p class="lead">The big swing for opportunity 2. We can cut steps and remove the need to pay, but moving is still hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
-<h2>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h2>
 
-<div class="hyp"><b>Hypothesis</b>If beehiiv does the move and the migrator only presses send, more migrators publish within 14 days.</div>
+<h3>The vision</h3>
+<p class="sub">You tell beehiiv where your business lives. beehiiv plans the whole move and does it, and asks you only where something could be lost.</p>
+<div class="seq">
+<div><i></i><b>You connect</b><span>Where you are today: Substack, Buzzsprout, Spotify or anywhere else. Plus any context, if needed.</span></div>
+<div class="g"><i></i><b>beehiiv plans</b><span>The full plan for your move, shown before anything happens.</span></div>
+<div class="w"><i></i><b>beehiiv does it, step by step</b><span>It says what it's doing now and what comes next. It stops for your yes at the critical steps: readers, paying readers, domain, podcast feed, first send.</span></div>
+</div>
+<p class="small">Substack's terms ban sharing a login. So for Substack, "connect" means the migrator's own export or their own browser, never their password. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></p>
+
+<div class="hyp" style="margin-top:22px"><b>Hypothesis</b>If beehiiv plans and does the move, and the migrator only approves the critical steps, more migrators publish within 14 days.</div>
 
 <h3>Insight</h3>
 <ul class="l">
@@ -83,11 +91,12 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </ul>
 
 <h3>What we change, v1</h3>
-<p class="sub">Moves from Substack, free newsletters only. Paid readers, podcasts and domains come later.</p>
+<p class="sub">The first step toward the vision: moves from Substack, free newsletters only. Paid readers, podcasts and domains come later. The pattern is the same: plan, do, ask.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Step</th><th>Today's MCP</th><th>v1 agent</th><th>Migrator</th></tr></thead><tbody>
+<tr><td><b>The plan</b></td><td><span class="c c-n">None</span></td><td>Writes the full plan and shows it</td><td>Approves</td></tr>
 <tr><td><b>Look and template</b></td><td><span class="c c-y">Yes, by hand</span></td><td>Copies it from the old site</td><td>Approves</td></tr>
 <tr><td><b>Old posts</b></td><td><span class="c c-p">One by one</span></td><td>Runs the posts importer</td><td></td></tr>
-<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export</td></tr>
+<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export, approves the import</td></tr>
 <tr><td><b>First post</b></td><td><span class="c c-y">Yes, on the trial</span></td><td>Drafts it</td><td><span class="c c-h">Presses send</span></td></tr>
 </tbody></table></div>
 <p class="small">Lists over 2,500 need experiment 2's Pro trial.</p>
