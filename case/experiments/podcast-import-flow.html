@@ -23,6 +23,7 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .sub{color:var(--mute);margin:0 0 20px;max-width:68ch}
 .lead{font-size:19px;color:var(--mute);max-width:62ch;margin:0}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}.toc a:hover{background:var(--card)}
+@media(max-width:820px){.rk.drop td:nth-child(2)::before{content:"Instead: ";color:var(--mute)}.rk.drop td:nth-child(3)::before{content:"We lose: ";color:var(--mute)}}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:12px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:22px}
 .num b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}
@@ -451,7 +452,7 @@ a{color:inherit;text-underline-offset:3px}
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear and friction</h1>
 <p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show, and without manual work. Updated 5 December 2026.</p>
-<nav class="toc" aria-label="Contents"><a href="#why">Why</a><a href="#today">Today</a><a href="#flow">The new flow</a><a href="#emails">Emails</a><a href="#ad-breaks">Ad breaks</a><a href="#test">Experiment</a><a href="#risks">Risks</a></nav>
+<nav class="toc" aria-label="Contents"><a href="#why">Why</a><a href="#today">Today</a><a href="#flow">The new flow</a><a href="#emails">Emails</a><a href="#ad-breaks">Ad breaks</a><a href="#test">Experiment</a><a href="#scope">Scope</a><a href="#risks">Risks</a></nav>
 </div></section>
 
 <section class="band" id="why"><div class="wrap">
@@ -711,8 +712,6 @@ a{color:inherit;text-underline-offset:3px}
 <li>After 24 hours with no redirect, we email them what to check.</li>
 <li class="grp">Podcast apps</li>
 <li>The podcast apps move here from today's separate Distribution tab, and stay locked until the redirect.</li>
-<li class="grp">Later, not in this version</li>
-<li>"Do it for me": beehiiv sets the redirect for them.</li>
 </ol>
 <p class="note-s">"Usually within an hour" is an assumption. No doc says how fast each host serves the redirect. Buzzsprout's help page gives no time either, only "keep the account at least three weeks".</p>
 </div>
@@ -775,7 +774,7 @@ a{color:inherit;text-underline-offset:3px}
 <tr><td>Never</td><td>In the first 10 seconds. Mid-sentence. Within 2 minutes of a baked-in ad. AI reads the transcript and marks where each ad starts and ends. Less than 10 minutes from another mid-roll. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <span class="src s-ours">Our proposal</span></td></tr>
 <tr><td>No good pause</td><td>The slot stays empty. Fewer breaks beat bad ones. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></td></tr>
 </tbody></table>
-<p class="note-s">Later: breaks exactly where the old host had them. Our test found them in 4 of 7 shows. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></p>
+
 </div></section>
 
 
@@ -821,6 +820,29 @@ a{color:inherit;text-underline-offset:3px}
 </dl>
 </div></section>
 
+<section class="band" id="scope"><div class="wrap">
+<h2>Scope</h2>
+<p class="sub">What comes after v1, and what we cut first if engineering's estimate is too high.</p>
+<h3 class="wh">Post-MVP</h3>
+<table class="rk"><thead><tr><th>Feature</th><th>What it does</th></tr></thead><tbody>
+<tr><td>"Do it for me"</td><td>beehiiv sets the redirect on the old host for them. The first step towards a migrate-for-you agent.</td></tr>
+<tr><td>Breaks where they were</td><td>Ad breaks go exactly where the old host had them. Our test found them in only 4 of 7 shows, so not yet. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></td></tr>
+<tr><td>More hosts</td><td>Every host on the Listen Notes top 100 list, with its RSS and redirect steps. Today the wizard knows 20.</td></tr>
+<tr><td>Video comes over</td><td>Video episodes move to beehiiv too. Today they stay on the old host.</td></tr>
+</tbody></table>
+<h3 class="wh">Drop if the estimate is too high</h3>
+<p class="small">In this order. Each one falls back to what the product does today.</p>
+<table class="rk drop"><thead><tr><th>Drop</th><th>Falls back to</th><th>What we lose</th></tr></thead><tbody>
+<tr><td>1. Podcast apps on the show page</td><td>Today's separate Distribution tab.</td><td>One place for every next step.</td></tr>
+<tr><td>2. Feed block check</td><td>Today's question about their beehiiv website.</td><td>One question too many.</td></tr>
+<tr><td>3. A message for each error</td><td>One message for every RSS error, with "Where's my RSS?".</td><td>Clear fixes for blocked, private and locked RSS.</td></tr>
+<tr><td>4. Search by name</td><td>Paste the RSS only.</td><td>An easy start for people who don't know their RSS.</td></tr>
+<tr><td>5. Dynamic ads check</td><td>Nothing pre-selected. They pick "Dynamic" themselves.</td><td>One tap for them.</td></tr>
+<tr><td>6. beehiiv places ad breaks</td><td>Today's sheet step for every dynamic ads show.</td><td>The "without friction" part. Drop it last.</td></tr>
+</tbody></table>
+<p class="small">Never dropped: reading the host, episodes and format from the RSS, saying it's a copy, and the show page with the redirect check.</p>
+</div></section>
+
 <section class="band" id="risks"><div class="wrap">
 <h2>Risks and open questions</h2>
 <p class="sub">What isn't settled yet.</p>
@@ -830,7 +852,7 @@ a{color:inherit;text-underline-offset:3px}
 <tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted.</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td>Our spots earn less</td><td>The creator placed their old breaks by hand, knowing their show. Our breaks may land where listeners skip, or move a spot a sponsor already paid for.</td><td>Opt-out, and every break is editable.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td>Redirect timing</td><td>"Within an hour" is our assumption.</td><td>Measure after launch.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Support every host on that list, with its RSS and redirect steps.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Post-MVP: support every host on that list.</td></tr>
 <tr><td><span class="lv lv-low">Low</span></td><td>Two ads in a row</td><td>Many hosts read a sponsor message as part of the episode. If our break lands right next to it, listeners hear two ads back to back. AI may miss a sponsor message the host mixed into the conversation.</td><td>Accepted. They can move any break.</td></tr>
 </tbody></table>
 </div></section>
