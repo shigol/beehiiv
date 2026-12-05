@@ -77,6 +77,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 @media(max-width:700px){.cards{grid-template-columns:1fr}}
 .hyp,.amb,.bl,.note{max-width:none}.amb .lift{display:grid;grid-template-columns:auto auto auto;justify-content:start;gap:8px 28px}.amb-ar{align-self:center;font-size:26px;color:var(--mute)}
 .v1>div.nx{background:var(--card)}.v1>div.nx b,.v1>div.nx p{color:var(--mute)}
+.pri{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;border-radius:99px;padding:3px 9px;background:var(--ink);color:var(--bg)}.nx .pri{background:var(--mute)}
+.v1 .why-h{font-size:12.5px;font-weight:700;color:var(--mute);margin:10px 0 4px}.why-l{padding-left:18px}.why-l li{font-size:14px;margin-bottom:3px}
+.v1>div.nx b,.v1>div.nx p:not(.why-h){color:var(--ink)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
@@ -135,22 +138,29 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>The bottom line</h3>
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent touches steps that can lose readers or income, so each one waits for the migrator's yes.</div>
 
-<h3>What we change in v1: start with the redirect</h3>
-<p class="sub">The full agent is a big project. v1 starts with one step of experiment 1's podcast move, so we learn how people work with an agent.</p>
+<h3>What we change in v1: one step at a time</h3>
+<p class="sub">The full agent is a big project. v1 takes two steps of experiment 1's podcast move, one at a time, so we learn how people work with an agent.</p>
 <div class="v1">
-<div class="g"><span class="v1-n">1</span><b>v1: the redirect</b>
-<p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p></div>
-<div class="nx"><span class="v1-n">2</span><b>Next: the ad breaks</b>
-<p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv. Until then, beehiiv places them itself, as in experiment 1.</p></div>
+<div class="g"><span class="pri">Priority 1</span><b>The redirect</b>
+<p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p>
+<p class="why-h">Why first</p>
+<ul class="l why-l">
+<li>Every podcast mover needs it.</li>
+<li>It unlocks publishing: new episodes stay locked in beehiiv until the redirect is detected.</li>
+<li>It's the step people fear. It sits next to cancel and downgrade buttons and is hard to undo.</li>
+<li>Easy to do, hard to trust. The agent's value here is trust, not saved effort.</li>
+</ul></div>
+<div class="nx"><span class="pri">Priority 2</span><b>The ad breaks</b>
+<p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv.</p>
+<p class="why-h">Why second</p>
+<ul class="l why-l">
+<li>Only shows with dynamic ads need it.</li>
+<li>Experiment 1 already removes the manual work: beehiiv places the breaks itself. The agent adds exactness: breaks where they were.</li>
+<li>It doesn't block publishing, and a wrong break can be fixed later.</li>
+<li>It saves more work per show, so it comes next, once the redirect works.</li>
+</ul></div>
 </div>
-<h3 style="margin-top:18px">Why the redirect first</h3>
-<ol class="l">
-<li><b>Every podcast mover needs it.</b> Ad breaks only matter for shows that run dynamic ads.</li>
-<li><b>It unlocks publishing.</b> New episodes stay locked in beehiiv until the redirect is detected. Ad breaks don't block publishing.</li>
-<li><b>It's the step people fear.</b> It sits next to cancel and downgrade buttons, and it's hard to undo.</li>
-<li><b>One step teaches us enough.</b> Signing in, finding the page and getting a yes work the same way for every step. One step ships sooner and means half the host pages to handle.</li>
-</ol>
-<p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status and the new feed address.</p>
+<p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status and the new feed address, and for priority 2 the ad-break upload.</p>
 
 <h3>What v1 teaches us</h3>
 <ol class="l">
