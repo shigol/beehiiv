@@ -73,3 +73,5 @@ The case PDF was read in full again. Every current page in `case/` and `case/exp
 The repository is fully indexed, all original Markdown has full-text receipts, and the curated knowledge has been challenged against its sources. The captured Markdown and individual-image pass is complete, with the structured-artifact and media limits below. This is one complete captured-content pass with targeted contradiction and decision reviews, not three complete rereads or independent verification of every assertion.
 
 The component-library follow-up adds five current newsletter stage observations and thirteen additional support-image inspections, with separate implementation QA. It does not expand the original archive-review claim.
+
+The 5 December consistency pass read every current case page in full and checked the knowledge areas by targeted search only.
