@@ -174,7 +174,7 @@ Sources for the marketing quotes: [beehiiv's pages](../archive/raw/segments/page
 - **Ghost** does the migration for free "when you make an annual payment" on its paid plans, and its Substack guide warns that "Substack will continue to take 10% fees on your existing paid subscriptions" until Substack support removes them ([Ghost](../archive/raw/comparison/ghost-vs-beehiiv.md), [Ghost's Substack guide](../archive/raw/competitors/ghost-import-substack.md)).
 - **beehiiv** is self-serve below Enterprise, with a paid [Experts Directory](https://www.beehiiv.com/experts). Enterprise gets a migration team, staged imports, and imports of unsubscribed and bounced status ([beehiiv's pages](../archive/raw/segments/pages/llms-full-2026-11-27.txt)).
 
-Why it matters: the good beehiiv stories all had a person helping. Two rivals give that person away to win movers. Confidence: high for what the pages say.
+Why it matters: the three smooth beehiiv moves we found each had a person helping, a selected sample, not a rate. Two rivals give that person away to win movers. Confidence: high for what the pages say.
 
 ## What movers report after the move
 

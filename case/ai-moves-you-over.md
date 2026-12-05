@@ -43,7 +43,7 @@ The waits stay: up to 72 hours for the domain, up to 3 days for the Stripe copy 
 
 - Substack's terms on automated access to accounts. Not checked.
 - An agent mistake on a one-way step, multiplied across many creators. The agent should prepare and check, and leave the last press to the creator.
-- Evidence that a guided move lands: Kit and Ghost move creators free with a person, and every good migration story we found had a person helping (see [migrator journey](migrator-journey.md)).
+- Evidence that a guided move lands: Kit and Ghost move creators free with a person, and the three smooth beehiiv moves we found (Fingers, Stark Raving Dad, Niche Ranger) each had a beehiiv person helping. That is a selected sample, not a rate (see [migrator journey](migrator-journey.md)).
 
 ## Checked 2 December 2026: Substack's terms and rival AI migration
 
