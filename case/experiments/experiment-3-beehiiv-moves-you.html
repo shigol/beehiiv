@@ -85,20 +85,19 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <section class="band"><div class="wrap">
 <h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span> <span class="tag t-safe">Proof of concept</span></h1>
-<p class="lead">Even with fewer steps and no need to pay, moving is hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
+<p class="lead">The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
 <div class="amb" style="margin-top:20px"><span class="amb-k">Where the uplift can go</span><b>Every migrator who starts the move finishes it and publishes.</b>
 <div class="lift" style="margin-top:12px">
 <div><b>46%</b><span>of migrators publish today (case)</span></div>
 <div class="amb-ar" aria-hidden="true">→</div>
 <div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
 </div></div>
-<p class="small">We get there in small steps, starting with a research proof of concept. No number for v1: we size it once we know the agent can do the move.</p>
+<p class="small">No number for v1: we size it once the agent can do the move.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
 
 <h3>The problem</h3>
-<p class="sub">A migrator moves a whole business, not just a newsletter.</p>
 <div class="dz">
 <div><b>12 steps</b><span>in the board's migrator journey</span></div>
 <div><b>About 30</b><span>steps to move paying readers alone, through a new Stripe account</span></div>
@@ -115,7 +114,6 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </ol>
 
 <h3>What I suggest</h3>
-<div class="hyp" style="font-size:16px;margin-top:0">Let an agent do the move. The migrator starts in their AI assistant and says where their business lives. The agent plans the move, does it step by step, and asks for a yes only where readers or income could be lost.</div>
 <div class="seq s3">
 <div><i></i><b>You connect</b><span>In your AI assistant, such as Claude or ChatGPT. Say where you are today: Substack, Buzzsprout, Spotify or elsewhere.</span></div>
 <div class="g"><i></i><b>The agent plans</b><span>The full plan for your move, shown before anything happens.</span></div>
@@ -130,10 +128,10 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </ol>
 
 <h3>The bottom line</h3>
-<div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent touches steps that can lose readers or income, so each one waits for the migrator's yes.</div>
+<div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.</div>
 
 <h3>What we change in v1: one step at a time</h3>
-<p class="sub">The full agent is a big project. v1 takes two steps of experiment 1's podcast move, one at a time, so we learn how people work with an agent.</p>
+<p class="sub">v1 takes two steps of experiment 1's podcast move, one at a time.</p>
 <div class="v1">
 <div class="g"><span class="pri">Priority 1</span><b>The redirect</b>
 <p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p>
@@ -141,8 +139,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <ul class="l why-l">
 <li>Every podcast mover needs it.</li>
 <li>It unlocks publishing: new episodes stay locked in beehiiv until the redirect is detected.</li>
-<li>It's the step people fear. It sits next to cancel and downgrade buttons, and listeners take days to follow, so a mistake shows late.</li>
-<li>Easy to do, hard to trust. The agent's value here is trust, not saved effort.</li>
+<li>It's the step people fear: it sits next to cancel and downgrade buttons, and a mistake shows days later. The agent's value here is trust, not saved effort.</li>
 </ul></div>
 <div class="nx"><span class="pri">Priority 2</span><b>The ad breaks</b>
 <p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv.</p>
@@ -151,7 +148,6 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li>Only shows with dynamic ads need it.</li>
 <li>Experiment 1 already removes the manual work: beehiiv places the breaks itself. The agent adds exactness: breaks where they were.</li>
 <li>A wrong break can be fixed later. But it can block publishing: a show that lives on ads may hold back its first new episode until the breaks are set.</li>
-<li>It saves more work per show, so it comes next, once the redirect works.</li>
 </ul></div>
 </div>
 <p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status and the new feed address, and for priority 2 the ad-break upload.</p>
