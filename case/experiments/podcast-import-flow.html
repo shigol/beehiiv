@@ -362,8 +362,8 @@ ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .inputs b{display:block;font-size:20px}
 .inputs span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block}
 .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.opt{background:var(--card);border-radius:14px;padding:16px}
-.opt.best{outline:2px solid var(--ok)}
+.xopt{background:var(--card);border-radius:14px;padding:16px}
+.xopt.best{outline:2px solid var(--ok)}
 .ot{font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
 .tag{font-size:11px;font-weight:700;background:var(--ok);color:var(--bg);padding:2px 7px;border-radius:20px}
 .ow{font-size:40px;font-weight:700;line-height:1.1;margin:8px 0 4px}
@@ -802,9 +802,9 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 
 <div class="opts">
-<div class="opt"><div class="ot">Two-sided, classic</div><div class="ow">12<small> weeks</small></div><div class="oq">Better or worse?</div><div class="om">1,100 per group</div><div class="oc">Slowest.</div></div>
-<div class="opt"><div class="ot">One-sided, classic</div><div class="ow">10<small> weeks</small></div><div class="oq">Better?</div><div class="om">860 per group</div><div class="oc">Can't say "worse". Guardrails watch for harm.</div></div>
-<div class="opt best"><div class="ot">Bayesian <span class="tag">If we experiment</span></div><div class="ow">6<small> weeks, up to 12</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">Riskier. If the new flow doesn't help, 1 in 8 experiments still say "ship". Classic experiments: 1 in 20.</div></div>
+<div class="xopt"><div class="ot">Two-sided, classic</div><div class="ow">12<small> weeks</small></div><div class="oq">Better or worse?</div><div class="om">1,100 per group</div><div class="oc">Slowest.</div></div>
+<div class="xopt"><div class="ot">One-sided, classic</div><div class="ow">10<small> weeks</small></div><div class="oq">Better?</div><div class="om">860 per group</div><div class="oc">Can't say "worse". Guardrails watch for harm.</div></div>
+<div class="xopt best"><div class="ot">Bayesian <span class="tag">If we experiment</span></div><div class="ow">6<small> weeks, up to 12</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">Riskier. If the new flow doesn't help, 1 in 8 experiments still say "ship". Classic experiments: 1 in 20.</div></div>
 </div>
 <p class="small">Classic: 80% power, 5% chance of a false win. Bayesian: 3,000 simulated runs of the setup below.</p>
 
