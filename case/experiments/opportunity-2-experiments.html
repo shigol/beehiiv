@@ -149,16 +149,16 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Metrics</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days.</b> Share of migrators who publish a new non-test post within 14 days of signup. Imported posts don't count</td><td>beehiiv has it. We plan with 39%: 46% publish in 90 days, and 85% of first posts come in the first 14 days (case)</td><td>Below control at the read</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post.</b> Median, from signup</td><td>3 days for migrators (case)</td><td>Never. Should get faster</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days.</b> Shows who sends once and leaves</td><td>beehiiv has it</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying.</b> An active plan, not "paid at some point"</td><td>The case counts any payment: 16.7%. The active share: beehiiv has it</td><td>Below control at day 30. Day 90 confirms</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup.</b> Only plans still active</td><td>About $19.70: 250 payers × $118 ÷ 1,500 (case, counts any payment)</td><td>Below control at day 30. Day 90 confirms</td></tr>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>New posts only, not imported</td><td>39% (case)</td><td>Below control</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>3 (case)</td><td>Never</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying</b><br>Active plans only</td><td>beehiiv has it</td><td>Below control at day 30</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup</b><br>Active plans only</td><td>beehiiv has it</td><td>Below control at day 30</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and paused accounts</b></td><td>beehiiv has it</td><td>A spike on any day</td></tr>
-<tr><td><span class="role rs">Follow-up</span></td><td><b>Still paying at 6 months</b></td><td>beehiiv has it</td><td>Not a kill. A check after we ship</td></tr>
-<tr><td><span class="role rs">Trust check</span></td><td><b>Even split.</b> Half and half in each group</td><td>50/50</td><td>Off by more than chance: stop and fix the split</td></tr>
+<tr><td><span class="role rs">Follow-up</span></td><td><b>Still paying at 6 months</b></td><td>beehiiv has it</td><td>Never</td></tr>
+<tr><td><span class="role rs">Trust check</span></td><td><b>Even split</b></td><td>50/50</td><td>Off: fix the split</td></tr>
 </tbody></table></div>
-<p class="small">From the board frame "A point of view on the metric". We leave out its onboarding guardrail: the trial starts after onboarding, so it can't move it. Everyone who says "migrating" is counted, even if they never import, so both groups stay comparable.</p>
+<p class="small">From the board frame "A point of view on the metric". 39% is 46% who publish in 90 days × 85% of first posts in 14 days (case). Day 90 confirms the money guardrails. The onboarding guardrail is left out: the trial starts after onboarding.</p>
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
