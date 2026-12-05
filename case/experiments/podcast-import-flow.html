@@ -24,8 +24,8 @@ h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .lead{font-size:19px;color:var(--mute);max-width:62ch;margin:0}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}.toc a:hover{background:var(--card)}
 @media(max-width:820px){.rk.drop td:nth-child(2)::before{content:"Instead: ";color:var(--mute)}.rk.drop td:nth-child(3)::before{content:"We lose: ";color:var(--mute)}}
-@media(max-width:820px){.rk.mcpt td:nth-child(2)::before{content:"Same as: ";color:var(--mute)}.rk.mcpt td:nth-child(3)::before{content:"Today: ";color:var(--mute)}}
-.rk.mcpt td:first-child{font-weight:500;width:46%}
+@media(max-width:820px){.rk.mcpt td:nth-child(3)::before{content:"Today: ";color:var(--mute)}}
+.rk.mcpt td:first-child{width:14%;color:var(--mute);font-weight:600}.rk.mcpt td:nth-child(2){width:50%}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:12px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:22px}
 .num b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}
@@ -744,21 +744,20 @@ a{color:inherit;text-underline-offset:3px}
 </div></section>
 
 <section class="band" id="mcp"><div class="wrap">
-<h2>The same flow through an AI assistant</h2>
-<p class="sub">beehiiv's MCP connection lets people run beehiiv from Claude or ChatGPT. Users who use it in onboarding are 3x more likely to publish a first post (<a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case</a>). Today it can't import a podcast at all. <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check</a></p>
-<table class="rk mcpt"><thead><tr><th>The assistant can</th><th>Same as</th><th>Today</th></tr></thead><tbody>
-<tr><td>Find the show by name or RSS, and read its host, episodes and format</td><td>Step 1</td><td>No tool</td></tr>
-<tr><td>Start the import, with the premium and ads answers</td><td>Steps 2 and 3</td><td>No tool. It can only make empty draft episodes</td></tr>
-<tr><td>Report progress, and retry an import that stopped</td><td>Step 4</td><td>No tool</td></tr>
-<tr><td>Give the new RSS and the host's redirect steps, then check the redirect</td><td>Step 5, "Check now"</td><td>No tool</td></tr>
-<tr><td>Read and move ad breaks</td><td>Ad breaks</td><td>No tool. Only in the app</td></tr>
-<tr><td>Add audio to a new episode from a link, and schedule it</td><td>The first new episode</td><td>Scheduling exists. Audio "is uploaded through the dashboard"</td></tr>
+<h2>Through an AI assistant (MCP)</h2>
+<p class="sub">People who onboard through the MCP are 3x more likely to publish (<a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case</a>). Today it can't import a podcast (<a href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">our check</a>). The biggest gap: it can't add audio, so it can't finish the first new episode, the one we count.</p>
+<table class="rk mcpt"><thead><tr><th>Where</th><th>The assistant can</th><th>Today</th></tr></thead><tbody>
+<tr><td>Step 1</td><td>Find the show by name or RSS</td><td>No</td></tr>
+<tr><td>Steps 2 and 3</td><td>Import it, with the premium and ads answers</td><td>No. Only empty draft episodes</td></tr>
+<tr><td>Step 4</td><td>Show progress, and retry if it stops</td><td>No</td></tr>
+<tr><td>Step 5</td><td>Give the redirect steps, then check the redirect</td><td>No</td></tr>
+<tr><td>Ad breaks</td><td>Read and move breaks</td><td>No. App only</td></tr>
+<tr><td>First episode</td><td>Add audio from a link, and schedule it</td><td>Scheduling yes. Audio is app only</td></tr>
 </tbody></table>
 <ol class="req" style="--s:'M';max-width:68ch">
-<li>Every answer and error is the same as in the app, in the same order. The assistant says when publishing is locked and why.</li>
-<li>The assistant never acts on the old host. The creator sets the redirect there, as in the app.</li>
-<li>Works on the trial. On our trial account the MCP already writes drafts. <a href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check</a></li>
-<li>The last row matters most for the metric: today an assistant can't finish the first new episode, because it can't add audio.</li>
+<li>Same answers and errors as the app, including why publishing is locked.</li>
+<li>Never acts on the old host. The creator sets the redirect there.</li>
+<li>Works on the trial.</li>
 </ol>
 </div></section>
 
