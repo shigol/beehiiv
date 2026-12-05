@@ -5,8 +5,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE a short experiment brief Eugene presents; the case's list, nothing else
-   IDEA the reader cap is a lock; experiment 2 moves it from before the first post to after the trial
-   PICTURE a today-against-new strip for experiment 2, a who-does-each-step grid for experiment 3
+   IDEA the move stops being the migrator's work: an agent plans and does it, asks only where something can be lost
+   PICTURE the three-step vision, then the five v1 blocks; same order as the experiment 2 page
    COLOUR white, ink, green for open, amber for locked or waiting, red only for High risk
    TYPE Geist; LAYOUT one column, same tables and labels as the podcast import PRD */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111312);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5a605b,#a7aea8);--line:light-dark(#e2e5e2,#2d322e);--card:light-dark(#f4f6f4,#1a1e1b);--sheet:light-dark(#fff,#202522);--ok:light-dark(#0c6b40,#62d89c);--okbg:light-dark(#e2f3e9,#16301f);--wait:light-dark(#8a4c00,#ffbd60);--waitbg:light-dark(#fff0d8,#3a2a12);--bad:light-dark(#a3221b,#ff9a94);--badbg:light-dark(#fde2e1,#3d1b1a)}
@@ -22,7 +22,7 @@ h3{font-size:16px;margin:26px 0 8px}
 .lead{font-size:18px;color:var(--mute);max-width:62ch;margin:0}
 .sub{color:var(--mute);margin:0 0 6px}
 .small{font-size:13.5px;color:var(--mute);margin:6px 0 0}
-.src{font-size:12.5px;color:var(--mute);margin-left:4px;white-space:nowrap}
+.src{font-size:12.5px;color:var(--mute);margin-left:4px;white-space:nowrap;display:inline-block;max-width:100%}
 ul.l,ol.l{margin:0;padding-left:20px;max-width:70ch}.l li{margin-bottom:5px}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:12px}
@@ -60,105 +60,114 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .seq div.g{background:var(--okbg);border-color:transparent}.seq div.w{background:var(--waitbg);border-color:transparent}
 .seq i{counter-increment:q;font-style:normal;font-size:12px;font-weight:600;color:var(--mute);display:block;margin-bottom:6px}.seq i::before{content:"Step " counter(q)}.seq.tl i::before{content:none}
 .seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:6px}.seq span{display:block;font-size:13.5px;color:var(--ink,#333);line-height:1.4}
+.seq.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.seq{grid-template-columns:1fr;gap:10px}.seq div::after{display:none}}
 @media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
-<h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h1>
-<p class="lead">The big swing for opportunity 1: the move is too hard, paid or not. We can cut steps and remove the need to pay, but moving is still hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
+<h1>Opportunity 1: the move is too hard, paid or not</h1>
+<p class="lead">We can cut steps and remove the need to pay, but moving is still hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
+<h2>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h2>
 
-<h3>The vision</h3>
-<p class="sub">You start in your own AI assistant, through the beehiiv MCP. You tell it where your business lives. It plans the whole move and does it, and asks you only where something could be lost.</p>
-<div class="seq">
-<div><i></i><b>You connect</b><span>From your AI assistant, such as Claude or ChatGPT. Where you are today: Substack, Buzzsprout, Spotify or anywhere else. Plus any context, if needed.</span></div>
-<div class="g"><i></i><b>beehiiv plans</b><span>The full plan for your move, shown before anything happens.</span></div>
-<div class="w"><i></i><b>beehiiv does it, step by step</b><span>It says what it's doing now and what comes next. It stops for your yes at the critical steps: readers, paying readers, domain, podcast feed, first send.</span></div>
+<h3>The problem</h3>
+<p class="sub">A migrator moves a whole business, not just a newsletter. The board's migrator journey has 12 steps.</p>
+<ol class="l">
+<li><b>It's a lot of work.</b> Moving paying readers alone is about 30 steps, through a new Stripe account.</li>
+<li><b>The scary steps can't be checked right away.</b> Paying readers, the web address and the podcast feed are switched over, then the migrator waits up to 72 hours to see if it worked.</li>
+<li><b>Mistakes in the order cost money.</b> If the old billing isn't paused in time, readers are "charged twice".</li>
+<li><b>Writing is not the problem.</b> Migrators write fastest of all: a median of 3 days to the first post. Yet 360 a week start a post and never publish it (case).</li>
+</ol>
+<p class="small"><a class="src" style="margin-left:0" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
+
+<h3>Why it's set up this way today</h3>
+<ol class="l">
+<li>beehiiv has a tool for each step: importers for posts, readers, paying readers and podcasts, and a help article for each platform. The migrator runs them, in the right order.</li>
+<li>A person helps only some. Enterprise gets a migration team. Everyone else gets webinars, or pays an expert from beehiiv's directory.</li>
+<li>The beehiiv MCP (beehiiv through an AI assistant) can't run the importers yet. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
+</ol>
+
+<h3>What I suggest</h3>
+<div class="hyp" style="font-size:16px;margin-top:0">Let an agent do the move. The migrator starts in their own AI assistant and says where their business lives. The agent plans the whole move and does it, step by step. It asks for a yes only where readers or income could be lost.</div>
+<div class="seq s3">
+<div><i></i><b>You connect</b><span>From your AI assistant, such as Claude or ChatGPT. Say where you are today: Substack, Buzzsprout, Spotify or anywhere else.</span></div>
+<div class="g"><i></i><b>The agent plans</b><span>The full plan for your move, shown before anything happens.</span></div>
+<div class="w"><i></i><b>The agent moves you</b><span>Step by step, saying what it's doing now. It stops for your yes before readers, paying readers, the web address, the podcast feed and the first send.</span></div>
 </div>
-<div class="bl" style="margin-top:14px"><b>Why the move starts in the creator's AI assistant, not in beehiiv</b>
-<ul class="l" style="margin:8px 0 0">
+
+<h3>Why it starts in the creator's AI assistant</h3>
+<ol class="l">
 <li>Very soon, most creators will start onboarding and their import from their own AI assistant, through the MCP.</li>
-<li>Run in the creator's own assistant and browser, the agent acts as the creator. That is the way around Substack's ban on sharing a login: beehiiv never holds the password. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
-</ul></div>
+<li>Users who finish onboarding with the beehiiv MCP are 3 times more likely to publish (case). Part of that is keen people choosing the MCP.</li>
+<li>In the creator's own assistant and browser, the agent acts as the creator. Substack's terms ban sharing a login, so beehiiv never holds the password. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
+</ol>
 
-<div class="hyp" style="margin-top:22px"><b>Hypothesis</b>If a migrator hands the whole move to an agent in their own AI assistant, which plans it, does it and stops for their yes only where readers or income could be lost, then more of them publish within 14 days, because the move is no longer their work and the steps they fear are no longer theirs alone.</div>
+<h3>What it gains</h3>
+<ol class="l">
+<li>The move stops being the migrator's work. They approve steps instead of doing them.</li>
+<li>The steps they fear happen in the right order, with a check after each one.</li>
+<li>It scales what works today only with a person. The smooth moves we found each had a beehiiv person helping: three selected stories, not a rate. <a class="src" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers, Feb 2025</a><a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">beehiiv case study, Oct 2026</a><a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger, Oct 2024</a></li>
+</ol>
 
-<h3>Insight</h3>
-<ul class="l">
-<li>Users who finish onboarding with the beehiiv MCP (beehiiv through an AI assistant) are 3 times more likely to publish. (case) Part of that is keen people choosing the MCP.</li>
-<li>The smooth moves we found had a beehiiv person helping: an engineer on a 90-minute Substack move, the solutions team moving 1,200 paying readers in a week, an onboarding call before a Kit mover's first post. About 12 Trustpilot reviews credit the setup webinars. Three selected stories, not a rate. <a class="src" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers, Feb 2025</a> <a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">beehiiv case study, Oct 2026</a> <a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger, Oct 2024</a> <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/market/sentiment/trustpilot.md">Trustpilot notes</a></li>
-<li>Today's MCP cannot import readers. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
-</ul>
+<h3>The bottom line</h3>
+<div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's own AI assistant plans and does the move, and asks only before steps where readers or income could be lost, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent acts on steps that can lose readers or income, so each of them waits for the migrator's yes.</div>
 
-<h3>What we change, v1</h3>
-<p class="sub">The first step toward the vision: moves from Substack, free newsletters only. Paid readers, podcasts and domains come later. The pattern is the same: plan, do, ask.</p>
-<div class="tw"><table class="stack"><thead><tr><th>Step</th><th>Today's MCP</th><th>v1 agent</th><th>Migrator</th></tr></thead><tbody>
-<tr><td><b>The plan</b></td><td><span class="c c-n">None</span></td><td>Writes the full plan and shows it</td><td>Approves</td></tr>
-<tr><td><b>Look and template</b></td><td><span class="c c-y">Yes, by hand</span></td><td>Copies it from the old site</td><td>Approves</td></tr>
-<tr><td><b>Old posts</b></td><td><span class="c c-p">One by one</span></td><td>Runs the posts importer</td><td></td></tr>
-<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export, approves the import</td></tr>
-<tr><td><b>First post</b></td><td><span class="c c-y">Yes, on the trial</span></td><td>Drafts it</td><td><span class="c c-h">Presses send</span></td></tr>
+<h3>Risks</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td><b>One agent mistake hits many moves</b></td><td>A wrong step, like importing the wrong file, repeats for everyone who uses the agent</td><td>A check after each step. Nothing is sent or switched without a yes.<br><b>Guardrail:</b> "sent or switched without a yes". If it happens once, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The trial run looks better than reality</b></td><td>Keen people say yes to an invite</td><td>The trial run only decides whether to build. The A/B after the build decides whether to ship.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Substack blocks the agent</b></td><td>An agent clicking in the creator's own Substack session is a grey zone in Substack's terms</td><td>v1 uses Substack's own export file, which the migrator downloads.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>An easier import also makes it easier to bring a bought list</td><td>beehiiv's checks on imports stay as they are.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
 </tbody></table></div>
-<p class="small">Lists over 2,500 need experiment 2's Pro trial.</p>
+
+<h3>What we change in v1</h3>
+<p class="sub">The first step toward the vision: Substack, free newsletters only. Paid readers, podcasts and web addresses come later.</p>
+<div class="seq">
+<div><i></i><b>Spot migrators</b><span>In onboarding they say they're moving from Substack.</span></div>
+<div><i></i><b>Connect</b><span>In their AI assistant, through the beehiiv MCP.</span></div>
+<div class="g"><i></i><b>Plan</b><span>The agent writes the plan. The migrator approves it.</span></div>
+<div class="g"><i></i><b>Move</b><span>The agent copies the look and imports old posts. Readers come in from Substack's export, after a yes.</span></div>
+<div class="w"><i></i><b>First post</b><span>The agent drafts it. The migrator presses send.</span></div>
+</div>
+<p class="small">Engineering: the MCP must be able to run the post and reader importers. Today it can't. Lists over 2,500 readers also need experiment 2's Pro trial.</p>
+
+<h3>Metrics</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>A new post, not imported</td><td>39% (case)</td><td>Trial run: fewer than 18 of 30</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Move finished within 14 days</b><br>Posts and readers in beehiiv</td><td>beehiiv has it</td><td>Never</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Migrator's time on the move</b></td><td>New</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Sent or switched without a yes</b></td><td>New</td><td>Any one</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and paused accounts</b></td><td>beehiiv has it</td><td>A spike on any day</td></tr>
+</tbody></table></div>
 
 <h3>Expected lift</h3>
 <div class="lift">
 <div><b>Up to 510</b><span>more publishers a week</span></div>
-<div><b>Up to $13,700</b><span>a month from each week's signups</span></div>
+<div><b>Up to $13,700</b><span>a month</span></div>
 <div><b>Up to 80%</b><span>of migrators publish, against 46% today</span></div>
 </div>
-<p class="small">The ceiling, not a guess: 1,200 migrators a week finish onboarding and 690 publish within 90 days (case), so 510 don't. At $26.90 each. The trial run shows how much of it is real. Don't add it to experiment 2. They reach the same people.</p>
-
-<h3>Metrics</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>We plan with 39%, as in experiment 2</td><td>Fewer than 18 of 30 in the trial run</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Migrator's minutes</b> spent on the move</td><td>New</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Steps the agent finished</b> without help</td><td>New</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Sent without a press.</b> Any email the migrator didn't send</td><td>New</td><td>Any one</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b></td><td>beehiiv has it</td><td>As in experiment 2</td></tr>
-</tbody></table></div>
+<p class="small">The ceiling, not a guess: 1,200 migrators a week finish onboarding and 690 publish within 90 days (case), so 510 don't. At $26.90 each. The trial run shows how much of it is real. Don't add it to experiment 2: they reach the same migrators.</p>
 
 <h3>Experiment design</h3>
-<p class="sub">Not an A/B yet. First a trial run with no build.</p>
+<p class="sub">Not an A/B yet. The agent is costly to build, so a trial run with no build comes first.</p>
+<div class="gate">
+<div class="gate-tag">Go or no-go, before anything is built</div>
+<h3>First, a trial run with no build</h3>
 <ol class="l">
-<li>A beehiiv person plays the agent, using Claude with the beehiiv MCP and beehiiv's own importers.</li>
+<li>A beehiiv person plays the agent, with Claude, the beehiiv MCP and beehiiv's own importers.</li>
 <li>30 new migrators from Substack, invited at signup.</li>
-<li>Pass: 18 or more publish within 14 days (60%). At 39%, that happens by luck about 2 times in 100. It only passes a big effect, which is what a big swing needs to be worth building.</li>
-<li>About 4 weeks to fill, plus 14 days.</li>
-<li>If it passes, build the agent, then run an A/B with experiment 2's metrics.</li>
+<li>If fewer than 18 publish within 14 days, <b>we stop here</b>. At today's 39%, 18 happens by luck about 2 times in 100, so only a big effect passes.</li>
 </ol>
-
-<h3>Engineering proof of concept</h3>
-<ol class="l">
-<li>Make the posts importer and the reader importer callable from the MCP, behind a flag.</li>
-<li>Move 5 staff test newsletters from Substack with them.</li>
-<li>Log each step: done, done with help, or failed.</li>
-</ol>
-
-<h3>Open questions for engineering, before we start</h3>
-<ol class="l">
-<li>Imports are slow jobs. How does the agent see progress and errors?</li>
-<li>The agent runs in the migrator's own assistant. Which beehiiv tools must the MCP add, and which steps still need beehiiv's own screens?</li>
-<li>Substack's terms ban sharing a login, so beehiiv can't log in to Substack. Is the migrator's own export upload enough for v1? <a class="src" href="https://substack.com/tos">Substack terms</a></li>
-<li>How does the server make sure only the migrator can send, whatever the agent does?</li>
-<li>Can an import be undone if the agent picks the wrong file?</li>
-<li>How do we stop agent-run imports from being used on bought lists?</li>
-<li>How do we tag moves made by the agent, so they show in the funnel?</li>
-</ol>
-
-<h3>Risks</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td>An agent mistake repeated across many moves</td><td>Checks between steps. Only the migrator sends</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Keen people say yes, so the trial run looks better than reality</td><td>The A/B after the build</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>A person per move costs too much to keep</td><td>Measure minutes per move in the trial run</td></tr>
-</tbody></table></div>
+<div class="gate-foot">About 6 weeks: 4 to fill, then 14 days to publish. It can save the whole build.</div>
+</div>
+<p class="small">If it passes: build v1, then an A/B on new Substack migrators, read the same way as experiment 2.</p>
 </div></section>
 
 <section class="band" id="bottom"><div class="wrap">
-<p class="small" style="margin-top:14px">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a>, <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/trust-and-safety-20261205/README.md">help articles saved 5 December 2026</a>. Written 5 December 2026.</p>
+<p class="small" style="margin-top:0">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a>, <a href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">migrator journey</a>, <a href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a>. Written 5 December 2026.</p>
 </div></section>
 </body></html>
