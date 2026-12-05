@@ -53,6 +53,15 @@ The source of truth is the PRD: [podcast-import-flow.html](experiments/podcast-i
 | 5 Dec | The metrics table has a "Kill if" column. Support tickets and ad break timing are pointers, not kill rules | |
 | 5 Dec | Drop first if the estimate is too high: search by name, then the dynamic ads check. Post-MVP: "Do it for me" (beehiiv sets the redirect), breaks exactly where they were, video | |
 
+## Experiments 2 and 3: opportunity 2
+
+First version, 5 December 2026: [opportunity-2-experiments.html](experiments/opportunity-2-experiments.html) ([live page](https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY)). High level, no screens, but every item the case asks for. Waiting for Eugene's review.
+
+| Date | Proposal, not yet approved | Replaced |
+|---|---|---|
+| 5 Dec | Experiment 2, "move first, pay by day 14": a trust ladder (ownership proof opens the full import, domain and redirects; Stripe opens paid subscriptions; a clean first wave of 2,500 opens the rest). A one-sided A/B on migrators, MDE +2.4 points from about 39%, about 10 weeks to the main read | Eugene's "start them on a Pro trial". The trial is already sold as Pro but runs as the Free plan, so the change is which walls open |
+| 5 Dec | Experiment 3, "beehiiv moves you": a concierge run of 30 moves first, success at 18 or more publishers in 14 days. Sized at 20% of the 360, about $1,940 a month and +4.8 points, our assumption for Eugene to set. We suggest labelling it "Opportunities 1 and 2", since it mainly removes the hard move | |
+
 ## Product facts we rely on
 
 | Date | Fact | Source |
@@ -60,6 +69,7 @@ The source of truth is the PRD: [podcast-import-flow.html](experiments/podcast-i
 | 1 Dec | The trial is the Free plan with some Pro features for 14 days, no card. Its 2,500 cap holds an import over the cap in full until the user pays | [Trial cap check](../knowledge/product/subscriber-limit-on-trial.md) |
 | 4 Dec | "New episode" and Distribution stay locked until beehiiv detects the redirect | [Live wizard screens](../archive/raw/product/podcast-import-wizard-20261204/README.md) |
 | 5 Dec | Dynamic podcast ads work on the trial. After the trial they need Lite or above | Eugene checked his trial account |
+| 5 Dec | The pricing page shows "Try for free" under Lite and Pro, but the help article says a trial account is on the Free plan. beehiiv's automated reviews can pause sending at once on spam or bounce signals | [Saved articles](../archive/raw/product/trust-and-safety-20261205/README.md), [pricing](../archive/raw/product/pricing-20261205/README.md) |
 
 ## How we work
 
@@ -75,4 +85,4 @@ The source of truth is the PRD: [podcast-import-flow.html](experiments/podcast-i
 
 ## Bottom line
 
-Eugene has settled the metric (share of new publication owners publishing a non-test post within 14 days, about 16% today), the focus segment (migrators, worth about $26.90 a month per extra publisher), two hypotheses with one opportunity each, and his own three experiments. Experiment 1, the whole podcast import flow, is sized at about $760 a month and 1.9 points of migrator publishing, and its PRD recommends shipping without an experiment. Opportunity 2, opening the trial walls by trust, is sized at about $970 a month and 2.4 points with lower confidence. The free first send, copy the look, the nine bets, runs A to F and the rejected polished prototype are all replaced.
+Eugene has settled the metric (share of new publication owners publishing a non-test post within 14 days, about 16% today), the focus segment (migrators, worth about $26.90 a month per extra publisher), two hypotheses with one opportunity each, and his own three experiments. Experiment 1, the whole podcast import flow, is sized at about $760 a month and 1.9 points of migrator publishing, and its PRD recommends shipping without an experiment. Opportunity 2, opening the trial walls by trust, is sized at about $970 a month and 2.4 points with lower confidence. Its two experiments are drafted for review: a trust ladder with payment by day 14, run as a 10-week A/B, and a 30-move concierge run of beehiiv doing the move. The free first send, copy the look, the nine bets, runs A to F and the rejected polished prototype are all replaced.
