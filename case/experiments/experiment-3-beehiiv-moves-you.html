@@ -64,15 +64,20 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 @media(max-width:900px){.seq{grid-template-columns:1fr;gap:10px}.seq div::after{display:none}}
 @media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
+.v1{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.v1>div{border-radius:12px;padding:16px 18px;background:var(--okbg)}
+.v1 b{display:block;font-size:17px;margin:6px 0 6px}.v1 p{margin:0 0 8px;font-size:14.5px;line-height:1.5}.v1 p.why{margin:0;font-size:13.5px;color:var(--mute)}
+.v1-n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12.5px;font-weight:700}
+@media(max-width:700px){.v1{grid-template-columns:1fr}}
+.amb{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.amb>b{font-size:18px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
-<h1>Opportunity 1: the move is too hard, paid or not</h1>
-<p class="lead">We can cut steps and remove the need to pay, but moving is still hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
+<h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h1>
+<p class="lead">We can cut steps and remove the need to pay, but moving is still hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are. We start with a small proof of concept and learn from it.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
-<h2>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h2>
 
 <h3>The problem</h3>
 <p class="sub">A migrator moves a whole business, not just a newsletter. The board's migrator journey has 12 steps.</p>
@@ -116,55 +121,57 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>The bottom line</h3>
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's own AI assistant plans and does the move, and asks only before steps where readers or income could be lost, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent acts on steps that can lose readers or income, so each of them waits for the migrator's yes.</div>
 
+<h3>What we change in v1: start small</h3>
+<p class="sub">The full agent is a big project, and the hard part is learning how people work with it. So v1 takes two steps of the podcast move from experiment 1, where the agent works on the old host for the migrator. Everything else in the move stays as it is.</p>
+<div class="v1">
+<div class="g"><span class="v1-n">1</span><b>The redirect</b>
+<p>The agent opens the old host's redirect page in the migrator's own browser and pastes beehiiv's feed address. It says what this host's button also does, such as Buzzsprout's downgrade to its Free plan. Then it asks: "Approve?"</p>
+<p class="why">Why here: it's the only step done outside beehiiv. New episodes stay locked in beehiiv until the redirect is detected.</p></div>
+<div class="g"><span class="v1-n">2</span><b>The ad breaks</b>
+<p>For shows that run dynamic ads: the agent reads where the ad breaks sit in the migrator's old host account, fills beehiiv's ad-break file and uploads it.</p>
+<p class="why">Why here: the breaks land exactly where they were, with no manual work. Today the migrator fills a sheet, one row per episode.</p></div>
+</div>
+<p class="small">Engineering: the agent works in the migrator's own browser on the old host. The MCP needs to give it the import status, the new feed address and the ad-break upload.</p>
+
 <h3>Risks</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>One agent mistake hits many moves</b></td><td>A wrong step, like importing the wrong file, repeats for everyone who uses the agent</td><td>A check after each step. Nothing is sent or switched without a yes.<br><b>Guardrail:</b> "sent or switched without a yes". If it happens once, we stop.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>A wrong redirect loses listeners</b></td><td>A redirect set too early or to the wrong address cuts off listeners. beehiiv says: "Do not redirect until all episodes imported."</td><td>The agent checks the import is complete and the address is right before it asks. Nothing is switched without a yes.<br><b>Guardrail:</b> "switched without a yes". If it happens once, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Hosts block the agent</b></td><td>Every host's pages are different and can change, and some may stop an agent from clicking</td><td>If the agent can't finish, it shows the migrator where to click, as today's help article does.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The old host doesn't show its ad breaks</b></td><td>We haven't checked where each host keeps them</td><td>beehiiv places the breaks itself, as in experiment 1.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>The trial run looks better than reality</b></td><td>Keen people say yes to an invite</td><td>The trial run only decides whether to build. The A/B after the build decides whether to ship.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Substack blocks the agent</b></td><td>An agent clicking in the creator's own Substack session is a grey zone in Substack's terms</td><td>v1 uses Substack's own export file, which the migrator downloads.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>An easier import also makes it easier to bring a bought list</td><td>beehiiv's checks on imports stay as they are.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
 </tbody></table></div>
-
-<h3>What we change in v1</h3>
-<p class="sub">The first step toward the vision: Substack, free newsletters only. Paid readers, podcasts and web addresses come later.</p>
-<div class="seq">
-<div><i></i><b>Spot migrators</b><span>In onboarding they say they're moving from Substack.</span></div>
-<div><i></i><b>Connect</b><span>In their AI assistant, through the beehiiv MCP.</span></div>
-<div class="g"><i></i><b>Plan</b><span>The agent writes the plan. The migrator approves it.</span></div>
-<div class="g"><i></i><b>Move</b><span>The agent copies the look and imports old posts. Readers come in from Substack's export, after a yes.</span></div>
-<div class="w"><i></i><b>First post</b><span>The agent drafts it. The migrator presses send.</span></div>
-</div>
-<p class="small">Engineering: the MCP must be able to run the post and reader importers. Today it can't. Lists over 2,500 readers also need experiment 2's Pro trial.</p>
 
 <h3>Metrics</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>A new post, not imported</td><td>39% (case)</td><td>Trial run: fewer than 18 of 30</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Move finished within 14 days</b><br>Posts and readers in beehiiv</td><td>beehiiv has it</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Migrator's time on the move</b></td><td>New</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Sent or switched without a yes</b></td><td>New</td><td>Any one</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and paused accounts</b></td><td>beehiiv has it</td><td>A spike on any day</td></tr>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>A new episode, not imported<br>Out of podcast movers</td><td>beehiiv has it</td><td>Trial run: no more than today</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Redirect done within 14 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Steps the agent finished without a person</b><br>Redirect and ad breaks</td><td>New</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Switched without a yes</b></td><td>New</td><td>Any one</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Downloads of the first new episode</b><br>Against the show's own average before the move</td><td>beehiiv has it</td><td>A clear drop</td></tr>
 </tbody></table></div>
+<p class="small">"Steps the agent finished without a person" is what v1 is for: it shows where the agent gets stuck and where people hold back their yes.</p>
 
-<h3>Expected lift</h3>
-<div class="lift">
-<div><b>Up to 510</b><span>more publishers a week</span></div>
-<div><b>Up to $13,700</b><span>a month</span></div>
-<div><b>Up to 80%</b><span>of migrators publish, against 46% today</span></div>
-</div>
-<p class="small">The ceiling, not a guess: 1,200 migrators a week finish onboarding and 690 publish within 90 days (case), so 510 don't. At $26.90 each. The trial run shows how much of it is real. Don't add it to experiment 2: they reach the same migrators.</p>
+<h3>Where the uplift can go</h3>
+<div class="amb"><b>Every migrator who starts the move finishes it and publishes.</b>
+<div class="lift" style="margin-top:12px">
+<div><b>46%</b><span>of migrators publish today (case)</span></div>
+<div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
+</div></div>
+<p class="small">No number for v1. It is a proof of concept: we learn first, then size it once we know the agent can do the move.</p>
 
 <h3>Experiment design</h3>
-<p class="sub">Not an A/B yet. The agent is costly to build, so a trial run with no build comes first.</p>
+<p class="sub">A proof of concept, not an A/B yet. A trial run with no build comes first.</p>
 <div class="gate">
 <div class="gate-tag">Go or no-go, before anything is built</div>
 <h3>First, a trial run with no build</h3>
 <ol class="l">
-<li>A beehiiv person plays the agent, with Claude, the beehiiv MCP and beehiiv's own importers.</li>
-<li>30 new migrators from Substack, invited at signup.</li>
-<li>If fewer than 18 publish within 14 days, <b>we stop here</b>. At today's 39%, 18 happens by luck about 2 times in 100, so only a big effect passes.</li>
+<li>A beehiiv person plays the agent with 30 podcast movers who have started an import. On a call, in the mover's own browser, they do the redirect and the ad breaks exactly as the agent would.</li>
+<li>We note every step where the person got stuck, and every step where the mover held back their yes.</li>
+<li>If no more of them publish a new episode within 14 days than today, <b>we stop here</b>.</li>
 </ol>
-<div class="gate-foot">About 6 weeks: 4 to fill, then 14 days to publish. It can save the whole build.</div>
+<div class="gate-foot">About 4 weeks: 2 to fill, then 14 days to publish. It can save the whole build.</div>
 </div>
-<p class="small">If it passes: build v1, then an A/B on new Substack migrators, read the same way as experiment 2.</p>
+<p class="small">If it passes: build the agent for these two steps, then an A/B on new podcast movers. Then add the next step of the move.</p>
 </div></section>
 
 <section class="band" id="bottom"><div class="wrap">
