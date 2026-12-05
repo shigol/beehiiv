@@ -1,4 +1,16 @@
-# Current published prototype · dynamic ads update
+# Current published prototype · Reset experience
+
+Published 5 December 2026 at 08:38 UTC. Release `20261205.3`, GitHub implementation `91fb8b4`, Sites source `20611fd2acbc546d1e9ea5912d459d44abfeaf17`, deployment `appgdep_6b13cd90c2448191984b7a12d684a4c3`. The same public URL and user-authorized anyone-with-link audience were preserved.
+
+The sticky prototype toolbar includes a prominent Reset experience CTA. It starts the default flow, clears saved demo progress, cancels pending callbacks and focuses the empty search. This uses the existing RESET transition rather than adding a second state-reset implementation.
+
+52 model tests pass; JavaScript syntax and diff checks pass. Chrome desktop and 320px local checks verified toolbar visibility, pending-redirect reset, keyboard activation, focus return, reload persistence and no horizontal overflow. Hosted Chrome verified the button, resetting a populated search, empty first-step persistence after reload, and an empty warning/error log. One fresh-tab navigation timed out; the existing hosted Chrome tab reloaded successfully and was used for the verified live interaction. No claim is made about the cause of that transient navigation delay.
+
+[Published reset screenshot](../qa/screenshots/dynamic-ads-20261205/hosted-reset-experience.png). The prototype remains browser-only; reset does not affect a real podcast account.
+
+---
+
+# Dynamic ads update · historical deployment
 
 Published 5 December 2026 at 08:09 UTC. Release `20261205.2`. The same owner-private Site and audience were preserved.
 
