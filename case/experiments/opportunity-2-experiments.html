@@ -58,7 +58,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .seq div{border-radius:12px;padding:14px 16px;background:var(--sheet);border:1px solid var(--line);position:relative}
 .seq div:not(:last-child)::after{content:"→";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:var(--mute);font-size:16px}
 .seq div.g{background:var(--okbg);border-color:transparent}.seq div.w{background:var(--waitbg);border-color:transparent}
-.seq i{counter-increment:q;font-style:normal;font-size:12px;font-weight:600;color:var(--mute);display:block;margin-bottom:6px}.seq i::before{content:"Step " counter(q)}
+.seq i{counter-increment:q;font-style:normal;font-size:12px;font-weight:600;color:var(--mute);display:block;margin-bottom:6px}.seq i::before{content:"Step " counter(q)}.seq.tl i::before{content:none}
 .seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:6px}.seq span{display:block;font-size:13.5px;color:var(--ink,#333);line-height:1.4}
 @media(max-width:900px){.seq{grid-template-columns:1fr;gap:10px}.seq div::after{display:none}}
 @media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -192,11 +192,14 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div><b>+2.4 points</b><span>MDE: the expected lift above</span></div>
 <div class="hl"><b>11 weeks</b><span>to the main read, with the 2-week start. One-sided</span></div>
 </div>
-<ul class="l" style="margin-top:12px">
-<li>5,160 per group, 10,320 in all: about 7 weeks of migrators.</li>
-<li>Then 14 days for the last ones to publish.</li>
-<li>Two-sided would need 6,550 per group: about 2 more weeks.</li>
-</ul>
+<div class="seq tl" style="margin-top:14px">
+<div><i>Weeks 1 to 2</i><b>Start at 10%</b><span>About 300 get the trial. Checks that imports, sends and spam are fine.</span></div>
+<div class="g"><i>Weeks 3 to 9</i><b>Half and half</b><span>Until each group has 5,160 migrators.</span></div>
+<div class="g"><i>Weeks 10 to 11</i><b>Main read</b><span>14 days for the last ones to publish. Publishing is read.</span></div>
+<div><i>About week 13</i><b>Money, early</b><span>Day 30 for the last ones. Stops a clear drop.</span></div>
+<div class="w"><i>About week 21</i><b>Money, final</b><span>Day 90 for the last ones. The final call.</span></div>
+</div>
+<p class="small">Two-sided would need 6,550 per group: about 2 more weeks.</p>
 <p class="small">80% power, 5% chance of a false win, planned with 39% today. We design for the smallest lift worth having: if the real lift is bigger, it shows sooner.</p>
 
 <h3>Scope</h3>
