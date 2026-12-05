@@ -4,358 +4,247 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: two experiment briefs Eugene presents to a panel and iterates on
-   IDEA the trial wall, drawn as a lock that moves from before the move to after the first post
-   PICTURE two journey strips (today, experiment 2) and a who-does-what grid for experiment 3
-   COLOUR white ground, ink, green for open, amber for waiting or paid; red only for High risk
-   TYPE Geist only; LAYOUT same bands, tables and option cards as the podcast import PRD */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111312);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5a605b,#a7aea8);--line:light-dark(#e2e5e2,#2d322e);--card:light-dark(#f4f6f4,#1a1e1b);--sheet:light-dark(#ffffff,#202522);--ok:light-dark(#0c6b40,#62d89c);--okbg:light-dark(#e2f3e9,#16301f);--wait:light-dark(#8a4c00,#ffbd60);--waitbg:light-dark(#fff0d8,#3a2a12);--bad:light-dark(#a3221b,#ff9a94);--badbg:light-dark(#fde2e1,#3d1b1a)}
+/* VOICE a short experiment brief Eugene presents; the case's list, nothing else
+   IDEA the reader cap is a lock; experiment 2 moves it from before the first post to after the trial
+   PICTURE a today-against-new strip for experiment 2, a who-does-each-step grid for experiment 3
+   COLOUR white, ink, green for open, amber for locked or waiting, red only for High risk
+   TYPE Geist; LAYOUT one column, same tables and labels as the podcast import PRD */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111312);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5a605b,#a7aea8);--line:light-dark(#e2e5e2,#2d322e);--card:light-dark(#f4f6f4,#1a1e1b);--sheet:light-dark(#fff,#202522);--ok:light-dark(#0c6b40,#62d89c);--okbg:light-dark(#e2f3e9,#16301f);--wait:light-dark(#8a4c00,#ffbd60);--waitbg:light-dark(#fff0d8,#3a2a12);--bad:light-dark(#a3221b,#ff9a94);--badbg:light-dark(#fde2e1,#3d1b1a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;margin:0}
 a{color:inherit}
 .band{padding:clamp(28px,4vw,52px) max(5vw,16px)}.band+.band{border-top:1px solid var(--line)}
-.wrap{max-width:1120px;margin:0 auto}
-h1{font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
-h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
-.wh{font-size:17px;margin:28px 0 12px}
-.sub{color:var(--mute);margin:0 0 20px;max-width:68ch}
-.lead{font-size:19px;color:var(--mute);max-width:64ch;margin:0}
-.small{font-size:13.5px;color:var(--mute);max-width:80ch}
-.src{font-size:12.5px;color:var(--mute);margin-left:3px;white-space:nowrap}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}.toc a:hover{background:var(--card)}
+.wrap{max-width:960px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:0 0 4px}
+h3{font-size:16px;margin:26px 0 8px}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin:0}
+.sub{color:var(--mute);margin:0 0 6px}
+.small{font-size:13.5px;color:var(--mute);margin:6px 0 0}
+.src{font-size:12.5px;color:var(--mute);margin-left:4px;white-space:nowrap}
+ul.l,ol.l{margin:0;padding-left:20px;max-width:70ch}.l li{margin-bottom:5px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:12px}
-.nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:22px}.num b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}.num span{color:var(--mute);font-size:14px}
-.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:20px;padding:2px 9px;vertical-align:3px;margin-left:6px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:20px;padding:2px 9px;vertical-align:5px;margin-left:6px}
 .t-mid{background:var(--waitbg);color:var(--wait)}.t-big{background:var(--ink);color:var(--bg)}.t-safe{background:var(--okbg);color:var(--ok)}
-/* journey strips */
-.jr{margin:14px 0 4px}.jr h4{margin:0 0 8px;font-size:14px;color:var(--mute);font-weight:600}
-.js{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.st{border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;background:var(--sheet)}
+.hyp{background:var(--card);border-radius:14px;padding:16px 20px;font-size:18px;margin-top:14px;max-width:760px}
+.hyp b{display:block;font-size:12.5px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.jr{margin-top:14px}.jr h4{margin:0 0 6px;font-size:13px;color:var(--mute);font-weight:600}
+.js{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.st{border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:14px;background:var(--sheet)}
 .st small{display:block;font-size:12px;color:var(--mute)}
 .st.lock{background:var(--waitbg);border-color:transparent;color:var(--wait);font-weight:600}
 .st.open{background:var(--okbg);border-color:transparent;color:var(--ok);font-weight:600}
-.ar{color:var(--mute);font-size:18px}
-/* case-template cards */
-.tpl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
-.tc{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.tc h3{font-size:13px;margin:0 0 6px;color:var(--mute);font-weight:600}
-.tc ul,.tc ol{margin:0;padding-left:18px;font-size:14.5px;line-height:1.5}.tc li{margin:0 0 5px}
-.tc p{margin:0;font-size:14.5px}
-.tc.hi{background:var(--card);border-color:transparent}
-.big{font-size:30px;font-weight:700;line-height:1.1}
-@media(max-width:760px){.tpl{grid-template-columns:minmax(0,1fr)}}
-/* challenge */
-.ch{background:var(--waitbg);border-radius:14px;padding:16px 20px;max-width:860px}
-.ch b{color:var(--wait)}.ch ol{margin:8px 0 0;padding-left:20px}.ch li{margin-bottom:8px}
-/* trust ladder */
-.lad{display:grid;gap:8px;margin-top:8px;max-width:900px}
-.rung{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--sheet)}
-.rung i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:var(--card)}
-.rung .u{color:var(--ok);font-weight:600}
-.rung.base{background:var(--card);border-style:dashed}
-@media(max-width:640px){.rung{grid-template-columns:34px minmax(0,1fr)}.rung .u{grid-column:2}}
-/* tables */
-.etw{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:12px;background:var(--sheet)}
-.et{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.45}
-.et th{text-align:left;font-size:12px;font-weight:600;color:var(--mute);padding:10px 12px;border-bottom:1px solid var(--line)}
-.et td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}.et tr:last-child td{border-bottom:0}
+.ar{color:var(--mute)}
+.lift{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:6px}
+.lift b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}.lift span{font-size:13px;color:var(--mute)}
+.tw{overflow-x:auto;margin-top:8px;border:1px solid var(--line);border-radius:12px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th{text-align:left;font-size:12px;font-weight:600;color:var(--mute);padding:9px 12px;border-bottom:1px solid var(--line)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
 .role{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;color:#1a1a1a}
-.rp{background:#a0c4fb}.rs{background:#c6dcff}.rg{background:#f8d3af}.rt{background:#dcdcdc}
-.lv{display:inline-block;font-size:11px;font-weight:600;border-radius:99px;padding:1px 8px;white-space:nowrap}
-.lv-high{background:var(--badbg);color:var(--bad)}.lv-medium{background:var(--waitbg);color:var(--wait)}.lv-low{background:var(--okbg);color:var(--ok)}
-.c{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px;white-space:nowrap}
-.c-y{background:var(--okbg);color:var(--ok)}.c-p{background:var(--waitbg);color:var(--wait)}.c-n{background:var(--badbg);color:var(--bad)}.c-h{background:var(--card);color:var(--ink)}
-@media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding:10px 12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 7.5em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.5em;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
-/* design */
-.verdict{border-radius:14px;padding:18px 20px;max-width:760px}.verdict b{font-size:19px}
-.v-ok{background:var(--okbg)}.v-ok b{color:var(--ok)}.v-wait{background:var(--waitbg)}.v-wait b{color:var(--wait)}
-.verdict ul{margin:8px 0 0;padding-left:20px;font-size:15px}
-.inputs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:14px 0}
-.inputs div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.inputs b{display:block;font-size:20px}.inputs span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block}
-@media(max-width:820px){.inputs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:760px}
-@media(max-width:640px){.opts{grid-template-columns:minmax(0,1fr)}}
-.xopt{background:var(--card);border-radius:14px;padding:16px}.xopt.best{outline:2px solid var(--ok)}
-.ot{font-weight:600;font-size:15px}.ow{font-size:40px;font-weight:700;line-height:1.1;margin:8px 0 4px}.ow small{font-size:14px;font-weight:500;color:var(--mute)}
-.om{font-size:13px;color:var(--mute);margin:2px 0 8px}.oc{font-size:13.5px;border-top:1px solid var(--line);padding-top:8px}
-.setup{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 16px;max-width:800px;margin:0;font-size:15px}.setup dt{font-weight:600}.setup dd{margin:0}
-@media(max-width:600px){.setup{grid-template-columns:minmax(0,1fr)}.setup dd{margin-bottom:6px}}
-.qg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
-@media(max-width:760px){.qg{grid-template-columns:minmax(0,1fr)}}
-.qg ol{margin:0;padding-left:20px;font-size:14.5px}.qg li{margin-bottom:6px}
-/* timeline */
-.tl{display:grid;gap:10px;margin-top:12px;max-width:980px}
-.tlr{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
-.tlb{position:relative;height:30px;background:var(--card);border-radius:8px}
-.tlb span{position:absolute;top:0;bottom:0;border-radius:8px;font-size:12px;font-weight:600;display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden}
-.k1{background:var(--okbg);color:var(--ok)}.k2{background:var(--waitbg);color:var(--wait)}.k3{background:var(--ink);color:var(--bg)}.k0{background:transparent;border:1.5px dashed var(--mute);color:var(--mute)}
-.ax{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-left:212px;max-width:768px}
-@media(max-width:640px){.tlr{grid-template-columns:minmax(0,1fr)}.ax{margin-left:0}}
-.bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:860px}.bl p{margin:0 0 8px}
+.rp{background:#a0c4fb}.rs{background:#c6dcff}.rg{background:#f8d3af}
+.lv,.c{display:inline-block;font-size:11.5px;font-weight:600;border-radius:99px;padding:2px 8px;white-space:nowrap}
+.lv-high,.c-n{background:var(--badbg);color:var(--bad)}.lv-medium,.c-p{background:var(--waitbg);color:var(--wait)}.c-y{background:var(--okbg);color:var(--ok)}.c-h{background:var(--card);color:var(--ink)}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:8px 12px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 0 3px 7em}.stack td::before{content:attr(data-l);float:left;width:6.5em;margin-left:-7em;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+.dz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
+.dz div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.dz b{display:block;font-size:20px}.dz span{font-size:12.5px;color:var(--mute);display:block;line-height:1.35}
+.dz .hl{outline:2px solid var(--ok);border-color:transparent}
+@media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
 <h1>Opportunity 2: let migrators move before they pay</h1>
-<p class="lead">Two experiments for hypothesis 2: "Asked to pay before they see the move work, migrators stop." The medium bet opens the trial walls to movers who prove who they are. The big swing has beehiiv do the move for them. High level only: no screens, but everything the case asks for.</p>
-<div class="nums">
-<div class="num"><b>360</b><span>migrators a week start a post and never publish (case)</span></div>
-<div class="num"><b>4,800</b><span>median migrator list, against a 2,500 trial cap (case)</span></div>
-<div class="num"><b>36 · $970</b><span>more publishers, a month from each week's signups. Eugene's assumption: 10% of 360</span></div>
-<div class="num"><b>+2.4</b><span>points, 46% to about 48.4% of migrators</span></div>
-</div>
-<nav class="toc"><a href="#why">Why</a><a href="#challenge">Our challenge</a><a href="#e2">Experiment 2: move first, pay by day 14</a><a href="#e3">Experiment 3: beehiiv moves you</a><a href="#order">Prioritisation</a><a href="#bottom">Bottom line</a></nav>
-</div></section>
-
-<section class="band" id="why"><div class="wrap">
-<h2>Why: the wall sits before the move, and payment comes after the post</h2>
-<p class="sub">Checked on 5 December 2026 against the pricing page, two help articles and the case.</p>
-<div class="jr"><h4>Today, for a migrator with 4,800 readers</h4><div class="js">
-<div class="st">Sign up<small>"Try for free" under Pro</small></div><span class="ar">→</span>
-<div class="st lock">Import is held<small>whole, over 2,500</small></div><span class="ar">→</span>
-<div class="st lock">Pay<small>before anything worked</small></div><span class="ar">→</span>
-<div class="st">Publish</div></div></div>
-<div class="jr"><h4>Experiment 2</h4><div class="js">
-<div class="st">Sign up</div><span class="ar">→</span>
-<div class="st open">Prove it's yours<small>once</small></div><span class="ar">→</span>
-<div class="st open">Import everything</div><span class="ar">→</span>
-<div class="st open">Publish</div><span class="ar">→</span>
-<div class="st lock">Pay by day 14<small>after it worked</small></div></div></div>
-
-<div class="tpl" style="margin-top:22px">
-<div class="tc"><h3>The promise gap</h3><ul>
-<li>The pricing page shows "Try for free" and "No credit card required" under Pro, whose limit is 250,000 readers. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/pricing-20261205/README.md">Pricing, 5 Dec</a></li>
-<li>The help article calls it a "14-day free trial of the Pro plan". It then says the account "is on the Free plan". So the cap is 2,500. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article, 19 Oct</a></li>
-<li>An import over 2,500 is held whole. None of the list gets in. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/subscriber-limit-on-trial.md">Our check</a></li></ul>
-<p class="small" style="margin-top:6px">Why it matters: a migrator expects Pro's limits and meets Free's, at the last import step.</p></div>
-<div class="tc"><h3>Four walls, all on the move</h3><ul>
-<li>Over 2,500 readers.</li><li>Paid subscriptions.</li><li>Custom domain.</li><li>Site redirects.</li></ul>
-<p class="small" style="margin-top:6px">All four stay locked until payment. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a> A beginner's first send goes to 12 people, so the walls rarely touch them. (case)</p></div>
-<div class="tc"><h3>A safety net already exists</h3><ul>
-<li>"Automated checks may pause sending immediately while your workspace is reviewed." Triggers include spam complaints, bounces and suspicious links.</li>
-<li>Blocked people can't come back: a new account from them "will be shut down".</li></ul>
-<p class="small" style="margin-top:6px"><a class="src" style="margin:0" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/43764493955991">Account reviews article, 12 Oct 2026</a>. Why it matters: the trial wall is not beehiiv's only spam defence. So opening it to proven movers is a smaller risk than it looks.</p></div>
-<div class="tc"><h3>Payment follows the post</h3><ul>
-<li>Median time from first post to paid: 19 days. (case)</li>
-<li>Caution: at least about 145 migrators a week send to lists over 2,500 without paying. So the wall may bind fewer people than we think. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></li></ul>
-<p class="small" style="margin-top:6px">Why it matters: most people already pay after they publish. The wall asks migrators for the opposite order.</p></div>
-</div>
-</div></section>
-
-<section class="band" id="challenge"><div class="wrap">
-<h2>Our challenge to the two picks</h2>
-<div class="ch"><ol>
-<li><b>"Start them on Pro" is already the label.</b> The trial is sold and documented as a Pro trial. What's missing is four specific walls. So the experiment is which walls open, and for whom. Not the plan name.</li>
-<li><b>Experiment 3 fixes hypothesis 1 more than hypothesis 2.</b> "We do the move for you" removes the hard part of the move. That is hypothesis 1. But it only works with the walls open: an agent can't import 4,800 readers on today's trial. So it builds on experiment 2. We suggest labelling it "Opportunities 1 and 2" on the board.</li>
-<li><b>Run one query before building experiment 2.</b> Count migrators whose import was held and who never paid or published. If that is near zero, the 10% is too high and experiment 2 should shrink.</li>
-</ol></div>
+<p class="lead">Hypothesis 2 on the board: "Asked to pay before they see the move work, migrators stop." Two experiments, in the case's order: hypothesis, insight, what we change, lift, metrics. Then design, scope, risks and open questions.</p>
+<nav class="toc"><a href="#e2">Experiment 2: open the reader cap</a><a href="#e3">Experiment 3: beehiiv moves you</a><a href="#order">Which first</a></nav>
 </div></section>
 
 <section class="band" id="e2"><div class="wrap">
-<h2>Experiment 2: move first, pay by day 14 <span class="tag t-mid">Medium bet</span></h2>
-<p class="sub">Eugene's idea: let migrators onboard without paying, and keep spammers out.</p>
-<div class="tpl">
-<div class="tc hi"><h3>Hypothesis</h3><p>If migrators who prove they own their newsletter can move everything during the trial, and pay by day 14, more of them publish within 14 days.</p></div>
-<div class="tc hi"><h3>Expected lift</h3><div class="big">+2.4 points</div><p>36 more publishers a week, about $970 a month from each week's signups. Eugene's assumption: 10% of the 360 stop at the walls. One publisher is worth $26.90 a month. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/value-per-publisher.md">Value per publisher</a></p></div>
-<div class="tc"><h3>Insight</h3><ul><li>The walls sit before the first post. Payment usually comes 19 days after it. (case)</li><li>Migrators are the easiest new users to trust. They can prove ownership and often have Stripe already.</li></ul></div>
-<div class="tc"><h3>What we change</h3><ol><li>Movers earn each unlock with a trust signal they give during the move anyway. See the ladder below.</li><li>The first send goes out in two waves.</li><li>The pay moment moves to day 14, the end of the trial.</li></ol></div>
-</div>
+<h2>Experiment 2: open the reader cap to proven movers <span class="tag t-mid">Medium bet</span></h2>
 
-<h3 class="wh">The trust ladder: each signal opens one wall</h3>
-<div class="lad">
-<div class="rung"><i>1</i><div><b>Says "migrating" and gives the old address</b><br><span class="small">Weak. Anyone can paste a link.</span></div><div class="u">Nothing yet. Shows the ladder</div></div>
-<div class="rung"><i>2</i><div><b>Proves ownership</b><br><span class="small">A DNS record on their domain, or a code on the old About page.</span></div><div class="u">The full import, the custom domain and redirects</div></div>
-<div class="rung"><i>3</i><div><b>Connects Stripe</b><br><span class="small">Stripe has already checked their identity.</span></div><div class="u">Paid subscriptions</div></div>
-<div class="rung"><i>4</i><div><b>First wave is clean</b><br><span class="small">The first 2,500 get the first post. Spam reports stay under Google's 0.1% target. <a class="src" href="https://support.google.com/mail/answer/81126">Google</a></span></div><div class="u">The rest of the list, within 24 hours</div></div>
-<div class="rung base"><i>✓</i><div><b>Backstop: beehiiv's existing reviews</b><br><span class="small">Automated checks pause sending on bad signals.</span></div><div class="u">Unchanged</div></div>
-</div>
+<div class="jr"><h4>Today, a migrator with 4,800 readers</h4><div class="js">
+<div class="st">Sign up</div><span class="ar">→</span>
+<div class="st lock">Import held<small>all 4,800, until they pay</small></div><span class="ar">→</span>
+<div class="st lock">Pay</div><span class="ar">→</span>
+<div class="st">First post</div></div></div>
+<div class="jr"><h4>Experiment 2</h4><div class="js">
+<div class="st">Sign up</div><span class="ar">→</span>
+<div class="st open">Prove it's yours</div><span class="ar">→</span>
+<div class="st open">Import all 4,800</div><span class="ar">→</span>
+<div class="st open">First post</div><span class="ar">→</span>
+<div class="st lock">Pay<small>to keep sending to all after day 14</small></div></div></div>
 
-<h3 class="wh">Metrics</h3>
-<p class="small">From the board frame "A point of view on the metric", plus two for this experiment. Every rate is per migrator in the experiment, counted from signup. "Below control" means below today's trial group.</p>
-<div class="etw"><table class="et stack"><thead><tr><th>Role</th><th>Metric</th><th>How we measure</th><th>Today</th><th>Goal</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>Share of migrators who publish a non-test post within 14 days. Imported posts don't count</td><td>About 39%. Our estimate: 46% in 90 days × 85% of first posts in 14 days (case)</td><td>Up. MDE +2.4 points</td><td>Below control at the read</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Full list in</b></td><td>Share whose whole import lands within 7 days</td><td>beehiiv has it</td><td>Up</td><td>Never. It shows if the ladder works</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>Median days from signup to first post</td><td>3 days (case)</td><td>No slower</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>Share of first-time publishers who post again</td><td>beehiiv has it</td><td>Up, or no drop</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b></td><td>Spam report rate on first sends</td><td>beehiiv tracks it. Google's limit: never 0.3%</td><td>Under 0.1%</td><td>Over 0.1% for a week, or 0.3% on any day</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Accounts paused</b></td><td>Share of accounts paused for review</td><td>beehiiv has it</td><td>No rise</td><td>Twice the control rate. Our proposal</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Share still paying</b></td><td>Share with an active paid plan at day 90</td><td>Case counts any payment: 16.7%</td><td>No drop</td><td>Below control at day 90</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup</b></td><td>Monthly plan value per migrator, plans active at day 90</td><td>About $19.70: 250 payers × $118 ÷ 1,500 (case)</td><td>No drop</td><td>Below control at day 90</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Onboarding completion</b></td><td>Share who finish onboarding</td><td>80% (case)</td><td>No drop</td><td>Below control, week 2</td></tr>
-<tr><td><span class="role rt">Trust check</span></td><td><b>Even split</b></td><td>Each group gets half of the migrators, checked daily</td><td></td><td>50/50</td><td>Off by more than chance. Stop and fix</td></tr>
+<div class="hyp"><b>Hypothesis</b>If migrators can import their whole list during the trial, and pay only to keep sending to it after day 14, more of them publish within 14 days.</div>
+
+<h3>Insight</h3>
+<ul class="l">
+<li>The trial is the Free plan, so it caps readers at 2,500. An import over the cap is held whole. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/subscriber-limit-on-trial.md">Our check</a></li>
+<li>The median migrator sends their first post to 4,800 readers. A beginner sends to 12. So the cap hits migrators, not beginners. (case)</li>
+<li>The trial has four walls. Only the cap stops a first post. A post goes out fine without a custom domain, redirects or paid subscriptions.</li>
+<li>Those who pay do it a median 19 days after their first post. The cap asks migrators to pay before it. (case)</li>
+</ul>
+
+<h3>What we change</h3>
+<ol class="l">
+<li>A migrator whose import goes over 2,500 proves they own the old newsletter: a code on its public page, or a DNS record.</li>
+<li>The whole import then lands, with no payment.</li>
+<li>The first post goes to 2,500 readers first. The Free plan already allows that many.</li>
+<li>The rest get it 24 hours later, if spam reports stay under 0.1%. <a class="src" href="https://support.google.com/mail/answer/81126">Google's limit</a></li>
+<li>From day 15, sending to more than 2,500 needs a paid plan.</li>
+</ol>
+<p class="small">The other three walls stay as they are. beehiiv's automated reviews still pause sending on spam signals. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/43764493955991">Account reviews</a></p>
+
+<h3>Expected lift</h3>
+<div class="lift">
+<div><b>36</b><span>more publishers a week</span></div>
+<div><b>$970</b><span>a month from each week's signups</span></div>
+<div><b>+2.4 points</b><span>46% to 48.4% of migrators</span></div>
+</div>
+<p class="small">Eugene's assumption: 10% of the 360 migrators who start a post and never publish are stopped by the cap. Each publisher is worth $26.90 a month. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/value-per-publisher.md">Value per publisher</a></p>
+
+<h3>Metrics</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days.</b> Share in the experiment who publish a non-test post</td><td>beehiiv has it. We plan with 39%: 46% of migrators publish in 90 days, and 85% of first posts come in 14 days (case)</td><td>Below control at the read</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post.</b> Median, from signup</td><td>3 days for migrators (case)</td><td>Never</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b> on first posts</td><td>beehiiv has it</td><td>Over 0.1% for a week, or 0.3% on any day</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Accounts paused</b> for review</td><td>beehiiv has it</td><td>Twice the control rate. Our proposal</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying at day 90</b></td><td>16.7% of migrators paid within 90 days (case)</td><td>Below control at day 90</td></tr>
+</tbody></table></div>
+<p class="small">From the board frame "A point of view on the metric". Revenue per signup and 6-month retention are read later, as on the board.</p>
+
+<h3>Experiment design</h3>
+<p class="sub">An A/B experiment. It changes a spam rule and when people pay, so we need a control group.</p>
+<div class="dz">
+<div><b>Who</b><span>New migrators whose import goes over 2,500</span></div>
+<div><b>750 a week</b><span>Our assumption: half of the 1,500 migrators (case) bring more than 2,500</span></div>
+<div><b>+4.8 points</b><span>MDE in this group: all 36 come from it, out of 750</span></div>
+<div class="hl"><b>7 weeks</b><span>to the main read. One-sided</span></div>
+</div>
+<ul class="l" style="margin-top:12px">
+<li>1,300 per group, 2,600 in all: about 4 weeks of held imports.</li>
+<li>The first week runs on 10% of them, to watch spam: one more week.</li>
+<li>Then 14 days for the last ones to publish.</li>
+<li>Two-sided would need 1,650 per group: about one more week.</li>
+</ul>
+<p class="small">80% power, 5% chance of a false win, planned with 39% today. The day-90 guardrail reads later.</p>
+
+<h3>Scope</h3>
+<div class="tw"><table class="stack"><thead><tr><th>In v1</th><th>Cut if too costly</th><th>Later</th></tr></thead><tbody>
+<tr><td>Ownership by DNS record</td><td>The code on the old page</td><td>Paid subscriptions, domain and redirects on the trial</td></tr>
+<tr><td>The import over the cap lands</td><td>The automatic second wave. beehiiv's team releases it instead</td><td>A card on file instead of the proof</td></tr>
+<tr><td>Two-wave first post, and the day-15 rule</td><td></td><td></td></tr>
 </tbody></table></div>
 
-<h3 class="wh">Experiment design</h3>
-<div class="verdict v-ok"><b>Run it as an A/B experiment.</b><ul>
-<li>It changes a safety rule and the moment of payment. Both could hurt, so we need a control group.</li>
-<li>1,500 migrators a week is enough traffic. (case)</li>
-<li>Unlike the podcast flow, this takes something away from beehiiv: early payment.</li></ul></div>
-<div class="inputs">
-<div><b>39%</b><span>today, our estimate</span></div>
-<div><b>+2.4 points</b><span>MDE, to about 41.4%. Eugene's assumption</span></div>
-<div><b>2 groups</b><span>the ladder, and today's trial</span></div>
-<div><b>214 a day</b><span>migrators entering. 1,500 a week (case)</span></div>
-<div><b>+14 days</b><span>for the last ones to publish</span></div>
-</div>
-<div class="opts">
-<div class="xopt best"><div class="ot">One-sided, classic. Our pick</div><div class="ow">10<small> weeks to the main read</small></div><div class="om">5,160 per group. 1 safety week + 7 weeks + 2</div><div class="oc">Asks "better?". The guardrails watch for harm. Money guardrails read at day 90.</div></div>
-<div class="xopt"><div class="ot">Two-sided, classic</div><div class="ow">12<small> weeks</small></div><div class="om">6,550 per group</div><div class="oc">Also says "worse". Two weeks slower.</div></div>
-</div>
-<p class="small">80% power, 5% chance of a false win. The safety week runs the ladder for 10% of migrators and watches spam daily before the 50/50 split.</p>
-<dl class="setup" style="margin-top:14px">
-<dt>Who</dt><dd>New accounts that pick "Migrating newsletter from another platform" in onboarding. Accounts that beehiiv's trust checks already flag are left out.</dd>
-<dt>Split</dt><dd>By account, at signup. Half get the ladder, half get today's trial.</dd>
-<dt>Ship</dt><dd>Primary up, and no guardrail below control.</dd>
-<dt>Stop</dt><dd>At once if any "Kill if" limit is hit.</dd>
-</dl>
-
-<h3 class="wh">Scoping considerations</h3>
-<div class="etw"><table class="et stack"><thead><tr><th>Drop first if the estimate is too high</th><th>Falls back to</th><th>What we lose</th></tr></thead><tbody>
-<tr><td><b>1. Paid subscriptions on the trial</b></td><td>Today: they unlock on payment</td><td>Paid newsletters still pay first. It also removes the riskiest open question, readers billed by a lapsed account</td></tr>
-<tr><td><b>2. Code on the old About page</b></td><td>DNS record only</td><td>Movers without their own domain</td></tr>
-<tr><td><b>3. Automatic second wave</b></td><td>beehiiv's team releases it after a look</td><td>Speed, at about 36 extra a week</td></tr>
-</tbody></table></div>
-<div class="etw"><table class="et stack"><thead><tr><th>Post-MVP</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Card on file</b></td><td>A third group: walls open with a card, charged at day 14. Tells us if the price is the wall, or its timing</td></tr>
-<tr><td><b>Pay after the first post</b></td><td>The pay moment moves from day 14 to the second send</td></tr>
-<tr><td><b>Sign in with the old platform</b></td><td>Ownership proved in one click where the old platform allows it</td></tr>
+<h3>Risks</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td>A spammer imports a bought list</td><td>Ownership proof. The second wave waits on spam reports. Automated reviews stay on</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Fewer migrators pay</td><td>The day-90 guardrail</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>The cap stops fewer people than we think. At least about 145 migrators a week already send to more than 2,500 without paying <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></td><td>Before building, count held imports that never paid or published</td></tr>
 </tbody></table></div>
 
-<h3 class="wh">Risks</h3>
-<div class="etw"><table class="et stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>A spammer fakes a move</b></td><td>A bought list, presented as an old newsletter</td><td>Ownership proof, two waves, and the existing reviews</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Readers billed by a lapsed account</b></td><td>A mover takes payments, then doesn't pay beehiiv on day 14</td><td>Open question. Drop paid subscriptions first if unclear</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Payment comes later</b></td><td>Some who paid on day 1 now pay on day 14, or never</td><td>Day-90 money guardrails</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The wall binds few people</b></td><td>At least about 145 migrators a week send big lists without paying</td><td>The query before we build</td></tr>
-<tr><td><span class="lv lv-low">Low</span></td><td><b>Proof adds a step</b></td><td>A new task in the move</td><td>Asked only when a mover hits a wall</td></tr>
-</tbody></table></div>
-
-<h3 class="wh">Open questions for engineering</h3>
-<div class="tc"><ol>
-<li>On day 14, without payment, what happens to a 4,800-reader list? Our proposal: the list stays, and sending caps at 2,500 until they pay.</li>
-<li>Can a held import be released per account, behind a flag?</li>
-<li>Can the second wave reuse the signals behind today's automated reviews?</li>
-<li>Can domain ownership reuse the DNS check beehiiv already runs for custom domains?</li>
-</ol></div>
+<h3>Open questions for engineering</h3>
+<ol class="l">
+<li>Today the cap only works at import. What stops a Free account with 4,800 readers from sending after day 14?</li>
+<li>Can one held import be released for one account, behind a flag?</li>
+<li>Can the ownership proof reuse the DNS check beehiiv already runs for custom domains?</li>
+</ol>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
-<h2>Experiment 3: beehiiv moves you over <span class="tag t-big">Big swing</span></h2>
-<p class="sub">Eugene's idea: we do the whole move for the migrator, through the MCP connection (using beehiiv through an AI assistant) or an agent. The creator only approves.</p>
-<div class="tpl">
-<div class="tc hi"><h3>Hypothesis</h3><p>If beehiiv does the move for migrators, and they only approve the one-way steps, more of them publish within 14 days.</p></div>
-<div class="tc hi"><h3>Expected lift</h3><div class="big">+4.8 points</div><p>72 more publishers a week, about $1,940 a month. Our assumption, for Eugene to set: 20% of the 360. Don't add it to experiment 2 or the podcast flow. They reach the same people.</p></div>
-<div class="tc"><h3>Insight</h3><ul>
-<li>MCP users are 3 times more likely to publish. (case) Partly self-selection: keen users try the MCP.</li>
-<li>The hard part is a few scary steps: a Stripe copy of about 30 steps, DNS, the podcast redirect. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Core hypothesis</a></li>
-<li>Every good migration story we found had a person helping. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li></ul></div>
-<div class="tc"><h3>What we change</h3><ol><li>An agent runs the move from start to finish.</li><li>It checks each step before the next: readers counted, episodes counted, billing state.</li><li>The creator presses the one-way buttons: the first send and closing the old account.</li></ol></div>
+<h2>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h2>
+
+<div class="hyp"><b>Hypothesis</b>If beehiiv does the move and the migrator only presses send, more migrators publish within 14 days.</div>
+
+<h3>Insight</h3>
+<ul class="l">
+<li>Users who finish onboarding with the beehiiv MCP (beehiiv through an AI assistant) are 3 times more likely to publish. (case) Part of that is keen people choosing the MCP.</li>
+<li>Every good migration story we found had a person helping. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
+<li>Today's MCP cannot import readers. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
+</ul>
+
+<h3>What we change, v1</h3>
+<p class="sub">Moves from Substack, free newsletters only. Paid readers, podcasts and domains come later.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Step</th><th>Today's MCP</th><th>v1 agent</th><th>Migrator</th></tr></thead><tbody>
+<tr><td><b>Look and template</b></td><td><span class="c c-y">Yes, by hand</span></td><td>Copies it from the old site</td><td>Approves</td></tr>
+<tr><td><b>Old posts</b></td><td><span class="c c-p">One by one</span></td><td>Runs the posts importer</td><td></td></tr>
+<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export</td></tr>
+<tr><td><b>First post</b></td><td><span class="c c-y">Yes, on the trial</span></td><td>Drafts it</td><td><span class="c c-h">Presses send</span></td></tr>
+</tbody></table></div>
+<p class="small">Lists over 2,500 need experiment 2's open cap.</p>
+
+<h3>Expected lift</h3>
+<div class="lift">
+<div><b>54</b><span>more publishers a week</span></div>
+<div><b>$1,450</b><span>a month from each week's signups</span></div>
+<div><b>+3.6 points</b><span>of migrators</span></div>
 </div>
+<p class="small">Our placeholder, for Eugene to set: 15% of the 360. Don't add it to experiment 2. They reach the same people.</p>
 
-<h3 class="wh">Who can do each step today</h3>
-<p class="small">The MCP column is our live check of 2 December 2026. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">MCP check</a></p>
-<div class="etw"><table class="et stack"><thead><tr><th>Step</th><th>beehiiv MCP today</th><th>Needs</th><th>Creator</th></tr></thead><tbody>
-<tr><td><b>Look and template</b></td><td><span class="c c-y">Yes, by hand</span></td><td>Nothing new</td><td><span class="c c-h">Approve</span></td></tr>
-<tr><td><b>Old posts</b></td><td><span class="c c-p">Drafts one by one</span></td><td>The posts importer as a tool</td><td></td></tr>
-<tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>The reader importer as a tool, and experiment 2's walls</td><td></td></tr>
-<tr><td><b>Paying readers</b></td><td><span class="c c-n">No tool</span></td><td>A Stripe copy without the manual key</td><td><span class="c c-h">Stripe codes</span></td></tr>
-<tr><td><b>Podcast</b></td><td><span class="c c-p">No feed import</span></td><td>The feed importer as a tool</td><td><span class="c c-h">Redirect at old host</span></td></tr>
-<tr><td><b>Web address</b></td><td><span class="c c-p">Redirects only</span></td><td>beehiiv's DNS sign-in flow as a tool</td><td><span class="c c-h">Registrar login</span></td></tr>
-<tr><td><b>First post</b></td><td><span class="c c-y">Yes on the trial</span></td><td>Nothing new</td><td><span class="c c-h">Presses send</span></td></tr>
+<h3>Metrics</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>We plan with 39%, as in experiment 2</td><td>Fewer than 18 of 30 in the trial run</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Migrator's minutes</b> spent on the move</td><td>New</td><td>Never</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Steps the agent finished</b> without help</td><td>New</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Sent without a press.</b> Any email the migrator didn't send</td><td>New</td><td>Any one</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b></td><td>beehiiv has it</td><td>As in experiment 2</td></tr>
 </tbody></table></div>
 
-<h3 class="wh">Experiment design</h3>
-<div class="verdict v-wait"><b>Not an A/B experiment yet. A concierge proof of concept first.</b><ul>
-<li>There is nothing to test until the importers are tools. That is a large build.</li>
-<li>A person can play the agent now, with Claude and the beehiiv MCP. That tells us if a done-for-you move lifts publishing, before anyone builds.</li></ul></div>
-<dl class="setup" style="margin-top:14px">
-<dt>Who</dt><dd>New migrators with more than 2,500 readers. We offer it to a random half of those eligible, until 30 accept. The other half is the comparison.</dd>
-<dt>How</dt><dd>One beehiiv migration specialist runs each move with Claude and the beehiiv MCP. The four walls are opened by hand for these 30 accounts.</dd>
-<dt>Measure</dt><dd>Publish within 14 days. The creator's hands-on minutes. Each step the agent could not do, and why.</dd>
-<dt>Success</dt><dd>At least 18 of 30 publish within 14 days. That is 60%, against about 39% expected. Chance of that by luck: about 2 in 100.</dd>
-<dt>Kill</dt><dd>One mistake on a one-way step: readers charged twice, readers lost, episodes lost.</dd>
-<dt>Time</dt><dd>About 4 weeks to fill, plus 14 days.</dd>
-</dl>
-<p class="small">Later, once built: an A/B experiment on all migrators, with experiment 2's metrics. A +4.8 point MDE needs about 1,300 to 1,650 per group, so about 2 weeks of signups plus 14 days.</p>
+<h3>Experiment design</h3>
+<p class="sub">Not an A/B yet. First a trial run with no build.</p>
+<ol class="l">
+<li>A beehiiv person plays the agent, using Claude with the beehiiv MCP and beehiiv's own importers.</li>
+<li>30 new migrators from Substack, invited at signup.</li>
+<li>Pass: 18 or more publish within 14 days. At 39%, that happens by luck about 2 times in 100.</li>
+<li>About 4 weeks to fill, plus 14 days.</li>
+<li>If it passes, build the agent, then run an A/B with experiment 2's metrics.</li>
+</ol>
 
-<h3 class="wh">Engineering proof of concept</h3>
-<div class="tc"><ol>
-<li>Expose three importers as MCP tools, behind a flag: posts from a URL, readers from a CSV, a podcast feed.</li>
-<li>Run a full move on 5 staff test publications, from Substack.</li>
-<li>Record each step: done, done with help, or failed.</li></ol></div>
+<h3>Engineering proof of concept</h3>
+<ol class="l">
+<li>Make the posts importer and the reader importer callable from the MCP, behind a flag.</li>
+<li>Move 5 staff test newsletters from Substack with them.</li>
+<li>Log each step: done, done with help, or failed.</li>
+</ol>
 
-<h3 class="wh">Open questions for engineering, before we start</h3>
-<div class="qg">
-<div class="tc"><h3>The importers</h3><ol>
-<li>Can today's importers be called by an agent? Which are slow jobs, and how does the agent get progress?</li>
-<li>Can the Stripe copy run through Stripe's sign-in, instead of a restricted key pasted by hand?</li>
-<li>Can the DNS sign-in flow beehiiv already uses for domains run from an agent?</li></ol></div>
-<div class="tc"><h3>Where the agent runs</h3><ol>
-<li>Inside beehiiv, or in the creator's own assistant through the MCP?</li>
-<li>Who pays for the AI usage in each case?</li>
-<li>Substack's terms ban sharing a login. So the Substack side must run in the creator's own browser. How do we hand over between the two? <a class="src" href="https://substack.com/tos">Substack terms</a></li></ol></div>
-<div class="tc"><h3>Safety</h3><ol>
-<li>How do we force a human press on one-way steps, on the server, whatever the agent does?</li>
-<li>What can be undone per step? Delete an import, yes. A charge, no.</li>
-<li>What does the agent check between steps, and what stops it?</li>
-<li>Do agent-made moves pass experiment 2's ladder? An agent must not become a fast path for spammers.</li></ol></div>
-<div class="tc"><h3>Measurement</h3><ol>
-<li>How do we tag a move made by the agent, and by which assistant?</li>
-<li>Can we log each step's result for the funnel?</li>
-<li>Readers who pay through Substack's iPhone app can only cancel themselves. How do we count them?</li></ol></div>
-</div>
+<h3>Open questions for engineering, before we start</h3>
+<ol class="l">
+<li>Imports are slow jobs. How does the agent see progress and errors?</li>
+<li>Does the agent run inside beehiiv, or in the migrator's own assistant? Who pays for the AI use?</li>
+<li>Substack's terms ban sharing a login, so beehiiv can't log in to Substack. Is the migrator's own export upload enough for v1? <a class="src" href="https://substack.com/tos">Substack terms</a></li>
+<li>How does the server make sure only the migrator can send, whatever the agent does?</li>
+<li>Can an import be undone if the agent picks the wrong file?</li>
+<li>How do we stop agent-run imports from becoming a fast path for spammers?</li>
+<li>How do we tag moves made by the agent, so they show in the funnel?</li>
+</ol>
 
-<h3 class="wh">Metrics</h3>
-<div class="etw"><table class="et stack"><thead><tr><th>Role</th><th>Metric</th><th>How we measure</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>As in experiment 2</td><td>About 39%. Our estimate</td><td>Under 18 of 30 in the concierge run</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Creator's minutes</b></td><td>Hands-on time per move</td><td>Hours. Our estimate</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Steps done alone</b></td><td>Share of steps the agent finished without help</td><td>New</td><td>Never. It sets the build order</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>One-way mistakes</b></td><td>Double charges, lost readers, lost episodes</td><td>New</td><td>Any one</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports</b></td><td>As in experiment 2</td><td>beehiiv tracks it</td><td>As in experiment 2</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Share still paying</b></td><td>Active paid plan at day 90</td><td>Case: 16.7% paid</td><td>Below comparison at day 90</td></tr>
-</tbody></table></div>
-
-<h3 class="wh">Scoping considerations</h3>
-<div class="etw"><table class="et stack"><thead><tr><th>Drop first if the estimate is too high</th><th>Falls back to</th></tr></thead><tbody>
-<tr><td><b>1. Paying readers</b></td><td>The creator follows today's Stripe guide, with the agent checking</td></tr>
-<tr><td><b>2. Podcast</b></td><td>Experiment 1's new podcast import flow</td></tr>
-<tr><td><b>3. Platforms other than Substack</b></td><td>Today's importers, by hand</td></tr>
-</tbody></table></div>
-
-<h3 class="wh">Risks</h3>
-<div class="etw"><table class="et stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>A mistake repeated across many moves</b></td><td>The agent prepares and checks. The creator presses</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Substack blocks it</b></td><td>Run on the creator's own session. beehiiv never holds the Substack password</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Keen movers say yes</b></td><td>Random offer, compared with everyone offered</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Specialist time per move</b></td><td>Measured in the concierge run</td></tr>
-<tr><td><span class="lv lv-low">Low</span></td><td><b>iPhone-app payers stay behind</b></td><td>Email them a discount link, as beehiiv's guide does</td></tr>
+<h3>Risks</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td>An agent mistake repeated across many moves</td><td>Checks between steps. Only the migrator sends</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Keen people say yes, so the trial run looks better than reality</td><td>The A/B after the build</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>A person per move costs too much to keep</td><td>Measure minutes per move in the trial run</td></tr>
 </tbody></table></div>
 </div></section>
 
 <section class="band" id="order"><div class="wrap">
-<h2>Prioritisation</h2>
-<p class="sub">The case asks which experiment runs first and why. Effort is our estimate. Confidence is from the board.</p>
-<div class="etw"><table class="et stack"><thead><tr><th>Experiment</th><th>Lift</th><th>Confidence</th><th>Effort</th><th>When</th></tr></thead><tbody>
-<tr><td><b>1. Podcast import flow</b> <span class="tag t-safe">Safe</span></td><td>+1.9 points, $760</td><td>Medium to high</td><td>Medium</td><td>First. Ships without an experiment</td></tr>
-<tr><td><b>2. Move first, pay by day 14</b> <span class="tag t-mid">Medium</span></td><td>+2.4 points, $970</td><td>Low to medium</td><td>Medium</td><td>Query in week 1, then the A/B</td></tr>
-<tr><td><b>3. beehiiv moves you</b> <span class="tag t-big">Big</span></td><td>+4.8 points, $1,940. Our assumption</td><td>Low</td><td>Large</td><td>Concierge run now. Build after experiment 2 reads</td></tr>
+<h2>Which first</h2>
+<div class="tw"><table class="stack"><thead><tr><th>Experiment</th><th>Lift</th><th>Confidence</th><th>Effort</th><th>When</th></tr></thead><tbody>
+<tr><td><b>1. Podcast import flow</b> <span class="tag t-safe">Safe</span></td><td>+1.9 points, $760</td><td>Medium to high</td><td>Medium</td><td>First. Ship without an experiment</td></tr>
+<tr><td><b>2. Open the reader cap</b> <span class="tag t-mid">Medium</span></td><td>+2.4 points, $970</td><td>Low to medium</td><td>Medium</td><td>Count held imports, then the A/B</td></tr>
+<tr><td><b>3. beehiiv moves you</b> <span class="tag t-big">Big</span></td><td>+3.6 points, $1,450. Placeholder</td><td>Low</td><td>Large</td><td>Trial run now. Build after experiment 2 reads</td></tr>
 </tbody></table></div>
-<div class="tl" aria-label="Weeks">
-<div class="tlr"><span>1. Podcast import flow</span><div class="tlb"><span class="k1" style="left:0;width:44%">build and ship</span></div></div>
-<div class="tlr"><span>2. Move first, pay later</span><div class="tlb"><span class="k0" style="left:0;width:6%">query</span><span class="k2" style="left:6%;width:62%">safety week, 7 weeks, read</span></div></div>
-<div class="tlr"><span>3. beehiiv moves you</span><div class="tlb"><span class="k3" style="left:0;width:37%">concierge, 30 moves</span><span class="k0" style="left:37%;width:63%">build if both read well</span></div></div>
-</div>
-<div class="ax"><span>Week 0</span><span>4</span><span>8</span><span>12</span><span>16</span></div>
-<p class="small">Experiment 3 needs experiment 2's open walls. So it is built only once experiment 2 shows the walls can open safely. Weeks for experiment 1 are our guess.</p>
+<p class="small">Confidence for 1 and 2 is from the board. Confidence for 3 and all effort are our estimates.</p>
 </div></section>
 
 <section class="band" id="bottom"><div class="wrap">
 <h2>Bottom line</h2>
 <div class="bl">
-<p>beehiiv sells the trial as Pro, but runs it as the Free plan, so a migrator's list of 4,800 is held whole until they pay. Payment usually comes 19 days after the first post, so the wall asks migrators for the opposite order.</p>
-<p>Experiment 2 opens four walls to movers who prove ownership, with a two-wave first send and payment by day 14. It is sized at +2.4 points and about $970 a month on Eugene's 10% assumption, and runs as a one-sided A/B in about 10 weeks to the main read.</p>
-<p>Experiment 3 has beehiiv do the move. Today's MCP cannot import readers, paying readers or a podcast feed, so it starts as a concierge run of 30 moves, needing 18 publishers to pass.</p>
+<p>Of the trial's four walls, only the 2,500 reader cap stops a migrator's first post, and the median migrator sends to 4,800 readers.</p>
+<p>Experiment 2 lets proven movers import everything, sends the first post in two waves, and asks for payment only to keep sending to the full list after day 14. It is sized at +2.4 points and $970 a month on Eugene's 10% assumption, and reads in about 7 weeks.</p>
+<p>Experiment 3 has beehiiv do a Substack move. It starts as a 30-person trial run with no build, and passes if 18 publish within 14 days.</p>
 </div>
-<p class="small" style="margin-top:14px">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a> frames "Hypotheses and opportunities" and "A point of view on the metric", <a href="https://github.com/shigol/beehiiv/blob/main/case/trust-for-movers.md">trust for movers</a>, <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/trust-and-safety-20261205/README.md">help articles saved 5 December 2026</a>. Written 5 December 2026.</p>
+<p class="small" style="margin-top:14px">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a>, <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/trust-and-safety-20261205/README.md">help articles saved 5 December 2026</a>. Written 5 December 2026.</p>
 </div></section>
 </body></html>
