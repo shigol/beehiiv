@@ -1,5 +1,7 @@
 # Can an AI agent do the whole move for a migrator?
 
+This is the big swing among Eugene's three experiments (3 December 2026, [decisions](decisions.md)). Experiment 1 already lists its first step as post-MVP: "Do it for me", where beehiiv sets the podcast redirect.
+
 Written 2 December 2026 after Eugene asked: "Assuming the creator gives you access to the accounts, can 'AI moves you over' be done, technically?" This is our analysis of feasibility, not a tested build. Step numbers follow [the migrator journey](migrator-journey.md).
 
 ## Short answer
@@ -53,7 +55,9 @@ Why it matters: the Substack part should run inside the creator's own browser, n
 
 ## Checked 2 December 2026: does "paste your old address, get your site" exist?
 
-Eugene's medium bet: the creator gives a URL, and beehiiv analyses it and builds a site that looks the same.
+> **Status, 5 December 2026:** Eugene dropped this medium bet on 3 December. The medium bet is now opening the trial walls by trust ([trust for movers](trust-for-movers.md)). The findings below are kept as facts.
+
+Eugene's medium bet of 2 December: the creator gives a URL, and beehiiv analyses it and builds a site that looks the same.
 
 - **beehiiv: no.** Its [AI website builder](https://www.beehiiv.com/features/ai-website) works from "simple text prompts". It can take "Image References" ("Upload images to inform layouts, components, and copy that matches your brand"), and its design system pulls "design context from your website", meaning the beehiiv site. There is no URL input. The help center's "Generate with AI" palette also works from the builder, not from an outside site. The latest website update in beehiiv's feed is the 20 November roundup (two builders, AI website publishing), with no URL import. The MCP's `derive_brand_spec` reads only the publication's own beehiiv theme. Confidence: high.
 - **Mailchimp: partly.** Its [Brand Kit](https://mailchimp.com/help/use-brand-kit-creative-assistant/) "will automatically add fonts from your website or landing pages" and "automatically add colors from your website". That is brand tokens for emails, not a rebuilt website. Confidence: high for the wording.

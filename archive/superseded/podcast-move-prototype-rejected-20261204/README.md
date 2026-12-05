@@ -1,6 +1,9 @@
 # Podcast move prototype
 
-A working prototype of the podcast import flow defined in [the PRD page](../podcast-import-flow.html), built inside a reconstruction of the beehiiv app shell. It covers steps 1 to 6 of the PRD, every error message in the PRD, every state of the redirect check, and four email previews.
+> **Status, 5 December 2026:** Rejected. Eugene saw this prototype on 4 December 2026 (artifact https://claude.ai/artifact/Aoyjad2kJDvUBFzZ98QCwt) and said: "The design looks very bad. Stop doing it." Kept for history only. Do not build on it. The current flow is defined in [the PRD](../../../case/experiments/podcast-import-flow.html).
+
+
+A working prototype of the podcast import flow defined in [the PRD page](../../../case/experiments/podcast-import-flow.html), built inside a reconstruction of the beehiiv app shell. It covers steps 1 to 6 of the PRD, every error message in the PRD, every state of the redirect check, and four email previews.
 
 This is a design and behaviour reference for development. It uses fictional shows and does nothing real: no import, no redirect, no email, no charge.
 

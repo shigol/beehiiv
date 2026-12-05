@@ -1,3 +1,13 @@
+# CHANGES: 2026-12-05 consistency pass
+
+Goal: one current version of every decision, nothing outdated presented as current. Nothing was deleted.
+
+- New [case/decisions.md](case/decisions.md): every decision with its date and what it replaced.
+- Moved to [archive/superseded](archive/superseded/README.md), each with a status line: the two safe bets and their sizing, the safe-bet candidates, nine bets, runs A to F and their recommendation, the redirect-only write-up of experiment 1, the rejected polished prototype, and the scripts behind them.
+- `case/experiments/opportunity-2-podcast-redirect.md` became [opportunity-1-podcast-import.md](case/experiments/opportunity-1-podcast-import.md), matching the board's numbering, and took in the host facts from the old experiment write-up.
+- [core-hypothesis.md](case/core-hypothesis.md) rewritten to the board's two hypotheses. The old sizing rounds are in the archive.
+- Ad breaks page, migrator journey (step numbers, dynamic podcast ads on the trial), playing field, segment trade-offs, metric, trust for movers, AI moves you over, open questions, BRIEF, README and INDEX brought in line.
+
 # CHANGES: 2026-11-24 refactor
 
 Goal: a small readable layer on top, everything else kept intact in `archive/`. **Nothing was deleted.** All links were rewritten to the new paths and checked.

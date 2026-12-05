@@ -1,10 +1,13 @@
 # Experiment 1: get podcast movers through the redirect
 
+> **Status, 5 December 2026:** Superseded on 4 and 5 December 2026. Eugene widened the experiment from the redirect to the whole import flow. The host card, the 20 to 50% range, the one-sided A/B test and the questions below are out of date. Current pages: [opportunity 1](../../case/experiments/opportunity-1-podcast-import.md) and [the PRD](../../case/experiments/podcast-import-flow.html) ([live](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY)). The host facts from this page were moved to the opportunity 1 page.
+
+
 Rewritten 3 December 2026. The first version described product screens I had not checked. This one uses only what I could verify: beehiiv's help article on importing a podcast ([article](https://beehiivhelp.zendesk.com/hc/en-us/articles/39460221594647-Importing-your-podcast-to-beehiiv), updated 4 November 2026) and the redirect pages of eight old hosts that the article links to ([saved copies](../../archive/raw/product/podcast-redirect-hosts-20261203/README.md)).
 
 **Not verified:** the beehiiv app itself. I'm not signed in, so I can't see what the Podcasts dashboard shows when an import finishes. Anything below about that screen is marked "not verified".
 
-**Update, 4 December 2026.** Eugene's live screenshots show more than the help page: a premium question, and "New episode" and Distribution locked until beehiiv finds the redirect. The new flow is designed in [podcast-import-flow.html](podcast-import-flow.html) ([live page](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY)), with the screens in the [archive](../../archive/raw/product/podcast-import-wizard-20261204/README.md).
+**Update, 4 December 2026.** Eugene's live screenshots show more than the help page: a premium question, and "New episode" and Distribution locked until beehiiv finds the redirect. The new flow is designed in [podcast-import-flow.html](../../case/experiments/podcast-import-flow.html) ([live page](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY)), with the screens in the [archive](../../archive/raw/product/podcast-import-wizard-20261204/README.md).
 
 ## What a podcast mover does today
 
@@ -77,7 +80,7 @@ The mechanism: without the redirect, an episode published on beehiiv reaches non
 
 ## Metrics
 
-Decided with Eugene, 4 December 2026. They follow [our metric](../metric.md), read for podcast movers.
+Decided with Eugene, 4 December 2026. They follow [our metric](../../case/metric.md), read for podcast movers.
 
 Final set, agreed with Eugene on 4 December 2026. It matches the live page. X marks numbers only beehiiv has. Each metric counts everyone who starts a podcast import, in the group they were put in, from the day they start the import.
 
@@ -97,7 +100,7 @@ If the redirect rate rises and publishing doesn't, the redirect wasn't the block
 
 ## Expected uplift
 
-Revised 4 December 2026. The board's opportunity 2 counts only the about 50 migrators a week who pay and never publish. This experiment is not limited to payers: the import and the redirect both work on the free trial ([migrator journey](../migrator-journey.md), step 8). So it is sized on its own here.
+Revised 4 December 2026. The board's opportunity 2 counts only the about 50 migrators a week who pay and never publish. This experiment is not limited to payers: the import and the redirect both work on the free trial ([migrator journey](../../case/migrator-journey.md), step 8). So it is sized on its own here.
 
 | Step | Number a week | Where it comes from |
 |---|---:|---|
@@ -106,7 +109,7 @@ Revised 4 December 2026. The board's opportunity 2 counts only the about 50 migr
 | Publish today | about 45 (20%) | Assumption. The case caps it: only 95 podcasters a week publish at all (table 2), so at most 42% of 225 movers |
 | Stuck at the redirect | 45 to 113 | Eugene: 20 to 50% of movers |
 | Get through with the fix, half of the stuck | 22 to 56 | Assumption |
-| Value | about $600 to $1,500 a month from each week's signups | $26.90 a month for each extra migrator publisher ([value per publisher](../value-per-publisher.md)) |
+| Value | about $600 to $1,500 a month from each week's signups | $26.90 a month for each extra migrator publisher ([value per publisher](../../case/value-per-publisher.md)) |
 | Migrator publishing | plus 1.5 to 3.8 points (of 1,500) | 22 to 56 divided by 1,500 |
 
 At the middle of Eugene's range, 35% stuck, it is about 39 more publishers and about $1,060 a month. The money is modest. The point is strategic: a second product per creator, and the first agent.

@@ -1,0 +1,78 @@
+# Decisions so far
+
+The one list of what Eugene has decided for the case, newest first within each topic. If another page disagrees with this list, this list wins and the other page is out of date. Each line says what the decision replaced, so old ideas are not argued again. Replaced pages are kept in [archive/superseded](../archive/superseded/README.md).
+
+Started 5 December 2026, from the repository, the Miro board ([board](https://miro.com/app/board/uXjVEI1dZWQ=/)) and the live PRD.
+
+## The metric
+
+| Date | Decision | Replaced | Where |
+|---|---|---|---|
+| 1 Dec | Primary metric: the share of new publication owners who publish a non-test post within 14 days of signup, read by segment. About 16% today | The case's plain "% who publish" | [Metric](metric.md), board frame "A point of view on the metric" |
+| 1 Dec | Digital products are out of scope. Our assumption, not the case's | | [Metric](metric.md) |
+| 3 Dec | Guardrail is the share still paying at day 90, not "paid at some point" | | [Metric](metric.md) |
+| 4 Dec | Imported posts and episodes don't count as published. Only the first new one does | An open question on imports | [Opportunity 1](experiments/opportunity-1-podcast-import.md) |
+
+## Where to play
+
+| Date | Decision | Replaced | Where |
+|---|---|---|---|
+| 2 Dec | Focus segment: migrators. One extra migrator publisher is worth about $26.90 a month | Segments ranked without a pick | [Value per publisher](value-per-publisher.md), [segment trade-offs](segment-tradeoffs.md) |
+| 4 Dec | Podcast movers count as migrators, and are worth the same $26.90. Eugene's assumptions | "Newsletter is the focus, podcast only on the side" (2 December) | [Opportunity 1](experiments/opportunity-1-podcast-import.md) |
+| 2 Dec | Judge pain by fear of losing something for good, not by effort | | [Migrator journey](migrator-journey.md) |
+
+## Hypotheses and opportunities
+
+As on the board frame "Hypotheses and opportunities". Full page: [core hypothesis](core-hypothesis.md).
+
+| Date | Decision | Replaced |
+|---|---|---|
+| 4 Dec | Hypothesis 1: the move is too hard, paid or not. Opportunity 1: fix the whole podcast import flow. About $760 a month from each week's signups, plus 1.9 points of migrator publishing. Confidence medium to high | "Opportunity 2: podcast redirect" (4 December morning). The 50 payers who never publish lost their own opportunity and are now evidence only |
+| 4 Dec | Hypothesis 2: the price comes before they see the move work. Opportunity 2: open the trial walls by trust. 10% of the 360 (Eugene's assumption), about $970 a month, plus 2.4 points. Confidence low to medium | The 60% and 80% "asked to pay" models, and the $9,500 and $7,600 sizes (3 December) |
+| 3 Dec | One sizing method for both: people won back, times $26.90 | Several methods with ranges |
+
+## The three experiments
+
+| Date | Decision | Replaced |
+|---|---|---|
+| 3 Dec | Eugene's own three. Safe bet: the podcast import flow, with a migrate-for-you agent as the next step. Medium: open the trial walls by trust ([trust for movers](trust-for-movers.md)). Big swing: AI moves you over, through the MCP connection (using beehiiv through an AI assistant) ([AI moves you over](ai-moves-you-over.md)) | The 2 December three (redirect help, copy the look, AI agent), the two safe bets (free first send, redirect help), nine bets, and runs A to F with their recommendation |
+| 3 Dec | "Copy the look from the old address" is dropped | Medium bet of 2 December |
+| 4 Dec | Experiment 1 covers the whole podcast import flow, not just the redirect | The redirect card and check of 3 December |
+
+## Experiment 1: the podcast import flow
+
+The source of truth is the PRD: [podcast-import-flow.html](experiments/podcast-import-flow.html) ([live page](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY), "Podcast import, without the fear and friction").
+
+| Date | Decision | Replaced |
+|---|---|---|
+| 4 Dec | Goals: fewer steps, clear what happens next, the fewest "what's going on?" moments | |
+| 4 Dec | Emails are placeholders, out of scope for this version | |
+| 4 Dec | Ads already stitched into imported files are part of the episode. We don't design for them | A "turn off dynamic ads first and verify" step |
+| 5 Dec | For shows with dynamic ads, beehiiv places the ad breaks by default within 24 hours of the import. An unticked checkbox lets the creator do it by hand (today's sheet, step 2b). A gap of up to 24 hours without ads is accepted | "Ask after the import: let beehiiv do it, or do it myself" (4 December evening) |
+| 5 Dec | Our call: ship without an experiment. If beehiiv wants one: MDE +5 points (20% to 25%), about 32 import starters a day, only new accounts. Two-sided 12 weeks, one-sided 10 weeks, Bayesian 6 weeks up to 10 | "A one-sided A/B test, answer in about 10 weeks" (4 December) |
+| 5 Dec | The metrics table has a "Kill if" column. Support tickets and ad break timing are pointers, not kill rules | |
+| 5 Dec | Drop first if the estimate is too high: search by name, then the dynamic ads check. Post-MVP: "Do it for me" (beehiiv sets the redirect), breaks exactly where they were, video | |
+
+## Product facts we rely on
+
+| Date | Fact | Source |
+|---|---|---|
+| 1 Dec | The trial is the Free plan with some Pro features for 14 days, no card. Its 2,500 cap holds an import over the cap in full until the user pays | [Trial cap check](../knowledge/product/subscriber-limit-on-trial.md) |
+| 4 Dec | "New episode" and Distribution stay locked until beehiiv detects the redirect | [Live wizard screens](../archive/raw/product/podcast-import-wizard-20261204/README.md) |
+| 5 Dec | Dynamic podcast ads work on the trial. After the trial they need Lite or above | Eugene checked his trial account |
+
+## How we work
+
+| Date | Rule |
+|---|---|
+| 24 Nov | The repository is the source of truth. Plain English, short full sentences |
+| 27 Nov | Every page ends with a "Bottom line", updated whenever the page changes. Every number links to its source |
+| 2 Dec | Eugene presents the Miro board, not the repository. What matters must be on the board |
+| 3 Dec | Read every line of the case PDF before experiment work. Every product experience must match the real product |
+| 4 Dec | Label every assumption Eugene made as "Eugene's assumption". Prefer visuals over text. Experiment metrics come from the case PDF, the board's metric frames and standard practice. PRD lines describe how things work, not what the mock-up shows |
+| 4 Dec | The polished podcast prototype was rejected ("The design looks very bad"). No new prototype design work without Eugene's go |
+| 4 and 5 Dec | Call the feed address "the RSS". Say "experiment", not "test", for the A/B part |
+
+## Bottom line
+
+Eugene has settled the metric (share of new publication owners publishing a non-test post within 14 days, about 16% today), the focus segment (migrators, worth about $26.90 a month per extra publisher), two hypotheses with one opportunity each, and his own three experiments. Experiment 1, the whole podcast import flow, is sized at about $760 a month and 1.9 points of migrator publishing, and its PRD recommends shipping without an experiment. Opportunity 2, opening the trial walls by trust, is sized at about $970 a month and 2.4 points with lower confidence. The free first send, copy the look, the nine bets, runs A to F and the rejected polished prototype are all replaced.

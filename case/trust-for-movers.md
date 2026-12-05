@@ -2,6 +2,8 @@
 
 Written 3 December 2026, from a discussion with Eugene. Our reading, not beehiiv's stated policy.
 
+This is Eugene's medium experiment and opportunity 2 on the board (hypothesis 2: asked to pay before they see the move work, migrators stop). Sized on the board: if 10% of the 360 migrators a week who start a post and never publish are stopped by the trial walls (Eugene's assumption), opening them gives about 36 more publishers, about $970 a month from each week's signups and 2.4 points of migrator publishing. Confidence: low to medium ([core hypothesis](core-hypothesis.md)).
+
 ## Why the trial has limits
 
 The trial needs no credit card ([trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471), [our note](../knowledge/product/articles/22101553752471-what-s-included-in-a-beehiiv-free-trial.md)). It unlocks what stays inside the writer's own account (automations, segments, custom pages, Send API, webhooks, sending through the MCP connection). It blocks what reaches other people or outlives the trial: sending above 2,500 readers, test sends to others, paid subscriptions, custom domain and redirects. Our inference: these limits protect shared sending reputation and money from anonymous accounts. Confidence: medium.
@@ -26,4 +28,4 @@ It is also the first thing the big swing needs: an agent cannot finish a move th
 
 ## Bottom line
 
-The trial's limits likely exist because it needs no card, so they block what reaches other people's inboxes or money. They rarely touch beginners, whose median first send is 12 people, but block migrators at every step, whose median list is 4,800. Most steps of a move are already trust checks: ownership through DNS, identity through Stripe, and a clean first send. Unlocking by trust rather than by trial status removes friction for the 15% of signups who bring 70% of new revenue.
+The trial's limits likely exist because it needs no card, so they block what reaches other people's inboxes or money. They rarely touch beginners, whose median first send is 12 people, but block migrators at every step, whose median list is 4,800. Most steps of a move are already trust checks: ownership through DNS, identity through Stripe, and a clean first send. Unlocking by trust rather than by trial status removes friction for the 15% of signups who bring 70% of new revenue. As opportunity 2 it is sized at about $970 a month and 2.4 points, on Eugene's assumption that 10% of the 360 stalled migrators are stopped by the walls.

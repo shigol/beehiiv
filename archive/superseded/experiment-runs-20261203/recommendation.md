@@ -1,8 +1,11 @@
 # Our three migrator experiments
 
-Written 3 December 2026. This replaces the earlier recommendation, which was built without a full read of the case. Eugene asked for the work to be redone after reading "every single line" of the [case](../Growth_PM_Case_study.pdf). Three new separate runs each read the whole case first, listed every case line they used, and designed nine experiments for each hypothesis: [run D](run-d.md), [run E](run-e.md) and [run F](run-f.md). Each took 30 to 40 minutes. This page compares them and picks three. The earlier runs [A](run-a.md), [B](run-b.md) and [C](run-c.md) are kept for history.
+> **Status, 5 December 2026:** Not used. Eugene found these experiment runs not useful on 3 December 2026 ("Yet again, it was not useful") and set his own three experiments. Kept for history. Current pages: [decisions](../../../case/decisions.md).
 
-The two hypotheses are on the board frame "Migrators, by the case numbers" and in [core hypothesis](../core-hypothesis.md):
+
+Written 3 December 2026. This replaces the earlier recommendation, which was built without a full read of the case. Eugene asked for the work to be redone after reading "every single line" of the [case](../../../case/Growth_PM_Case_study.pdf). Three new separate runs each read the whole case first, listed every case line they used, and designed nine experiments for each hypothesis: [run D](run-d.md), [run E](run-e.md) and [run F](run-f.md). Each took 30 to 40 minutes. This page compares them and picks three. The earlier runs [A](run-a.md), [B](run-b.md) and [C](run-c.md) are kept for history.
+
+The two hypotheses are on the board frame "Migrators, by the case numbers" and in [core hypothesis](../../../case/core-hypothesis.md):
 - **Hypothesis 1, the price.** 360 migrators a week start a post and never publish. We think the trial asks them to pay before they see the move work. Confidence: low. Eugene's rate for a full fix: 1 in 10.
 - **Hypothesis 2, the hard move.** About 50 migrators a week pay and never publish. We think the move is too hard even after paying. Confidence: high. Eugene's rate for a full fix: 1 in 5.
 
@@ -46,7 +49,7 @@ The rule behind it: put the cheap test on the doubtful hypothesis, and the build
 One rule for the three:
 - Eugene's rate is the full fix: 1 in 10 of the 360, or 1 in 5 of the 50.
 - The big swing gets the full rate. The safe bet and the medium each fix part of the problem, so they get half.
-- Value: one more migrator publisher is worth $26.90 a month ([value per publisher](../value-per-publisher.md), row 14). One paying migrator kept is worth $118 a month (case table 1).
+- Value: one more migrator publisher is worth $26.90 a month ([value per publisher](../../../case/value-per-publisher.md), row 14). One paying migrator kept is worth $118 a month (case table 1).
 - Points are extra publishers out of the 1,500 migrators who sign up a week. Money is a month, for one weekly cohort.
 - The 50 may sit inside the 360, so the sizes are never added together.
 
@@ -55,7 +58,7 @@ One rule for the three:
 ### Safe bet: your best 2,500 readers now
 
 - **Hypothesis.** If a migrator whose import is over the 2,500 trial limit can bring their 2,500 most engaged readers in at once, more will publish within 14 days, with no fewer paying by day 90.
-- **Insight.** Today an import over the limit is held whole, "including subscribers who would fit" ([trial limit](../../knowledge/product/subscriber-limit-on-trial.md)). The limit shows only at the last import step. So the median migrator, at 4,800 readers, ends the import with an empty list, and an empty list can't receive a post. beehiiv's own Substack and Mailchimp guides already tell movers to leave unengaged readers out of the first 2 to 4 weeks of sends. The product just doesn't connect the limit with that advice. And the normal order in the case is publish first, pay later, a median of 19 days apart.
+- **Insight.** Today an import over the limit is held whole, "including subscribers who would fit" ([trial limit](../../../knowledge/product/subscriber-limit-on-trial.md)). The limit shows only at the last import step. So the median migrator, at 4,800 readers, ends the import with an empty list, and an empty list can't receive a post. beehiiv's own Substack and Mailchimp guides already tell movers to leave unengaged readers out of the first 2 to 4 weeks of sends. The product just doesn't connect the limit with that advice. And the normal order in the case is publish first, pay later, a median of 19 days apart.
 - **What we'd change.** At the import's review step, when the file is over the limit: "Bring your 2,500 most engaged readers now. The rest wait for a plan." Rank by the old platform's rating column (Substack's activity rating, Mailchimp's member rating), or newest if there is none. Then go straight to the first post. One email if the rest stay held.
 - **Primary metric.** Of migrators whose import goes over the limit, the share who publish a non-test post within 14 days of signup.
 - **Guardrails.** Share still paying at day 90 in the same group. Spam reports and paused accounts on first sends.
@@ -66,7 +69,7 @@ One rule for the three:
 ### Medium: tell me when it's safe to click
 
 - **Hypothesis.** If beehiiv tells a paying migrator exactly when each one-way step on the old platform is safe, more paying migrators will publish within 14 days and keep paying.
-- **Insight.** The case says some people pay and never publish, and 105 of 150 never sent anything. For a migrator, every scary step has one shape: a click on the old platform, then a blind wait. Pause Substack billing too late and readers are "charged twice". Redirect the podcast before every episode is in and listeners miss them. The Stripe copy and the domain each take up to 72 hours ([migrator journey](../migrator-journey.md)). beehiiv already tracks its own side of each step. The writer doesn't know when it's done.
+- **Insight.** The case says some people pay and never publish, and 105 of 150 never sent anything. For a migrator, every scary step has one shape: a click on the old platform, then a blind wait. Pause Substack billing too late and readers are "charged twice". Redirect the podcast before every episode is in and listeners miss them. The Stripe copy and the domain each take up to 72 hours ([migrator journey](../../../case/migrator-journey.md)). beehiiv already tracks its own side of each step. The writer doesn't know when it's done.
 - **What we'd change.** After payment, a move plan built from the onboarding answers (paid readers, podcast, own domain). beehiiv watches its own status for the Stripe copy, the podcast import and the domain records. When each is done, an in-app alert and an email: "Now pause billing on Substack. Here's the page." Afterwards it confirms the next renewal charged once. Eugene's podcast redirect help lives here as one of the alerts.
 - **Primary metric.** Of paying migrators, the share who publish a non-test post within 14 days of signup.
 - **Guardrails.** Still paying at day 90. Double-charge and refund tickets. Spam reports and paused accounts.
@@ -77,8 +80,8 @@ One rule for the three:
 ### Big swing: AI moves you over
 
 - **Hypothesis.** If an agent does the move and checks each step, and the writer only approves the one-way steps, more paying migrators will publish within 14 days and keep paying.
-- **Insight.** Using the MCP connection to finish onboarding goes with 3 times more publishing, the strongest helper signal in the case, though some of it is self-selection. Today the MCP can't import readers, paying readers or a podcast feed ([MCP test](../../knowledge/product/migration-through-mcp.md)). The hard steps fail on order and timing, and an agent that checks each step before the next is good at exactly that.
-- **What we'd change.** Start with paying migrators from Substack. The agent uses beehiiv's own importers, and the medium's checks tell it when each step is done. The Substack side runs in the writer's own browser, because Substack's terms forbid someone else logging in as the writer ([AI moves you over](../ai-moves-you-over.md)). The writer approves each one-way step: pausing old billing, the podcast redirect, the domain and the first send. The domain and the podcast redirect can be pointed back.
+- **Insight.** Using the MCP connection to finish onboarding goes with 3 times more publishing, the strongest helper signal in the case, though some of it is self-selection. Today the MCP can't import readers, paying readers or a podcast feed ([MCP test](../../../knowledge/product/migration-through-mcp.md)). The hard steps fail on order and timing, and an agent that checks each step before the next is good at exactly that.
+- **What we'd change.** Start with paying migrators from Substack. The agent uses beehiiv's own importers, and the medium's checks tell it when each step is done. The Substack side runs in the writer's own browser, because Substack's terms forbid someone else logging in as the writer ([AI moves you over](../../../case/ai-moves-you-over.md)). The writer approves each one-way step: pausing old billing, the podcast redirect, the domain and the first send. The domain and the podcast redirect can be pointed back.
 - **Primary metric.** Of paying migrators offered the agent, the share who publish a non-test post within 14 days.
 - **Guardrails.** Any double charge or lost paying reader. Still paying at day 90. Spam reports and support tickets.
 - **Expected lift.** 1 in 5 of the 50 (Eugene's full rate, because it does the work): 10 more payers publish and stay, about $1,180 a month, plus 0.7 points. If the safe bet proves the price wall is real and the trial opens up for movers, the agent can reach the 360 too. Each 1 in 10 of them adds about $970 a month and 2.4 points.

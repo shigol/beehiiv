@@ -1,6 +1,8 @@
 # Where the money is, and what each segment choice costs
 
-Written 2 December 2026 for Eugene's question: where does the money come from, which segments bring it, which segments are the biggest opportunity, and what are the top three trade-offs between them? It uses everything gathered so far. That covers tables 1 to 3 of the [case PDF](Growth_PM_Case_study.pdf), the [onboarding screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md), the [2,500 cap during the trial](../knowledge/product/subscriber-limit-on-trial.md), the [podcast move](../knowledge/segments/SUBSTACK-MIGRATION-JOURNEY.md), the [playing field](playing-field.md) and the [safe-bet sizing](safe-bets-sizing.md). It was challenged from the revenue, activation, data, Tyler and skeptical-panel viewpoints used in the [panel notes](../archive/process/pm-panel-playing-field-20261201.md).
+> **Status, 5 December 2026:** The two safe bets quoted on this page (the free first send and the podcast redirect, sized on 1 and 2 December) were replaced on 3 December by Eugene's own three experiments. Their numbers are kept below as they were, marked "replaced". Current sizing: opportunity 1, the podcast import flow, about $760 a month and 1.9 points of migrator publishing ([opportunity 1](experiments/opportunity-1-podcast-import.md)). Current decisions: [decisions](decisions.md).
+
+Written 2 December 2026 for Eugene's question: where does the money come from, which segments bring it, which segments are the biggest opportunity, and what are the top three trade-offs between them? It uses everything gathered so far. That covers tables 1 to 3 of the [case PDF](Growth_PM_Case_study.pdf), the [onboarding screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md), the [2,500 cap during the trial](../knowledge/product/subscriber-limit-on-trial.md), the [podcast move](../knowledge/segments/SUBSTACK-MIGRATION-JOURNEY.md), the [playing field](playing-field.md) and the [safe-bet sizing, replaced](../archive/superseded/safe-bets-sizing.md). It was challenged from the revenue, activation, data, Tyler and skeptical-panel viewpoints used in the [panel notes](../archive/process/pm-panel-playing-field-20261201.md).
 
 "Monthly revenue" below means the new monthly plan revenue that one week of signups brings once it converts within 90 days: paid accounts times average revenue per paying account. The case calls its numbers "directionally representative".
 
@@ -31,17 +33,17 @@ What this says:
 
 We rank segments by value at stake: the money that would follow if the people who started a post but did not publish went on to publish. This uses our model, in which publishers pay about 4.7 times as often as non-publishers inside every segment ([8.4x workbook](data/8x-explained.xlsx)). It is an upper bound, not a forecast. The full derivation is in [value per publisher](value-per-publisher.md).
 
-| Rank | Segment | People who started a post and stopped, a week | Value of one extra publisher | Monthly value at stake | Sized safe bet |
+| Rank | Segment | People who started a post and stopped, a week | Value of one extra publisher | Monthly value at stake | Safe bet sized on 2 December (replaced) |
 |---|---|---:|---:|---:|---|
 | 1 | Migrators, newsletter and podcast | 360 newsletter, plus podcast movers | about $27 | about $9,700 for newsletter, plus about $2,200 for all of podcast | Free first send: about 67 publishers, $1,800 a month. Podcast redirect: about 40 publishers, $1,000 a month |
 | 2 | Experienced writers | 408 | about $8.60 | about $3,500 | None sized yet |
 | 3 | Beginners | 1,562 | about $2.40 | about $3,700 | None sized yet |
 
-Sources: [playing field](playing-field.md), [safe-bet sizing](safe-bets-sizing.md).
+Sources: [playing field](playing-field.md), [safe-bet sizing, replaced](../archive/superseded/safe-bets-sizing.md).
 
 Business and exploring stay off. Together they hold less than $1,000 a month at stake.
 
-The ranking puts migrators first for money, but beginners first for the case's metric. Raising beginners from 32% to 40% of those who start a post adds about 181 publishers a week. The free first send adds about 67 ([funnel](funnel.md), [sizing](safe-bets-sizing.md)).
+The ranking puts migrators first for money, but beginners first for the case's metric. Raising beginners from 32% to 40% of those who start a post adds about 181 publishers a week. The free first send, now replaced, added about 67 ([funnel](funnel.md)).
 
 ## How underserved each segment is
 
@@ -63,7 +65,7 @@ The two dimensions point opposite ways. Migrators are worth the most but are alr
 
 1. **Money against the metric.** One extra migrator publisher is worth about $27 a month, and one beginner about $2.40. But beginners have 1,562 stalled posts a week against 360. The same relative lift moves the share metric about four times more with beginners. The case scores the share metric. The panel will also ask about money.
 2. **Plumbing against motivation.** Migrators stall on mechanics: the held import, sending pauses on the first big send, moving paid readers, and the podcast redirect. That is engineering work across billing, imports and deliverability. Beginners stall on belief and content: "don't know what to write" (31%) and "too few subscribers" (24%) ([case page 3](Growth_PM_Case_study.pdf)). That is design, lifecycle email and possibly AI. One team cannot do both well in one quarter.
-3. **Revenue risk against quality risk.** Migrator levers touch the cap, which likely sells plans. The free first send loses money if more than 15 of today's 250 paying migrators send once and leave ([sizing](safe-bets-sizing.md)). Beginner levers carry almost no revenue risk. Their risk is empty wins: web-only posts to nobody, or a first post to 12 subscribers that is never followed by a second.
+3. **Revenue risk against quality risk.** Migrator levers touch the cap, which likely sells plans. The free first send, now replaced, would have lost money if more than 15 of today's 250 paying migrators sent once and left. Beginner levers carry almost no revenue risk. Their risk is empty wins: web-only posts to nobody, or a first post to 12 subscribers that is never followed by a second.
 
 ### Migrators against experienced writers
 
@@ -81,7 +83,7 @@ The two dimensions point opposite ways. Migrators are worth the most but are alr
 
 Podcast movers are part of the migrator lane, but they compete for the same team.
 
-1. **A bigger lift on a smaller base.** The redirect lifts podcast publishing from 10.6% to about 15%. The free first send lifts newsletter migrators from 46% to about 50%. In money, about $1,000 against $1,800 a month ([sizing](safe-bets-sizing.md)).
+1. **A bigger lift on a smaller base.** On the 2 December sizing, now replaced, the redirect lifted podcast publishing from 10.6% to about 15% and the free first send lifted newsletter migrators from 46% to about 50%. Today's sizing for the whole podcast import flow is about $760 a month and 1.9 points of migrator publishing ([opportunity 1](experiments/opportunity-1-podcast-import.md)).
 2. **Strategy against the core.** Podcast is where beehiiv is expanding. Newsletter holds 81% of revenue, and Tyler calls beehiiv "a newsletter platform first and foremost" ([founder notes](../knowledge/founder/BELIEFS.md)).
 3. **Learning differently.** With 900 podcast signups a week, small changes cannot be read in a normal test. Podcast needs bigger changes and interviews. Newsletter migrators can be tested in a few weeks. The onboarding size question also lets us target only those over the cap.
 
@@ -95,11 +97,11 @@ Podcast movers are part of the migrator lane, but they compete for the same team
 
 ## 5. Where we land
 
-1. **Lead with migrators, newsletter and podcast, as the money lane.** Both safe bets live here. They add about 1.1 points to the share metric and about $2,800 a month per weekly cohort ([sizing](safe-bets-sizing.md)).
+1. **Lead with migrators, newsletter and podcast, as the money lane.** Eugene chose this on 2 December 2026. All three of his experiments live here ([decisions](decisions.md)).
 2. **Experienced writers second.** About the same money at stake as beginners, from a quarter of the people, with fixes at Review that help everyone.
 3. **Beginners are the place for the share metric.** That is where a bigger swing has to work, because they are 53% of signups.
 4. **Multi-channel creators are worth a look.** Someone who answers "I have one" to both newsletter and podcast is visible at signup. Eugene's hypothesis is that they are the most valuable migrators. No case data yet.
 
 ## Bottom line
 
-Migrators are 15% of signups and bring 70% of new monthly revenue, $29,500 of $42,358, because their lists are larger and pricing rises with list size. Experienced writers and beginners each hold about $3,500 to $3,700 a month at stake. Experienced writers get there with a quarter of the people, while beginners move the share metric most. The core trade-off is money against the metric: one extra migrator publisher is worth about 11 times a beginner, but beginners have more than four times as many stalled posts. Migrator work is plumbing that touches the plan cap and carries revenue risk. Beginner work is content and motivation and carries a risk of empty first posts. On how underserved each segment is, the order flips: 34% of migrators who start a post get stuck, against 54% of experienced writers and 68% of beginners.
+Migrators are 15% of signups and bring 70% of new monthly revenue, $29,500 of $42,358, because their lists are larger and pricing rises with list size. Experienced writers and beginners each hold about $3,500 to $3,700 a month at stake. Experienced writers get there with a quarter of the people, while beginners move the share metric most. The core trade-off is money against the metric: one extra migrator publisher is worth about 11 times a beginner, but beginners have more than four times as many stalled posts. Migrator work is plumbing that touches the plan cap and carries revenue risk. Beginner work is content and motivation and carries a risk of empty first posts. On how underserved each segment is, the order flips: 34% of migrators who start a post get stuck, against 54% of experienced writers and 68% of beginners. Eugene chose migrators as the focus on 2 December 2026.

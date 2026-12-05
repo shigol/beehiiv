@@ -25,7 +25,7 @@ Updated 30 November 2026, with answered items marked on 2 December 2026. The sha
 
 - **Trial entitlements and the subscriber cap.** Answered on 1 December 2026: the 14-day trial runs on the Free plan with its 2,500 subscriber cap, and an import over the cap is held in full until the user pays ([trial cap check](../knowledge/product/subscriber-limit-on-trial.md)). Still open: how many migrator imports are held today.
 - **How segments are assigned.** Narrowed on 1 December 2026: live onboarding asks "What are you building?" and lets one person pick several products, then asks list size, downloads or revenue ([screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md)). Still open: how the case gave each user one product and one intent.
-- **Podcast moves.** Answered from the help center: a mover's first new episode reaches existing listeners only after the redirect at the old host ([safe-bet sizing](safe-bets-sizing.md)). Still open: how many podcast signups are moving a show.
+- **Podcast moves.** Answered from the help center: a mover's first new episode reaches existing listeners only after the redirect at the old host, and beehiiv keeps "New episode" locked until it detects the redirect ([opportunity 1](experiments/opportunity-1-podcast-import.md)). Still open: how many podcast signups are moving a show. We use Eugene's assumption of 25%.
 
 ## What we can investigate directly
 

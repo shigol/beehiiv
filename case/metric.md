@@ -39,6 +39,10 @@ Digital products are out of scope. This is an assumption, not something the case
 
 The live onboarding lets one person pick several products ("Pick everything that fits"), while the case gives each user one product and one intent ([playing field](playing-field.md)). So "by segment" needs a rule for people who pick several. One open proposal from the playing field: count a first post only if it reaches at least one reader who is not the owner.
 
+## How experiment 1 reads it
+
+The podcast import PRD reads the same metric for podcast movers: the share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 20%, an assumption. See [the PRD](experiments/podcast-import-flow.html).
+
 ## Bottom line
 
-The primary metric is the share of new publication owners who publish a non-test post within 14 days, read by segment, about 16% today. Secondaries are days to first post and a second post within 30 days of the first. Guardrails are onboarding completion, spam reports and paused accounts, and revenue and the share still paying at day 30 and day 90, with a 6-month retention check. In our model the case's 8.4x is about 4.7x inside each segment, and segment mix alone would give 2.2x, so publishing gains will not carry the full 8.4x into payment.
+The primary metric is the share of new publication owners who publish a non-test post within 14 days, read by segment, about 16% today. Secondaries are days to first post and a second post within 30 days of the first. Guardrails are onboarding completion, spam reports and paused accounts, and revenue and the share still paying at day 30 and day 90, with a 6-month retention check. In our model the case's 8.4x is about 4.7x inside each segment, and segment mix alone would give 2.2x, so publishing gains will not carry the full 8.4x into payment. Experiment 1 reads the same metric for podcast movers, from the start of the import, about 20% today by assumption.

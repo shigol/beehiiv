@@ -10,36 +10,34 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 
 ## case/ (the assignment)
 - [Growth_PM_Case_study.pdf](case/Growth_PM_Case_study.pdf): the case itself.
-- [funnel.md](case/funnel.md): every number in the case, split by user group, with what-if sums.
-- [data/README.md](case/data/README.md): a deep read of the case numbers. Event counts, the 8.44 paid-rate association, explicit models, sizing assumptions, data limits, and seven corrected charts. The math is in [data/CALCULATIONS.md](case/data/CALCULATIONS.md).
-- [insights.md](case/insights.md): the insight bank. It has ten evidence-qualified themes, with challenges and next tests.
-- [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth. It is quoted and linked to the themes.
-- [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea (AI drafting, templates, the Free plan, migrators, less friction, web-only publishing, mobile), with evidence and what would settle each argument.
+- [decisions.md](case/decisions.md): every decision Eugene has made for the case, with the date and what it replaced. If another page disagrees, this page wins. 5 December 2026.
+
+Current work, in the order of the case's "what to bring":
 - [metric.md](case/metric.md): our point of view on the metric, settled 1 December 2026. The primary metric, secondaries, guardrails, scope and risks.
-- [playing-field.md](case/playing-field.md): the playing field before choosing experiments. Segments chosen by value at stake, each segment's own funnel and weakest step, then the levers that fit that step. Newsletter is the focus; podcast only through movers. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md), outdated in parts.
-- [value-per-publisher.md](case/value-per-publisher.md): step by step, why about 4 times as many beginners as migrators start a post and never publish it, why publishers are estimated to pay 4.68 times as often, and why one more migrator publishing is worth about $27 a month against $2.40 for a beginner, with what we have, assume and want to learn at each step.
-- [segment-tradeoffs.md](case/segment-tradeoffs.md): where the money comes from by segment and product, the biggest opportunities, and the top three trade-offs between each pair of segments.
-- [segment-strategic-value.md](case/segment-strategic-value.md): which segment is worth most beyond plan revenue (top of funnel, expansion, retention, competition) and bets where one segment helps another.
-- [ai-moves-you-over.md](case/ai-moves-you-over.md): can an AI agent do the whole migration if the creator gives it account access? Yes for every step but iPhone-app payers; what beehiiv would need to build. 2 December 2026.
-- [safe-bet-candidates.md](case/safe-bet-candidates.md): five other cheap safe-bet candidates for migrators, not sized. 2 December 2026.
-- [nine-bets.md](case/nine-bets.md): nine bets of our own (3 small, 3 medium, 3 big), done in two separate runs and reconciled, each sized with one method. 2 December 2026.
-- [trust-for-movers.md](case/trust-for-movers.md): why the trial has limits, and how migrators can earn trust with steps the move already needs. 3 December 2026.
-- [core-hypothesis.md](case/core-hypothesis.md): the backbone hypothesis for all migrator experiments: they stall when they must commit before they can see it worked. 3 December 2026.
-- [migrator-journey.md](case/migrator-journey.md): the migrator journey step by step, what beehiiv promises, where it hurts (the held import, a trial that withholds paid subscriptions and the custom domain, the first big send), likely feelings, and how it fits the case data.
-- [lenny-on-beehiiv.md](case/lenny-on-beehiiv.md): what Lenny's Newsletter earns by public accounts, what it would keep on beehiiv (Substack's 10% fee, about $360,000 to $600,000 a year), what it would lose (Substack's network) and what it would have to move.
-- [safe-bets-sizing.md](case/safe-bets-sizing.md): the final sizing of one free first send to a migrator's full list and the podcast redirect, one method for both, with every guess labelled. Earlier versions are in the Git history. Script: [safe_bets_sizing.py](case/data/safe_bets_sizing.py).
+- [value-per-publisher.md](case/value-per-publisher.md): why one more migrator publishing is worth about $26.90 a month against $2.40 for a beginner, and why publishers are estimated to pay 4.68 times as often inside each segment.
+- [segment-tradeoffs.md](case/segment-tradeoffs.md): where the money comes from by segment and product, and the top three trade-offs between each pair of segments.
+- [segment-strategic-value.md](case/segment-strategic-value.md): which segment is worth most beyond plan revenue, and bets where one segment helps another.
+- [playing-field.md](case/playing-field.md): segments by value at stake, each segment's own funnel and weakest step, then the levers that fit. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md), outdated in parts.
+- [migrator-journey.md](case/migrator-journey.md): the migrator journey in 12 steps, what beehiiv promises, what the trial blocks, where it hurts, and how it fits the case data.
+- [core-hypothesis.md](case/core-hypothesis.md): the two hypotheses and their opportunities, as on the board frame "Hypotheses and opportunities". Script: [migrator_chain.py](case/data/migrator_chain.py).
+- [experiments/opportunity-1-podcast-import.md](case/experiments/opportunity-1-podcast-import.md): opportunity 1 and experiment 1, the whole podcast import flow. Why podcasts matter, why movers get stuck, the host facts, every sizing step and the answers to likely challenges.
+- [experiments/podcast-import-flow.html](case/experiments/podcast-import-flow.html): the PRD for experiment 1, "Podcast import, without the fear and friction". The flow, emails, ad breaks, metrics with kill rules, experiment options, scope and risks. Live page: https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY. Live screens in [archive](archive/raw/product/podcast-import-wizard-20261204/README.md). Updated 5 December 2026.
+- [experiments/podcast-ad-breaks-automation.md](case/experiments/podcast-ad-breaks-automation.md): how other hosts move ad breaks, and the current design: beehiiv places them by default within 24 hours, with an opt-out. The download test is in [podcast-ad-breaks-test](case/experiments/podcast-ad-breaks-test/README.md).
+- [experiments/podcast-experiment-sim/README.md](case/experiments/podcast-experiment-sim/README.md): the simulation behind the PRD's Bayesian option (6 weeks, up to 10).
+- [trust-for-movers.md](case/trust-for-movers.md): opportunity 2 and the medium experiment. Why the trial has limits, and how migrators can earn trust with steps the move already needs.
+- [ai-moves-you-over.md](case/ai-moves-you-over.md): the big swing. Can an AI agent do the whole move with the creator's account access? Yes for every step but iPhone-app payers.
+- [lenny-on-beehiiv.md](case/lenny-on-beehiiv.md): what Lenny's Newsletter would keep and lose by moving to beehiiv.
 - [ai-workflow.md](case/ai-workflow.md): how AI was used to do this case, by stage, with tools, examples and proof links, plus gaps to fill. Draft, 5 December 2026.
-- [experiments/run-a.md](case/experiments/run-a.md): run A of three. Nine experiments for each migrator hypothesis (the price, the hard move), one sizing method, and a pick of three: move guarantee, pay at the send, AI moves you over. Script: [experiments_run_a.py](case/data/experiments_run_a.py). 3 December 2026.
-- [experiments/run-b.md](case/experiments/run-b.md): run B of three: nine experiments for each migrator hypothesis (the price, the hard move), sized one way, and three picks in the case's format. 3 December 2026.
-- [experiments/run-c.md](case/experiments/run-c.md): run C of three separate runs. 18 migrator experiments, nine for each hypothesis (price, and a move too hard after paying), sized with one rule, and a pick of three in the case's format. 3 December 2026.
-- [experiments/run-d.md](case/experiments/run-d.md): run D of a second set of three runs, after a line-by-line read of the case. Nine experiments for each migrator hypothesis, one sizing rule, where the case argues against the price wall, and three picks: bring your best 2,500 now, pay on day 14, AI moves you over. 3 December 2026.
-- [experiments/run-e.md](case/experiments/run-e.md): run E, a second round after a full line-by-line read of the case. 18 migrator ideas sized with one rule, every case line listed with its use. Picks: your best 2,500 now (safe), tell me when it is safe to click (medium), pay when it works (big). 3 December 2026.
-- [experiments/recommendation.md](case/experiments/recommendation.md): the one recommendation, from runs D, E and F, which each read every line of the case. Safe: your best 2,500 readers now. Medium: tell me when it is safe to click. Big: AI moves you over. Replaces the earlier pick from runs A to C. 3 December 2026.
-- [experiments/podcast-redirect.md](case/experiments/podcast-redirect.md): Eugene's first experiment, set out in full: why, what, how, when, hypothesis, metrics, expected lift, why a normal A/B test on publishing takes about 10 weeks, the MDE, and decision rules. 3 December 2026.
-- [experiments/opportunity-2-podcast-redirect.md](case/experiments/opportunity-2-podcast-redirect.md): Opportunity 2 on the board, fixing the whole podcast import flow: the claim, why it blocks publishing, every calculation step, and the answers to likely challenges. 4 December 2026.
-- [experiments/podcast-import-flow.html](case/experiments/podcast-import-flow.html): the proposed new podcast import flow, each change with its reason. Live page: https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY. Live screens in [archive](archive/raw/product/podcast-import-wizard-20261204/README.md). 4 December 2026.
-- [experiments/run-f.md](case/experiments/run-f.md): run F of three new runs (D, E, F), after a line-by-line read of the case. 18 migrator experiments, nine for each hypothesis, sized with one rule. Picks: a person steps in on day 5 for paying migrators with no send, the whole list comes in with 2,500 sendable now, and AI moves you over. Script: [experiments_run_f.py](case/data/experiments_run_f.py). 3 December 2026.
-- [open-questions.md](case/open-questions.md): prioritized questions about definitions, current behavior, eligibility and experiments.
+
+Background on the case numbers and research:
+- [funnel.md](case/funnel.md): every number in the case, split by user group, with what-if sums.
+- [data/README.md](case/data/README.md): a deep read of the case numbers. Event counts, the 8.44 paid-rate association, explicit models, data limits, and seven corrected charts. The math is in [data/CALCULATIONS.md](case/data/CALCULATIONS.md).
+- [insights.md](case/insights.md): the insight bank from the research phase, ten evidence-qualified themes.
+- [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth.
+- [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea from the research phase.
+- [open-questions.md](case/open-questions.md): questions about definitions, current behavior, eligibility and experiments.
+
+Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only write-up of experiment 1, the rejected polished prototype and the sizing history) is in [archive/superseded](archive/superseded/README.md).
 
 ## knowledge/ (each area's README is the main file, and the rest is detail)
 - [product/README.md](knowledge/product/README.md): what the help center says about the steps to a first post.

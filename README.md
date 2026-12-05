@@ -2,7 +2,7 @@
 
 This repository is Eugene's shared research base for the beehiiv hiring project. Claude and Codex use GitHub as the source of truth. It covers the company, product, strategy, growth, leadership, customer evidence, competition, economics, and the actual case assignment.
 
-Start with [BRIEF.md](BRIEF.md). Since 1 December the work has moved from research to solving the case; the case pages are in the map below. Then read the [30 November audit](knowledge/audit/README.md). Use [INDEX.md](INDEX.md) to reach the deeper evidence. Working instructions are in [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md).
+Start with [BRIEF.md](BRIEF.md). Since 1 December the work has moved from research to solving the case. Every decision so far is in [case/decisions.md](case/decisions.md); if another page disagrees, that list wins. Then read the [30 November audit](knowledge/audit/README.md). Use [INDEX.md](INDEX.md) to reach the deeper evidence. Working instructions are in [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md).
 
 ## The hiring task
 
@@ -15,7 +15,8 @@ The case's 8.44 paid-rate association is real arithmetic on its illustrative dat
 | Area | Main reference |
 |---|---|
 | Assignment and calculations | [Case data](case/data/README.md), [insights](case/insights.md), [open questions](case/open-questions.md) |
-| Solving the case (from 1 December) | [Metric](case/metric.md), [playing field](case/playing-field.md), [value per publisher](case/value-per-publisher.md), [segment trade-offs](case/segment-tradeoffs.md), [safe-bet sizing](case/safe-bets-sizing.md) |
+| Solving the case (from 1 December) | [Decisions](case/decisions.md), [metric](case/metric.md), [value per publisher](case/value-per-publisher.md), [migrator journey](case/migrator-journey.md), [core hypothesis](case/core-hypothesis.md), [opportunity 1](case/experiments/opportunity-1-podcast-import.md), [the PRD](case/experiments/podcast-import-flow.html) |
+| Replaced work | [Superseded](archive/superseded/README.md) |
 | Product and first-use experience | [Product](knowledge/product/README.md), [live account observation](knowledge/product/onboarding/live-account-observation-20261130.md) |
 | CEO and CMO | [Founder](knowledge/founder/README.md), [CMO](knowledge/cmo/README.md) |
 | Hiring panel | [Panel](knowledge/panel/README.md) |
@@ -38,4 +39,4 @@ Raw sources remain under [archive](archive/). Historical screenshots and prior c
 
 ## Bottom line
 
-This is a durable, shared knowledge base for a focused hiring project. The captured text and image pass is complete, with dated source checks and independent case calculations. Since 1 December 2026 the work has moved to solving the case: a settled metric, segments chosen by value, and two sized safe bets. The brief and audit provide the current interpretation; the coverage log records the review and its limits.
+This is a durable, shared knowledge base for a focused hiring project. The captured text and image pass is complete, with dated source checks and independent case calculations. Since 1 December 2026 the work has moved to solving the case: a settled metric, migrators as the focus, two hypotheses with one opportunity each, and Eugene's three experiments. The first, the whole podcast import flow, has a full PRD. The decision list, the brief and the audit give the current interpretation, and replaced work sits in the superseded archive.

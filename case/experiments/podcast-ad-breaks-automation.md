@@ -1,4 +1,6 @@
-# Bringing over ad breaks without manual work (4 December 2026)
+# Bringing over ad breaks without manual work
+
+Written 4 December 2026. Updated 5 December 2026 with Eugene's current design.
 
 Today the live import asks dynamic-ads shows to fill in a sheet of break times for every episode (see [the live walk](../../archive/raw/product/podcast-import-wizard-20261204/lenny-dai-walk/README.md)). This note covers how other hosts handle it and how beehiiv could skip the manual work.
 
@@ -18,7 +20,7 @@ This step shows only to shows that already run dynamic ads, so every one of them
 2. Acceptable: beehiiv decides where to put them.
 3. Not allowed: manual work from the customer.
 
-## Proposed approach (not built, not checked with beehiiv engineering)
+## First proposed approach, 4 December 2026 (replaced, see the current design below)
 
 1. Exact positions, no customer work: download each episode two or three times while dynamic ads are still on. The parts that match in every copy are the show itself. The parts that differ are the inserted ads, and where they start are the old break positions. Subtract the ad lengths before each break to get its time in the clean episode. The same comparison also yields a clean file without the old ads, by keeping only the matching parts. Engineering spike needed: a host can serve the same ad in every download, a break can be empty at that moment, and each extra download counts as a play on the old host.
 2. If the comparison finds nothing for an episode, beehiiv places the breaks itself: one at the start and mid-rolls at natural pauses from silence and the transcript, like Acast's back-catalogue feature.
@@ -34,21 +36,26 @@ Tested on seven real shows: see [the test](podcast-ad-breaks-test/README.md). It
 2. Some feeds carry their own: Lenny's Substack RSS has a VTT transcript tag on 353 of 372 episodes. The seven dynamic-ads shows tested (Audioboom, Megaphone, Simplecast, Libsyn) have none. Confidence: high.
 3. The transcript only helps choose a good pause. It cannot say where the old host's breaks were.
 
-## Eugene's decision (4 December 2026, 19:34 Tbilisi)
+## The current design (Eugene, 5 December 2026)
 
-When a show uses dynamic ads, beehiiv asks after the import and before the redirect how to set up the ad breaks. Two choices:
-1. "Let beehiiv do it": beehiiv finds the best places and sets the breaks. The promise is 24 hours.
-2. "I'll do it myself": the sheet flow that exists in the product today.
+This replaces the 4 December choice "ask after the import" and the recommendation that followed the test. The PRD has the full rules: [How beehiiv places ad breaks](podcast-import-flow.html).
 
-This replaces the recommendation below for now.
+1. In step 2, picking "Dynamic" shows a blue note: "We'll place your ad breaks for you". Ready within 24 hours of the import. Any break can be changed at any time.
+2. An unticked checkbox under it says the creator will add the breaks by hand. Ticking it adds step 2b, today's sheet step unchanged. Skip on step 2b falls back to beehiiv placing the breaks.
+3. beehiiv places the breaks from the imported audio and its own transcript, at natural pauses, by length rules taken from PRX, Acast, RedCircle and Spotify. AI reads the transcript to mark baked-in sponsor reads and keeps breaks away from them. The breaks also become the template for new episodes.
+4. The download check runs while the RSS is read. It only pre-selects "Dynamic". It shows no message.
+5. Ads stitched into imported files are treated as part of the episode. We don't design for them (Eugene, 4 December 2026).
+6. Accepted risk: if the creator redirects before the breaks are placed, episodes play without ads for up to 24 hours.
+7. Post-MVP: breaks exactly where they were on the old host. Our test found them in only 4 of 7 shows, so not yet.
 
-## Recommendation after the test (4 December 2026)
+Dynamic podcast ads work on the trial: Eugene checked his trial account on 5 December 2026. After the trial they need Lite or above.
 
-1. Version 1: beehiiv places the breaks itself on every imported episode. A pre-roll at the start, a post-roll at the end, and mid-rolls at natural pauses found from silence and the transcript, with the count set by episode length (Acast's rule: one for 10 to 20 minutes, two above). The step shows the result and one "Looks good" button. Breaks can be moved later per episode.
-2. No sheet and no upload in the main path.
-3. Version 2, only if beehiiv's ad team approves: the import already downloads each episode once. One extra download per episode gives a second copy to compare. Where the copies differ, use the old host's exact positions instead of beehiiv's. For a 372-episode show that is 372 extra plays on the old host, not about 1,500.
-4. Measure how often version 2 finds the old positions before promising "exactly where they were".
+## Earlier choices, replaced
+
+- 4 December 2026, 19:19: the proposed approach above, which compared downloads to recover exact positions.
+- 4 December 2026, 19:34: ask after the import and before the redirect, "Let beehiiv do it" or "I'll do it myself".
+- 4 December 2026, after the test: version 1 places breaks with a "Looks good" button, version 2 adds a second download per episode.
 
 ## Bottom line
 
-Ad break positions are not in the RSS, and Acast, Triton and PRX all move them with a GUID-and-times CSV that the old host's support has to export. Acast already places back-catalogue mid-rolls automatically with silence detection (one break for 10 to 20 minutes, two above that). Every show that reaches this step already runs dynamic ads, so comparing two downloads of each episode can recover the old break positions without any customer work, with beehiiv's own placement where that fails. A test on seven shows found breaks in four and failed where the host served the same ads every time.
+Ad break positions are not in the RSS, and Acast, Triton and PRX all move them with a GUID-and-times CSV that the old host's support has to export. Acast already places back-catalogue mid-rolls automatically with silence detection (one break for 10 to 20 minutes, two above that). A test on seven shows found the old breaks by comparing downloads in four and failed where the host served the same ads every time, so exact positions are post-MVP. The current design, set by Eugene on 5 December 2026, has beehiiv place the breaks by default within 24 hours of the import, with an opt-out checkbox for creators who want today's manual sheet.
