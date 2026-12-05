@@ -422,6 +422,21 @@ a{color:inherit;text-underline-offset:3px}
 .opt b{display:block;font-size:14px}
 .opt small{color:var(--mute)}
 .opt .tg{display:inline-block;font-size:11px;font-weight:600;background:var(--okbg);color:var(--ok);border-radius:99px;padding:0 7px;margin-left:6px;vertical-align:1px}
+.tlv{max-width:760px;margin:18px 0 8px;background:var(--card);border-radius:12px;padding:14px 16px 10px}
+.tlv-h{font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:58px}
+.tlv-bar{position:relative;height:10px;border-radius:99px;background:color-mix(in srgb,var(--mute) 22%,transparent)}
+.tlv .mk{position:absolute;top:-4px;transform:translateX(-50%)}
+.tlv .mk i{display:block;width:4px;height:18px;border-radius:2px;background:var(--info);margin:0 auto}
+.tlv .mk em,.tlv .zone em{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-style:normal;font-size:11.5px;line-height:1.25;white-space:nowrap;text-align:center;color:var(--ink)}
+.tlv .mk.pre em{left:0;transform:none;text-align:left}
+.tlv .mk.post em{left:auto;right:0;transform:none;text-align:right}
+.tlv .zone{position:absolute;top:0;height:10px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--wait) 0 3px,transparent 3px 6px);opacity:.85}
+.tlv .zone em{bottom:auto;top:16px;color:var(--wait)}
+.tlv-ax{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:34px}
+.rk.rules td:first-child{width:18%;white-space:nowrap}
+.tlv em small{display:block;font-size:inherit;color:var(--mute)}
+.tlv .zone em small{color:inherit}
+@media(max-width:820px){.tlv em small{display:none}.tlv-h{margin-bottom:34px}.rk.rules td:first-child{white-space:normal}}
 </style>
 
 <section class="band"><div class="wrap">
@@ -725,24 +740,32 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band" id="ad-breaks"><div class="wrap">
 <h2>How beehiiv places ad breaks</h2>
-<p class="sub">For shows with dynamic ads, unless they set the breaks themselves. Up to 24 hours after the import.</p>
+<p class="sub">Only for shows with dynamic ads. Done within 24 hours of the import.</p>
 <div class="pipe">
-<div><b>1. Audio</b>Use the episode files the import already copied</div>
-<div><b>2. Transcript</b>beehiiv's own transcript, with timestamps</div>
-<div><b>3. Best spots</b>Find natural pauses and score them by the rules below</div>
-<div><b>4. Breaks</b>Set the breaks, email them, save the template</div>
+<div><b>1. Audio</b>From the import</div>
+<div><b>2. Transcript</b>beehiiv's own</div>
+<div><b>3. Pauses</b>Silence, music, new speaker</div>
+<div><b>4. Breaks</b>Set, emailed, saved as the template</div>
 </div>
-<h3 class="wh">The rules</h3>
-<ol class="rl">
-<li><b>One pre-roll,</b> after the intro and never in the first 10 seconds, where ads may not play. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
-<li><b>Mid-rolls by length:</b> none under 12 minutes, one for 12 to 30 minutes, two for longer episodes. <a href="https://help.prx.org/hc/en-us/articles/360025218174-Is-there-a-limit-to-the-number-of-ads-I-can-have-on-my-show">PRX</a> <a href="https://learn.acast.com/en/articles/15068702-automatically-add-midroll-markers-to-your-episodes">Acast</a></li>
-<li><b>Spread out:</b> aim for a third and two thirds of the way in, then move to the nearest good pause within a few minutes. At least 15 minutes between breaks. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <span class="src s-ours">Our proposal</span></li>
-<li><b>A good pause</b> is a silence, music or a change of speaker, at the end of a sentence. The end of a topic beats a pause inside one. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
-<li><b>Never next to their own ads:</b> no break within 2 minutes of a baked-in sponsor read, found in the transcript ("brought to you by", "sponsored by"). <span class="src s-ours">Our proposal</span></li>
-<li><b>Fewer breaks over bad breaks:</b> if no good pause fits a slot, that slot stays empty. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></li>
-<li><b>One post-roll,</b> just before the outro rather than after the last second. <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
-</ol>
-<p class="note-s">Later, not in this version: breaks exactly where the old host had them. We tested comparing downloads on 7 shows. It found the breaks in 4 and failed when the host served the same ads every time. Each download also counts as a play on the old host. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></p>
+<div class="tlv" aria-label="Example: a 60-minute episode">
+<div class="tlv-h">Example: a 60-minute episode</div>
+<div class="tlv-bar">
+<span class="mk pre" style="left:1.5%"><i></i><em>Pre-roll<small>after the intro</small></em></span>
+<span class="zone" style="left:29%;width:7%"><em>Sponsor read<small>no break near it</small></em></span>
+<span class="mk" style="left:39%"><i></i><em>Mid-roll<small>moved past the read</small></em></span>
+<span class="mk" style="left:66%"><i></i><em>Mid-roll<small>near two thirds</small></em></span>
+<span class="mk post" style="left:97%"><i></i><em>Post-roll<small>before the outro</small></em></span>
+</div>
+<div class="tlv-ax"><span>0:00</span><span>20:00</span><span>40:00</span><span>60:00</span></div>
+</div>
+<table class="rk rules"><tbody>
+<tr><td>How many</td><td>Under 12 minutes: a pre-roll and a post-roll. 12 to 30 minutes: plus one mid-roll. Over 30 minutes: plus two. <a href="https://help.prx.org/hc/en-us/articles/360025218174-Is-there-a-limit-to-the-number-of-ads-I-can-have-on-my-show">PRX</a> <a href="https://learn.acast.com/en/articles/15068702-automatically-add-midroll-markers-to-your-episodes">Acast</a></td></tr>
+<tr><td>Where</td><td>Pre-roll after the intro. Mid-rolls near a third and two thirds of the way in. Post-roll just before the outro. <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a> <span class="src s-ours">Our proposal</span></td></tr>
+<tr><td>Good pause</td><td>Silence, music or a new speaker, at the end of a sentence. The end of a topic wins. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></td></tr>
+<tr><td>Never</td><td>In the first 10 seconds. Mid-sentence. Within 2 minutes of a sponsor read. Less than 15 minutes from another break. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <span class="src s-ours">Our proposal</span></td></tr>
+<tr><td>No good pause</td><td>The slot stays empty. Fewer breaks beat bad ones. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></td></tr>
+</tbody></table>
+<p class="note-s">Later: breaks exactly where the old host had them. Our test found them in 4 of 7 shows. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></p>
 </div></section>
 
 <section class="band"><div class="wrap">
