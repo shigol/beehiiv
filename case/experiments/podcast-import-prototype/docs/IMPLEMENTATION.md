@@ -199,3 +199,7 @@ The 5 December UI revision changes only dynamic-ad placement. The latest reposit
 Automatic completion sets `adBreaksStatus=pending`, an epoch `adBreaksReadyAt` 24 hours ahead, and a simulated-clock deadline. The pending message includes the stored ready-by date and email promise. Readiness can be previewed through Scenarios; the ad-breaks-ready notification is a placeholder, never an actual send. Manual accepted sheets finish without the automatic-placement promise. Legacy imported shows remain unchanged. Production must store real episode markers and run asynchronous placement, deadline monitoring and email delivery.
 
 Validation receipts: `qa/design-dynamic-ads-20261205.md` and `qa/dynamic-ads-qa-20261205.md`. The final review covers the blank placeholder and branch transitions. An earlier functional CSV reconstruction was discarded at the user’s explicit direction; its upload checks are not claims about the shipped interface.
+
+## Reset experience · 5 December 2026
+
+The sticky prototype toolbar includes a prominent **Reset experience** button. It immediately starts the default happy flow at Find your podcast, clears demo progress and answers, cancels pending callbacks, clears scenario URL parameters, saves the fresh state and focuses the podcast search. This is a reviewer control for fictional browser data, separate from Delete podcast and Restart this scenario. No confirmation dialog is needed. The public preview allows anyone with its link, as explicitly requested by the user on 5 December.

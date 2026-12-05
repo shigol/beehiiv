@@ -65,3 +65,7 @@ The optional `ad-breaks` phase is step 2b. Back preserves the opt-out and accept
 Automatic placement starts after successful import completion. Persist the deadline 24 hours from that completion and format it in the browser's local time. The email remains a local notification placeholder. Do not hardcode the PRD's example December 6 time or imply an email was sent. Legacy already-imported saves must not retroactively start processing.
 
 The user explicitly requires step 2b to remain a blank grey placeholder labelled Current upload process — unchanged. Do not add template, format-check or upload controls; that production screen is unchanged and outside this design task. Back and Skip work normally. In this prototype only, Continue represents returning from the completed existing upload process and advances to the manual summary. No file is read or uploaded. Production Continue remains gated by completion of its existing process.
+
+## Reset experience · 5 December 2026
+
+The sticky prototype toolbar includes a prominent **Reset experience** button. It immediately starts the default happy flow at Find your podcast, clears demo progress and answers, cancels pending callbacks, clears scenario URL parameters, saves the fresh state and focuses the podcast search. This is a reviewer control for fictional browser data, separate from Delete podcast and Restart this scenario. No confirmation dialog is needed. The public preview allows anyone with its link, as explicitly requested by the user on 5 December.

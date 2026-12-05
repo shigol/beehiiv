@@ -66,3 +66,7 @@ The six podcast-destination marks are genuine files bundled from the platforms' 
 - [Library receipt](qa/library-source.json): hashes of the vendored design primitives.
 
 The fake show names, episode titles, artwork, counts, plan allowances, and notification text are demonstration data. Commercial details must be verified before production. Neither these fixtures nor a working prototype establish feature demand, conversion uplift, or a causal outcome.
+
+## Reset experience · 5 December 2026
+
+The sticky prototype toolbar includes a prominent **Reset experience** button. It immediately starts the default happy flow at Find your podcast, clears demo progress and answers, cancels pending callbacks, clears scenario URL parameters, saves the fresh state and focuses the podcast search. This is a reviewer control for fictional browser data, separate from Delete podcast and Restart this scenario. No confirmation dialog is needed. The public preview allows anyone with its link, as explicitly requested by the user on 5 December.
