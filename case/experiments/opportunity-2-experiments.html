@@ -123,7 +123,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>Risks of a full reverse trial</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
 <tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "still paying at day 90" and "revenue per signup at day 90". If either is below control, we stop.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today you pay to email more than 2,500 people. With the trial, it's free for 14 days and needs no card. That's tempting for anyone who wants to send one mass email and leave.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts that get too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it's above control two weeks running, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today you pay to email more than 2,500 people. With the trial, it's free for 14 days and needs no card. That's tempting for anyone who wants to send one mass email and leave.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts that get too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "still paying at day 90" shows if people leave at the price. If it's below control, we stop.</td></tr>
 </tbody></table></div>
 
@@ -149,14 +149,16 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Metrics</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days.</b> Share of migrators who publish a non-test post</td><td>beehiiv has it. We plan with 39%: 46% of migrators publish in 90 days, and 85% of first posts come in 14 days (case)</td><td>Below control at the read</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post.</b> Median, from signup</td><td>3 days for migrators (case)</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying at day 90</b></td><td>16.7% of migrators paid within 90 days (case)</td><td>Below control at day 90</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup.</b> Plans still active at day 90</td><td>About $19.70: 250 payers × $118 ÷ 1,500 (case)</td><td>Below control at day 90</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and accounts paused</b></td><td>beehiiv has it</td><td>Above control for two weeks running</td></tr>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days.</b> Share of migrators who publish a new non-test post within 14 days of signup. Imported posts don't count</td><td>beehiiv has it. We plan with 39%: 46% publish in 90 days, and 85% of first posts come in the first 14 days (case)</td><td>Below control at the read</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post.</b> Median, from signup</td><td>3 days for migrators (case)</td><td>Never. Should get faster</td></tr>
+<tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days.</b> Shows who sends once and leaves</td><td>beehiiv has it</td><td>Never</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying at day 90.</b> An active plan, not "paid at some point"</td><td>The case counts any payment: 16.7%. The active share: beehiiv has it</td><td>Below control. Early look at day 30, final at day 90</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup at day 90.</b> Only plans still active</td><td>About $19.70: 250 payers × $118 ÷ 1,500 (case, counts any payment)</td><td>Below control. Early look at day 30, final at day 90</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and paused accounts</b></td><td>beehiiv has it</td><td>A spike on any day</td></tr>
+<tr><td><span class="role rs">Follow-up</span></td><td><b>Still paying at 6 months</b></td><td>beehiiv has it</td><td>Not a kill. A check after we ship</td></tr>
+<tr><td><span class="role rs">Trust check</span></td><td><b>Even split.</b> Half and half in each group</td><td>50/50</td><td>Off by more than chance: stop and fix the split</td></tr>
 </tbody></table></div>
-<p class="small">From the board frame "A point of view on the metric". The two money guardrails cover the High risk above, and they decide this experiment: it moves payment later.</p>
+<p class="small">From the board frame "A point of view on the metric". We leave out its onboarding guardrail: the trial starts after onboarding, so it can't move it. Everyone who says "migrating" is counted, even if they never import, so both groups stay comparable.</p>
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
