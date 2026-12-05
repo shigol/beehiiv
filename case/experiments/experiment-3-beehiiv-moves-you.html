@@ -76,6 +76,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .cards>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px}.cards b{display:block;font-size:16px;margin-bottom:4px}.cards span{font-size:14px;line-height:1.45;display:block}
 @media(max-width:700px){.cards{grid-template-columns:1fr}}
 .hyp,.amb,.bl,.note{max-width:none}.amb .lift{display:grid;grid-template-columns:auto auto auto;justify-content:start;gap:8px 28px}.amb-ar{align-self:center;font-size:26px;color:var(--mute)}
+.v1>div.nx{background:var(--card)}.v1>div.nx b,.v1>div.nx p{color:var(--mute)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
@@ -134,17 +135,22 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>The bottom line</h3>
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent touches steps that can lose readers or income, so each one waits for the migrator's yes.</div>
 
-<h3>What we change in v1: start small</h3>
-<p class="sub">The full agent is a big project. v1 starts with two steps of experiment 1's podcast move, so we learn how people work with an agent.</p>
+<h3>What we change in v1: start with the redirect</h3>
+<p class="sub">The full agent is a big project. v1 starts with one step of experiment 1's podcast move, so we learn how people work with an agent.</p>
 <div class="v1">
-<div class="g"><span class="v1-n">1</span><b>The redirect</b>
-<p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p>
-<p class="why">Why: it's the only step outside beehiiv, and new episodes stay locked until it's done.</p></div>
-<div class="g"><span class="v1-n">2</span><b>The ad breaks</b>
-<p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv.</p>
-<p class="why">Why: the breaks stay where they were, and nobody fills a sheet by hand.</p></div>
+<div class="g"><span class="v1-n">1</span><b>v1: the redirect</b>
+<p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p></div>
+<div class="nx"><span class="v1-n">2</span><b>Next: the ad breaks</b>
+<p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv. Until then, beehiiv places them itself, as in experiment 1.</p></div>
 </div>
-<p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status, the new feed address and the ad-break upload.</p>
+<h3 style="margin-top:18px">Why the redirect first</h3>
+<ol class="l">
+<li><b>Every podcast mover needs it.</b> Ad breaks only matter for shows that run dynamic ads.</li>
+<li><b>It unlocks publishing.</b> New episodes stay locked in beehiiv until the redirect is detected. Ad breaks don't block publishing.</li>
+<li><b>It's the step people fear.</b> It sits next to cancel and downgrade buttons, and it's hard to undo.</li>
+<li><b>One step teaches us enough.</b> Signing in, finding the page and getting a yes work the same way for every step. One step ships sooner and means half the host pages to handle.</li>
+</ol>
+<p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status and the new feed address.</p>
 
 <h3>What v1 teaches us</h3>
 <ol class="l">
@@ -157,19 +163,18 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>Risks</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
 <tr><td><span class="lv lv-high">High</span></td><td><b>The host blocks the agent</b></td><td>If a host stops the agent, the step can't be done for the migrator at all</td><td>The agent falls back to showing the migrator where to click, as today's help article does.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Dozens of hosts, each with its own pages</b></td><td>beehiiv's wizard lists 20 hosts. Each one puts the redirect and the ad breaks somewhere else, and can change its pages at any time. The agent may not find the place.</td><td>Start with the few hosts most movers come from. The agent reads the page each time instead of following a fixed script. When it can't find the place, it falls back to showing the migrator, and we fix that host next.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Dozens of hosts, each with its own pages</b></td><td>beehiiv's wizard lists 20 hosts. Each one puts the redirect somewhere else, and can change its pages at any time. The agent may not find the place.</td><td>Start with the few hosts most movers come from. The agent reads the page each time instead of following a fixed script. When it can't find the place, it falls back to showing the migrator, and we fix that host next.</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td><b>The agent clicks something that can't be undone</b></td><td>On several hosts the redirect sits next to cancelling or deleting. Buzzsprout's button is "Redirect RSS Feed and Downgrade to the Buzzsprout Free Plan". Captivate puts it inside "Cancel Show". Acast says stats are lost once the redirect is in place.</td><td>The agent never clicks cancel, delete or downgrade by itself. The approval says exactly what else this host's button does.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>Migrators fear we take their login</b></td><td>To work on the old host, the agent needs to be signed in there. People may think we're stealing their password.</td><td>The migrator signs in on the old host themselves, only when the agent needs it. beehiiv never sees or stores the password, and says so at that moment.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>The migrator's assistant can't use a browser</b></td><td>The agent has to click on the old host's site. That needs an assistant that can act in the browser, such as a browser extension. Many creators only chat with theirs. Then the agent can't act, and the only other way is beehiiv signing in for them, which brings back the login fear above.</td><td>v1 counts how many migrators can use it. The rest keep today's flow, with the agent telling them where to click.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>A wrong redirect loses listeners</b></td><td>Set too early or to the wrong address, it cuts off listeners. Today the migrator copies the address by hand, which is more likely to go wrong.</td><td>Before asking, the agent checks the import is complete and the address is right. The migrator approves.<br><b>Rule:</b> if anything is ever switched without a yes, we stop.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Wrong ad breaks</b></td><td>The agent may copy a break to the wrong place</td><td>The migrator can fix breaks any time, per episode in beehiiv's Ad Locator. If the old host doesn't show its breaks, beehiiv places them itself, as in experiment 1.</td></tr>
 </tbody></table></div>
 
 
 <div class="bl" style="margin-top:22px"><b>Why this isn't an A/B test yet</b>
 <ol class="l" style="margin:8px 0 0">
 <li>It's a research proof of concept, built toward the vision in small steps.</li>
-<li>Very few people would be in it. About 225 podcast movers a week bring a show (Eugene's assumption: 25% of the 900 podcast signups, case). Those with dynamic ads are fewer still. A test on so few would take many months to show anything.</li>
+<li>Very few people would be in it. About 225 podcast movers a week bring a show (Eugene's assumption: 25% of the 900 podcast signups, case). A test on so few would take many months to show anything.</li>
 <li>We can test it later, once the agent covers enough of the move, for example behind a "Do it for me" button.</li>
 </ol></div>
 </div></section>
