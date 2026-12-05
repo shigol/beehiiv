@@ -64,6 +64,10 @@ The [live newsletter review](../../archive/process/design-system-newsletter-live
 
 The [podcast import prototype](../../case/experiments/podcast-import-prototype/README.md) applies the shared library to one PRD. The source artifact and repository version were read, and the design reviewer individually inspected ten PRD crops and four library references. Six supporting Mobbin images were viewed; they are cross-product patterns, not beehiiv evidence. The prototype has 25 local scenarios, a deterministic state model, developer instructions, and separate design, product, and QA records. Its browser checks concern the proposed implementation, not real account imports. See the [source receipt](../../case/experiments/podcast-import-prototype/qa/SOURCES.md) and [review folder](../../case/experiments/podcast-import-prototype/qa/) for the exact scope. This does not expand the original archive-review or production-fidelity claim.
 
+## Consistency pass receipt · 5 December 2026
+
+The case PDF was read in full again. Every current page in `case/` and `case/experiments/` was read in full, together with BRIEF, README, INDEX, AGENTS and CHANGES, the live PRD and the board frame "Hypotheses and opportunities". The knowledge areas, the 400 help-article notes, idea cards and founder issues were checked by targeted search for claims that clash with current decisions, not reread line by line. The Codex prototype folder was not reviewed. Replaced pages moved to [archive/superseded](../../archive/superseded/README.md), and current decisions are in [decisions](../../case/decisions.md).
+
 ## Bottom line
 
 The repository is fully indexed, all original Markdown has full-text receipts, and the curated knowledge has been challenged against its sources. The captured Markdown and individual-image pass is complete, with the structured-artifact and media limits below. This is one complete captured-content pass with targeted contradiction and decision reviews, not three complete rereads or independent verification of every assertion.

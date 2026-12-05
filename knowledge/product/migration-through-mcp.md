@@ -1,5 +1,7 @@
 # Can a writer do the whole move through beehiiv's MCP?
 
+> **Status, 5 December 2026:** This page uses the 2 December step list of 15 steps. The [migrator journey](../../case/migrator-journey.md) now has 12 steps, 0 to 11: "pay for a plan" became a marker, and "send the last old issue" and "bring sponsors" were taken out. The findings are unchanged.
+
 Checked on 2 December 2026. The MCP connection means using beehiiv through an AI assistant. We checked each of the 15 migrator steps ([migrator journey](../../case/migrator-journey.md)) against two sources. The first is the full tool list of the beehiiv MCP connected to this project on that day. The second is beehiiv's help article [What you can do with the beehiiv MCP](https://www.beehiiv.com/support/article/41262491804439-what-you-can-do-with-the-beehiiv-mcp) (updated 4 October 2026).
 
 ## Short answer

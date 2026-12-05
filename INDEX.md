@@ -85,7 +85,7 @@ Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only writ
 - [knowledge/audit/NEXT.md](knowledge/audit/NEXT.md): prioritized evidence gaps and continuation work.
 - [knowledge/product/onboarding/live-account-observation-20261130.md](knowledge/product/onboarding/live-account-observation-20261130.md): direct read-only observations of the current authenticated account.
 - [knowledge/product/subscriber-limit-on-trial.md](knowledge/product/subscriber-limit-on-trial.md): the 2,500 subscriber cap still applies during the trial, and where it bites (import, not send). Checked live on 1 December 2026.
-- [knowledge/product/migration-through-mcp.md](knowledge/product/migration-through-mcp.md): which of the 15 migrator steps beehiiv's MCP can do. It has no tool for the imports or the domain. Checked 2 December 2026.
+- [knowledge/product/migration-through-mcp.md](knowledge/product/migration-through-mcp.md): which of the migrator steps beehiiv's MCP can do, on the 2 December list of 15 steps. It has no tool for the imports or the domain. Checked 2 December 2026.
 - [archive/raw/audit](archive/raw/audit/): dated primary-source rechecks.
 - [archive/process/audit-inventory.json](archive/process/audit-inventory.json): complete file inventory of the starting commit.
 - [tools/audit](tools/audit/): reproducible inventory and independent case checks.
