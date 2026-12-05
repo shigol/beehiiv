@@ -20,7 +20,7 @@ Raw text, every chart image and the chart numbers are in [archive/raw/reports/](
 6. **MCP calls went from 135,111 in April to 3.7 million in October 2026.** The jump follows the Claude and ChatGPT connector of 2026-09-29. Cursor and Codex, both coding tools, are the next apps after Claude. ([AI report](ai-in-content-2026.md#3-mcp-use-took-off-after-the-claude-and-chatgpt-connector)) Confidence: high for the counts.
 7. **Even beehiiv's 799 largest business accounts take a median of 104 days to earn their first dollar.** Their 36 days to 1,000 subscribers includes uploaded lists. Open rates are lowest in a publication's first six months (39.96%). ([Enterprise report](enterprise-2026.md#1-even-beehiivs-biggest-business-accounts-take-a-median-of-104-days-to-earn-their-first-dollar)) Confidence: high for the numbers.
 8. **The share classified as bought subscribers fell from about 3.5% to about 0.5% of sign-ups between late 2024 and 2026.** The report does not identify why the share changed or connect it to a particular first-send check. ([Enterprise report](enterprise-2026.md#4-beehiiv-now-screens-out-bought-subscribers-hard)) Confidence: medium.
-9. **beehiiv has a Head of Product named Jake MccGwire.** He may be the panel's "Jake" rather than the cofounder Jake Hurd. ([AI report](ai-in-content-2026.md#6-a-new-name-for-the-panel-jake-mccgwire-head-of-product), [panel](../panel/jake.md)) Confidence: medium.
+9. **beehiiv's Head of Product, Jake MccGwire, links AI to data and account setup, not to writing.** ([AI report](ai-in-content-2026.md#6-the-head-of-product-on-ai-jake-mccgwire)) Confidence: high.
 
 ## Bottom line
 

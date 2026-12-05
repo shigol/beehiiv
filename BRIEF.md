@@ -10,7 +10,7 @@ The actual [case PDF](case/Growth_PM_Case_study.pdf) asks how to raise the share
 
 The public Senior Product Manager, Growth role spans signup through payment, including device continuity, trials, activation, checkout, lifecycle recovery, and onboarding through AI assistants. It values fast prototypes and sound analysis. The case is the direct instruction for this stage; the public application's prior-work video is separate context. Confidence: high for the posting. Sources: [role](case/role.md), [current employer check](archive/raw/audit/role-competition-check-20261130.md).
 
-The PDF identifies Tyler as CEO, Darren as CMO, Jake and Shreya as Product, and Sisi as Design. Jake's surname is not in the assignment. Both Jake Hurd and Head of Product Jake MccGwire appear in research; do not confidently identify the interviewer from a first name. Other panel profiles are useful context, not evidence of the questions they will ask. Source: [panel](knowledge/panel/README.md).
+The PDF identifies Tyler as CEO, Darren as CMO, Jake and Shreya as Product, and Sisi as Design. Confidence: high. Source: the case PDF.
 
 ## What beehiiv is trying to build
 

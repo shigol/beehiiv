@@ -51,8 +51,8 @@ Goal: a small readable layer on top, everything else kept intact in `archive/`. 
 | `knowledge/market/raw-metrics` | `archive/raw/market-metrics` |
 | `knowledge/market/sentiment/CANDIDATES.md` | `archive/process/sentiment-candidates.md` |
 | `knowledge/market/sentiment/raw` | `archive/raw/sentiment` |
-| `knowledge/panel/SUMMARY.md` | `archive/old-summaries/panel-SUMMARY.md` |
-| `knowledge/panel/raw` | `archive/raw/panel` |
+| `knowledge/panel/SUMMARY.md` | moved out of the repo on 5 December 2026 |
+| `knowledge/panel/raw` | moved out of the repo on 5 December 2026 |
 | `knowledge/product/INDEX.md` | `knowledge/product/article-notes.md` |
 | `knowledge/product/SUMMARY.md` | `archive/old-summaries/product-SUMMARY.md` |
 | `knowledge/product/TEST-RUN.md` | `archive/process/product-test-run.md` |

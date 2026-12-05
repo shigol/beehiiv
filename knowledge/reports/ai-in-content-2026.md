@@ -63,11 +63,11 @@ The report has no figure on new users, first posts, onboarding or the Free plan.
 
 Why it matters: it cannot be used as evidence that AI helps beginners publish. The selected stories describe experienced operators, while the aggregate usage population has no published account-age breakdown. Confidence: high.
 
-### 6. A new name for the panel: Jake MccGwire, Head of Product
+### 6. The Head of Product on AI: Jake MccGwire
 
-The report quotes "Jake MccGwire, Head of Product at beehiiv". He says the opportunity "most people are missing is using data to inform their content strategy and account setup", for example tags that get higher open and click rates ([quote card](../../archive/raw/reports/ai-in-content-2026/images/img22.png)). Our [panel file](../panel/jake.md) guessed the panel's "Jake" was the cofounder Jake Hurd. The case puts Jake in Product, so a Head of Product named Jake is a strong second candidate.
+The report quotes "Jake MccGwire, Head of Product at beehiiv". He says the opportunity "most people are missing is using data to inform their content strategy and account setup", for example tags that get higher open and click rates ([quote card](../../archive/raw/reports/ai-in-content-2026/images/img22.png)).
 
-Why it matters: if the panel's Jake is MccGwire, his public view links AI to data and account setup, not to writing. Confidence: high that he is Head of Product, medium that he is the panel's Jake.
+Why it matters: beehiiv's Head of Product links AI to data and account setup, not to writing. Confidence: high.
 
 ### 7. Tyler and Darren also point AI at acquiring and retaining readers
 

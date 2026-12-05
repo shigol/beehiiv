@@ -19,7 +19,6 @@ The case's 8.44 paid-rate association is real arithmetic on its illustrative dat
 | Replaced work | [Superseded](archive/superseded/README.md) |
 | Product and first-use experience | [Product](knowledge/product/README.md), [live account observation](knowledge/product/onboarding/live-account-observation-20261130.md) |
 | CEO and CMO | [Founder](knowledge/founder/README.md), [CMO](knowledge/cmo/README.md) |
-| Hiring panel | [Panel](knowledge/panel/README.md) |
 | Product evolution | [Releases](knowledge/releases/README.md) |
 | Economics and customers | [Revenue](knowledge/revenue/README.md), [segments](knowledge/segments/README.md), [reports](knowledge/reports/README.md) |
 | Competitors and market | [Market](knowledge/market/README.md), [differentiation](knowledge/market/competitors/DIFFERENTIATION.md) |

@@ -1,6 +1,6 @@
 # The role and the actual case
 
-Updated 30 November 2026. The [employer’s current Senior Product Manager, Growth listing](https://beehiiv.bamboohr.com/careers/68) was checked through its public detail endpoint. The [dated source memo](../archive/raw/audit/role-competition-check-20261130.md) records current wording, compensation, application requirements and verification limits. The older job-mirror capture remains in [the archive](../archive/raw/panel/job-sr-pm-growth-4dayweek.md).
+Updated 30 November 2026. The [employer’s current Senior Product Manager, Growth listing](https://beehiiv.bamboohr.com/careers/68) was checked through its public detail endpoint. The [dated source memo](../archive/raw/audit/role-competition-check-20261130.md) records current wording, compensation, application requirements and verification limits. The older job-mirror capture remains in [the archive](../archive/raw/jobs/job-sr-pm-growth-4dayweek.md).
 
 The [actual case PDF](Growth_PM_Case_study.pdf) is the governing assignment. It asks for three experiments to improve genuine first publication and one functional prototype. The public application’s short prior-work video is separate. Do not substitute it for the assigned case or assume a new application step is required.
 
@@ -21,7 +21,7 @@ The practical implication is ours: demonstrate a specific user problem, a defens
 | Collaborate across surfaces | Explain boundaries with editor, website, billing and trust systems | Remove controls without understanding their purpose |
 | Improve business outcomes | Connect first value to repeat value and retained payment | Optimize a disposable first post or an early upgrade alone |
 
-These are analytical recommendations, not a verified panel scoring rubric. Panel identity and likely disciplines are documented in [knowledge/panel](../knowledge/panel/README.md); first names alone do not establish who will attend.
+These are analytical recommendations, not a verified panel scoring rubric.
 
 ## Important tensions
 
