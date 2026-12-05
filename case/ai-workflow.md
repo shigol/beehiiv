@@ -1,34 +1,33 @@
-# My AI workflow (draft v1, 5 December 2026)
+# My AI workflow (draft v2, 5 December 2026)
 
 The case asks for this in "One fully designed solution", point 4: "Show us how you used AI to do this work, or how you would use it once in seat. Concrete tools and examples, not theory." It is also judged under "Self-sufficiency: how much one person with the right tools can produce." Source: [case PDF](Growth_PM_Case_study.pdf).
 
-This is a first skeleton built from what the repo already shows. Eugene is telling it part by part, and each part replaces the matching row.
+Eugene told this part by part on 5 December 2026. Each step keeps his words. The proof column was checked against the repo the same day.
 
-## What I did, by stage
+## What I did, step by step
 
-| Stage | Tool | Concrete example | Proof |
+| # | What I did | Tools | Concrete proof |
 |---|---|---|---|
-| Set up | Claude Projects: one coordinator chat plus parallel threads, one per task | Separate threads for support docs, case data, panel, podcast import, this write-up | Project chat |
-| Shared memory | GitHub repo as the single source of truth for Claude and Codex | Rules in [CLAUDE.md](../CLAUDE.md) and [AGENTS.md](../AGENTS.md). A 4.5K-token [BRIEF.md](../BRIEF.md) so a new thread answers fast | About 5,770 files in the repo |
-| Learn the product | Crawl of beehiiv support docs | 400 help articles saved | [archive/raw/product/articles](../archive/raw/product/articles) |
-| Learn the product | beehiiv MCP (beehiiv inside Claude), tried live on my trial account | Found plan walls: the trial allows zero site redirects and one podcast show | [MCP live test, 2 Dec](../archive/raw/product/mcp-live-test-2026-12-02.md) |
-| Learn the product | Claude driving Chrome on my Mac | Walked the live podcast import wizard, step by step, with screenshots | [import wizard, 4 Dec](../archive/raw/product/podcast-import-wizard-20261204) |
-| Test an idea cheaply | Claude writing and running scripts | Downloaded 7 real shows several times to find the old ad breaks. Found them in 4 of 7. Failed where the host served the same ads in every copy, and blurred breaks where some copies shared an ad | [ad-break test](experiments/podcast-ad-breaks-test/README.md) |
-| Size the market | Listen Notes data, pulled by script | beehiiv's 20 listed hosts cover about 87% of podcasts on the top 100 hosts | [host data](../archive/raw/product/listennotes-hosts-20261205/README.md) |
-| Hear users | Reddit through public archives | User quotes for the migrator pain | [sentiment](../archive/raw/sentiment) |
-| Design the test | Simulation scripts | Bayesian stop rule: a real +5 point lift ships 88% of the time by week 10 | [simulation](experiments/podcast-experiment-sim/README.md) |
-| Present | Miro board through the Miro MCP | The board is what I present | Miro board |
-| Prototype | Codex for the design, Claude artifacts for the live PRD | Podcast import PRD | [live PRD](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY) |
-| Check quality | Several AI reviewers with different roles (CEO, engineer, designer) | Review rounds on the experiments and sizing | [audit](../knowledge/audit/README.md) |
+| 1 | Built a "brain" first, so Claude and Codex work from real evidence, not assumptions | GitHub repo [shigol/beehiiv](https://github.com/shigol/beehiiv), shared by Claude and Codex | All 400 beehiiv help articles. 50 issues of Tyler Denk's newsletter (November 2025 to November 2026), 24 founder talks and 12 CMO sources. All 35 release posts from 17 December 2025 to 20 November 2026. 50 news sources from June to November 2026. Rules for both assistants in [CLAUDE.md](../CLAUDE.md) and [AGENTS.md](../AGENTS.md), and a short [BRIEF.md](../BRIEF.md) so each new chat starts fast |
+| 2 | Gave AI the case itself as context, and worked on it together | Claude Projects | The [case PDF](Growth_PM_Case_study.pdf) is in the repo |
+| 3 | Asked AI to check whether my reading of the data was complete, and what gaps I missed | Google Sheets, Claude | [My spreadsheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit?usp=sharing), with a step-to-step funnel tab |
+| 4 | Challenged the 8.4x and put a dollar value on one more publisher in each segment, to choose where to focus | Google Sheets ("Eugene's Lab" tab), Claude, Miro | The 8.4x mostly reflects who publishes. Inside a segment, publishers pay about 4.7 times as often (our assumption: the same multiple in every segment). One more publisher is worth up to $26.90 a month for a migrator, against $2.40 for a beginner. So migrators became the focus. [value-per-publisher.md](value-per-publisher.md) |
+| 5 | Explored the trial's limits and built the migrator journey | Claude driving the beehiiv app, beehiiv MCP | The trial caps a list at 2,500 subscribers and shows that only at the last import step. It allows one podcast show and no site redirects. [Trial limit](../knowledge/product/subscriber-limit-on-trial.md), [MCP test](../archive/raw/product/mcp-live-test-2026-12-02.md), [journey](migrator-journey.md) |
+| 6 | Used a Miro board as the shared playground with AI, because I think visually | Miro, through the Miro MCP | The board is what I present |
+| 7 | Wrote the PRD with high-level wireframes | Claude artifact | [Live PRD](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY#ad-breaks) |
+| 8 | Built a design system so wireframes look like the real product | Codex, saved to GitHub | 36 component groups, built from 12 live screens captured on 4 December 2026 and checked against support articles. [Library](https://beehiiv-component-library.evgeny-shigol.chatgpt.site/), [source](../sites/beehiiv-component-library/README.md) |
+| 9 | Used the design system to build a live prototype that mimics the product | Codex | [Prototype](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site/) |
 
-## Things you may have missed
+## Not in the list yet (Eugene to decide)
 
-1. **Where AI failed, and how you caught it.** The panel grades rigour. Two real cases: a polished prototype passed 3 AI review rounds and about 160 checks, and you still rejected it as bad design. An early write-up described a product step nobody had checked. This shows that your judgment is the last check, not the AI's.
-2. **The MCP link to their own data.** The case says MCP users are 3x more likely to publish. You used the beehiiv MCP yourself and found where it stops on the trial. That is a first-hand point no other candidate is likely to have.
-3. **"Once in seat".** The case allows this half too. Two or three concrete jobs would land well. For example, a weekly agent that groups exit-survey answers, or one that reads support tickets for a flow you just shipped.
-4. **How you keep AI honest.** Rules files, coverage records that separate "file exists" from "file was read", and the "Eugene's assumption" label on every guess.
-5. **Scale in numbers.** Days spent, number of threads, files, commits. This answers "self-sufficiency" directly.
+1. **Cheap real tests before building.** We downloaded 7 real shows several times to find their old ad breaks. It found them in 4 of 7. It failed where the host served the same ads in every copy. [Test](experiments/podcast-ad-breaks-test/README.md)
+2. **Market data.** Listen Notes data shows that beehiiv's 20 listed hosts cover about 87% of podcasts on the top 100 hosts. [Host data](../archive/raw/product/listennotes-hosts-20261205/README.md)
+3. **The voice of users.** Reddit posts through public archives, plus review sites. [Sentiment](../archive/raw/sentiment)
+4. **Experiment design by simulation.** A Bayesian stop rule ships a real +5 point lift 88% of the time by week 10. A flow with no lift ships about 1 time in 8. [Simulation](experiments/podcast-experiment-sim/README.md)
+5. **Many heads.** AI reviewers took the CEO, engineer and designer views. Claude and Codex checked each other's work through the repo.
+6. **Where AI failed, and how I caught it.** A polished prototype passed 3 AI review rounds and about 160 checks, and I still rejected it as bad design. Each correction became a written rule in the repo, so the same mistake doesn't come back.
+7. **Once in seat.** The case allows this half too.
 
 ## Bottom line
 
-The case asks for concrete tools and examples of how AI did this work. The repo already shows about a dozen: a 400-article support crawl, a live MCP test on the trial account, a 7-show ad-break download test, Listen Notes host data covering about 87% of podcasts, and a Bayesian simulation that ships a real lift 88% of the time by week 10. The missing pieces are where AI failed, the "once in seat" half, and the scale in numbers.
+Eugene first built a shared evidence base for Claude and Codex: 400 help articles, 35 release posts, 50 founder newsletter issues and 50 news sources. On top of it he checked the case data, cut the 8.4x down to about 4.7x inside a segment, and valued one more migrator publisher at up to $26.90 a month against $2.40 for a beginner. He then mapped the trial's limits, used Miro as the shared canvas, and went from a Claude PRD to a Codex design system and a live prototype.
