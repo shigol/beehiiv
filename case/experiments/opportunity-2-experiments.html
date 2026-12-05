@@ -82,7 +82,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li><b>Paying readers can't move.</b> Their income stays on the old platform.</li>
 <li><b>Can't use their own web address or keep old links.</b> No custom domain and no redirects.</li>
 </ol>
-<p class="small">The pricing page promised a free Pro trial. The walls show up one by one, mid-move. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
+<p class="small">The pricing page shows "Try for free" under Lite and Pro. The walls show up one by one, mid-move. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
 
 <h3>Why it's set up this way today</h3>
 <ol class="l">
@@ -124,8 +124,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>Risks of a full reverse trial</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
 <tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they must. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "conversion to paid" and "revenue per signup". If either is clearly below control at day 30, or below it at day 90, we stop.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Too few are stopped by the walls</b></td><td>The case can't show how many migrators stop at a wall. If few do, the lift is small.</td><td>The go or no-go check below, before anything is built.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Too few are stopped by the walls</b></td><td>The case can't show how many migrators stop at a wall. If few do, the lift is small. The case even points the other way: at least 95 migrators a week send to big lists without paying (345 send to 4,800 or more, only 250 pay), and payers pay a median of 19 days after their first post.</td><td>The go or no-go check below, before anything is built.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today, emailing more than 2,500 people costs money. On the trial it's free for 14 days, with no card: tempting for a one-off mass email.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts with too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>People say they're migrating to get Pro</b></td><td>Once the "migrating" answer leads to free Pro, some who aren't migrating will pick it. The segment's mix shifts.</td><td>Pro starts at the first import, not at the answer.<br><b>Watch:</b> the share who say they're migrating, against control.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "conversion to paid". If it's clearly below control at day 30, or below it at day 90, we stop.</td></tr>
 </tbody></table></div>
 
@@ -148,7 +149,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Metrics</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>A new post or episode, not imported<br>Out of everyone who says they're migrating</td><td>39% (case)</td><td>Below control</td></tr>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days of signup</b><br>A new post or episode, not imported<br>Out of everyone who says they're migrating</td><td>39% (case)</td><td>Below control</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>3 (case)</td><td>Never</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Conversion to paid</b><br>Share with an active paid plan</td><td>beehiiv has it</td><td>Day 30: a clear drop<br>Day 90: below control, roll back</td></tr>
@@ -180,6 +181,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <ol class="l">
 <li>beehiiv counts the migrators who hit any of the five walls and then never paid or published. The case has no data on this.</li>
 <li>Only they can gain. If there are too few to give about 36 more publishers a week, <b>we stop here</b>.</li>
+<li>The case's own numbers argue against this experiment (see the risks above). That is why this count comes first.</li>
 </ol>
 <div class="gate-foot">One query, about a week. It can save the whole build.</div>
 </div>
@@ -201,7 +203,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="g"><i>Weeks 3 to 9</i><b>Half and half</b><span>Until each group has 5,160 migrators.</span></div>
 <div class="g"><i>Weeks 10 to 11</i><b>Main read</b><span>The last ones get their 14 days to publish. Then we read publishing.</span></div>
 <div class="w"><i>About week 13</i><b>Decide</b><span>The last ones reach day 30. Ship if publishing is clearly up and money shows no clear drop.</span></div>
-<div><i>After we ship</i><b>Money, confirmed</b><span>10% of migrators keep today's trial. If money is below them at day 90, we roll back.</span></div>
+<div><i>After we ship</i><b>Money, confirmed</b><span>10% of migrators keep today's trial. If money is below them at day 90, we roll back. With about 150 a week, it catches a fall of about 2.3 points after 12 weeks. A smaller loss stays hidden.</span></div>
 </div>
 <p class="small">Two-sided would need 6,550 per group: about 2 more weeks.</p>
 <p class="small">80% power, 5% chance of a false win, planned with 39% today. We design for the smallest lift worth having: if the real lift is bigger, it shows sooner.</p>

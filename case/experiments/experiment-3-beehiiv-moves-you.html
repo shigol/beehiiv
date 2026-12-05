@@ -103,7 +103,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div><b>About 30</b><span>steps to move paying readers alone, through a new Stripe account</span></div>
 <div><b>Up to 72 hours</b><span>of waiting after a switch, before the migrator sees it worked</span></div>
 </div>
-<p class="note"><b>Writing is not the problem.</b> Migrators write fastest of all: a median of 3 days to a first post. Yet 360 a week start a post and never publish it (case). <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
+<p class="note"><b>Writing is not the problem.</b> Migrators who publish do it fastest of all, in a median of 3 days. Yet 360 a week start a post and never publish it (case). <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
 
 <h3>Why it's set up this way today</h3>
 <ol class="l">
@@ -130,7 +130,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.</div>
 
 <h3>What we change in v1: one step at a time</h3>
-<p class="note"><b>Why zoom in so far?</b> The full move is too big to build in one go. Two things are still unknown: can an agent act on another platform, and will creators trust it to? So v1 takes the smallest steps that answer both: two steps of experiment 1's podcast move, one at a time. Each step that works becomes a building block of the full move.</p>
+<p class="note"><b>Why zoom in so far?</b> The full move is too big to build in one go. Two things are still unknown: can an agent act on another platform, and will creators trust it to? So v1 takes the smallest steps that answer both: two steps of experiment 1's podcast move, one at a time. In short, v1 is experiment 1's "Do it for me" button, done by an agent. Each step that works becomes a building block of the full move.</p>
 <div class="v1">
 <div class="g"><span class="pri">Priority 1</span><b>The redirect</b>
 <p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p>
@@ -145,8 +145,8 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <p class="why-h">Why second</p>
 <ul class="l why-l">
 <li>Only shows with dynamic ads need it.</li>
-<li>Experiment 1 already places the breaks automatically. The agent only makes them exact.</li>
-<li>A wrong break can be fixed later. But it can block publishing: a show that lives on ads may hold back its first new episode until the breaks are set.</li>
+<li>Experiment 1 already places the breaks automatically. The agent only makes them exact. In our test on 7 real shows, the old breaks could be found in 4. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Ad-break test</a></li>
+<li>A wrong break can be fixed later. But it can block publishing: a show that lives on ads may hold back its first new episode until the breaks are set (our assumption).</li>
 </ul></div>
 </div>
 
@@ -167,12 +167,12 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </tbody></table></div>
 
 
-<div class="bl" style="margin-top:22px"><b>Why this isn't an A/B test yet</b>
+<div class="bl" style="margin-top:22px"><b>Why this isn't an A/B experiment yet</b>
 <ol class="l" style="margin:8px 0 0">
-<li><b>Too few people can use it.</b> v1 works only for migrators on a desktop, with an assistant that can use a browser, who say yes. That is a small group, so a test would take months to give an answer.</li>
-<li><b>It changes every week.</b> We add hosts and fix steps as we learn. A test needs the same product from start to end.</li>
+<li><b>Too few people can use it.</b> v1 works only for migrators on a desktop, with an assistant that can use a browser, who say yes. That is a small group, so an experiment would take months to give an answer.</li>
+<li><b>It changes every week.</b> We add hosts and fix steps as we learn. An experiment needs the same product from start to end.</li>
 <li><b>We ask a different question first.</b> Today the question is "can the agent do the move?", not "how much does it lift?".</li>
-<li><b>We test it later.</b> Once the agent covers enough of the move, we can test it, for example behind a "Do it for me" button.</li>
+<li><b>We run an experiment later.</b> Once the agent covers enough of the move, we can run one, for example behind a "Do it for me" button.</li>
 </ol></div>
 </div></section>
 

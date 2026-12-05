@@ -5,7 +5,7 @@ This is hypothesis 1 and opportunity 1 on the Miro board, frame "Hypotheses and 
 ## The claim
 
 1. Hypothesis 1: moving to beehiiv is too hard, whether the migrator paid or not.
-2. The case points to it: about 50 migrators a week pay and still never publish (case table 1, plus our [value per publisher](../value-per-publisher.md) table). The 50 are evidence only. They have no opportunity of their own.
+2. Our estimate from the case points to it: about 50 migrators a week pay and still never publish (case table 1, plus our [value per publisher](../value-per-publisher.md) table). The 50 are evidence only. They have no opportunity of their own.
 3. One hard step is moving a podcast: import, redirect, then the first new episode.
 4. Eugene, 4 December 2026: "We are not fixing the redirect. We are fixing the import itself, the whole flow."
 5. Opportunity 1 is worth about $760 a month from each week's signups and 1.9 points of migrator publishing. Confidence on the board: medium to high.
@@ -79,7 +79,7 @@ Each 10 points of the stuck share is worth about 11 publishers and $300 a month.
 Every detail is in the PRD. In one view, as of 5 December 2026:
 
 - **Our call: ship without an experiment.** The pain is clear, the new flow removes steps and takes nothing away, and an experiment holds half of the movers back for 6 to 12 weeks.
-- **Primary metric:** share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 20%, an assumption. MDE +5 points, to 25%.
+- **Primary metric:** share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 20%, our assumption. MDE +5 points, to 25%. That is the smallest lift worth catching. We expect about +12 points (28 more of 225 movers).
 - **If beehiiv wants an experiment anyway:** about 32 import starters a day (Eugene's assumption, 225 a week). Two-sided classic: 12 weeks, 1,100 per group. One-sided classic: 10 weeks, 860 per group. Bayesian: 6 weeks, up to 10, checked weekly from week 4. Only new accounts that start a podcast import are in it.
 - **Ad breaks:** for shows with dynamic ads, beehiiv places the breaks by default within 24 hours of the import. An unticked checkbox lets the creator do it by hand instead. Details in [ad breaks](podcast-ad-breaks-automation.md).
 - **Post-MVP:** "Do it for me" (beehiiv sets the redirect, the first step towards a migrate-for-you agent), breaks exactly where they were, and video.
