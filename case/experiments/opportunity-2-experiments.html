@@ -167,21 +167,17 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
 <h3 style="margin-top:14px">First, a check with no build</h3>
 <ol class="l">
-<li>beehiiv counts, from its own data, the migrators who hit any of the five walls and then never paid or published.</li>
-<li>A wall here means a list held over 2,500, or a try at paid tiers, moving paying readers, a custom domain or redirects.</li>
-<li>Only these migrators can gain from the trial. If they are too few to give about 36 more publishers a week, we stop here.</li>
-<li>The case can't answer this. It has no data on who hits a wall.</li>
+<li>beehiiv counts, from its own data, the migrators who hit any of the five walls and then never paid or published. The case has no data on this.</li>
+<li>Only they can gain. If they are too few to give about 36 more publishers a week, we stop here.</li>
 </ol>
 <h3 style="margin-top:14px">Who gets it</h3>
 <ol class="l">
-<li>Only new accounts that say they're migrating in onboarding. beehiiv already asks this question. (case)</li>
-<li>Half of them get the Pro trial, starting at their first import from another platform. The other half get today's trial.</li>
-<li>Existing accounts and everyone else keep today's trial.</li>
-<li>If it wins, it ships to all new migrators. We don't plan it for others: their median first send goes to 12 to 250 readers, far under the limit (case), and they have no paying readers, domain or old links to move.</li>
+<li>New migrators, split in half: the Pro trial, or today's trial as control.</li>
+<li>Everyone else keeps today's trial.</li>
+<li>If it wins, it ships to all new migrators. Not to others: their median first send goes to 12 to 250 readers, far under the limit (case).</li>
 </ol>
 <h3>Size and length</h3>
-<div class="dz">
-<div><b>Who</b><span>New accounts that pick "migrating" in onboarding</span></div>
+<div class="dz" style="grid-template-columns:repeat(3,minmax(0,1fr))">
 <div><b>1,500 a week</b><span>Migrators (case)</span></div>
 <div><b>+2.4 points</b><span>MDE: the expected lift above</span></div>
 <div class="hl"><b>9 weeks</b><span>to the main read. One-sided</span></div>
@@ -190,15 +186,13 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li>5,160 per group, 10,320 in all: about 7 weeks of migrators.</li>
 <li>Then 14 days for the last ones to publish.</li>
 <li>Two-sided would need 6,550 per group: about 2 more weeks.</li>
-<li>The money guardrails: an early stop at day 30 for a clear drop, and the final call at day 90, after both groups pass two monthly renewals.</li>
 </ul>
 <p class="small">80% power, 5% chance of a false win, planned with 39% today. We design for the smallest lift worth having: if the real lift is bigger, it shows sooner.</p>
 
 <h3>Scope</h3>
 <div class="tw"><table class="stack"><thead><tr><th>In v1</th><th>Cut if too costly</th><th>Later</th></tr></thead><tbody>
-<tr><td>Real Pro for 14 days, no card</td><td>Paid subscriptions stay locked until payment</td><td>A Lite reverse trial, as a third group</td></tr>
-<tr><td>A reminder before day 15</td><td></td><td>Pay after the first post instead of on day 15</td></tr>
-<tr><td>Day-15 drop to Free that keeps the list</td><td></td><td></td></tr>
+<tr><td>Steps 1 to 5 in "What we change"</td><td>Paid subscriptions stay locked until payment</td><td>A Lite reverse trial, as a third group</td></tr>
+<tr><td></td><td></td><td>Pay after the first post instead of on day 15</td></tr>
 </tbody></table></div>
 
 <h3>Open questions for engineering</h3>
