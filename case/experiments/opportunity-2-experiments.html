@@ -51,6 +51,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .dz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
 .dz div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.dz b{display:block;font-size:20px}.dz span{font-size:12.5px;color:var(--mute);display:block;line-height:1.35}
 .dz .hl{outline:2px solid var(--ok);border-color:transparent}
+.gate{border:2px solid var(--wait);background:var(--waitbg);border-radius:14px;padding:16px 20px;margin:18px 0 8px}
+.gate h3{margin:4px 0 6px;font-size:20px}.gate-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--wait)}
+.gate-foot{font-size:13.5px;font-weight:600;color:var(--wait);margin-top:6px}
 .seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:10px;counter-reset:q}
 .seq div{border-radius:12px;padding:14px 16px;background:var(--sheet);border:1px solid var(--line);position:relative}
 .seq div:not(:last-child)::after{content:"→";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:var(--mute);font-size:16px}
@@ -165,11 +168,15 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
-<h3 style="margin-top:14px">First, a check with no build</h3>
+<div class="gate">
+<div class="gate-tag">Go or no-go, before anything is built</div>
+<h3>First, a check with no build</h3>
 <ol class="l">
 <li>beehiiv counts, from its own data, the migrators who hit any of the five walls and then never paid or published. The case has no data on this.</li>
-<li>Only they can gain. If they are too few to give about 36 more publishers a week, we stop here.</li>
+<li>Only they can gain. If they are too few to give about 36 more publishers a week, <b>we stop here</b>.</li>
 </ol>
+<div class="gate-foot">One query, about a week. It can save the whole build.</div>
+</div>
 <h3 style="margin-top:14px">Who gets it</h3>
 <ol class="l">
 <li>New migrators, split in half: the Pro trial, or today's trial as control.</li>
