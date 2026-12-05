@@ -768,23 +768,7 @@ a{color:inherit;text-underline-offset:3px}
 <p class="note-s">Later: breaks exactly where the old host had them. Our test found them in 4 of 7 shows. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></p>
 </div></section>
 
-<section class="band"><div class="wrap">
-<h2>Risks and open questions</h2>
-<p class="sub">What isn't fully settled yet, and what we do about it.</p>
-<table class="rk"><thead><tr><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td>Ad revenue pauses for up to 24 hours</td><td>Old-host ads stop at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a> Ours start once the breaks are set.</td><td>Accepted. We say "up to 24 hours" in step 2, before they import.</td></tr>
-<tr><td>Double ads</td><td>A new break can land next to a baked-in sponsor read that the transcript missed.</td><td>The 2-minute rule above. They can move any break.</td></tr>
-<tr><td>Our spots earn less than theirs</td><td>Some shows sold sponsors fixed positions on the old host.</td><td>The checkbox for doing it by hand, and every break stays editable.</td></tr>
-<tr><td>Old ads inside imported files</td><td>A host that inserts ads at download time leaves that day's ads in the copy. <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">Our test</a></td><td>Accepted. Eugene's decision: they count as part of the episode.</td></tr>
-<tr><td>Plans and trial</td><td>Help says dynamic ads need Lite or above. Eugene's understanding: the trial runs on Lite, so it's on. Our earlier notes said the trial is the Free plan. Which tier unlocks what is not confirmed.</td><td>Confirm feature gating by tier and trial with beehiiv before build.</td></tr>
-<tr><td>The 24-hour promise</td><td>Unproven at scale. Spotify takes up to 3 minutes per hour of audio, so 300 one-hour episodes is about 15 hours of processing.</td><td>Work out the queue for big back catalogues before we promise it.</td></tr>
-<tr><td>Transcripts for imported episodes</td><td>Help says transcripts are made after upload. It doesn't say if imports get them.</td><td>Confirm with engineering. Without one, place by silence only.</td></tr>
-<tr><td>Dynamic ads check misses shows</td><td>Two of seven shows gave the same file on every download.</td><td>It only pre-selects. The person picks the answer.</td></tr>
-<tr><td>Downloads count as plays</td><td>The ads check downloads slices of an episode from the old host.</td><td>Keep it to a few 1 MB slices of one episode.</td></tr>
-<tr><td>Redirect timing</td><td>"Usually within an hour" is an assumption. No host documents it.</td><td>Measure the time from import to redirect after launch.</td></tr>
-<tr><td>Hosts we don't know</td><td>Where each host keeps its RSS and redirect setting is checked only for Buzzsprout.</td><td>Check the top hosts before build. Others get the general guide.</td></tr>
-</tbody></table>
-</div></section>
+
 
 <section class="band"><div class="wrap">
 <h2>Do we need an experiment?</h2>
@@ -825,5 +809,23 @@ a{color:inherit;text-underline-offset:3px}
 <dt>Look</dt><dd>Weekly, from week 4.</dd>
 <dt>Stop</dt><dd>At week 10 with no answer. At once if support tickets rise.</dd>
 </dl>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Risks and open questions</h2>
+<p class="sub">What isn't fully settled yet, and what we do about it.</p>
+<table class="rk"><thead><tr><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<tr><td>Ad revenue pauses for up to 24 hours</td><td>Old-host ads stop at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a> Ours start once the breaks are set.</td><td>Accepted. We say "up to 24 hours" in step 2, before they import.</td></tr>
+<tr><td>Double ads</td><td>A new break can land next to a baked-in sponsor read that the transcript missed.</td><td>The 2-minute rule above. They can move any break.</td></tr>
+<tr><td>Our spots earn less than theirs</td><td>Some shows sold sponsors fixed positions on the old host.</td><td>The checkbox for doing it by hand, and every break stays editable.</td></tr>
+<tr><td>Old ads inside imported files</td><td>A host that inserts ads at download time leaves that day's ads in the copy. <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">Our test</a></td><td>Accepted. Eugene's decision: they count as part of the episode.</td></tr>
+<tr><td>Plans and trial</td><td>Help says dynamic ads need Lite or above. Eugene's understanding: the trial runs on Lite, so it's on. Our earlier notes said the trial is the Free plan. Which tier unlocks what is not confirmed.</td><td>Confirm feature gating by tier and trial with beehiiv before build.</td></tr>
+<tr><td>The 24-hour promise</td><td>Unproven at scale. Spotify takes up to 3 minutes per hour of audio, so 300 one-hour episodes is about 15 hours of processing.</td><td>Work out the queue for big back catalogues before we promise it.</td></tr>
+<tr><td>Transcripts for imported episodes</td><td>Help says transcripts are made after upload. It doesn't say if imports get them.</td><td>Confirm with engineering. Without one, place by silence only.</td></tr>
+<tr><td>Dynamic ads check misses shows</td><td>Two of seven shows gave the same file on every download.</td><td>It only pre-selects. The person picks the answer.</td></tr>
+<tr><td>Downloads count as plays</td><td>The ads check downloads slices of an episode from the old host.</td><td>Keep it to a few 1 MB slices of one episode.</td></tr>
+<tr><td>Redirect timing</td><td>"Usually within an hour" is an assumption. No host documents it.</td><td>Measure the time from import to redirect after launch.</td></tr>
+<tr><td>Hosts we don't know</td><td>Where each host keeps its RSS and redirect setting is checked only for Buzzsprout.</td><td>Check the top hosts before build. Others get the general guide.</td></tr>
+</tbody></table>
 </div></section>
 
