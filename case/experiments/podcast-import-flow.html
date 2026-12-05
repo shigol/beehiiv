@@ -9,7 +9,7 @@
    COLOUR white ground, ink, green for done and read-from-feed, amber for still asked or waiting; no red
    TYPE Geist only
    LAYOUT strips scroll sideways; each new step is a mock screen with one line of why beside it */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111312);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5a605b,#a7aea8);--line:light-dark(#e2e5e2,#2d322e);--card:light-dark(#f4f6f4,#1a1e1b);--sheet:light-dark(#ffffff,#202522);--ok:light-dark(#0c6b40,#62d89c);--okbg:light-dark(#e2f3e9,#16301f);--wait:light-dark(#8a4c00,#ffbd60);--waitbg:light-dark(#fff0d8,#3a2a12);--btn:light-dark(#141614,#ecefec);--btnink:light-dark(#ffffff,#111312)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111312);--ink:light-dark(#141614,#ecefec);--mute:light-dark(#5a605b,#a7aea8);--line:light-dark(#e2e5e2,#2d322e);--card:light-dark(#f4f6f4,#1a1e1b);--info:light-dark(#2a4fb0,#9db8ff);--infobg:light-dark(#eaf0ff,#1c2540);--sheet:light-dark(#ffffff,#202522);--ok:light-dark(#0c6b40,#62d89c);--okbg:light-dark(#e2f3e9,#16301f);--wait:light-dark(#8a4c00,#ffbd60);--waitbg:light-dark(#fff0d8,#3a2a12);--btn:light-dark(#141614,#ecefec);--btnink:light-dark(#ffffff,#111312)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -388,6 +388,29 @@ ol.sr.one b{display:inline-flex;gap:6px;align-items:center}
 .small{font-size:13.5px;color:var(--mute)}
 a{color:inherit;text-underline-offset:3px}
 @media(max-width:820px){.step{grid-template-columns:minmax(0,1fr)}.step>div:last-child{order:-1}.qa{grid-template-columns:minmax(0,1fr)}.step .m{max-width:420px}}
+.inf{background:var(--infobg);color:var(--info);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:12.5px;line-height:1.45}
+.inf b{display:block;font-size:13px;margin-bottom:2px}
+.cb{display:flex;gap:8px;align-items:flex-start;margin-top:8px;color:var(--ink);font-size:12.5px}
+.cb i{flex:none;width:14px;height:14px;border:1.5px solid var(--mute);border-radius:3px;margin-top:1px;background:var(--sheet)}
+.cb i.on{background:var(--ink);border-color:var(--ink)}
+.ph{border:1.5px dashed var(--line);border-radius:10px;padding:34px 14px;margin-top:12px;text-align:center;color:var(--mute);font-size:13px;line-height:1.45;background:var(--card)}
+.ph b{display:block;color:var(--mute);font-size:13.5px;margin-bottom:4px}
+.foot3{display:flex;align-items:center;gap:8px;margin-top:14px}
+.foot3 .bk{margin-right:auto}
+.foot3 .sk{font-weight:600;font-size:13.5px;padding:9px 6px}
+.foot3 .b{margin:0;padding:9px 16px}
+.rl{margin:8px 0 0;padding-left:20px;max-width:68ch}
+.rl li{margin:0 0 8px;line-height:1.5}
+.rl a{font-size:13px;color:var(--mute)}
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0 6px;max-width:760px}
+.pipe div{background:var(--card);border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.4}
+.pipe b{display:block;font-size:12px;color:var(--mute);font-weight:600;margin-bottom:2px}
+@media(max-width:820px){.pipe{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.rk{width:100%;max-width:900px;border-collapse:collapse;font-size:14px;margin-top:8px}
+.rk th{text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:6px 10px;border-bottom:1px solid var(--line)}
+.rk td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45}
+.rk td:first-child{font-weight:600;width:28%}
+@media(max-width:820px){.rk thead{display:none}.rk tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.rk td{display:block;border:0;padding:2px 0;width:auto!important}}
 .opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px;font-size:13px;line-height:1.4}
 .opt.on{border:1.5px solid var(--ink)}
 .opt .rd{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--mute);margin-top:2px}
@@ -398,8 +421,8 @@ a{color:inherit;text-underline-offset:3px}
 </style>
 
 <section class="band"><div class="wrap">
-<h1>Podcast import, without the fear</h1>
-<p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show. 4 December 2026.</p>
+<h1>Podcast import, without the fear and friction</h1>
+<p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show, and without manual work. Updated 5 December 2026.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -421,7 +444,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/02_episodes.jpg" alt="Episode count question"></div><span class="badge b-ok">Read from the RSS</span><div class="cap"><div><b>Today</b>You guess how many episodes you have.</div><div><b>New flow</b>We count the episodes in the RSS.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/03b_format_video_warning.jpg" alt="Format question with video warning"></div><span class="badge b-ok">Read from the RSS</span><div class="cap"><div><b>Today</b>You tick audio or video. The video warning shows only on this screen.</div><div><b>New flow</b>We read the file type from the RSS, and repeat the video warning before Import.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that a premium show needs a paid plan.</div><div><b>New flow</b>The RSS can't show it, so we ask. The paid plan it needs shows up later, as a next step.</div></div></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Baked-in ads can't be seen in the RSS, so we ask. The plan dynamic ads need shows up later, as a next step.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Baked-in ads can't be seen in the RSS, so we ask. If they run dynamic ads, beehiiv places the ad breaks for them.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><div class="cap"><div><b>Today</b>You're asked about beehiiv's own website, with an "I don't know" option.</div><div><b>New flow</b>beehiiv checks its own website. If it finds a Podcast feed block, it points the block at the new show and says so. If not, nothing is asked.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS comes last.</div><div><b>New flow</b>The RSS, or the show's name, comes first. We show the cover and episode count, and, before Import, say the show keeps playing on the old host.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>A progress bar, then the show's full page: "All 312 episodes imported" and one next step, the redirect. No red.</div></div></div>
@@ -490,7 +513,8 @@ a{color:inherit;text-underline-offset:3px}
 <div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes, audio and video, on Buzzsprout</small></div></div>
 <div class="q2"><span>Any episodes only for paying subscribers?</span><div class="seg"><i>Yes</i><i class="on">No</i></div></div>
 <div class="q2"><span>Do you run ads?</span><div class="seg"><i>Baked in</i><i class="on">Dynamic</i><i>None</i></div>
-<small class="hint">We spotted ads that change on each download.</small></div>
+<div class="inf"><b>We'll place your ad breaks for you</b>We pick the best spots in every episode, using podcast ad best practices. It takes up to 24 hours after the import. You can change any break at any time.
+<div class="cb"><i></i><span>I'll set ad breaks myself during the import</span></div></div></div>
 <div class="foot"><span class="bk">Back</span><span class="b">Continue</span></div>
 </div>
 <div>
@@ -504,10 +528,34 @@ a{color:inherit;text-underline-offset:3px}
 <li>While we read the RSS, we download a few 1 MB slices of one episode, twice. It takes seconds. <span class="src s-ours">Our proposal</span></li>
 <li>If the audio differs between the two downloads, we pre-select "Dynamic". If it's the same, we pre-select nothing.</li>
 <li>It can miss a show with only one ad running. Based on <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">our test</a>.</li>
+<li>The check only pre-selects. It shows no message, and the answer is always theirs.</li>
+<li class="grp">Ad breaks</li>
+<li>When "Dynamic" is on, beehiiv places the ad breaks by default. See <a href="#ad-breaks">How beehiiv places ad breaks</a>. <span class="src s-ours">Eugene's decision</span></li>
+<li>The checkbox starts unticked. Ticking it adds the manual ad break step before step 3.</li>
+<li>The breaks also become the template for new episodes. They can change any break, on any episode, at any time. <span class="src s-doc">Live product</span></li>
 <li class="grp">Moving between steps</li>
 <li>Back keeps the picked show and the answers. Nothing is imported until step 3.</li>
 </ol>
-<div class="ans"><b>Plan limits, shown later.</b> Today the wizard accepts premium and dynamic ads on Free with no warning, and then says nothing. We keep the import open on Free, and say what each feature needs when they turn it on.</div>
+<div class="ans"><b>No manual ad work by default.</b> Today, picking dynamic ads ends in a sheet with a row for every episode. Now beehiiv does it, unless they ask to do it themselves.</div>
+</div>
+</div>
+
+<div class="step">
+<div class="m">
+<div class="dots"><b class="x">×</b><i></i><i class="on"></i><i></i></div>
+<div class="t">Bring over your ad breaks</div>
+<div class="ph"><b>Today's manual ad break step, unchanged</b>Template with every episode, format check, one upload</div>
+<div class="foot3"><span class="bk">Back</span><span class="sk">Skip</span><span class="b">Continue</span></div>
+</div>
+<div>
+<div class="n">Step 2b, only if they ticked the checkbox</div>
+<h3>Set ad breaks by hand</h3>
+<ol class="req" style="--s:'2b.'">
+<li>The screen is today's sheet step as it is. <span class="src s-doc">Live product</span></li>
+<li>Continue is on once the sheet is uploaded. It goes to step 3.</li>
+<li>Skip goes to step 3 too, and beehiiv places the breaks instead. No show ends the import without ad breaks.</li>
+<li>Back returns to step 2 with the checkbox still ticked. Unticking it removes this step.</li>
+</ol>
 </div>
 </div>
 
@@ -520,6 +568,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="big"><b>Your show stays live on Buzzsprout</b> until you redirect the RSS.</div>
 <div class="what">
 <p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>All 312 episodes come over</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>We set your ad breaks within 24 hours</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Stats stay on Buzzsprout</p>
 <p class="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Video stays on Buzzsprout for now</p></div>
 <div class="foot"><span class="bk">Back</span><span class="b">Import my 312 episodes</span></div>
@@ -545,7 +594,7 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'3.'">
 <li>Importing makes a copy. The show stays live on the old host until the RSS is redirected.</li>
 <li>Episodes come over. Stats and video stay on the old host. <span class="src s-doc">beehiiv help</span></li>
-<li>The video line shows only for shows with video.</li>
+<li>The video line shows only for shows with video. The ad breaks line shows only when beehiiv places them.</li>
 </ol>
 <div class="errh">When something goes wrong</div>
 <ol class="req err" style="--s:'3.';counter-reset:r 3">
@@ -584,54 +633,11 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 </div>
 
-<div class="step">
-<div class="mstack">
-<div class="m">
-<div class="t">Set up your ad breaks</div>
-<div class="res pin"><div class="cov c1"></div><div><b>The Weekly Build</b><small>312 episodes imported</small></div></div>
-<p class="small" style="margin:10px 0 2px;text-align:center">Your dynamic ads need to know where to play. Who should place the breaks?</p>
-<div class="opt on"><span class="rd"></span><div><b>Let beehiiv place them<span class="tg">Recommended</span></b><small>We find natural pauses in all 312 episodes and set the breaks within 24 hours. You can move any break later.</small></div></div>
-<div class="opt"><span class="rd"></span><div><b>I'll place them myself</b><small>Fill in a sheet with your break times, then upload it.</small></div></div>
-<div class="foot"><span class="b" style="max-width:none">Continue</span></div>
-</div>
-<div class="m">
-<div class="t">Ad breaks</div>
-<div class="big"><b>We're placing your ad breaks.</b> Ready by 5 December, 7:40 PM. We'll email you when they're set.</div>
-<div class="note n-wait">Ads start playing once the breaks are set and your redirect is in place.</div>
-</div>
-</div>
-<div>
-<div class="n">Step 4b</div>
-<h3>Ad breaks, only for shows with dynamic ads</h3>
-<ol class="req" style="--s:'4b.'">
-<li class="grp">When we ask</li>
-<li>Only when the answer in step 2 includes "Dynamic". <span class="src s-ours">Eugene's decision</span></li>
-<li>Right after the import finishes, before the redirect step. It never blocks the redirect.</li>
-<li>The default is automatic. If they close it without choosing, beehiiv places the breaks anyway. <span class="src s-ours">Eugene's decision</span></li>
-<li class="grp">Two ways</li>
-<li>"Let beehiiv place them" is pre-selected. beehiiv places the breaks within 24 hours and emails them when it's done.</li>
-<li>"I'll place them myself" opens today's sheet step as it is: a template with every episode, a format check and one upload. <span class="src s-doc">Live product</span></li>
-<li>Either way, they can move any break later, per episode. <span class="src s-doc">Live product</span></li>
-<li class="grp">How beehiiv places the breaks</li>
-<li>A pre-roll after the first 10 seconds, ideally after the intro. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a>, <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
-<li>Mid-rolls by length: none under 12 minutes, one for 12 to 30 minutes, two for longer episodes. <a href="https://help.prx.org/hc/en-us/articles/360025218174-Is-there-a-limit-to-the-number-of-ads-I-can-have-on-my-show">PRX</a>, <a href="https://learn.acast.com/en/articles/15068702-automatically-add-midroll-markers-to-your-episodes">Acast</a></li>
-<li>Each mid-roll goes at a natural pause: a silence, music, or a change of speaker, at the end of a sentence in beehiiv's transcript. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a>, <a href="https://learn.acast.com/en/articles/5342657-mid-roll-markers-are-you-setting-them-correctly">Acast</a></li>
-<li>At least 15 minutes between breaks. If no good pause fits, the episode gets fewer breaks, never a break mid-sentence. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></li>
-<li>A post-roll just before the end. <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
-<li class="grp">Plan</li>
-<li>Dynamic ads need Lite or above. On Free we still set the breaks and say ads play once they upgrade. <span class="src s-doc">beehiiv help</span></li>
-<li class="grp">Later, not in this version</li>
-<li>Breaks exactly where the old host had them. We tested comparing downloads on 7 shows: it found the breaks in 4 and failed when the host served the same ads every time. Each download also counts as a play on the old host. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></li>
-</ol>
-<p class="note-s">"Within 24 hours" is a promise with room to spare. Spotify says its own placement takes up to 3 minutes per hour of audio.</p>
-</div>
-</div>
-
 <div class="step wide">
 <div class="ap">
 <div class="ap-top"><span>Podcasts</span><span>›</span><span>The Weekly Build</span></div>
 <div class="ap-head"><div class="cov c1"></div><div class="ap-ti"><b>The Weekly Build</b><small>312 episodes · still live on Buzzsprout</small></div><span class="ap-btn off" title="After the redirect"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> New episode</span><span class="ap-btn2">Edit details</span></div>
-<div class="ap-ok">✓ All 312 episodes imported. Your show is still live on Buzzsprout.</div>
+<div class="ap-ok">✓ All 312 episodes imported. Your show is still live on Buzzsprout.<small>We're placing your ad breaks. Ready by 6 December, 11:30 AM.</small></div>
 <div class="ap-card">
 <div class="ap-h">Finish moving your show<span>1 of 3 done</span></div>
 <div class="ap-it done"><span class="d">✓</span>Import 312 episodes</div>
@@ -665,6 +671,7 @@ a{color:inherit;text-underline-offset:3px}
 <ol class="req" style="--s:'5.'">
 <li class="grp">The show page</li>
 <li>Publishing stays locked until the redirect is found, as today.</li>
+<li>While beehiiv places the ad breaks, the show page says when they'll be ready. We email them when they're set.</li>
 <li class="grp">Setting the redirect</li>
 <li>We link to the host's Redirect tab and its own guide rather than copy their steps, so it stays correct when their screens change. <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout help</a></li>
 <li class="grp">Checking the redirect</li>
@@ -710,6 +717,46 @@ a{color:inherit;text-underline-offset:3px}
 <h2>Emails we send the customer</h2>
 <p class="sub">Out of scope for this version, because of time.</p>
 <div class="etw"><table class="et"><thead><tr><th>#</th><th>Working subject</th><th>Step</th><th>Sent when</th><th>What it says</th></tr></thead><tbody><tr><td class="n">1</td><td><b>"Your episodes are on beehiiv"</b></td><td>4</td><td>The import finishes after they closed the window.</td><td>How many episodes came over. The show is still live on the old host. Next step: the redirect.</td></tr><tr><td class="n">2</td><td><b>"Your import stopped partway"</b></td><td>4</td><td>The import stops before every episode came over.</td><td>How many came over. Nothing changed on the old host. One button to bring over the rest.</td></tr><tr><td class="n">3</td><td><b>"Redirect found"</b></td><td>5</td><td>beehiiv finds the redirect.</td><td>Listeners now hear the show from beehiiv. Publishing is unlocked.</td></tr><tr><td class="n">4</td><td><b>"We haven't seen your redirect yet"</b></td><td>5</td><td>24 hours after the import, with no redirect found.</td><td>What to check, the redirect steps again and a support link.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="ad-breaks"><div class="wrap">
+<h2>How beehiiv places ad breaks</h2>
+<p class="sub">For shows with dynamic ads, unless they set the breaks themselves. Up to 24 hours after the import.</p>
+<div class="pipe">
+<div><b>1. Audio</b>Use the episode files the import already copied</div>
+<div><b>2. Transcript</b>beehiiv's own transcript, with timestamps</div>
+<div><b>3. Best spots</b>Find natural pauses and score them by the rules below</div>
+<div><b>4. Breaks</b>Set the breaks, email them, save the template</div>
+</div>
+<h3 class="wh">The rules</h3>
+<ol class="rl">
+<li><b>One pre-roll,</b> after the intro and never in the first 10 seconds, where ads may not play. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
+<li><b>Mid-rolls by length:</b> none under 12 minutes, one for 12 to 30 minutes, two for longer episodes. <a href="https://help.prx.org/hc/en-us/articles/360025218174-Is-there-a-limit-to-the-number-of-ads-I-can-have-on-my-show">PRX</a> <a href="https://learn.acast.com/en/articles/15068702-automatically-add-midroll-markers-to-your-episodes">Acast</a></li>
+<li><b>Spread out:</b> aim for a third and two thirds of the way in, then move to the nearest good pause within a few minutes. At least 15 minutes between breaks. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <span class="src s-ours">Our proposal</span></li>
+<li><b>A good pause</b> is a silence, music or a change of speaker, at the end of a sentence. The end of a topic beats a pause inside one. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
+<li><b>Never next to their own ads:</b> no break within 2 minutes of a baked-in sponsor read, found in the transcript ("brought to you by", "sponsored by"). <span class="src s-ours">Our proposal</span></li>
+<li><b>Fewer breaks over bad breaks:</b> if no good pause fits a slot, that slot stays empty. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></li>
+<li><b>One post-roll,</b> just before the outro rather than after the last second. <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a></li>
+</ol>
+<p class="note-s">Later, not in this version: breaks exactly where the old host had them. We tested comparing downloads on 7 shows. It found the breaks in 4 and failed when the host served the same ads every time. Each download also counts as a play on the old host. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Risks and open questions</h2>
+<p class="sub">What isn't fully settled yet, and what we do about it.</p>
+<table class="rk"><thead><tr><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<tr><td>Ad revenue pauses for up to 24 hours</td><td>Old-host ads stop at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a> Ours start once the breaks are set.</td><td>Accepted. We say "up to 24 hours" in step 2, before they import.</td></tr>
+<tr><td>Double ads</td><td>A new break can land next to a baked-in sponsor read that the transcript missed.</td><td>The 2-minute rule above. They can move any break.</td></tr>
+<tr><td>Our spots earn less than theirs</td><td>Some shows sold sponsors fixed positions on the old host.</td><td>The checkbox for doing it by hand, and every break stays editable.</td></tr>
+<tr><td>Old ads inside imported files</td><td>A host that inserts ads at download time leaves that day's ads in the copy. <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">Our test</a></td><td>Accepted. Eugene's decision: they count as part of the episode.</td></tr>
+<tr><td>Plans and trial</td><td>Help says dynamic ads need Lite or above. Eugene's understanding: the trial runs on Lite, so it's on. Our earlier notes said the trial is the Free plan. Which tier unlocks what is not confirmed.</td><td>Confirm feature gating by tier and trial with beehiiv before build.</td></tr>
+<tr><td>The 24-hour promise</td><td>Unproven at scale. Spotify takes up to 3 minutes per hour of audio, so 300 one-hour episodes is about 15 hours of processing.</td><td>Work out the queue for big back catalogues before we promise it.</td></tr>
+<tr><td>Transcripts for imported episodes</td><td>Help says transcripts are made after upload. It doesn't say if imports get them.</td><td>Confirm with engineering. Without one, place by silence only.</td></tr>
+<tr><td>Dynamic ads check misses shows</td><td>Two of seven shows gave the same file on every download.</td><td>It only pre-selects. The person picks the answer.</td></tr>
+<tr><td>Downloads count as plays</td><td>The ads check downloads slices of an episode from the old host.</td><td>Keep it to a few 1 MB slices of one episode.</td></tr>
+<tr><td>Redirect timing</td><td>"Usually within an hour" is an assumption. No host documents it.</td><td>Measure the time from import to redirect after launch.</td></tr>
+<tr><td>Hosts we don't know</td><td>Where each host keeps its RSS and redirect setting is checked only for Buzzsprout.</td><td>Check the top hosts before build. Others get the general guide.</td></tr>
+</tbody></table>
 </div></section>
 
 <section class="band"><div class="wrap">
