@@ -70,24 +70,37 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .v1-n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12.5px;font-weight:700}
 @media(max-width:700px){.v1{grid-template-columns:1fr}}
 .amb{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.amb>b{font-size:18px}
+.amb-k{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ok);margin-bottom:4px}
+.note{background:var(--card);border-radius:10px;padding:10px 14px;margin:10px 0 0;max-width:760px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
+.cards>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px}.cards b{display:block;font-size:16px;margin-bottom:4px}.cards span{font-size:14px;line-height:1.45;display:block}
+@media(max-width:700px){.cards{grid-template-columns:1fr}}
+.hyp,.amb,.bl,.note{max-width:none}.amb .lift{display:grid;grid-template-columns:auto auto auto;justify-content:start;gap:8px 28px}.amb-ar{align-self:center;font-size:26px;color:var(--mute)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="wrap">
-<h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h1>
-<p class="lead">Even with fewer steps and no need to pay, moving is hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are. We start with a small research proof of concept, not an experiment.</p>
+<h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span> <span class="tag t-safe">Proof of concept</span></h1>
+<p class="lead">Even with fewer steps and no need to pay, moving is hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
+<div class="amb" style="margin-top:20px"><span class="amb-k">Where the uplift can go</span><b>Every migrator who starts the move finishes it and publishes.</b>
+<div class="lift" style="margin-top:12px">
+<div><b>46%</b><span>of migrators publish today (case)</span></div>
+<div class="amb-ar" aria-hidden="true">→</div>
+<div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
+</div></div>
+<p class="small">We get there in small steps, starting with a research proof of concept. No number for v1: we size it once we know the agent can do the move.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
 
 <h3>The problem</h3>
-<p class="sub">A migrator moves a whole business, not just a newsletter: 12 steps on the board's migrator journey.</p>
-<ol class="l">
-<li><b>It's a lot of work.</b> Moving paying readers alone is about 30 steps, through a new Stripe account.</li>
-<li><b>The scary steps can't be checked right away.</b> Paying readers, the web address and the podcast feed get switched, then the migrator waits up to 72 hours to see if it worked.</li>
-<li><b>Mistakes in the order cost money.</b> If the old billing isn't paused in time, readers are "charged twice".</li>
-<li><b>Writing is not the problem.</b> Migrators write fastest of all: a median of 3 days to a first post. Yet 360 a week start a post and never publish it (case).</li>
-</ol>
-<p class="small"><a class="src" style="margin-left:0" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
+<p class="sub">A migrator moves a whole business, not just a newsletter.</p>
+<div class="dz">
+<div><b>12 steps</b><span>in the board's migrator journey</span></div>
+<div><b>About 30</b><span>steps to move paying readers alone, through a new Stripe account</span></div>
+<div><b>Up to 72 hours</b><span>of waiting after a switch, before the migrator sees it worked</span></div>
+<div><b>"Charged twice"</b><span>if the old billing isn't paused in time</span></div>
+</div>
+<p class="note"><b>Writing is not the problem.</b> Migrators write fastest of all: a median of 3 days to a first post. Yet 360 a week start a post and never publish it (case). <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
 
 <h3>Why it's set up this way today</h3>
 <ol class="l">
@@ -112,22 +125,15 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </ol>
 
 <h3>What it gains</h3>
-<ol class="l">
-<li>The move stops being the migrator's work. They approve steps instead of doing them.</li>
-<li>The steps they fear happen in the right order, with a check after each one.</li>
-<li>It scales what works today only with a person: each smooth move we found had a beehiiv person helping (three selected stories, not a rate). <a class="src" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers, Feb 2025</a><a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">beehiiv case study, Oct 2026</a><a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger, Oct 2024</a></li>
-</ol>
+<div class="cards">
+<div><b>No more work</b><span>The migrator approves steps instead of doing them.</span></div>
+<div><b>No more guessing</b><span>The steps they fear happen in the right order, with a check after each one.</span></div>
+<div><b>Help at scale</b><span>Each smooth move we found had a beehiiv person helping. The agent gives that to everyone. <a class="src" style="margin-left:0" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers</a><a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">Stark Raving Dad</a><a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger</a></span></div>
+</div>
+<p class="small">Three selected stories, not a rate.</p>
 
 <h3>The bottom line</h3>
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent touches steps that can lose readers or income, so each one waits for the migrator's yes.</div>
-
-<h3>Where the uplift can go</h3>
-<div class="amb"><b>Every migrator who starts the move finishes it and publishes.</b>
-<div class="lift" style="margin-top:12px">
-<div><b>46%</b><span>of migrators publish today (case)</span></div>
-<div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
-</div></div>
-<p class="small">No number for v1. We size it once we know the agent can do the move.</p>
 
 <h3>What we change in v1: start small</h3>
 <p class="sub">The full agent is a big project. v1 starts with two steps of experiment 1's podcast move, so we learn how people work with an agent.</p>
@@ -141,13 +147,6 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </div>
 <p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status, the new feed address and the ad-break upload.</p>
 
-<h3>Risks</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>A wrong redirect loses listeners</b></td><td>Set too early or to the wrong address, it cuts off listeners. beehiiv says: "Do not redirect until all episodes imported."</td><td>Before asking, the agent checks the import is complete and the address is right. Nothing is switched without a yes.<br><b>Rule:</b> if anything is ever switched without a yes, we stop.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Hosts block the agent</b></td><td>Every host's pages differ and change, and some may block an agent</td><td>If the agent gets stuck, it shows the migrator where to click.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The old host doesn't show its ad breaks</b></td><td>We haven't checked where each host keeps them</td><td>beehiiv places the breaks itself, as in experiment 1.</td></tr>
-</tbody></table></div>
-
 <h3>What v1 teaches us</h3>
 <ol class="l">
 <li>Where the agent gets stuck, host by host.</li>
@@ -155,6 +154,14 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li>How long each step takes with the agent, against doing it alone.</li>
 </ol>
 <p class="small">Then we add the next step of the move, and the next, until the agent can do all of it.</p>
+
+<h3>Risks</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td><b>A wrong redirect loses listeners</b></td><td>Set too early or to the wrong address, it cuts off listeners. beehiiv says: "Do not redirect until all episodes imported."</td><td>Before asking, the agent checks the import is complete and the address is right. Nothing is switched without a yes.<br><b>Rule:</b> if anything is ever switched without a yes, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Hosts block the agent</b></td><td>Every host's pages differ and change, and some may block an agent</td><td>If the agent gets stuck, it shows the migrator where to click.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The old host doesn't show its ad breaks</b></td><td>We haven't checked where each host keeps them</td><td>beehiiv places the breaks itself, as in experiment 1.</td></tr>
+</tbody></table></div>
+
 
 <div class="bl" style="margin-top:22px"><b>Why this isn't an A/B test yet</b>
 <ol class="l" style="margin:8px 0 0">
