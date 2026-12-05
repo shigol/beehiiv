@@ -74,7 +74,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <section class="band"><div class="wrap">
 <h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span></h1>
-<p class="lead">Even with fewer steps and no need to pay, moving is hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are. We start with a small proof of concept.</p>
+<p class="lead">Even with fewer steps and no need to pay, moving is hard work. The goal: moving to beehiiv is as easy as writing a new post where you already are. We start with a small research proof of concept, not an experiment.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
@@ -121,6 +121,14 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>The bottom line</h3>
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent touches steps that can lose readers or income, so each one waits for the migrator's yes.</div>
 
+<h3>Where the uplift can go</h3>
+<div class="amb"><b>Every migrator who starts the move finishes it and publishes.</b>
+<div class="lift" style="margin-top:12px">
+<div><b>46%</b><span>of migrators publish today (case)</span></div>
+<div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
+</div></div>
+<p class="small">No number for v1. We size it once we know the agent can do the move.</p>
+
 <h3>What we change in v1: start small</h3>
 <p class="sub">The full agent is a big project. v1 starts with two steps of experiment 1's podcast move, so we learn how people work with an agent.</p>
 <div class="v1">
@@ -135,43 +143,25 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Risks</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>A wrong redirect loses listeners</b></td><td>Set too early or to the wrong address, it cuts off listeners. beehiiv says: "Do not redirect until all episodes imported."</td><td>Before asking, the agent checks the import is complete and the address is right. Nothing is switched without a yes.<br><b>Guardrail:</b> "switched without a yes". If it happens once, we stop.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>A wrong redirect loses listeners</b></td><td>Set too early or to the wrong address, it cuts off listeners. beehiiv says: "Do not redirect until all episodes imported."</td><td>Before asking, the agent checks the import is complete and the address is right. Nothing is switched without a yes.<br><b>Rule:</b> if anything is ever switched without a yes, we stop.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>Hosts block the agent</b></td><td>Every host's pages differ and change, and some may block an agent</td><td>If the agent gets stuck, it shows the migrator where to click.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>The old host doesn't show its ad breaks</b></td><td>We haven't checked where each host keeps them</td><td>beehiiv places the breaks itself, as in experiment 1.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The trial run looks better than reality</b></td><td>Keen people say yes to an invite</td><td>The trial run only decides whether to build. The A/B after the build decides whether to ship.</td></tr>
 </tbody></table></div>
 
-<h3>Metrics</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>A new episode, not imported<br>Out of podcast movers</td><td>beehiiv has it</td><td>Trial run: no more than today</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Redirect done within 14 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
-<tr><td><span class="role rs">Secondary</span></td><td><b>Steps the agent finished without a person</b><br>Redirect and ad breaks</td><td>New</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Switched without a yes</b></td><td>New</td><td>Any one</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Downloads of the first new episode</b><br>Against the show's own average before the move</td><td>beehiiv has it</td><td>A clear drop</td></tr>
-</tbody></table></div>
-<p class="small">"Steps the agent finished without a person" is what v1 is for: where the agent gets stuck, and where people hold back their yes.</p>
-
-<h3>Where the uplift can go</h3>
-<div class="amb"><b>Every migrator who starts the move finishes it and publishes.</b>
-<div class="lift" style="margin-top:12px">
-<div><b>46%</b><span>of migrators publish today (case)</span></div>
-<div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
-</div></div>
-<p class="small">No number for v1: it's a proof of concept. We size it once we know the agent can do the move.</p>
-
-<h3>Experiment design</h3>
-<p class="sub">A proof of concept, not an A/B yet.</p>
-<div class="gate">
-<div class="gate-tag">Go or no-go, before anything is built</div>
-<h3>First, a trial run with no build</h3>
+<h3>What v1 teaches us</h3>
 <ol class="l">
-<li>A beehiiv person plays the agent for 30 podcast movers who started an import. On a call, in the mover's browser, they do the redirect and the ad breaks as the agent would.</li>
-<li>We note each step where the person got stuck or the mover held back their yes.</li>
-<li>If no more of them publish a new episode within 14 days than podcast movers do today, <b>we stop here</b>.</li>
+<li>Where the agent gets stuck, host by host.</li>
+<li>Where people hold back their yes, and what makes them give it.</li>
+<li>How long each step takes with the agent, against doing it alone.</li>
 </ol>
-<div class="gate-foot">About 4 weeks: 2 to fill, then 14 days to publish. It can save the whole build.</div>
-</div>
-<p class="small">If it passes: build the agent for these two steps and A/B test it on new podcast movers. Then add the next step.</p>
+<p class="small">Then we add the next step of the move, and the next, until the agent can do all of it.</p>
+
+<div class="bl" style="margin-top:22px"><b>Why this isn't an A/B test yet</b>
+<ol class="l" style="margin:8px 0 0">
+<li>It's a research proof of concept, built toward the vision in small steps.</li>
+<li>Very few people would be in it. About 225 podcast movers a week bring a show (Eugene's assumption: 25% of the 900 podcast signups, case). Those with dynamic ads are fewer still. A test on so few would take many months to show anything.</li>
+<li>We can test it later, once the agent covers enough of the move, for example behind a "Do it for me" button.</li>
+</ol></div>
 </div></section>
 
 <section class="band" id="bottom"><div class="wrap">
