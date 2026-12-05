@@ -1,6 +1,6 @@
 # Trust instead of trial limits, for migrators
 
-> **Status, 5 December 2026:** the main premise is wrong. The 2,500 reader cap is beehiiv's price meter, not a spam rule: the Free plan has the same cap forever with unlimited sends, and paying releases a held import with no check of the list. So proving trust is not the lever for the cap. Experiment 2 is now "import now, pay later" ([experiments page](experiments/opportunity-2-experiments.html)). The trust signals below may still matter for other walls, such as custom domains.
+> **Status, 5 December 2026:** the main premise is wrong. The 2,500 reader cap is beehiiv's price meter, not a spam rule: the Free plan has the same cap forever with unlimited sends, and paying releases a held import with no check of the list. So proving trust is not the lever for the cap. Experiment 2 is now a full reverse trial on Pro ([experiments page](experiments/opportunity-2-experiments.html)). The trust signals below may still matter for other walls, such as custom domains.
 
 Written 3 December 2026, from a discussion with Eugene. Our reading, not beehiiv's stated policy.
 

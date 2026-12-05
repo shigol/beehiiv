@@ -58,90 +58,131 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <section class="band"><div class="wrap">
 <h1>Opportunity 2: let migrators move before they pay</h1>
 <p class="lead">The two experiments behind "Experiment 2" and "Experiment 3" in the board frame "Hypotheses and opportunities". The hypothesis, the why and the sizing are on the board, so they are not repeated here.</p>
-<nav class="toc"><a href="#e2">Experiment 2: import now, pay later</a><a href="#e3">Experiment 3: beehiiv moves you</a><a href="#order">Which first</a></nav>
+<nav class="toc"><a href="#e2">Experiment 2: reverse trial on Pro</a><a href="#e3">Experiment 3: beehiiv moves you</a><a href="#order">Which first</a></nav>
 </div></section>
 
 <section class="band" id="e2"><div class="wrap">
-<h2>Experiment 2: import everything now, pay after the trial <span class="tag t-mid">Medium bet</span></h2>
+<h2>Experiment 2: a full reverse trial on Pro <span class="tag t-mid">Medium bet</span></h2>
+<p class="sub">For 14 days the account is on the real Pro plan, with no card. On day 15 it pays, or drops to Free.</p>
 
-<div class="jr"><h4>Today, a migrator with 4,800 readers</h4><div class="js">
+<h3>The problem</h3>
+<ol class="l">
+<li>A migrator with more than 2,500 readers is asked to pay at the import, before anything has worked.</li>
+<li>Until they pay, the whole list is held. They have no readers, so they can't send a first post.</li>
+<li>The same goes for their own domain, redirects and paying readers. None of the move can be seen working.</li>
+<li>The pricing page promised them a free Pro trial. The 2,500 cap shows up only at the last import step. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/subscriber-limit-on-trial.md">Our check</a></li>
+</ol>
+
+<h3>Why it's set up this way today</h3>
+<p class="sub">Our reading. beehiiv hasn't said. Confidence: medium.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Reason</th><th>Why we think so</th></tr></thead><tbody>
+<tr><td><b>Readers are the price meter</b></td><td>Plans are priced by readers. Free stops at 2,500 for good, with unlimited sends. Paying releases a held import with no check. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/pricing-20261205/README.md">Pricing</a></td></tr>
+<tr><td><b>It catches migrators when they want it most</b></td><td>A migrator holding a real list is the best signup: 16.7% pay, at $118 a month (case). The held import is a strong moment to ask.</td></tr>
+<tr><td><b>The trial is Free with features switched on</b></td><td>"Your account is on the Free plan with temporary access to Pro features." Reader limits sit on the plan, so the trial keeps Free's. This may not be a deliberate choice. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471">Trial article</a></td></tr>
+<tr><td><b>Unpaid accounts stay small</b></td><td>A cap of 2,500 limits what a non-paying account costs to send to, and how far a bad imported list can reach.</td></tr>
+<tr><td><b>Walls that reach outside the account</b></td><td>Custom domains, redirects, paid subscriptions and test sends to others touch other people's inboxes, websites or money.</td></tr>
+</tbody></table></div>
+
+<h3>What a full reverse trial gains</h3>
+<ol class="l">
+<li>The migrator sees the whole move work before paying: list, domain, redirects, paying readers.</li>
+<li>Payment moves after the first post. Those who pay already do it a median 19 days after it. (case)</li>
+<li>The trial becomes what the pricing page already promises.</li>
+<li>Day 15 becomes a stronger moment to ask. The migrator would lose things that already work, not just a promise.</li>
+<li>It clears the way for experiment 3. An agent can't finish a move the trial blocks.</li>
+</ol>
+
+<h3>Lite or Pro: we pick Pro</h3>
+<div class="tw"><table class="stack"><thead><tr><th></th><th>Lite</th><th>Pro</th></tr></thead><tbody>
+<tr><td><b>Readers</b></td><td>Up to 100,000</td><td>Up to 250,000</td></tr>
+<tr><td><b>Custom domain, paid subscriptions</b></td><td>Yes</td><td>Yes</td></tr>
+<tr><td><b>Site redirects</b></td><td>10</td><td>Unlimited</td></tr>
+<tr><td><b>Paid tiers</b></td><td>1</td><td>Unlimited</td></tr>
+<tr><td><b>Price at 5,000 readers</b></td><td>$109 a month, $95 yearly</td><td>$199 a month, $169 yearly</td></tr>
+</tbody></table></div>
+<p class="small">Pricing page, 27 and 30 November 2026. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/revenue/pricing-compare-table.md">Plan table</a><a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/revenue/price-ladder-2026-11-30.md">Prices</a> The median migrator sends to 4,800 readers, so 5,000 is their price tier. (case)</p>
+<ol class="l" style="margin-top:10px">
+<li><b>Pro is what the trial is already called.</b> Today's trial already gives Pro features. A Lite trial would take some away, such as the MCP sending posts.</li>
+<li><b>Only Pro covers every move.</b> Migrators from anywhere but Substack need a redirect for every old link. Lite allows 10. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></li>
+<li><b>Pro leaves a cheaper way to stay.</b> On day 15, Lite is a step down that still keeps the move. From a Lite trial, the only step down is Free.</li>
+<li><b>Against Pro:</b> at 5,000 readers it costs almost twice Lite. Some will drop to Free rather than look at Lite. Day 15 must offer Lite first to anyone who used only Lite features.</li>
+</ol>
+
+<h3>Risks of a full reverse trial</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Paying readers on a lapsed account</b></td><td>A migrator moves paying readers, then drops to Free, which has no paid subscriptions. Readers' money is involved</td><td>Decide before launch what happens to them on day 15. Cut paid subscriptions from v1 if no safe answer</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Pay later becomes never</b></td><td>Two weeks of Pro for free, up to one post a day, then leave</td><td>The day-90 money guardrails decide the experiment</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Broken links on day 15</b></td><td>A domain and redirects that stop working hurt the migrator more than never having them</td><td>Warn from day 10. Keep the domain live for a short grace period</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>A new account every 14 days</b></td><td>To keep Pro free</td><td>Spot repeat trials</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Big cold lists from unpaid accounts</b></td><td>Up to 250,000 readers, imported from another platform</td><td>beehiiv's automated reviews on bounces and complaints. The spam guardrail</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Today's payers wait</b></td><td>Some who pay at the import today would wait, and a few won't return</td><td>The revenue-per-signup guardrail</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The cap stops fewer people than we think</b></td><td>At least about 145 migrators a week already send to more than 2,500 without paying <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></td><td>Before building, count held imports that never paid or published</td></tr>
+</tbody></table></div>
+
+<div class="jr" style="margin-top:28px"><h4>Today, a migrator with 4,800 readers</h4><div class="js">
 <div class="st">Sign up</div><span class="ar">→</span>
 <div class="st lock">Import held<small>all 4,800, until they pay</small></div><span class="ar">→</span>
 <div class="st lock">Pay</div><span class="ar">→</span>
 <div class="st">First post</div></div></div>
 <div class="jr"><h4>Experiment 2</h4><div class="js">
-<div class="st">Sign up</div><span class="ar">→</span>
+<div class="st">Sign up on Pro</div><span class="ar">→</span>
 <div class="st open">Import all 4,800</div><span class="ar">→</span>
+<div class="st open">Domain, redirects</div><span class="ar">→</span>
 <div class="st open">First post</div><span class="ar">→</span>
-<div class="st lock">Pay after day 14<small>to keep sending to more than 2,500</small></div></div></div>
+<div class="st lock">Day 15: pay, or drop to Free</div></div></div>
 
-<div class="hyp"><b>Hypothesis</b>If migrators can import their whole list during the trial, and pay only after day 14 to keep sending to it, more of them publish within 14 days.</div>
-
-<h3>Insight</h3>
-<ul class="l">
-<li>Of the trial's walls, only the reader cap stops a first post. A post goes out fine without a custom domain, redirects or paid subscriptions.</li>
-<li>An import over 2,500 is held whole, not cut to 2,500. So the migrator gets no readers at all until they pay. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/subscriber-limit-on-trial.md">Our check</a></li>
-<li>The cap is the price meter, not a spam rule. Free has the same cap forever, with unlimited sends. Paying releases a held import with no check of the list. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/pricing-20261205/README.md">Pricing FAQ</a></li>
-<li>Those who pay do it a median 19 days after their first post. The cap asks migrators to pay before it. (case)</li>
-</ul>
+<div class="hyp"><b>Hypothesis</b>If migrators get the real Pro plan for 14 days and pay only on day 15, more of them publish within 14 days, and no fewer pay by day 90.</div>
 
 <h3>What we change</h3>
 <ol class="l">
-<li>During the trial, an import over 2,500 lands in full.</li>
-<li>Before the import, the migrator sees the rule: free for 14 days, then a paid plan to keep sending to more than 2,500.</li>
-<li>From day 15, a post to more than 2,500 readers needs a paid plan. The list stays in the account.</li>
+<li>A new account that picks "Migrating newsletter from another platform" starts on Pro, with no card.</li>
+<li>Pro's limits and all its features work for 14 days: readers, domain, redirects, paid subscriptions.</li>
+<li>From day 10, the account shows what stops working on day 15 and what each plan costs at their list size.</li>
+<li>On day 15 they pick a plan, or drop to Free. On Free the list stays, but a post can only go to 2,500 readers.</li>
 </ol>
-<p class="small">Spam stays with beehiiv's automated reviews, as for every Free account today. <a class="src" href="https://beehiivhelp.zendesk.com/hc/en-us/articles/43764493955991">Account reviews</a></p>
 
 <h3>Expected lift</h3>
-<p class="sub" style="margin:0">The full opportunity 2 sizing on the board. All of it sits in the migrators whose import is held, the group this experiment reaches.</p>
+<p class="sub" style="margin:0">The opportunity 2 sizing on the board.</p>
 
 <h3>Metrics</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Role</th><th>Metric</th><th>Today</th><th>Kill if</th></tr></thead><tbody>
-<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days.</b> Share in the experiment who publish a non-test post</td><td>beehiiv has it. We plan with 39%: 46% of migrators publish in 90 days, and 85% of first posts come in 14 days (case)</td><td>Below control at the read</td></tr>
+<tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days.</b> Share of migrators who publish a non-test post</td><td>beehiiv has it. We plan with 39%: 46% of migrators publish in 90 days, and 85% of first posts come in 14 days (case)</td><td>Below control at the read</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post.</b> Median, from signup</td><td>3 days for migrators (case)</td><td>Never</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying at day 90</b></td><td>16.7% of migrators paid within 90 days (case)</td><td>Below control at day 90</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup.</b> Plans still active at day 90</td><td>About $19.70: 250 payers × $118 ÷ 1,500 (case)</td><td>Below control at day 90</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and accounts paused</b></td><td>beehiiv has it</td><td>Above control for two weeks running</td></tr>
 </tbody></table></div>
-<p class="small">From the board frame "A point of view on the metric". The two money guardrails matter most here: the change moves payment later.</p>
+<p class="small">From the board frame "A point of view on the metric". The money guardrails decide this one: the change moves payment later.</p>
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
 <div class="dz">
-<div><b>Who</b><span>New migrators whose import goes over 2,500</span></div>
-<div><b>750 a week</b><span>Our assumption: half of the 1,500 migrators (case) bring more than 2,500</span></div>
-<div><b>+4.8 points</b><span>MDE in this group: the board's 36, out of 750</span></div>
-<div class="hl"><b>6 weeks</b><span>to the main read. One-sided</span></div>
+<div><b>Who</b><span>New accounts that pick "migrating" in onboarding</span></div>
+<div><b>1,500 a week</b><span>Migrators (case)</span></div>
+<div><b>+2.4 points</b><span>MDE: the board's lift</span></div>
+<div class="hl"><b>9 weeks</b><span>to the main read. One-sided</span></div>
 </div>
 <ul class="l" style="margin-top:12px">
-<li>1,300 per group, 2,600 in all: about 4 weeks of held imports.</li>
+<li>5,160 per group, 10,320 in all: about 7 weeks of migrators.</li>
 <li>Then 14 days for the last ones to publish.</li>
-<li>Two-sided would need 1,650 per group: about one more week.</li>
+<li>Two-sided would need 6,550 per group: about 2 more weeks.</li>
 <li>The money guardrails read at day 90.</li>
 </ul>
 <p class="small">80% power, 5% chance of a false win, planned with 39% today.</p>
 
 <h3>Scope</h3>
 <div class="tw"><table class="stack"><thead><tr><th>In v1</th><th>Cut if too costly</th><th>Later</th></tr></thead><tbody>
-<tr><td>The full import lands during the trial</td><td></td><td>Pay after the first post, not after day 14</td></tr>
-<tr><td>The rule shown before the import</td><td>Shown by email instead of in the app</td><td>Paid subscriptions, domain and redirects on the trial</td></tr>
-<tr><td>The day-15 send rule</td><td></td><td></td></tr>
-</tbody></table></div>
-
-<h3>Risks</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td>"Pay later" becomes "never pay". A migrator sends free for 14 days, up to one post a day, then leaves</td><td>The day-90 money guardrails</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>A new account every 14 days, to keep sending free</td><td>Spot repeat trials. An open question below</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Bigger bought lists on the trial than the 2,500 Free allows</td><td>Automated reviews, and the spam guardrail</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>The cap stops fewer people than we think. At least about 145 migrators a week already send to more than 2,500 without paying <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></td><td>Before building, count held imports that never paid or published</td></tr>
+<tr><td>Real Pro for 14 days, no card</td><td>Paid subscriptions stay locked until payment</td><td>A Lite reverse trial, as a third group</td></tr>
+<tr><td>Day-10 notice with prices at their list size</td><td>Email only, not in the app</td><td>Pay after the first post instead of on day 15</td></tr>
+<tr><td>Day-15 drop to Free that keeps the list</td><td></td><td></td></tr>
 </tbody></table></div>
 
 <h3>Open questions for engineering</h3>
 <ol class="l">
-<li>Today the cap only works at import. What stops a Free account with 4,800 readers from sending after day 14?</li>
-<li>Can one held import be released for one account, behind a flag?</li>
+<li>Can a new account sit on the real Pro plan at $0 for 14 days, with no card?</li>
+<li>On day 15, what happens to a list over 2,500, a live domain, redirects and paying readers on Free?</li>
+<li>Today the cap only works at import. How does Free stop a post to more than 2,500?</li>
 <li>Can beehiiv spot the same person starting a new trial?</li>
 </ol>
 </div></section>
@@ -166,7 +207,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <tr><td><b>Readers</b></td><td><span class="c c-n">No tool</span></td><td>Runs the reader importer</td><td>Uploads Substack's export</td></tr>
 <tr><td><b>First post</b></td><td><span class="c c-y">Yes, on the trial</span></td><td>Drafts it</td><td><span class="c c-h">Presses send</span></td></tr>
 </tbody></table></div>
-<p class="small">Lists over 2,500 need experiment 2's open cap.</p>
+<p class="small">Lists over 2,500 need experiment 2's Pro trial.</p>
 
 <h3>Expected lift</h3>
 <div class="lift">
@@ -225,8 +266,8 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h2>Which first</h2>
 <div class="tw"><table class="stack"><thead><tr><th>Experiment</th><th>Effort</th><th>When</th><th>Why then</th></tr></thead><tbody>
 <tr><td><b>1. Podcast import flow</b> <span class="tag t-safe">Safe</span></td><td>Medium</td><td>First</td><td>Ships without an experiment</td></tr>
-<tr><td><b>2. Import now, pay later</b> <span class="tag t-mid">Medium</span></td><td>Medium</td><td>Week 1: count held imports. Then the A/B</td><td>The count can stop it before any build</td></tr>
-<tr><td><b>3. beehiiv moves you</b> <span class="tag t-big">Big</span></td><td>Large</td><td>Trial run now. Build after experiment 2 reads</td><td>Lists over 2,500 need the open cap</td></tr>
+<tr><td><b>2. Reverse trial on Pro</b> <span class="tag t-mid">Medium</span></td><td>Medium</td><td>Week 1: count held imports. Then the A/B</td><td>The count can stop it before any build</td></tr>
+<tr><td><b>3. beehiiv moves you</b> <span class="tag t-big">Big</span></td><td>Large</td><td>Trial run now. Build after experiment 2 reads</td><td>Lists over 2,500 need the Pro trial</td></tr>
 </tbody></table></div>
 <p class="small">Effort is our estimate. Lift and confidence for 1 and 2 are on the board.</p>
 </div></section>
@@ -234,8 +275,8 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <section class="band" id="bottom"><div class="wrap">
 <h2>Bottom line</h2>
 <div class="bl">
-<p>Of the trial's walls, only the 2,500 reader cap stops a migrator's first post, and an import over it is held whole. The cap is beehiiv's price meter, not a spam rule: Free sends are unlimited, and paying releases the list with no check.</p>
-<p>Experiment 2 lets migrators import everything during the trial and asks for payment only after day 14, to keep sending to more than 2,500. It runs only on migrators whose import is held, reads in about 6 weeks, and is judged on whether they still pay at day 90.</p>
+<p>A migrator with more than 2,500 readers is asked to pay at the import, before anything works. The cap is most likely beehiiv's price meter, used at the moment a migrator wants to move most, not a spam rule: Free sends are unlimited, and paying releases the list with no check.</p>
+<p>Experiment 2 gives migrators the real Pro plan for 14 days with no card, and asks for payment on day 15. We pick Pro over Lite: the trial is already sold as Pro, only Pro has unlimited redirects, and it leaves Lite as a cheaper way to stay. It needs about 9 weeks to the main read and is decided by who still pays at day 90. The biggest risk is paying readers on an account that drops to Free.</p>
 <p>Experiment 3 has beehiiv do a Substack move. It starts as a 30-person trial run with no build, and passes if 18 publish within 14 days.</p>
 </div>
 <p class="small" style="margin-top:14px">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a>, <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/trust-and-safety-20261205/README.md">help articles saved 5 December 2026</a>. Written 5 December 2026.</p>
