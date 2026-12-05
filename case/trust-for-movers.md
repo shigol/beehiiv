@@ -1,5 +1,7 @@
 # Trust instead of trial limits, for migrators
 
+> **Status, 5 December 2026:** the main premise is wrong. The 2,500 reader cap is beehiiv's price meter, not a spam rule: the Free plan has the same cap forever with unlimited sends, and paying releases a held import with no check of the list. So proving trust is not the lever for the cap. Experiment 2 is now "import now, pay later" ([experiments page](experiments/opportunity-2-experiments.html)). The trust signals below may still matter for other walls, such as custom domains.
+
 Written 3 December 2026, from a discussion with Eugene. Our reading, not beehiiv's stated policy.
 
 This is Eugene's medium experiment and opportunity 2 on the board (hypothesis 2: asked to pay before they see the move work, migrators stop). Sized on the board: if 10% of the 360 migrators a week who start a post and never publish are stopped by the trial walls (Eugene's assumption), opening them gives about 36 more publishers, about $970 a month from each week's signups and 2.4 points of migrator publishing. Confidence: low to medium ([core hypothesis](core-hypothesis.md)).
