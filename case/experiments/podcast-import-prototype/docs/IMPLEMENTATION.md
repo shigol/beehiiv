@@ -20,6 +20,7 @@ Six genuine platform marks are bundled under `dist/assets/platforms`. [The asset
 |---|---|---|
 | Find | Enter at least 3 characters of name/link/RSS, receive automatic results, select and confirm identity | Loading becomes results or one error. Selection triggers preflight before advancing. |
 | Questions | Selected-show summary, premium Yes/No, advertising choices | Continue requires an ad answer. Back preserves answers for the same selected source. |
+| Manual ad breaks (2b) | Only when the Dynamic manual opt-out is checked; show the unchanged existing upload process as a grey placeholder | Back preserves the choice. Continue represents completion of the existing process. Skip chooses automatic placement and opens Review. |
 | Review | Eligible count, exclusions, analytics/video limits, rights statement | Explicit Import creates the batch. Zero eligible episodes replace Import with a recovery action. Back edits answers. |
 | Import | Count, progress, Back to podcasts option | Success opens the show when viewing the workflow; if on the list, the completed show becomes available there. A partial failure preserves copied episodes and offers retry for the remaining set. |
 | Show, redirect pending | Copy new RSS, open simulated host, Check now | Only expected-target verification unlocks downstream actions. Missing redirect remains neutral before 24 hours. |
@@ -186,3 +187,15 @@ Step 4 keeps a stable Confirm the redirect title. Its status and action are left
 ### Customer reassurance restored
 
 User-specified product copy on 4 December: check every 60 seconds; redirects usually take up to 24 hours; email next steps if still unconfirmed then. Keep this reassurance inside step 4 during idle, checking and waiting. The 10-second acceptance is only a mockup timing shortcut and belongs in developer notes, not customer-facing step copy. Paused checks must say paused. This is the user's proposed service promise, not independently verified host timing. The static prototype still sends no emails; production needs background polling and email delivery.
+
+## Dynamic-ad placement revision
+
+The 5 December UI revision changes only dynamic-ad placement. The latest repository PRD was read at `6a42116`; the Claude artifact URL could not be retrieved by the web reader, so the user's complete change list and updated local PRD are the operative sources. The PRD page title is already updated; browser title and developer handoff use “Podcast import, without the fear and friction”. The existing workspace title remains Import podcast.
+
+`derived(state).hasDynamicAds` includes dynamic and mixed ads. `autoAdBreaks` is true unless manual placement is chosen without Skip. `manualAdBreaks`, `adBreaksUpload` and `adBreaksSkipped` govern the optional branch. No import begins until the final Import action. A new source, reset or deletion clears the manual choice.
+
+**Step 2b is deliberately blank.** The user explicitly said the existing CSV process must not be touched. The screen shows only a grey Current upload process / Unchanged placeholder plus Back, Skip and Continue. It contains no CSV download, validation, file input or processing code. Continue simulates returning from the unchanged process with completion metadata, then advances to Review. In production, that callback must come from the existing valid-upload completion; this prototype does not replace or relax its validation. Back retains the checked opt-out. Skip uses automatic placement.
+
+Automatic completion sets `adBreaksStatus=pending`, an epoch `adBreaksReadyAt` 24 hours ahead, and a simulated-clock deadline. The pending message includes the stored ready-by date and email promise. Readiness can be previewed through Scenarios; the ad-breaks-ready notification is a placeholder, never an actual send. Manual accepted sheets finish without the automatic-placement promise. Legacy imported shows remain unchanged. Production must store real episode markers and run asynchronous placement, deadline monitoring and email delivery.
+
+Validation receipts: `qa/design-dynamic-ads-20261205.md` and `qa/dynamic-ads-qa-20261205.md`. The final review covers the blank placeholder and branch transitions. An earlier functional CSV reconstruction was discarded at the user’s explicit direction; its upload checks are not claims about the shipped interface.

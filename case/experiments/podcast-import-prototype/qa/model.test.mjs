@@ -478,3 +478,127 @@ test('timed check storage rejects invalid or inconsistent deadlines and reset in
   assert.deepEqual(transition(reset, event), reset);
   assert.equal(reset.redirectDemoDeadline, null);
 });
+
+const manualAdBreaks = () => apply(find(), {type:'CHOOSE_MANUAL_AD_BREAKS',value:true}, 'NEXT');
+const uploadAdBreaks = {type:'UPLOAD_AD_BREAKS',upload:{name:'markers.csv',rows:12}};
+
+test('manual dynamic ad-break route requires valid metadata and preserves it through Back', () => {
+  let state = manualAdBreaks();
+  assert.equal(state.phase, 'ad-breaks'); assert.equal(derived(state).hasDynamicAds, true);
+  assert.equal(derived(state).autoAdBreaks, false);
+  assert.deepEqual(transition(state, 'NEXT'), state);
+  for (const upload of [null, {name:'',rows:1}, {name:'markers.csv',rows:0}, {name:'markers.csv',rows:1.5}, {name:'markers.csv',rows:'2'}]) {
+    assert.deepEqual(transition(state, {type:'UPLOAD_AD_BREAKS',upload}), state);
+  }
+  state = transition(state, uploadAdBreaks);
+  assert.deepEqual(restoreState(JSON.stringify(state)), state);
+  state = apply(state, 'NEXT', 'BACK');
+  assert.equal(state.phase, 'ad-breaks'); assert.deepEqual(state.adBreaksUpload, uploadAdBreaks.upload);
+  state = transition(state, 'BACK'); assert.equal(state.phase, 'questions'); assert.equal(state.manualAdBreaks, true);
+  state = apply(state, 'NEXT', 'NEXT', 'IMPORT'); assert.equal(state.phase, 'import');
+  state = transition(state, {type:'TICK',count:312,at:1000});
+  assert.equal(state.adBreaksStatus, 'ready'); assert.equal(state.adBreaksReadyAt, null);
+  assert.equal(state.adBreaksReadyClockMinutes, null); assert.equal(state.imported, 312);
+  assert.equal(state.notifications.some(n=>n.type==='ad-breaks-ready'), false);
+  assert.deepEqual(restoreState(JSON.stringify(state)), state);
+});
+
+test('Skip falls back to automatic detection and revisiting can switch to a manual upload', () => {
+  let state = apply(manualAdBreaks(), 'SKIP_AD_BREAKS');
+  assert.equal(state.phase, 'review'); assert.equal(state.adBreaksSkipped, true);
+  assert.equal(derived(state).autoAdBreaks, true);
+  state = transition(state, 'BACK'); assert.equal(state.phase, 'ad-breaks');
+  assert.equal(state.adBreaksSkipped, true);
+  assert.deepEqual(transition(state, 'NEXT'), state);
+  state = apply(state, uploadAdBreaks, 'NEXT');
+  assert.equal(state.adBreaksSkipped, false); assert.equal(derived(state).autoAdBreaks, false);
+  const skippedWithUpload = apply(state, 'BACK', 'SKIP_AD_BREAKS');
+  assert.deepEqual(skippedWithUpload.adBreaksUpload, uploadAdBreaks.upload);
+  assert.equal(derived(skippedWithUpload).autoAdBreaks, true);
+  const done = transition(transition(skippedWithUpload, 'IMPORT'), {type:'TICK',count:312,at:5000});
+  assert.equal(done.adBreaksStatus, 'pending'); assert.equal(done.adBreaksReadyAt, 86405000);
+});
+
+test('removing dynamic ads or manual opt-in clears all draft upload choices', () => {
+  for (const event of [{type:'CHOOSE_MANUAL_AD_BREAKS',value:false}, ...['baked','none',null].map(value=>({type:'CHOOSE_ADS',value}))]) {
+    let state = apply(manualAdBreaks(), uploadAdBreaks, 'SKIP_AD_BREAKS', 'BACK', 'BACK', event);
+    assert.equal(state.manualAdBreaks, false); assert.equal(state.adBreaksUpload, null); assert.equal(state.adBreaksSkipped, false);
+  }
+  let mixed = apply(manualAdBreaks(), uploadAdBreaks, 'BACK', {type:'CHOOSE_ADS',value:'both'});
+  assert.equal(mixed.manualAdBreaks, true); assert.deepEqual(mixed.adBreaksUpload, uploadAdBreaks.upload);
+  for (const ads of ['none','baked']) {
+    const state = transition(find(), {type:'CHOOSE_ADS',value:ads});
+    assert.deepEqual(transition(state, {type:'CHOOSE_MANUAL_AD_BREAKS',value:true}), state);
+  }
+  const pending = manualAdBreaks();
+  assert.deepEqual(transition(pending, {type:'CHOOSE_MANUAL_AD_BREAKS',value:false}), pending);
+});
+
+test('clearing uploaded metadata prevents manual import even if review is entered directly', () => {
+  const state = apply(manualAdBreaks(), uploadAdBreaks, 'CLEAR_AD_BREAKS_UPLOAD');
+  assert.equal(state.adBreaksUpload, null);
+  assert.deepEqual(transition(state, 'NEXT'), state);
+  const forgedReview = {...state,phase:'review'};
+  assert.deepEqual(transition(forgedReview, 'IMPORT'), forgedReview);
+  assert.equal(transition(transition(state, 'SKIP_AD_BREAKS'), 'IMPORT').phase, 'import');
+});
+
+test('changing source, reset and deletion cannot reuse prior manual markers', () => {
+  let state = apply(manualAdBreaks(), uploadAdBreaks, 'BACK', 'BACK');
+  state = apply(state, {type:'SELECT',id:'weekly-builder'}, 'RESOLVE');
+  assert.equal(state.manualAdBreaks, false); assert.equal(state.adBreaksUpload, null);
+  state = apply(manualAdBreaks(), uploadAdBreaks, 'BACK', 'BACK', {type:'QUERY',value:'weekly'});
+  assert.equal(state.adBreaksUpload, null); assert.equal(state.manualAdBreaks, false);
+  assert.equal(transition(apply(manualAdBreaks(), uploadAdBreaks), 'RESET').adBreaksUpload, null);
+  state = apply(manualAdBreaks(), uploadAdBreaks, 'NEXT', 'IMPORT', {type:'TICK',count:312,at:1000}, 'DELETE_PODCAST');
+  assert.equal(state.adBreaksStatus, 'none'); assert.equal(state.adBreaksUpload, null); assert.equal(state.adBreaksReadyAt, null);
+});
+
+test('automatic detection starts at successful completion and reaches ready once after 24 hours', () => {
+  let state = importing('interrupted');
+  state = transition(state, {type:'TICK',count:312,at:1000});
+  assert.equal(state.failed, true); assert.equal(state.adBreaksStatus, 'none'); assert.equal(state.adBreaksReadyAt, null);
+  state = apply(state, 'RETRY_IMPORT', {type:'TICK',count:98,at:9000});
+  assert.equal(state.adBreaksStatus, 'pending'); assert.equal(state.adBreaksReadyAt, 86409000);
+  state = restoreState(JSON.stringify(state)); assert.ok(state);
+  state = transition(state, {type:'ADVANCE_TIME',minutes:1439}); assert.equal(state.adBreaksStatus, 'pending');
+  state = transition(state, {type:'ADVANCE_TIME',minutes:1}); assert.equal(state.adBreaksStatus, 'ready');
+  assert.equal(state.notifications.filter(n=>n.type==='ad-breaks-ready').length, 1);
+  state = transition(state, {type:'ADVANCE_TIME',minutes:1440});
+  assert.equal(state.notifications.filter(n=>n.type==='ad-breaks-ready').length, 1);
+  assert.deepEqual(restoreState(JSON.stringify(state)), state);
+});
+
+test('real-time ad detection readiness is independent of redirect cancellation or verification', () => {
+  for (const redirect of ['paused','found']) {
+    let state = transition(importing(), {type:'TICK',count:312,at:1000});
+    state = redirect === 'paused' ? apply(state, 'CHECK_REDIRECT', 'CANCEL_REDIRECT')
+      : apply(state, 'HOST_CONFIRMED', 'CHECK_REDIRECT', 'REDIRECT_RESULT');
+    state = transition(state, {type:'ADVANCE_TIME',minutes:0,at:86400999}); assert.equal(state.adBreaksStatus, 'pending');
+    state = restoreState(JSON.stringify(state));
+    state = transition(state, {type:'ADVANCE_TIME',minutes:0,at:86401000}); assert.equal(state.adBreaksStatus, 'ready');
+    assert.equal(state.notifications.filter(n=>n.type==='ad-breaks-ready').length, 1);
+  }
+});
+
+test('non-dynamic and historical imported shows do not invent processing jobs', () => {
+  for (const ads of ['none','baked']) {
+    const state = apply(find(), {type:'CHOOSE_ADS',value:ads}, 'NEXT', 'IMPORT', {type:'TICK',count:312,at:1000});
+    assert.equal(state.adBreaksStatus, 'none'); assert.equal(state.adBreaksReadyAt, null);
+  }
+  const legacy = createState('complete');
+  for (const key of ['manualAdBreaks','adBreaksUpload','adBreaksSkipped','adBreaksReadyAt','adBreaksReadyClockMinutes','adBreaksStatus']) delete legacy[key];
+  let restored = restoreState(JSON.stringify(legacy));
+  assert.equal(restored.adBreaksStatus, 'none'); assert.equal(restored.manualAdBreaks, false);
+  restored = transition(restored, {type:'ADVANCE_TIME',minutes:2880,at:1_800_000_000_000});
+  assert.equal(restored.adBreaksStatus, 'none'); assert.equal(restored.notifications.some(n=>n.type==='ad-breaks-ready'), false);
+});
+
+test('restore rejects invalid manual-marker branches and processing metadata', () => {
+  const state = manualAdBreaks();
+  for (const delta of [{manualAdBreaks:false}, {ads:'none'}, {adBreaksUpload:{name:'x.csv',rows:0}}, {manualAdBreaks:'true'}, {adBreaksReadyAt:1000}, {adBreaksStatus:'pending'}]) {
+    assert.equal(restoreState({...state,...delta}), null);
+  }
+  const done = transition(importing(), {type:'TICK',count:312,at:1000});
+  for (const delta of [{adBreaksReadyAt:-1}, {adBreaksReadyClockMinutes:null}, {adBreaksStatus:'failed'}]) assert.equal(restoreState({...done,...delta}), null);
+});

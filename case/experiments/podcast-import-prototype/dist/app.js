@@ -1,4 +1,4 @@
-import {createState, restoreState, transition, derived, canSearch, SCENARIOS, redirectOperation} from './model.js?v=20261204.5';
+import {createState, restoreState, transition, derived, canSearch, SCENARIOS, redirectOperation} from './model.js?v=20261205.2';
 import {escapeHTML as e, icon as sharedIcon, button as b, badge} from './library/ui.js';
 
 const extraIcons={home:'<path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/>',sparkles:'<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z M20 2v4m-2-2h4"/>',minus:'<path d="M5 12h14"/>'};
@@ -45,6 +45,7 @@ function dispatch(event, {focus=true}={}) {
   const wasChecking=state.redirect==='checking';
   const returnCheckFocus=type==='REDIRECT_RESULT'&&checkStartedByUser&&document.activeElement===document.body;
   state = transition(state, event);
+
   if(type==='CHECK_REDIRECT'&&state.redirect==='checking') {clearTimeout(toastTimer);document.querySelector('#toast').classList.remove('visible');document.querySelector('#toast').textContent='';}
   if(type==='REDIRECT_RESULT' && wasChecking && state.redirect!=='checking') {
     lastCheckTime=new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit',second:'2-digit'});
@@ -84,7 +85,7 @@ function schedule() {
   clearTimeout(timer); timerKey=key;
   if (key) { const currentEpoch=epoch; timer=setTimeout(() => { timerKey=''; if(currentEpoch===epoch) dispatch({...event,at:Date.now()},{focus:false}); }, delay); }
 }
-setInterval(() => { if (derived(state).importDone && state.redirect !== 'found') dispatch({type:'ADVANCE_TIME',minutes:1},{focus:false}); }, 60000);
+setInterval(() => { if (derived(state).importDone && (state.redirect !== 'found'||state.adBreaksStatus==='pending')) dispatch({type:'ADVANCE_TIME',minutes:1,at:Date.now()},{focus:false}); }, 60000);
 
 function shell() {
   const hasShow=state.phase==='show'&&!workspaceList, importing=state.dialogOpen&&state.phase!=='show'&&!workspaceList;
@@ -117,28 +118,36 @@ function findScreen() {
 function questionsScreen() {
   const opt=(value,label)=>`<label class="choice-option"><span>${label}</span><input type="radio" name="premium" value="${value}" ${state.premium===(value==='yes')?'checked':''}></label>`;
   const options=[['baked','Baked-in ads','mic','Ads are part of the episode recording. Select both ad types if needed.'],['dynamic','Dynamic ads','bolt','Your host inserts these ads when an episode is played or downloaded. Select both ad types if needed.'],['none','No ads','minus',null]];
-  const rows=options.map(([value,label,symbol,definition])=>`<div class="ad-choice ${state.ads===value||(state.ads==='both'&&value!=='none')?'selected':''}"><label for="ads-${value}" class="ad-label">${icon(symbol)}<span>${label}${value==='dynamic'&&state.detectedDynamic&&!state.adsChosen?'<span class="suggested-label">Suggested</span>':''}</span></label>${definition?`<span class="tooltip-wrap ad-tip"><button type="button" class="tooltip-trigger" data-action="tooltip" aria-label="About ${label.toLowerCase()}" aria-describedby="${value}-tip">${icon('info')}</button><span class="tooltip" role="tooltip" id="${value}-tip">${definition}</span></span>`:''}<input id="ads-${value}" type="checkbox" name="ads" value="${value}" ${state.ads===value||(state.ads==='both'&&value!=='none')?'checked':''}></div>`).join('');
-  return `${selectedShow()}<fieldset class="choice-question"><legend>Any paid subscriber-only episodes?</legend><div class="choice-options">${opt('yes','Yes')}${opt('no','No')}</div></fieldset><fieldset class="choice-question"><legend>What types of ads do you run?</legend><div class="ad-choices">${rows}</div></fieldset>${errorPanel()}`;
+  const rows=options.map(([value,label,symbol,definition])=>`<div class="ad-choice ${state.ads===value||(state.ads==='both'&&value!=='none')?'selected':''}"><label for="ads-${value}" class="ad-label">${icon(symbol)}<span>${label}</span></label>${definition?`<span class="tooltip-wrap ad-tip"><button type="button" class="tooltip-trigger" data-action="tooltip" aria-label="About ${label.toLowerCase()}" aria-describedby="${value}-tip">${icon('info')}</button><span class="tooltip" role="tooltip" id="${value}-tip">${definition}</span></span>`:''}<input id="ads-${value}" type="checkbox" name="ads" value="${value}" ${state.ads===value||(state.ads==='both'&&value!=='none')?'checked':''}></div>`).join('');
+  return `${selectedShow()}<fieldset class="choice-question"><legend>Any paid subscriber-only episodes?</legend><div class="choice-options">${opt('yes','Yes')}${opt('no','No')}</div></fieldset><fieldset class="choice-question"><legend>What types of ads do you run?</legend><div class="ad-choices">${rows}</div>${derived(state).hasDynamicAds?`<div class="auto-breaks-note">${icon('info')}<div><strong>We'll place your ad breaks for you</strong><ul><li>The best spots in every episode</li><li>Ready within 24 hours of the import</li><li>Change any break, any time</li></ul></div></div><label class="manual-breaks-optout"><input type="checkbox" id="manual-ad-breaks" name="manual-ad-breaks" ${state.manualAdBreaks?'checked':''}><span><strong>No, don't place them for me.</strong> I'll add the breaks to all ${state.selected.episodes} episodes myself, before the import.</span></label>`:''}</fieldset>${errorPanel()}`;
+}
+function manualBreaksScreen() {
+  return `<div class="existing-upload-placeholder"><strong>Current upload process</strong><span>Unchanged</span></div>`;
+}
+function readyByLabel(value) {
+  const date=new Date(value);
+  return new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long'}).format(date)+', '+new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',hour12:true}).format(date);
 }
 function reviewScreen() {
   const d=derived(state),host=e(state.selected.host);
   if(!d.importable) return `${selectedShow()}<div class="exclusion-note" role="alert">${icon('warning')}<div><strong>All ${d.excluded} episodes use AAC</strong><p>Convert them to MP3 and update your source feed, or use a different RSS.</p>${textButton('See which episodes','unsupported')}</div></div><p class="small-muted" style="margin:18px 0 0">Your current show hasn’t changed.</p>`;
   const row=(symbol,title,muted=false)=>`<div class="review-row ${muted?'retained':''}">${icon(symbol)}<span>${title}</span></div>`;
-  return `${selectedShow()}<p class="continuity"><strong>Your show stays live on ${host}</strong> until you redirect its RSS.</p><div class="review-rows">${row('copy',`${d.importable} audio episodes will be copied`)}${d.excluded?`<div class="exclusion-note">${icon('warning')}<div><strong>${d.excluded} episodes can’t come over</strong><p>${d.importable ? "They’re AAC. Convert them to MP3 and add them later." : "They’re AAC. Convert them to MP3 and update your source feed before importing."}</p>${textButton('See which episodes','unsupported')}</div></div>`:''}${row('chart',`Past analytics stay on ${host}`,true)}${state.selected.video?row('video',`Video stays on ${host} for now`,true):''}</div>${d.importable===0?`<p class="no-eligible" role="alert">No supported episodes to import. Update your feed’s audio files before continuing.</p>`:''}<p class="license">By importing, you confirm that you own this podcast or have permission to use its content.</p>`;
+  return `${selectedShow()}<p class="continuity"><strong>Your show stays live on ${host}</strong> until you redirect its RSS.</p><div class="review-rows">${row('copy',`${d.importable} audio episodes will be copied`)}${d.excluded?`<div class="exclusion-note">${icon('warning')}<div><strong>${d.excluded} episodes can’t come over</strong><p>${d.importable ? "They’re AAC. Convert them to MP3 and add them later." : "They’re AAC. Convert them to MP3 and update your source feed before importing."}</p>${textButton('See which episodes','unsupported')}</div></div>`:''}${d.autoAdBreaks?row('bolt','We set your ad breaks within 24 hours'):''}${row('chart',`Past analytics stay on ${host}`,true)}${state.selected.video?row('video',`Video stays on ${host} for now`,true):''}</div>${d.importable===0?`<p class="no-eligible" role="alert">No supported episodes to import. Update your feed’s audio files before continuing.</p>`:''}<p class="license">By importing, you confirm that you own this podcast or have permission to use its content.</p>`;
 }
 function importScreen() {
   const d=derived(state);
   return `${selectedShow()}<div class="import-progress"><div class="import-track" role="progressbar" aria-label="Episodes imported" aria-valuenow="${state.imported}" aria-valuemin="0" aria-valuemax="${d.importable}"><i style="transform:scaleX(${d.progress/100})"></i></div><div class="import-stats"><span>${state.imported} of ${d.importable} episodes</span><span>${d.progress}%</span></div></div><p class="continuity compact">Your show stays live on <strong>${e(state.selected.host)}</strong>.</p>${d.excluded?`<p class="small-muted">${d.excluded} unsupported episodes excluded. ${textButton('See which','unsupported')}</p>`:''}${state.failed?`${notice('Import stopped',`${state.imported} episodes are safe. Retry the remaining ${d.remaining} without duplicating them.`,'warning')}<div class="error-actions">${b(`Retry ${d.remaining} remaining episodes`,{action:'retry-import'})}</div>`:`<p class="import-explanation">You can leave this page. We’ll notify you here when it’s done.</p>`}`;
 }
 function wizardContent() {
-  const step=['find','questions','review'].indexOf(state.phase);
-  const titles={find:'Find your podcast',questions:'About your podcast',review:derived(state).importable?'Import a copy of your show':'No supported episodes',import:state.failed?'Let’s finish your import':'Importing your episodes'};
+  const step=state.phase==='ad-breaks'?1:['find','questions','review'].indexOf(state.phase);
+  const titles={find:'Find your podcast',questions:'About your podcast','ad-breaks':'Bring over your ad breaks',review:derived(state).importable?'Import a copy of your show':'No supported episodes',import:state.failed?'Let’s finish your import':'Importing your episodes'};
   let footer;
   if(state.phase==='find') footer=b('Cancel',{variant:'ghost',action:'close'})+b(state.searchStatus==='loading'?'Searching…':state.searchStatus==='resolving'?'Checking…':candidate&&state.searchStatus==='results'?'This is my show':'Select a show',{action:'select',disabled:state.searchStatus!=='results'||!candidate});
   if(state.phase==='questions') footer=b('Back',{variant:'ghost',action:'back'})+b('Continue',{action:'next'});
+  if(state.phase==='ad-breaks') footer=b('Back',{variant:'ghost',action:'back'})+`<div class="manual-footer-actions">${b('Skip',{variant:'ghost',action:'skip-breaks'})}${b('Continue',{action:'next'})}</div>`;
   if(state.phase==='review') footer=b('Back',{variant:'ghost',action:'back'})+(derived(state).importable?b(`Import ${derived(state).importable} episodes`,{action:'import'}):b('Use a different RSS',{action:'change-feed'}));
   if(state.phase==='import') footer=`<span></span>`+b('Back to podcasts',{variant:'secondary',action:'close'});
-  return `<div class="wizard-top">${step>=0?`<ol class="step-dots" aria-label="Step ${step+1} of 3">${[0,1,2].map(i=>`<li class="${i===step?'current':i<step?'completed':''}"${i===step?' aria-current="step"':''}><span class="step-number">${i<step?icon('check'):i+1}</span><span>${['Find show','Show details','Review'][i]}</span></li>`).join('')}</ol>`:icon('download')}</div><div class="wizard-heading"><h2 id="wizard-title" tabindex="-1">${e(titles[state.phase])}</h2></div><div class="wizard-body">${({find:findScreen,questions:questionsScreen,review:reviewScreen,import:importScreen}[state.phase])()}</div><footer class="wizard-footer">${footer}</footer>`;
+  return `<div class="wizard-top">${step>=0?`<ol class="step-dots" aria-label="Step ${step+1} of 3">${[0,1,2].map(i=>`<li class="${i===step?'current':i<step?'completed':''}"${i===step?' aria-current="step"':''}><span class="step-number">${i<step?icon('check'):i+1}</span><span>${['Find show','Show details','Review'][i]}</span></li>`).join('')}</ol>`:icon('download')}</div><div class="wizard-heading"><h2 id="wizard-title" tabindex="-1">${e(titles[state.phase])}</h2></div><div class="wizard-body">${({find:findScreen,questions:questionsScreen,'ad-breaks':manualBreaksScreen,review:reviewScreen,import:importScreen}[state.phase])()}</div><footer class="wizard-footer">${footer}</footer>`;
 }
 function redirectPanel() {
   const checking=state.redirect==='checking',host=state.selected.host;
@@ -165,7 +174,8 @@ function showPage() {
   const location=d.canPublish?'now on beehiiv':'still live on '+s.host;
   const retained=s.host==='Buzzsprout'?'Keep Buzzsprout active for at least three weeks after the redirect. Confirm your listings have updated before closing it.':'Follow your host’s retention guidance. Confirm your listings have updated before closing it.';
   const completed=(label,extra='')=>`<div class="checklist-row finished"><span class="step-circle complete">${icon('check')}</span><div class="checklist-copy"><h3>${label}</h3>${extra}</div></div>`;
-  const banner=d.canPublish?notice('Redirect found','Your old RSS points to beehiiv. Podcast apps may take time to update.','success'):notice(state.importOrigin==='existing'?`${state.imported} episodes already on beehiiv`:`${state.imported} episodes imported`,`Your show is still live on ${s.host}.`,'success');
+  const adPlacement=state.adBreaksStatus==='pending'&&state.adBreaksReadyAt?` We're placing your ad breaks. Ready by ${readyByLabel(state.adBreaksReadyAt)}. We’ll email you when they’re ready.`:'';
+  const banner=d.canPublish?notice('Redirect found','Your old RSS points to beehiiv. Podcast apps may take time to update.'+adPlacement,'success'):notice(state.importOrigin==='existing'?`${state.imported} episodes already on beehiiv`:`${state.imported===s.episodes?'All ':''}${state.imported} episodes imported`,`Your show is still live on ${s.host}.`+adPlacement,'success');
   return `<section class="show-header surface"><div class="show-identity">${art(s)}<div><h1>${e(s.title)}</h1><p>${state.imported} episodes · ${d.canPublish?e(location):'still live on '+hostBrand(s.host)}</p></div></div><div class="show-header-actions"><div class="actions-row">${b('New episode',{iconName:d.canPublish?'plus':'lock',disabled:!d.canPublish,action:'boundary:New episode'})}${b('Edit details',{variant:'secondary',action:'details'})}<details class="show-options"><summary id="show-menu-trigger" aria-label="More podcast options">${icon('more')}</summary><div class="show-options-menu"><button data-action="delete-podcast">Delete podcast</button></div></details></div>${!d.canPublish?'<p class="locked-reason">Available after redirect</p>':''}</div></section><nav class="app-tabs" aria-label="Show sections">${['Overview','Episodes'].map(t=>`<button data-action="tab:${t}" class="${view===t?'active':''}" ${view===t?'aria-current="page"':''}>${t}</button>`).join('')}</nav>${view==='Episodes'?episodes():`${banner}${d.canPublish?`<p class="retention-note">${e(retained)}</p>`:''}${state.feedBlockUpdated?`<p class="feed-block-note">${icon('check')}Your website’s Podcast Feed block now uses this show.</p>`:''}<section class="surface setup-card"><div class="surface-header"><h2>Finish moving your show</h2><span class="small-muted">${d.checklistDone} of 3 done</span></div><div class="surface-body">${completed(state.importOrigin==='existing'?`${state.imported} episodes already on beehiiv`:`Import ${state.imported} episodes`,d.excluded?`<p>${d.excluded} episodes excluded. ${textButton('See which','unsupported')}</p>`:'')}${d.canPublish?completed('Redirect your RSS from '+e(s.host)):`<div class="checklist-row active-step"><span class="step-circle current">2</span><div class="checklist-copy"><h3>Set the redirect on ${e(s.host)}</h3><p>Your show keeps playing while you finish the move.</p>${redirectPanel()}</div></div>`}<div class="checklist-row ${d.canPublish?'active-step':'future-step'}"><span class="step-circle ${d.canPublish?'current':''}">3</span><div class="checklist-copy"><h3>Connect your podcast apps</h3><p>${d.canPublish?'0 of 9 connected. Apps can follow your redirect without a connection.':'Opens after the redirect. Spotify, Apple Podcasts, and 7 more.'}</p>${platforms()}</div></div></div></section>${d.canPublish&&state.plan==='Free'?`<div class="plan-limit">${icon('info')}<p>On Free, publishing pauses above <strong>5,000 downloads</strong> in a billing month. Downloads from your existing audience count toward this limit. ${textButton('See plans','plan-info')}</p></div>`:''}`}`;
 }
 function episodes() {
@@ -209,7 +219,7 @@ function openAux(title,body,footer=b('Done',{action:'aux-close',variant:'seconda
 function closeAux() { if(aux.open) aux.close(); if(auxOpener?.isConnected&&auxOpener.getClientRects().length) auxOpener.focus({preventScroll:true}); else (!wizard.hidden?document.querySelector('#wizard-title'):document.querySelector('#content'))?.focus({preventScroll:true}); }
 function showControls() {
   const groups=[...new Set(SCENARIOS.map(s=>s.group))];
-  openAux('Prototype scenarios & controls',`<p>Fictional shows only. No imports, billing, emails, or host changes. Progress runs while this page is open and resumes after reload. Changing scenarios restarts the demo.</p><div class="simulation-panel"><strong>Current: ${e(scenario().label)}</strong><div class="actions-row">${b('Restart this scenario',{variant:'secondary',action:'reset'})}${state.error&&!['duplicate','capacity','unknown-host'].includes(state.error.code)?b('Simulate blocker resolved',{variant:'secondary',action:'recover'}):''}${state.phase==='show'&&state.redirect!=='found'?b('Advance 1 minute',{variant:'secondary',action:'advance:1'})+b('Advance 24 hours',{variant:'secondary',action:'advance:1440'})+b('Simulate host redirect',{variant:'secondary',action:'host'}):''}</div></div>${groups.map(g=>`<section class="scenario-group"><h3>${e(g)}</h3><div class="scenario-grid">${SCENARIOS.filter(s=>s.group===g).map(s=>`<button class="scenario-card ${state.scenario===s.id?'active':''}" data-action="scenario:${s.id}"><strong>${e(s.label)}</strong><small>${e(s.description)}</small></button>`).join('')}</div></section>`).join('')}`);
+  openAux('Prototype scenarios & controls',`<p>Fictional shows only. No imports, billing, emails, or host changes. Progress runs while this page is open and resumes after reload. Changing scenarios restarts the demo.</p><div class="simulation-panel"><strong>Current: ${e(scenario().label)}</strong><div class="actions-row">${b('Restart this scenario',{variant:'secondary',action:'reset'})}${state.error&&!['duplicate','capacity','unknown-host'].includes(state.error.code)?b('Simulate blocker resolved',{variant:'secondary',action:'recover'}):''}${state.phase==='show'&&state.adBreaksStatus==='pending'?b('Preview ad-breaks ready email',{variant:'secondary',action:'advance:1440'}):''}${state.phase==='show'&&state.redirect!=='found'?b('Advance 1 minute',{variant:'secondary',action:'advance:1'})+b('Advance 24 hours',{variant:'secondary',action:'advance:1440'})+b('Simulate host redirect',{variant:'secondary',action:'host'}):''}</div></div>${groups.map(g=>`<section class="scenario-group"><h3>${e(g)}</h3><div class="scenario-grid">${SCENARIOS.filter(s=>s.group===g).map(s=>`<button class="scenario-card ${state.scenario===s.id?'active':''}" data-action="scenario:${s.id}"><strong>${e(s.label)}</strong><small>${e(s.description)}</small></button>`).join('')}</div></section>`).join('')}`);
 }
 async function copy(value,el) {
   try { if(!navigator.clipboard) throw new Error('Clipboard unavailable'); await navigator.clipboard.writeText(value); el.textContent='Copied'; el.setAttribute('aria-label','Copied to clipboard'); }
@@ -227,6 +237,7 @@ document.addEventListener('compositionstart',event=>{ if(event.target.id==='show
 document.addEventListener('compositionend',event=>{ if(event.target.id==='show-query') {composing=false;candidate=null;dispatch({type:'QUERY',value:event.target.value},{focus:false});} });
 document.addEventListener('change',event=>{
   const el=event.target;
+  if(el.name==='manual-ad-breaks') dispatch({type:'CHOOSE_MANUAL_AD_BREAKS',value:el.checked},{focus:false});
   if(el.name==='premium') dispatch({type:'CHOOSE_PREMIUM',value:el.value==='yes'},{focus:false});
   if(el.name==='ads') {
     let choices=new Set(state.ads==='both'?['baked','dynamic']:state.ads?[state.ads]:[]);
@@ -246,7 +257,13 @@ document.addEventListener('click',async event=>{
   else if(a==='search') {candidate=null;dispatch('SEARCH');}
   else if(a.startsWith('candidate:')) {candidate=a.slice(10);render();move(document.querySelector('.search-result.selected .radio-ring'),[{transform:'scale(.8)'},{transform:'scale(1)'}],160);}
   else if(a==='select') dispatch({type:'SELECT',id:candidate});
-  else if(a==='next') dispatch('NEXT');
+  else if(a==='skip-breaks') dispatch('SKIP_AD_BREAKS');
+  else if(a==='next') {
+    // This grey placeholder stands in for completion of the unchanged upload UI.
+    // No CSV is selected, read or uploaded by this prototype.
+    if(state.phase==='ad-breaks') dispatch({type:'UPLOAD_AD_BREAKS',upload:{name:'Existing upload process (placeholder)',rows:state.selected.episodes}},{focus:false});
+    dispatch('NEXT');
+  }
   else if(a==='back') {dispatch('BACK');candidate=state.selected?.id;render();}
   else if(a==='import') dispatch('IMPORT');
   else if(a==='retry-import') dispatch('RETRY_IMPORT');
@@ -258,7 +275,7 @@ document.addEventListener('click',async event=>{
   else if(a==='reset') reset(state.scenario);
   else if(a==='aux-close') closeAux();
   else if(a==='recover') {closeAux();dispatch('RECOVER_FEED');}
-  else if(a.startsWith('advance:')) {closeAux();dispatch({type:'ADVANCE_TIME',minutes:Number(a.slice(8))});}
+  else if(a.startsWith('advance:')) {closeAux();dispatch({type:'ADVANCE_TIME',minutes:Number(a.slice(8)),at:Date.now()});}
   else if(a==='copy-feed') await copy(feed(),el);
   else if(a==='copy-note') await copy(hostNote(),el);
   else if(a==='host-note') openAux('A note for your podcast host',`<p>Copy this message and send it to your host’s support team yourself.</p><textarea readonly class="code-box" aria-label="Note for my host">${e(hostNote())}</textarea>`,b('Copy note',{action:'copy-note'}));
@@ -279,7 +296,7 @@ document.addEventListener('click',async event=>{
   else if(a==='confirm-upgrade') {closeAux();dispatch('UPGRADE');}
   else if(a==='plan-info') openAux('Plans for your podcast',`<p>This demo uses the PRD’s plan allowances: Free pauses publishing above 5,000 monthly downloads. Lite includes 2 shows and 15,000 monthly downloads.</p><p>Premium episodes need a supported paid plan. Dynamic ads need Lite. Verify current allowances before implementation.</p><p>No subscription or payment is created here.</p>`);
   else if(a==='existing') {dispatch('OPEN_EXISTING');openAux('Existing show opened',`<p>This fixture represents the show you selected. No second import was started. Its existing redirect still needs to be connected.</p>`);}
-  else if(a==='change-feed') {dispatch('BACK');dispatch('BACK');candidate=null;dispatch({type:'QUERY',value:''});document.querySelector('#show-query').focus();}
+  else if(a==='change-feed') {while(['review','ad-breaks','questions'].includes(state.phase)) dispatch('BACK');candidate=null;dispatch({type:'QUERY',value:''});document.querySelector('#show-query').focus();}
   else if(a==='edit-query') {dispatch({type:'QUERY',value:''});document.querySelector('#show-query').focus();}
   else if(a==='retry-feed') {dispatch({type:'SELECT',id:state.selected.id});}
   else if(a==='unsupported') {const d=derived(state);openAux('Unsupported episodes',`<p>${d.excluded} episodes cannot be imported in this fixture. The example files use AAC. ${d.importDone?'Convert them to MP3 and add them later using the existing episode editor.':!d.importable?'Convert them to MP3 and update your source feed before importing.':'Convert them to MP3 and add them later, or update the source feed before importing.'}</p><ul class="error-list">${Array.from({length:Math.min(d.excluded,3)},(_,i)=>`<li>Episode ${state.selected.episodes-i}: ${['Studio notes','Behind the build','A conversation about craft'][i]}<small>AAC audio · excluded from this import</small></li>`).join('')}</ul>${d.excluded>3?`<p style="margin-top:16px">All ${d.excluded} episodes have the same file-format issue.</p>`:''}<p class="fine-note">Supported formats and exact server validation must be confirmed before implementation.</p>`);}
@@ -307,4 +324,5 @@ document.addEventListener('keydown',event=>{
 wizard.addEventListener('cancel',event=>{event.preventDefault();dispatch('CLOSE');});
 aux.addEventListener('cancel',event=>{event.preventDefault();closeAux();});
 render(); schedule();
+if(state.adBreaksStatus==='pending') dispatch({type:'ADVANCE_TIME',minutes:0,at:Date.now()},{focus:false});
 if(params.has('scenario')) { try {localStorage.setItem(KEY,JSON.stringify(state));}catch{} history.replaceState(null,'',location.pathname); }

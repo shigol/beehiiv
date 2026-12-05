@@ -2,7 +2,7 @@
 
 [Prototype site](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site) · [Hosted developer overview](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site/handoff.html) · [Review records](qa/)
 
-The current source embeds import inside the workspace menu, header and footer, following the user's explicit revision to the PRD's modal presentation. Older modal screenshots and version-1 approvals are historical evidence. Revision 3 refines the search, advertising choices, host identity, deletion, and redirect controls. See the [deployment receipt](docs/DEPLOYMENT.md) and [current QA receipt](qa/qa-v3.md) for the exact served build and verification limits.
+The current source embeds import inside the workspace menu, header and footer, following the user's explicit revision to the PRD's modal presentation. Older modal screenshots and version-1 approvals are historical evidence. The 5 December revision adds automatic dynamic-ad placement, an optional placeholder for the unchanged manual CSV process, conditional summary copy and a persistent 24-hour processing deadline. See the [deployment receipt](docs/DEPLOYMENT.md) and [current QA receipt](qa/qa-v3.md) for the exact served build and verification limits.
 
 A functional local simulation of the proposed beehiiv podcast import: find a show, confirm its content, copy eligible episodes, recover an interrupted copy, then verify an RSS redirect. Copying episodes and moving listeners are separate steps. Publishing stays locked until redirect verification succeeds.
 

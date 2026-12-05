@@ -90,6 +90,14 @@ function episodeIds(state) {
   return Array.from({length: count}, (_, index) => `${state.selected.id}:episode-${String(index + 1).padStart(3, '0')}`);
 }
 
+const validAdBreaksUpload = upload => upload && typeof upload === 'object' && !Array.isArray(upload)
+  && typeof upload.name === 'string' && upload.name.trim().length > 0
+  && Number.isSafeInteger(upload.rows) && upload.rows > 0;
+
+function clearManualAdBreaks(state) {
+  state.manualAdBreaks = false; state.adBreaksUpload = null; state.adBreaksSkipped = false;
+}
+
 export function derived(state) {
   const total = Math.max(0, state.selected?.episodes || 0);
   const excluded = Math.min(total, Math.max(0, state.selected?.unsupported || 0));
@@ -97,7 +105,9 @@ export function derived(state) {
   const remaining = Math.max(0, importable - state.imported);
   const importDone = Boolean(state.batchId && importable > 0 && remaining === 0 && !state.failed);
   const canPublish = importDone && state.phase === 'show' && state.redirect === 'found';
-  return {importable, excluded, remaining, progress: importable ? Math.min(100, Math.floor(state.imported / importable * 100)) : 0,
+  const hasDynamicAds = ['dynamic', 'both'].includes(state.ads);
+  const autoAdBreaks = hasDynamicAds && (!state.manualAdBreaks || state.adBreaksSkipped);
+  return {hasDynamicAds, autoAdBreaks, importable, excluded, remaining, progress: importable ? Math.min(100, Math.floor(state.imported / importable * 100)) : 0,
     canPublish, checklistDone: Number(importDone) + Number(importDone && state.redirect === 'found'), importDone,
     redirectOverdue: importDone && state.redirect !== 'found' && state.clockMinutes - state.redirectStartedAt >= 1440};
 }
@@ -108,6 +118,8 @@ export function createState(scenario = 'happy') {
     version: 1, scenario, phase: 'find', dialogOpen: true, query: '', results: [], selected: null, sessionGeneration: 0,
     error: null, searchStatus: 'idle', requestId: 0, premium: scenario === 'premium',
     ads: scenario === 'baked' ? 'baked' : null, adsChosen: scenario === 'baked', checkedShow: false,
+    manualAdBreaks: false, adBreaksUpload: null, adBreaksSkipped: false, adBreaksReadyAt: null,
+    adBreaksReadyClockMinutes: null, adBreaksStatus: 'none',
     detectedDynamic: !['undetected', 'audio', 'baked', 'premium'].includes(scenario),
     feedBlock: scenario === 'feed-block', feedBlockUpdated: false, imported: 0, importedIds: [],
     excluded: 0, failed: false, hasInterrupted: false, batchId: null, importGeneration: 0, importOrigin: null,
@@ -155,7 +167,7 @@ export function restoreState(raw) {
     const integer = value => Number.isSafeInteger(value) && value >= 0;
     const number = value => Number.isFinite(value) && value >= 0;
     if (!record(saved) || saved.version !== 1 || !SCENARIOS.some(item => item.id === saved.scenario)
-      || !['find', 'questions', 'review', 'import', 'show'].includes(saved.phase)) return null;
+      || !['find', 'questions', 'ad-breaks', 'review', 'import', 'show'].includes(saved.phase)) return null;
     const state = createState(saved.scenario);
     // Ignore unknown properties rather than carrying arbitrary persisted data forward.
     for (const key of Object.keys(state)) if (Object.hasOwn(saved, key)) state[key] = saved[key];
@@ -175,13 +187,26 @@ export function restoreState(raw) {
       || !['Free', 'Lite'].includes(state.plan)
       || ![null, 'copy', 'existing'].includes(state.importOrigin)) return null;
     for (const key of ['dialogOpen', 'premium', 'adsChosen', 'checkedShow', 'detectedDynamic', 'feedBlock',
-      'feedBlockUpdated', 'failed', 'hasInterrupted', 'hostConfirmed', 'sourceUnchanged', 'redirectPaused']) {
+      'feedBlockUpdated', 'failed', 'hasInterrupted', 'hostConfirmed', 'sourceUnchanged', 'redirectPaused', 'manualAdBreaks', 'adBreaksSkipped']) {
       if (typeof state[key] !== 'boolean') return null;
     }
     for (const key of ['sessionGeneration', 'requestId', 'imported', 'excluded', 'importGeneration', 'redirectChecks', 'redirectCheckId']) {
       if (!integer(state[key])) return null;
     }
     if (!number(state.clockMinutes)) return null;
+    if (!['none', 'pending', 'ready'].includes(state.adBreaksStatus)) return null;
+    if (state.adBreaksUpload !== null && !validAdBreaksUpload(state.adBreaksUpload)) return null;
+    if (state.adBreaksUpload) state.adBreaksUpload = {name:state.adBreaksUpload.name, rows:state.adBreaksUpload.rows};
+    if (state.manualAdBreaks && !derived(state).hasDynamicAds) return null;
+    if (!state.manualAdBreaks && (state.adBreaksUpload !== null || state.adBreaksSkipped)) return null;
+    if (state.phase === 'ad-breaks' && !state.manualAdBreaks) return null;
+    for (const key of ['adBreaksReadyAt', 'adBreaksReadyClockMinutes']) {
+      if (state[key] !== null && !number(state[key])) return null;
+    }
+    if (state.adBreaksStatus === 'none' && (state.adBreaksReadyAt !== null || state.adBreaksReadyClockMinutes !== null)) return null;
+    if (state.adBreaksStatus !== 'none' && !derived(state).importDone) return null;
+    if (state.adBreaksStatus === 'pending' && (!derived(state).autoAdBreaks || state.adBreaksReadyClockMinutes === null)) return null;
+    if (['import','show'].includes(state.phase) && state.manualAdBreaks && !state.adBreaksSkipped && !validAdBreaksUpload(state.adBreaksUpload)) return null;
     if (state.redirectDemoDeadline !== null && (!number(state.redirectDemoDeadline) || state.redirect !== 'checking' || state.redirectPaused)) return null;
     for (const key of ['redirectStartedAt', 'lastRedirectCheckAt']) {
       if (state[key] !== null && (!number(state[key]) || state[key] > state.clockMinutes)) return null;
@@ -207,7 +232,7 @@ export function restoreState(raw) {
     state.excluded = state.selected?.unsupported || 0;
     if (state.batchId && saved.importOrigin === undefined) state.importOrigin = state.batchId.endsWith(':existing-record') ? 'existing' : 'copy';
     if (state.imported > 0 && !state.batchId) return null;
-    if (['questions', 'review'].includes(state.phase) && !state.checkedShow) return null;
+    if (['questions', 'ad-breaks', 'review'].includes(state.phase) && !state.checkedShow) return null;
     if (state.searchStatus === 'resolving' && (state.phase !== 'find' || !state.selected)) return null;
     if (state.searchStatus === 'loading' && state.phase !== 'find') return null;
     if (['import', 'show'].includes(state.phase) && (!state.batchId || !state.selected || !ids.length)) return null;
@@ -233,7 +258,7 @@ function resolveSelection(state) {
   }
 }
 
-function completeImport(state) {
+function completeImport(state, at) {
   state.phase = 'show';
   state.failed = false;
   state.error = null;
@@ -241,6 +266,13 @@ function completeImport(state) {
   state.redirectStartedAt = state.clockMinutes;
   state.lastRedirectCheckAt = state.clockMinutes;
   state.feedBlockUpdated = state.feedBlock;
+  if (derived(state).autoAdBreaks) {
+    state.adBreaksStatus = 'pending';
+    state.adBreaksReadyAt = Number.isFinite(at) && at >= 0 ? at + 86400000 : null;
+    state.adBreaksReadyClockMinutes = state.clockMinutes + 1440;
+  } else if (derived(state).hasDynamicAds && validAdBreaksUpload(state.adBreaksUpload)) {
+    state.adBreaksStatus = 'ready';
+  }
   if (!state.dialogOpen) notification(state, 'import-complete', 'Your episodes are on beehiiv', `${state.imported} episodes were imported in this simulation. Your show is still live on ${state.selected.host}. Next: set up the redirect.`);
   state.dialogOpen = false;
 }
@@ -279,7 +311,7 @@ export function transition(previous, input) {
       state.query = String(event.value ?? ''); state.requestId++;
       state.searchStatus = 'idle'; state.results = []; state.error = null;
       state.selected = null; state.targetFeed = null; state.checkedShow = false;
-      state.excluded = 0;
+      state.excluded = 0; clearManualAdBreaks(state);
       state.resolvedErrors = state.resolvedErrors.filter(code => ![...ELIGIBILITY, 'all-unsupported'].includes(code));
       // BACK preserves answers; changing the query invalidates a prior source selection.
       break;
@@ -311,6 +343,7 @@ export function transition(previous, input) {
       state.targetFeed = `https://example.com/beehiiv/${show.id}.xml`;
       state.requestId++; state.searchStatus = 'resolving'; state.error = null; state.checkedShow = false;
       if (changed) {
+        clearManualAdBreaks(state);
         state.resolvedErrors = state.resolvedErrors.filter(code => ![...ELIGIBILITY, 'all-unsupported'].includes(code));
         state.selected = scenarioShow(state.scenario, SHOWS.find(item => item.id === show.id), state.resolvedErrors);
         state.excluded = state.selected.unsupported || 0;
@@ -327,21 +360,50 @@ export function transition(previous, input) {
       if (state.phase === 'questions') { state.premium = Boolean(event.value); state.error = null; }
       break;
     case 'CHOOSE_ADS':
-      if (state.phase === 'questions' && [null, 'baked', 'dynamic', 'both', 'none'].includes(event.value)) { state.ads = event.value; state.adsChosen = true; state.error = null; }
+      if (state.phase === 'questions' && [null, 'baked', 'dynamic', 'both', 'none'].includes(event.value)) {
+        state.ads = event.value; state.adsChosen = true; state.error = null;
+        if (!derived(state).hasDynamicAds) clearManualAdBreaks(state);
+      }
+      break;
+    case 'CHOOSE_MANUAL_AD_BREAKS':
+      if (state.phase === 'questions' && derived(state).hasDynamicAds && typeof event.value === 'boolean') {
+        if (event.value) state.manualAdBreaks = true;
+        else clearManualAdBreaks(state);
+      }
+      break;
+    case 'UPLOAD_AD_BREAKS':
+      if (state.phase === 'ad-breaks' && state.manualAdBreaks && derived(state).hasDynamicAds && validAdBreaksUpload(event.upload)) {
+        state.adBreaksUpload = {name:event.upload.name.trim(), rows:event.upload.rows};
+        state.adBreaksSkipped = false;
+      }
+      break;
+    case 'CLEAR_AD_BREAKS_UPLOAD':
+      if (state.phase === 'ad-breaks') { state.adBreaksUpload = null; state.adBreaksSkipped = false; }
+      break;
+    case 'SKIP_AD_BREAKS':
+      if (state.phase === 'ad-breaks' && state.manualAdBreaks && derived(state).hasDynamicAds) {
+        state.adBreaksSkipped = true; state.phase = 'review';
+        state.error = derived(state).importable ? null : errorFor('all-unsupported');
+      }
       break;
     case 'NEXT':
       if (state.phase === 'questions' && state.checkedShow) {
         if (!state.ads) state.error = errorFor('ads-required');
-        else { state.phase = 'review'; state.error = null; if (!derived(state).importable) state.error = errorFor('all-unsupported'); }
+        else { state.phase = state.manualAdBreaks && derived(state).hasDynamicAds ? 'ad-breaks' : 'review'; state.error = null; if (!derived(state).importable) state.error = errorFor('all-unsupported'); }
+      } else if (state.phase === 'ad-breaks' && validAdBreaksUpload(state.adBreaksUpload)) {
+        state.adBreaksSkipped = false; state.phase = 'review';
+        state.error = derived(state).importable ? null : errorFor('all-unsupported');
       }
       break;
     case 'BACK':
-      if (state.phase === 'review') { state.phase = 'questions'; state.error = null; }
+      if (state.phase === 'review') { state.phase = state.manualAdBreaks && derived(state).hasDynamicAds ? 'ad-breaks' : 'questions'; state.error = null; }
+      else if (state.phase === 'ad-breaks') { state.phase = 'questions'; state.error = null; }
       else if (state.phase === 'questions') { state.phase = 'find'; state.searchStatus = 'results'; state.error = null; }
       break;
     case 'IMPORT': {
       if (state.phase !== 'review' || !state.checkedShow || state.batchId) break;
       if (!state.ads) { state.error = errorFor('ads-required'); break; }
+      if (state.manualAdBreaks && derived(state).hasDynamicAds && !state.adBreaksSkipped && !validAdBreaksUpload(state.adBreaksUpload)) break;
       if (!derived(state).importable) { state.error = errorFor('all-unsupported'); break; }
       if (ELIGIBILITY.some(code => unresolved(state, code) && !(code === 'capacity' && state.plan === 'Lite'))) break;
       state.phase = 'import'; state.error = null; state.failed = false;
@@ -377,7 +439,7 @@ export function transition(previous, input) {
       }
       state.importedIds = ids.slice(0, nextCount); state.imported = state.importedIds.length;
       if (state.failed) notification(state, 'import-interrupted', 'Your import stopped partway', `${state.imported} of ${ids.length} episodes were imported in this simulation. Nothing changed on ${state.selected.host}. Retry the remaining ${ids.length - state.imported}.`);
-      else if (state.imported === ids.length) completeImport(state);
+      else if (state.imported === ids.length) completeImport(state, event.at);
       break;
     }
     case 'RETRY_IMPORT':
@@ -422,6 +484,12 @@ export function transition(previous, input) {
       const minutes = Number(event.minutes);
       if (!Number.isFinite(minutes) || minutes < 0) break;
       state.clockMinutes += minutes;
+      if (state.adBreaksStatus === 'pending' && derived(state).importDone
+        && ((Number.isFinite(event.at) && state.adBreaksReadyAt !== null && event.at >= state.adBreaksReadyAt)
+          || (state.adBreaksReadyClockMinutes !== null && state.clockMinutes >= state.adBreaksReadyClockMinutes))) {
+        state.adBreaksStatus = 'ready';
+        notification(state, 'ad-breaks-ready', 'Your ad breaks are ready', 'Ad-break detection has finished in this simulation. This is a placeholder notification; no email was sent.');
+      }
       if (!derived(state).importDone || state.redirect === 'found' || state.redirectPaused) break;
       if (state.clockMinutes - state.redirectStartedAt >= 1440) {
         notification(state, 'redirect-overdue', "We haven't seen your redirect yet", 'Check the target feed at your old host. Your show remains there until the redirect is confirmed.');

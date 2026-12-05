@@ -17,7 +17,7 @@ Use the genuine bundled platform marks in `dist/assets/platforms` under the prov
 - No episode copy before the explicit final Import action.
 - Import copies content. It does not install a redirect or move every podcast app immediately.
 - Duplicate detection and capacity gate the import; premium and dynamic-ad feature entitlements are checked when those features are activated later.
-- Keep both premium and advertising questions. Allow mixed baked-in and dynamic ads; None is exclusive. A detection suggestion never overrides a manual correction.
+- Keep both premium and advertising questions. Allow mixed baked-in and dynamic ads; None is exclusive. Detection silently preselects Dynamic and never overrides a manual correction. Do not show a detection message or Suggested badge.
 - The premium question must retain the paid-subscriber meaning. Ad definitions use separately focusable info tooltips; support pointer, touch and keyboard access and Escape dismissal without changing the selected answer.
 - Preserve answers when going Back to the same show. A different source invalidates old checks and acknowledgements.
 - Keep preflight exclusions separate from episodes that failed during an import. Zero eligible episodes blocks import. Retry preserves the batch and copied episode IDs.
@@ -55,3 +55,13 @@ Step 4 keeps a stable Confirm the redirect title. Its status and action are left
 ### Customer reassurance restored
 
 User-specified product copy on 4 December: check every 60 seconds; redirects usually take up to 24 hours; email next steps if still unconfirmed then. Keep this reassurance inside step 4 during idle, checking and waiting. The 10-second acceptance is only a mockup timing shortcut and belongs in developer notes, not customer-facing step copy. Paused checks must say paused. This is the user's proposed service promise, not independently verified host timing. The static prototype still sends no emails; production needs background polling and email delivery.
+
+## Dynamic ads update · 5 December 2026
+
+Follow the revised `../podcast-import-flow.html` and the user's explicit five UI changes. Only Dynamic or mixed Dynamic/Baked shows the blue automatic-placement note and initially unchecked manual opt-out. Preserve the exact three bullets and use the selected show's episode count.
+
+The optional `ad-breaks` phase is step 2b. Back preserves the opt-out and accepted sheet; unchecking removes the step. Continue represents completion of the unchanged upload process. Skip goes to review with automatic placement. Review shows the 24-hour promise only for automatic placement, including Skip. Changing show or disabling Dynamic clears the manual draft.
+
+Automatic placement starts after successful import completion. Persist the deadline 24 hours from that completion and format it in the browser's local time. The email remains a local notification placeholder. Do not hardcode the PRD's example December 6 time or imply an email was sent. Legacy already-imported saves must not retroactively start processing.
+
+The user explicitly requires step 2b to remain a blank grey placeholder labelled Current upload process — unchanged. Do not add template, format-check or upload controls; that production screen is unchanged and outside this design task. Back and Skip work normally. In this prototype only, Continue represents returning from the completed existing upload process and advances to the manual summary. No file is read or uploaded. Production Continue remains gated by completion of its existing process.
