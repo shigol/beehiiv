@@ -48,7 +48,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .lv,.c{display:inline-block;font-size:11.5px;font-weight:600;border-radius:99px;padding:2px 8px;white-space:nowrap}
 .lv-high,.c-n{background:var(--badbg);color:var(--bad)}.lv-medium,.c-p{background:var(--waitbg);color:var(--wait)}.c-y{background:var(--okbg);color:var(--ok)}.c-h{background:var(--card);color:var(--ink)}
 @media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:8px 12px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 0 3px 7em}.stack td::before{content:attr(data-l);float:left;width:6.5em;margin-left:-7em;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
-.dz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
+.dz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
 .dz div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.dz b{display:block;font-size:20px}.dz span{font-size:12.5px;color:var(--mute);display:block;line-height:1.35}
 .dz .hl{outline:2px solid var(--ok);border-color:transparent}
 .gate{border:2px solid var(--wait);background:var(--waitbg);border-radius:14px;padding:16px 20px;margin:18px 0 8px}
@@ -62,7 +62,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:6px}.seq span{display:block;font-size:13.5px;color:var(--ink,#333);line-height:1.4}
 .seq.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.seq{grid-template-columns:1fr;gap:10px}.seq div::after{display:none}}
-@media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.dz{grid-template-columns:1fr}}
 .bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
 .v1{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
 .v1>div{border-radius:12px;padding:16px 18px;background:var(--okbg)}
@@ -101,7 +101,6 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="dz">
 <div><b>12 steps</b><span>in the board's migrator journey</span></div>
 <div><b>About 30</b><span>steps to move paying readers alone, through a new Stripe account</span></div>
-<div><b>20 hosts + "Other"</b><span>in beehiiv's podcast import, each with its own redirect page</span></div>
 <div><b>Up to 72 hours</b><span>of waiting after a switch, before the migrator sees it worked</span></div>
 </div>
 <p class="note"><b>Writing is not the problem.</b> Migrators write fastest of all: a median of 3 days to a first post. Yet 360 a week start a post and never publish it (case). <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
