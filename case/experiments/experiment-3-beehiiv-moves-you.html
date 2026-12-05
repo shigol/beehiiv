@@ -109,7 +109,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>Why it's set up this way today</h3>
 <ol class="l">
 <li>beehiiv has importers for posts, readers, paying readers and podcasts, and a help article for each platform. The migrator runs them all, in the right order.</li>
-<li>A person helps only some. Enterprise gets a migration team. Everyone else gets webinars, or pays an expert from beehiiv's directory. Each smooth move we found had a beehiiv person helping: three selected stories, not a rate. <a class="src" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers</a><a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">Stark Raving Dad</a><a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger</a></li>
+<li>A person helps only some. Enterprise gets a migration team. Everyone else gets webinars, or pays an expert.</li>
 <li>The beehiiv MCP (beehiiv through an AI assistant) can't run the importers yet. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
 </ol>
 
@@ -146,17 +146,15 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <p class="why-h">Why second</p>
 <ul class="l why-l">
 <li>Only shows with dynamic ads need it.</li>
-<li>Experiment 1 already removes the manual work: beehiiv places the breaks itself. The agent adds exactness: breaks where they were.</li>
+<li>Experiment 1 already places the breaks automatically. The agent only makes them exact.</li>
 <li>A wrong break can be fixed later. But it can block publishing: a show that lives on ads may hold back its first new episode until the breaks are set.</li>
 </ul></div>
 </div>
-<p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status and the new feed address, and for priority 2 the ad-break upload.</p>
 
 <h3>What v1 teaches us</h3>
 <ol class="l">
 <li>Where the agent gets stuck, host by host.</li>
 <li>Where people hold back their yes, and what makes them give it.</li>
-<li>How long each step takes with the agent, against doing it alone.</li>
 </ol>
 <p class="note"><b>When v1 is done:</b> the agent finishes the redirect on the top 10 hosts without a person in most moves, and nothing is ever switched without a yes. Then we start priority 2, and add the next step of the move after that.</p>
 
@@ -174,7 +172,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <ol class="l" style="margin:8px 0 0">
 <li><b>Too few people can use it.</b> v1 works only for migrators on a desktop, with an assistant that can use a browser, who say yes. That is a small group, so a test would take months to give an answer.</li>
 <li><b>It changes every week.</b> We add hosts and fix steps as we learn. A test needs the same product from start to end.</li>
-<li><b>We ask a different question first.</b> Today the question is "can the agent do the move?", not "how much does it lift?". Every single move answers the first one.</li>
+<li><b>We ask a different question first.</b> Today the question is "can the agent do the move?", not "how much does it lift?".</li>
 <li><b>We test it later.</b> Once the agent covers enough of the move, we can test it, for example behind a "Do it for me" button.</li>
 </ol></div>
 </div></section>
