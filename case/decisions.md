@@ -73,6 +73,7 @@ First version, 5 December 2026: [opportunity-2-experiments.html](experiments/opp
 | 4 Dec | "New episode" and Distribution stay locked until beehiiv detects the redirect | [Live wizard screens](../archive/raw/product/podcast-import-wizard-20261204/README.md) |
 | 5 Dec | Dynamic podcast ads work on the trial. After the trial they need Lite or above | Eugene checked his trial account |
 | 5 Dec | The pricing page shows "Try for free" under Lite and Pro, but the help article says a trial account is on the Free plan. beehiiv's automated reviews can pause sending at once on spam or bounce signals | [Saved articles](../archive/raw/product/trust-and-safety-20261205/README.md), [pricing](../archive/raw/product/pricing-20261205/README.md) |
+| 5 Dec | Experiment 2 sizing stays on the 360 a week who start a post and never publish (10% = 36, +2.4). 360 is the floor: some of the 450 who never start a post may also be helped, but we can't size them. Same 36 read within 14 days (39% to 41.4%) and 90 days (46% to 48.4%). Board "Why" stickies rewritten: the cap is the price meter, not a spam rule. | Open question on a wider 810 pool; spam and ownership-proof stickies |
 
 ## How we work
 
