@@ -822,14 +822,7 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band" id="scope"><div class="wrap">
 <h2>Scoping considerations</h2>
-<p class="sub">What comes after v1, and what we cut first if engineering's estimate is too high.</p>
-<h3 class="wh">Post-MVP</h3>
-<table class="rk"><thead><tr><th>Feature</th><th>What it does</th></tr></thead><tbody>
-<tr><td>"Do it for me"</td><td>beehiiv sets the redirect on the old host for them. The first step towards a migrate-for-you agent.</td></tr>
-<tr><td>Breaks where they were</td><td>Ad breaks go exactly where the old host had them. Our test found them in only 4 of 7 shows, so not yet. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></td></tr>
-<tr><td>More hosts</td><td>Every host on the Listen Notes top 100 list, with its RSS and redirect steps. Today the wizard knows 20.</td></tr>
-<tr><td>Video comes over</td><td>Video episodes move to beehiiv too. Today they stay on the old host.</td></tr>
-</tbody></table>
+<p class="sub">What we cut first if engineering's estimate is too high, and what comes after v1.</p>
 <h3 class="wh">Drop if the estimate is too high</h3>
 <p class="small">In this order. Each one falls back to what the product does today.</p>
 <table class="rk drop"><thead><tr><th>Drop</th><th>Falls back to</th><th>What we lose</th></tr></thead><tbody>
@@ -841,6 +834,13 @@ a{color:inherit;text-underline-offset:3px}
 <tr><td>6. beehiiv places ad breaks</td><td>Today's sheet step for every dynamic ads show.</td><td>The "without friction" part. Drop it last.</td></tr>
 </tbody></table>
 <p class="small">Never dropped: reading the host, episodes and format from the RSS, saying it's a copy, and the show page with the redirect check.</p>
+<h3 class="wh">Post-MVP</h3>
+<table class="rk"><thead><tr><th>Feature</th><th>What it does</th></tr></thead><tbody>
+<tr><td>"Do it for me"</td><td>beehiiv sets the redirect on the old host for them. The first step towards a migrate-for-you agent.</td></tr>
+<tr><td>Breaks where they were</td><td>Ad breaks go exactly where the old host had them. Our test found them in only 4 of 7 shows, so not yet. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></td></tr>
+<tr><td>More hosts</td><td>Every host on the Listen Notes top 100 list, with its RSS and redirect steps. Today the wizard knows 20.</td></tr>
+<tr><td>Video comes over</td><td>Video episodes move to beehiiv too. Today they stay on the old host.</td></tr>
+</tbody></table>
 </div></section>
 
 <section class="band" id="risks"><div class="wrap">
