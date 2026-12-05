@@ -1,6 +1,6 @@
 # Opportunity 1: fix the whole podcast import flow
 
-This is hypothesis 1 and opportunity 1 on the Miro board, frame "Hypotheses and opportunities" ([board](https://miro.com/app/board/uXjVEI1dZWQ=/)). Written 4 December 2026, renumbered and merged on 5 December 2026. The flow, metrics, experiment design, scope and risks live in one place, the PRD: [podcast-import-flow.html](podcast-import-flow.html) ([live page](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY), "Podcast import, without the fear and friction"). This page holds the why and the sizing.
+This is hypothesis 1 and opportunity 1 on the Miro board, frame "4. Hypotheses and the three experiments" ([board](https://miro.com/app/board/uXjVEI1dZWQ=/)). Written 4 December 2026, renumbered and merged on 5 December 2026. The flow, metrics, experiment design, scope and risks live in one place, the PRD: [podcast-import-flow.html](podcast-import-flow.html) ([live page](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY), "Podcast import, without the fear and friction"). This page holds the why and the sizing.
 
 ## The claim
 

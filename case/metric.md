@@ -1,6 +1,6 @@
 # Our point of view on the metric
 
-Settled by Eugene on 1 December 2026, on the Miro board ([board](https://miro.com/app/board/uXjVEI1dZWQ=/), frame "A point of view on the metric"). This page is the repository copy, written 2 December 2026. Numbers come from the [case PDF](Growth_PM_Case_study.pdf). Derived numbers are our arithmetic.
+Settled by Eugene on 1 December 2026, on the Miro board ([board](https://miro.com/app/board/uXjVEI1dZWQ=/), frame "1. The metric: our point of view"). This page is the repository copy, written 2 December 2026. Numbers come from the [case PDF](Growth_PM_Case_study.pdf). Derived numbers are our arithmetic.
 
 ## The primary metric
 

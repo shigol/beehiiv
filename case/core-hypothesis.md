@@ -1,6 +1,6 @@
 # Why migrators don't finish the move: our two hypotheses
 
-Written 3 December 2026 with Eugene. Rewritten on 5 December 2026 to match the board as it stands now, frame "Hypotheses and opportunities" ([board](https://miro.com/app/board/uXjVEI1dZWQ=/)). Every earlier sizing round (60% or 80% asked to pay, $9,500, $7,600, $1,180 and others) is replaced and kept only in [the history copy](../archive/superseded/core-hypothesis-history-20261204.md).
+Written 3 December 2026 with Eugene. Rewritten on 5 December 2026 to match the board as it stands now, frame "4. Hypotheses and the three experiments" ([board](https://miro.com/app/board/uXjVEI1dZWQ=/)). Every earlier sizing round (60% or 80% asked to pay, $9,500, $7,600, $1,180 and others) is replaced and kept only in [the history copy](../archive/superseded/core-hypothesis-history-20261204.md).
 
 ## 1. Background
 

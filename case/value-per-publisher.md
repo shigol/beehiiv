@@ -2,7 +2,7 @@
 
 Written 2 December 2026. Rewritten the same day to be clearer, with no numbers changed. Case numbers come from the [case PDF](Growth_PM_Case_study.pdf), tables 1 and 3. The sums are ours and are also in the [8.4x workbook](data/8x-explained.xlsx).
 
-The same story is on the [Miro board](https://miro.com/app/board/uXjVEI1dZWQ=/?moveToWidget=3458764692218662963), next to the frame "A point of view on the metric". Eugene's working sheet is in his [Google Sheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit?gid=183244185#gid=183244185).
+The same story is on the [Miro board](https://miro.com/app/board/uXjVEI1dZWQ=/?moveToWidget=3458764692218662963), next to the frame "1. The metric: our point of view". Eugene's working sheet is in his [Google Sheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit?gid=183244185#gid=183244185).
 
 ## The question
 

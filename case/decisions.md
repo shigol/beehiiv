@@ -8,11 +8,11 @@ Started 5 December 2026, from the repository, the Miro board ([board](https://mi
 
 | Date | Decision | Replaced | Where |
 |---|---|---|---|
-| 1 Dec | Primary metric: the share of new publication owners who publish a non-test post within 14 days of signup, read by segment. About 16% today | The case's plain "% who publish" | [Metric](metric.md), board frame "A point of view on the metric" |
+| 1 Dec | Primary metric: the share of new publication owners who publish a non-test post within 14 days of signup, read by segment. About 16% today | The case's plain "% who publish" | [Metric](metric.md), board frame "1. The metric: our point of view" |
 | 1 Dec | Digital products are out of scope. Our assumption, not the case's | | [Metric](metric.md) |
 | 3 Dec | Guardrail is the share still paying at day 90, not "paid at some point" | | [Metric](metric.md) |
 | 4 Dec | Imported posts and episodes don't count as published. Only the first new one does | An open question on imports | [Opportunity 1](experiments/opportunity-1-podcast-import.md) |
-| 5 Dec | We size in dollars, not only in points of the metric. On the headline metric (all 10,000 signups) experiment 1 adds about 0.28 points and experiment 2 about 0.36. What makes them worth it is the value: one extra migrator publisher is worth about $26.90 a month, about 11 beginners | Sizing in points only | [Value per publisher](value-per-publisher.md), board frame "A point of view on the metric" |
+| 5 Dec | We size in dollars, not only in points of the metric. On the headline metric (all 10,000 signups) experiment 1 adds about 0.28 points and experiment 2 about 0.36. What makes them worth it is the value: one extra migrator publisher is worth about $26.90 a month, about 11 beginners | Sizing in points only | [Value per publisher](value-per-publisher.md), board frame "1. The metric: our point of view" |
 
 ## Where to play
 
@@ -25,7 +25,7 @@ Started 5 December 2026, from the repository, the Miro board ([board](https://mi
 
 ## Hypotheses and opportunities
 
-As on the board frame "Hypotheses and opportunities". Full page: [core hypothesis](core-hypothesis.md).
+As on the board frame "4. Hypotheses and the three experiments". Full page: [core hypothesis](core-hypothesis.md).
 
 | Date | Decision | Replaced |
 |---|---|---|
@@ -65,7 +65,7 @@ Experiment 2: [opportunity-2-experiments.html](experiments/opportunity-2-experim
 | Date | Decision | Replaced |
 |---|---|---|
 | 5 Dec | The case's own numbers argue against experiment 2: at least 95 migrators a week send to 4,800 or more readers without paying, and payers pay a median of 19 days after the first post. The page and the board say so. The go or no-go query comes first for this reason | |
-| 5 Dec | Order: experiment 1 first (more confidence, no revenue risk, ships without an experiment), then experiment 2 after its go or no-go query, with experiment 3 small and in parallel. Shown in the board frame "Which experiment first" | |
+| 5 Dec | Order: experiment 1 first (more confidence, no revenue risk, ships without an experiment), then experiment 2 after its go or no-go query, with experiment 3 small and in parallel. Shown in the board frame "8. Which experiment first" | |
 | 5 Dec | Experiment 2, a full reverse trial on Pro: migrators get the real Pro plan for 14 days with no card, then pay or drop to Free (list kept, posts to 2,500 only). Pro over Lite: it removes all friction so we learn the most, it covers every move (unlimited redirects), and Lite stays as the cheaper plan on day 15. First a go or no-go count of migrators who hit a wall and stopped. A/B on new migrators (newsletter and podcast), 10% for 2 weeks then 50/50, MDE +2.4 points, publishing read at week 11, decision at week 13 (money at day 30), then a 10% holdout confirms money at day 90. The write-up starts with the problem, why the setup is as it is, gains, Lite or Pro, and risks (Eugene's ask) | "Open the cap to proven movers" and "import now, pay later" (same morning). The first rested on our 3 December inference that the cap is anti-spam. Eugene challenged it: Free has the same cap forever with unlimited sends, and paying releases a held import with no check |
 | 5 Dec | Experiment 3, "beehiiv moves you": v1 is Substack, free newsletters, posts, readers, look, first post drafted. A 30-person trial run with no build, pass at 18 or more publishing in 14 days. Placeholder sizing 15% of the 360 = 54, about $1,450 a month, +3.6 points, for Eugene to set | The first draft's 20% placeholder |
 | 5 Dec | Experiment 3 moves to opportunity 1 (the move is too hard, paid or not), as its big swing. Vision: the move starts in the creator's own AI assistant through the MCP; the agent plans, does each step, and asks only at critical steps. Hypothesis has no number. Lift shown as the case ceiling: up to 510 more publishers a week, up to $13,700 a month | Opportunity 2 label, 54 and $1,450 placeholder |
