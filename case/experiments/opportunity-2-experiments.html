@@ -112,15 +112,14 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Risks of a full reverse trial</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Paying readers on a lapsed account</b></td><td>A migrator moves paying readers, then drops to Free, which has no paid subscriptions. Readers' money is involved</td><td>Decide before launch what happens to them on day 15. Cut paid subscriptions from v1 if no safe answer</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Pay later becomes never</b></td><td>Two weeks of Pro for free, up to one post a day, then leave</td><td>The day-90 money guardrails decide the experiment</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Broken links on day 15</b></td><td>A domain and redirects that stop working hurt the migrator more than never having them</td><td>Warn from day 10. Keep the domain live for a short grace period</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers Pro costs almost twice Lite</td><td>Offer Lite first to anyone who used only Lite features</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>A new account every 14 days</b></td><td>To keep Pro free</td><td>Spot repeat trials</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Big cold lists from unpaid accounts</b></td><td>Up to 250,000 readers, imported from another platform</td><td>beehiiv's automated reviews on bounces and complaints. The spam guardrail</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Today's payers wait</b></td><td>Some who pay at the import today would wait, and a few won't return</td><td>The revenue-per-signup guardrail</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The cap stops fewer people than we think</b></td><td>At least about 145 migrators a week already send to more than 2,500 without paying <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></td><td>Before building, count held imports that never paid or published</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Pay later becomes never</b></td><td>Today the limit catches migrators at the import. With two free weeks, some will move, send, and leave on day 15</td><td>Guardrails: still paying at day 90, and revenue per signup</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Readers charged by a lapsed account</b></td><td>Free has no paid subscriptions. A migrator who moved paying readers and drops to Free leaves readers' money at stake</td><td>Decide before launch what happens to them. If there's no safe answer, paid subscriptions stay locked in v1. Guardrail: any case stops the experiment</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Day 15 breaks the move</b></td><td>On Free, their own domain and redirects stop, and old links break</td><td>Warn from day 10. A short grace period for the domain</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Spam from old lists</b></td><td>Unpaid accounts can now send to big imported lists, which carry stale addresses</td><td>Guardrail: spam reports and paused accounts</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Offer Lite first to anyone who used only Lite features</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The lift may be small</b></td><td>At least about 145 migrators a week already send to more than 2,500 without paying <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></td><td>Before building, count held imports that never paid or published</td></tr>
 </tbody></table></div>
+<p class="small">Taken out: repeat trials. Free already lets anyone open new accounts, and beehiiv's account reviews deal with abuse.</p>
 
 <div class="jr" style="margin-top:28px"><h4>Today, a migrator with 4,800 readers</h4><div class="js">
 <div class="st">Sign up</div><span class="ar">→</span>
@@ -155,11 +154,20 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying at day 90</b></td><td>16.7% of migrators paid within 90 days (case)</td><td>Below control at day 90</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup.</b> Plans still active at day 90</td><td>About $19.70: 250 payers × $118 ÷ 1,500 (case)</td><td>Below control at day 90</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and accounts paused</b></td><td>beehiiv has it</td><td>Above control for two weeks running</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Readers charged after a drop to Free</b></td><td>New</td><td>Any one</td></tr>
 </tbody></table></div>
-<p class="small">From the board frame "A point of view on the metric". The money guardrails decide this one: the change moves payment later.</p>
+<p class="small">From the board frame "A point of view on the metric", and one per High risk above. The money guardrails decide this one: the change moves payment later.</p>
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
+<h3 style="margin-top:14px">Who gets it</h3>
+<ol class="l">
+<li>Only new accounts that say they're migrating in onboarding. beehiiv already asks this question. (case)</li>
+<li>Half of them get the Pro trial, starting at their first import from another platform. The other half get today's trial.</li>
+<li>Existing accounts and everyone else keep today's trial.</li>
+<li>If it wins, it ships to all new migrators. We don't plan it for others: their median first send goes to 12 to 250 readers, far under the limit. (case)</li>
+</ol>
+<h3>Size and length</h3>
 <div class="dz">
 <div><b>Who</b><span>New accounts that pick "migrating" in onboarding</span></div>
 <div><b>1,500 a week</b><span>Migrators (case)</span></div>
