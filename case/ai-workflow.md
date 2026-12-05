@@ -1,4 +1,4 @@
-# My AI workflow (draft v2, 5 December 2026)
+# My AI workflow (draft v3, 5 December 2026)
 
 The case asks for this in "One fully designed solution", point 4: "Show us how you used AI to do this work, or how you would use it once in seat. Concrete tools and examples, not theory." It is also judged under "Self-sufficiency: how much one person with the right tools can produce." Source: [case PDF](Growth_PM_Case_study.pdf).
 
@@ -17,17 +17,11 @@ Eugene told this part by part on 5 December 2026. Each step keeps his words. The
 | 7 | Wrote the PRD with high-level wireframes | Claude artifact | [Live PRD](https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY#ad-breaks) |
 | 8 | Built a design system so wireframes look like the real product | Codex, saved to GitHub | 36 component groups, built from 12 live screens captured on 4 December 2026 and checked against support articles. [Library](https://beehiiv-component-library.evgeny-shigol.chatgpt.site/), [source](../sites/beehiiv-component-library/README.md) |
 | 9 | Used the design system to build a live prototype that mimics the product | Codex | [Prototype](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site/) |
-
-## Not in the list yet (Eugene to decide)
-
-1. **Cheap real tests before building.** We downloaded 7 real shows several times to find their old ad breaks. It found them in 4 of 7. It failed where the host served the same ads in every copy. [Test](experiments/podcast-ad-breaks-test/README.md)
-2. **Market data.** Listen Notes data shows that beehiiv's 20 listed hosts cover about 87% of podcasts on the top 100 hosts. [Host data](../archive/raw/product/listennotes-hosts-20261205/README.md)
-3. **The voice of users.** Reddit posts through public archives, plus review sites. [Sentiment](../archive/raw/sentiment)
-4. **Experiment design by simulation.** A Bayesian stop rule ships a real +5 point lift 88% of the time by week 10. A flow with no lift ships about 1 time in 8. [Simulation](experiments/podcast-experiment-sim/README.md)
-5. **Many heads.** AI reviewers took the CEO, engineer and designer views. Claude and Codex checked each other's work through the repo.
-6. **Where AI failed, and how I caught it.** A polished prototype passed 3 AI review rounds and about 160 checks, and I still rejected it as bad design. Each correction became a written rule in the repo, so the same mistake doesn't come back.
-7. **Once in seat.** The case allows this half too.
+| 10 | Tested ideas cheaply on real data before building | Claude writing and running scripts | Downloaded 7 real shows several times to find their old ad breaks. Found them in 4 of 7. Failed where the host served the same ads in every copy. [Test](experiments/podcast-ad-breaks-test/README.md) |
+| 11 | Listened to real users | Reddit through public archives, review sites | User quotes on the pain of moving. [Sentiment](../archive/raw/sentiment) |
+| 12 | Designed the experiment with simulations | Claude writing and running scripts | A Bayesian stop rule ships a real +5 point lift 88% of the time by week 10. A flow with no lift ships about 1 time in 8. [Simulation](experiments/podcast-experiment-sim/README.md) |
+| 13 | Used many heads to challenge the work | AI reviewers in different roles, Claude and Codex | AI reviewers took the CEO, engineer and designer views. Claude and Codex checked each other's work through the repo |
 
 ## Bottom line
 
-Eugene first built a shared evidence base for Claude and Codex: 400 help articles, 35 release posts, 50 founder newsletter issues and 50 news sources. On top of it he checked the case data, cut the 8.4x down to about 4.7x inside a segment, and valued one more migrator publisher at up to $26.90 a month against $2.40 for a beginner. He then mapped the trial's limits, used Miro as the shared canvas, and went from a Claude PRD to a Codex design system and a live prototype.
+Eugene first built a shared evidence base for Claude and Codex: 400 help articles, 35 release posts, 50 founder newsletter issues and 50 news sources. On top of it he checked the case data, cut the 8.4x down to about 4.7x inside a segment, and valued one more migrator publisher at up to $26.90 a month against $2.40 for a beginner. He then mapped the trial's limits, used Miro as the shared canvas, and went from a Claude PRD to a Codex design system and a live prototype. Along the way, a download test on 7 real shows and a simulation that ships a real lift 88% of the time by week 10 checked the ideas before building.
