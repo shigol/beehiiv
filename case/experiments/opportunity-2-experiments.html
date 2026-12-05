@@ -122,9 +122,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Risks of a full reverse trial</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "still paying" and "revenue per signup". If either is below control at day 30, we stop.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "conversion to paid" and "revenue per signup". If either is below control at day 30, we stop.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today you pay to email more than 2,500 people. With the trial, it's free for 14 days and needs no card. That's tempting for anyone who wants to send one mass email and leave.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts that get too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "still paying" shows if people leave at the price. If it's below control at day 30, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "conversion to paid" shows if people leave at the price. If it's below control at day 30, we stop.</td></tr>
 </tbody></table></div>
 
 
@@ -152,7 +152,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>New posts only, not imported</td><td>39% (case)</td><td>Below control</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>3 (case)</td><td>Never</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying</b><br>Active plans only</td><td>beehiiv has it</td><td>Below control at day 30</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Conversion to paid</b><br>Share with an active paid plan</td><td>beehiiv has it</td><td>Below control at day 30</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup</b><br>Active plans only</td><td>beehiiv has it</td><td>Below control at day 30</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and paused accounts</b></td><td>beehiiv has it</td><td>A spike on any day</td></tr>
 <tr><td><span class="role rs">Follow-up</span></td><td><b>Still paying at 6 months</b></td><td>beehiiv has it</td><td>Never</td></tr>
