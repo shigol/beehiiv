@@ -22,6 +22,8 @@ h1{font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;margin:
 h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 6px}
 .sub{color:var(--mute);margin:0 0 20px;max-width:68ch}
 .lead{font-size:19px;color:var(--mute);max-width:62ch;margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}.toc a:hover{background:var(--card)}
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:12px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:22px}
 .num b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}
 .num span{color:var(--mute);font-size:14px}
@@ -449,9 +451,10 @@ a{color:inherit;text-underline-offset:3px}
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear and friction</h1>
 <p class="lead">More people who start a podcast import should finish it, without worrying they'll lose their show, and without manual work. Updated 5 December 2026.</p>
+<nav class="toc" aria-label="Contents"><a href="#why">Why</a><a href="#today">Today</a><a href="#flow">The new flow</a><a href="#emails">Emails</a><a href="#ad-breaks">Ad breaks</a><a href="#test">Test</a><a href="#risks">Risks</a></nav>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="why"><div class="wrap">
 <h2>Why</h2>
 <ol class="why">
 <li>We redesign the whole podcast import flow, not only the redirect step.</li>
@@ -462,7 +465,7 @@ a{color:inherit;text-underline-offset:3px}
 </ol>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="today"><div class="wrap">
 <h2>Today, screen by screen</h2>
 <p class="sub">Each live screen, what's wrong with it, and what replaces it. Scroll sideways.</p>
 <div class="strip">
@@ -470,7 +473,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/02_episodes.jpg" alt="Episode count question"></div><span class="badge b-ok">Read from the RSS</span><div class="cap"><div><b>Today</b>You guess how many episodes you have.</div><div><b>New flow</b>We count the episodes in the RSS.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/03b_format_video_warning.jpg" alt="Format question with video warning"></div><span class="badge b-ok">Read from the RSS</span><div class="cap"><div><b>Today</b>You tick audio or video. The video warning shows only on this screen.</div><div><b>New flow</b>We read the file type from the RSS, and repeat the video warning before Import.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/04_premium.jpg" alt="Premium question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that a premium show needs a paid plan.</div><div><b>New flow</b>The RSS can't show it, so we ask. The paid plan it needs shows up later, as a next step.</div></div></div>
-<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>No hint that dynamic ads need the Lite plan.</div><div><b>New flow</b>Baked-in ads can't be seen in the RSS, so we ask. If they run dynamic ads, beehiiv places the ad breaks for them.</div></div></div>
+<div class="shot"><div class="img"><img src="podcast-import-flow-img/05_monetization.jpg" alt="Ads question"></div><span class="badge b-wait">Still asked</span><div class="cap"><div><b>Today</b>Picking dynamic ads ends in a sheet with a row for every episode.</div><div><b>New flow</b>Baked-in ads can't be seen in the RSS, so we ask. If they run dynamic ads, beehiiv places the ad breaks for them.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/06_feed_block.jpg" alt="Feed block question"></div><span class="badge b-ok">beehiiv checks itself</span><div class="cap"><div><b>Today</b>You're asked about beehiiv's own website, with an "I don't know" option.</div><div><b>New flow</b>beehiiv checks its own website. If it finds a Podcast feed block, it points the block at the new show and says so. If not, nothing is asked.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/07_summary_rss.jpg" alt="Summary and RSS field"></div><span class="badge b-ink">Moves to the start</span><div class="cap"><div><b>Today</b>The RSS comes last.</div><div><b>New flow</b>The RSS, or the show's name, comes first. We show the cover and episode count, and, before Import, say the show keeps playing on the old host.</div></div></div>
 <div class="shot"><div class="img"><img src="podcast-import-flow-img/08_whats_next.jpg" alt="What's next screen"></div><span class="badge b-ink">Replaced</span><div class="cap"><div><b>Today</b>"You're all set", but the redirect step is pink-red.</div><div><b>New flow</b>A progress bar, then the show's full page: "All 312 episodes imported" and one next step, the redirect. No red.</div></div></div>
@@ -478,7 +481,7 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="flow"><div class="wrap">
 <h2>The new flow</h2>
 
 <div class="step">
@@ -739,10 +742,10 @@ a{color:inherit;text-underline-offset:3px}
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="emails"><div class="wrap">
 <h2>Emails we send the customer</h2>
 <p class="sub">Out of scope for this version, because of time.</p>
-<div class="etw"><table class="et"><thead><tr><th>#</th><th>Working subject</th><th>Step</th><th>Sent when</th><th>What it says</th></tr></thead><tbody><tr><td class="n">1</td><td><b>"Your episodes are on beehiiv"</b></td><td>4</td><td>The import finishes after they closed the window.</td><td>How many episodes came over. The show is still live on the old host. Next step: the redirect.</td></tr><tr><td class="n">2</td><td><b>"Your import stopped partway"</b></td><td>4</td><td>The import stops before every episode came over.</td><td>How many came over. Nothing changed on the old host. One button to bring over the rest.</td></tr><tr><td class="n">3</td><td><b>"Redirect found"</b></td><td>5</td><td>beehiiv finds the redirect.</td><td>Listeners now hear the show from beehiiv. Publishing is unlocked.</td></tr><tr><td class="n">4</td><td><b>"We haven't seen your redirect yet"</b></td><td>5</td><td>24 hours after the import, with no redirect found.</td><td>What to check, the redirect steps again and a support link.</td></tr></tbody></table></div>
+<div class="etw"><table class="et"><thead><tr><th>#</th><th>Working subject</th><th>Step</th><th>Sent when</th><th>What it says</th></tr></thead><tbody><tr><td class="n">1</td><td><b>"Your episodes are on beehiiv"</b></td><td>4</td><td>The import finishes after they closed the window.</td><td>How many episodes came over. The show is still live on the old host. Next step: the redirect.</td></tr><tr><td class="n">2</td><td><b>"Your import stopped partway"</b></td><td>4</td><td>The import stops before every episode came over.</td><td>How many came over. Nothing changed on the old host. One button to bring over the rest.</td></tr><tr><td class="n">3</td><td><b>"Redirect found"</b></td><td>5</td><td>beehiiv finds the redirect.</td><td>Listeners now hear the show from beehiiv. Publishing is unlocked.</td></tr><tr><td class="n">4</td><td><b>"We haven't seen your redirect yet"</b></td><td>5</td><td>24 hours after the import, with no redirect found.</td><td>What to check, the redirect steps again and a support link.</td></tr><tr><td class="n">5</td><td><b>"Your ad breaks are set"</b></td><td>5</td><td>beehiiv finishes placing the ad breaks.</td><td>How many episodes got breaks. A link to change any of them.</td></tr></tbody></table></div>
 </div></section>
 
 <section class="band" id="ad-breaks"><div class="wrap">
@@ -769,7 +772,7 @@ a{color:inherit;text-underline-offset:3px}
 <tr><td>How many</td><td>Every episode: a pre-roll and a post-roll. Mid-rolls: none under 12 minutes, one for 12 to 30 minutes, two over 30 minutes. <a href="https://help.prx.org/hc/en-us/articles/360025218174-Is-there-a-limit-to-the-number-of-ads-I-can-have-on-my-show">PRX</a> <a href="https://learn.acast.com/en/articles/15068702-automatically-add-midroll-markers-to-your-episodes">Acast</a></td></tr>
 <tr><td>Where</td><td>Pre-roll after the intro. Mid-rolls near a third and two thirds of the way in. Post-roll just before the outro. <a href="https://redcircle.com/blog/the-optimal-way-to-insert-ads/">RedCircle</a> <span class="src s-ours">Our proposal</span></td></tr>
 <tr><td>Good pause</td><td>Silence, music or a new speaker, at the end of a sentence. The end of a topic wins. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></td></tr>
-<tr><td>Never</td><td>In the first 10 seconds. Mid-sentence. Within 2 minutes of a baked-in ad. AI reads the transcript and marks where each ad starts and ends. Less than 15 minutes from another break. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <span class="src s-ours">Our proposal</span></td></tr>
+<tr><td>Never</td><td>In the first 10 seconds. Mid-sentence. Within 2 minutes of a baked-in ad. AI reads the transcript and marks where each ad starts and ends. Less than 10 minutes from another mid-roll. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a> <span class="src s-ours">Our proposal</span></td></tr>
 <tr><td>No good pause</td><td>The slot stays empty. Fewer breaks beat bad ones. <a href="https://support.spotify.com/us/creators/article/managing-your-ads-and-ad-breaks/">Spotify</a></td></tr>
 </tbody></table>
 <p class="note-s">Later: breaks exactly where the old host had them. Our test found them in 4 of 7 shows. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Our test</a></p>
@@ -777,7 +780,7 @@ a{color:inherit;text-underline-offset:3px}
 
 
 
-<section class="band"><div class="wrap">
+<section class="band" id="test"><div class="wrap">
 <h2>Do we need an experiment?</h2>
 <div class="verdict"><b>Our call: ship it without a test.</b>
 <ul>
@@ -818,13 +821,13 @@ a{color:inherit;text-underline-offset:3px}
 </dl>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band" id="risks"><div class="wrap">
 <h2>Risks and open questions</h2>
 <p class="sub">What isn't settled yet.</p>
 <table class="rk risks"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
 
 <tr><td><span class="lv lv-high">High</span></td><td>The 24-hour promise</td><td>Unproven for big back catalogues: each episode needs a transcript and a scan.</td><td>Size the queue before launch.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted. Said up front.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted.</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td>Our spots earn less</td><td>The creator placed their old breaks by hand, knowing their show. Our breaks may land where listeners skip, or move a spot a sponsor already paid for.</td><td>Opt-out, and every break is editable.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td>Redirect timing</td><td>"Within an hour" is our assumption.</td><td>Measure after launch.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Support every host on that list, with its RSS and redirect steps.</td></tr>
