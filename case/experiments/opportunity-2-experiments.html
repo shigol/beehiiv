@@ -103,7 +103,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 </ol>
 
 <h3>The bottom line</h3>
-<div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If migrators get the real Pro plan for 14 days and pay only on day 15, more of them publish within 14 days, and no fewer pay by day 60.<br><br><b>Trade-off</b>We give up an early, sure payment to get more migrators who finish the move and publish.</div>
+<div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If migrators get the real Pro plan for 14 days and pay only on day 15, more of them publish within 14 days, and no fewer pay by day 90.<br><br><b>Trade-off</b>We give up an early, sure payment to get more migrators who finish the move and publish.</div>
 
 <h3>Lite or Pro: we pick Pro</h3>
 <div class="tw"><table class="stack"><thead><tr><th></th><th>Lite</th><th>Pro</th></tr></thead><tbody>
@@ -122,9 +122,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Risks of a full reverse trial</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "conversion to paid" and "revenue per signup". If either is clearly below control at day 30, or below it at day 60, we stop.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Before day 15, remind them what they'll lose, and make paying easy.<br><b>Guardrails:</b> "conversion to paid" and "revenue per signup". If either is clearly below control at day 30, or below it at day 90, we stop.</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>More spam</b></td><td>Today you pay to email more than 2,500 people. With the trial, it's free for 14 days and needs no card. That's tempting for anyone who wants to send one mass email and leave.</td><td>Only new accounts that say they're migrating get the trial. beehiiv already pauses accounts that get too many complaints or bounces.<br><b>Guardrail:</b> "spam reports and paused accounts". If it spikes on any day, we stop.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "conversion to paid" shows if people leave at the price. If it's clearly below control at day 30, or below it at day 60, we stop.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Lite is offered on day 15 as the cheaper plan.<br><b>Guardrail:</b> "conversion to paid" shows if people leave at the price. If it's clearly below control at day 30, or below it at day 90, we stop.</td></tr>
 </tbody></table></div>
 
 
@@ -152,12 +152,12 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b><br>New posts only, not imported</td><td>39% (case)</td><td>Below control</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>3 (case)</td><td>Never</td></tr>
 <tr><td><span class="role rs">Secondary</span></td><td><b>Second post within 30 days</b></td><td>beehiiv has it</td><td>Never</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Conversion to paid</b><br>Share with an active paid plan</td><td>beehiiv has it</td><td>Clearly below control at day 30. Final call at day 60</td></tr>
-<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup</b><br>Active plans only</td><td>beehiiv has it</td><td>Clearly below control at day 30. Final call at day 60</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Conversion to paid</b><br>Share with an active paid plan</td><td>beehiiv has it</td><td>Clearly below control at day 30. Final call at day 90</td></tr>
+<tr><td><span class="role rg">Guardrail</span></td><td><b>Revenue per signup</b><br>Active plans only</td><td>beehiiv has it</td><td>Clearly below control at day 30. Final call at day 90</td></tr>
 <tr><td><span class="role rg">Guardrail</span></td><td><b>Spam reports and paused accounts</b></td><td>beehiiv has it</td><td>A spike on any day</td></tr>
 <tr><td><span class="role rs">Follow-up</span></td><td><b>Still paying at 6 months</b></td><td>beehiiv has it</td><td>Never</td></tr>
 </tbody></table></div>
-<p class="small">From the board frame "A point of view on the metric". 39% is 46% who publish in 90 days × 85% of first posts in 14 days (case). Money: day 30 only stops a clear drop. Day 60 decides, once both groups are past their first monthly renewal. The onboarding guardrail is left out: the trial starts after onboarding.</p>
+<p class="small">From the board frame "A point of view on the metric". 39% is 46% who publish in 90 days × 85% of first posts in 14 days (case). Money: day 30 only stops a clear drop. Day 90 decides, after both groups pass two monthly renewals, as on the board. The onboarding guardrail is left out: the trial starts after onboarding.</p>
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
@@ -186,7 +186,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li>5,160 per group, 10,320 in all: about 7 weeks of migrators.</li>
 <li>Then 14 days for the last ones to publish.</li>
 <li>Two-sided would need 6,550 per group: about 2 more weeks.</li>
-<li>The money guardrails: an early stop at day 30 for a clear drop, and the final call at day 60, after both groups' first renewal.</li>
+<li>The money guardrails: an early stop at day 30 for a clear drop, and the final call at day 90, after both groups pass two monthly renewals.</li>
 </ul>
 <p class="small">80% power, 5% chance of a false win, planned with 39% today. We design for the smallest lift worth having: if the real lift is bigger, it shows sooner.</p>
 
@@ -295,7 +295,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h2>Bottom line</h2>
 <div class="bl">
 <p>On the trial a migrator meets five walls: no paid tiers, paid posts imported free, a list over 2,500 held whole, paying readers stuck, and no own web address or old links. Each is lifted only by paying, before anything works. The cap is most likely beehiiv's price meter, used at the moment a migrator wants to move most, not a spam rule: Free sends are unlimited, and paying releases the list with no check.</p>
-<p>Experiment 2 gives migrators the real Pro plan for 14 days with no card, and asks for payment on day 15. We pick Pro over Lite: it removes all the friction, so we learn the most, it covers every move, and Lite stays as a cheaper plan to offer on day 15. It needs about 9 weeks to the main read and is decided by who is paying at day 30, confirmed at day 60. The biggest new risk: some migrators who pay today because they have to will never pay.</p>
+<p>Experiment 2 gives migrators the real Pro plan for 14 days with no card, and asks for payment on day 15. We pick Pro over Lite: it removes all the friction, so we learn the most, it covers every move, and Lite stays as a cheaper plan to offer on day 15. It needs about 9 weeks to the main read and is decided by who is paying at day 30, confirmed at day 90. The biggest new risk: some migrators who pay today because they have to will never pay.</p>
 <p>Experiment 3 has beehiiv do a Substack move. It starts as a 30-person trial run with no build, and passes if 18 publish within 14 days.</p>
 </div>
 <p class="small" style="margin-top:14px">Sources: <a href="https://github.com/shigol/beehiiv/blob/main/case/Growth_PM_Case_study.pdf">case PDF</a>, <a href="https://miro.com/app/board/uXjVEI1dZWQ=/">Miro board</a>, <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/trust-and-safety-20261205/README.md">help articles saved 5 December 2026</a>. Written 5 December 2026.</p>
