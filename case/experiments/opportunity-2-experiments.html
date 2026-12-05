@@ -51,11 +51,13 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 .dz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
 .dz div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.dz b{display:block;font-size:20px}.dz span{font-size:12.5px;color:var(--mute);display:block;line-height:1.35}
 .dz .hl{outline:2px solid var(--ok);border-color:transparent}
-.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:8px;counter-reset:q}
-.seq div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--sheet);position:relative}
-.seq div::before{counter-increment:q;content:counter(q);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--okbg);color:var(--ok);font-weight:700;font-size:13px;margin-bottom:8px}
-.seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}.seq span{display:block;font-size:13px;color:var(--mute);line-height:1.4}
-@media(max-width:900px){.seq{grid-template-columns:1fr}}
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:10px;counter-reset:q}
+.seq div{border-radius:12px;padding:14px 16px;background:var(--sheet);border:1px solid var(--line);position:relative}
+.seq div:not(:last-child)::after{content:"→";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:var(--mute);font-size:16px}
+.seq div.g{background:var(--okbg);border-color:transparent}.seq div.w{background:var(--waitbg);border-color:transparent}
+.seq i{counter-increment:q;font-style:normal;font-size:12px;font-weight:600;color:var(--mute);display:block;margin-bottom:6px}.seq i::before{content:"Step " counter(q)}
+.seq b{display:block;font-size:16px;line-height:1.25;margin-bottom:6px}.seq span{display:block;font-size:13.5px;color:var(--ink,#333);line-height:1.4}
+@media(max-width:900px){.seq{grid-template-columns:1fr;gap:10px}.seq div::after{display:none}}
 @media(max-width:700px){.dz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .bl{background:var(--card);border-radius:14px;padding:18px 20px;max-width:760px}.bl p{margin:0 0 8px}.bl p:last-child{margin:0}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
@@ -140,11 +142,11 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>What we change</h3>
 <div class="seq">
-<div><b>Find migrators</b><span>New accounts that pick "Migrating newsletter from another platform" in onboarding.</span></div>
-<div><b>Start Pro at their first import</b><span>The real Pro plan for 14 days, with no card. Saying "migrating" alone doesn't start it.</span></div>
-<div><b>Open every wall</b><span>The whole list, paid tiers, paying readers, their own domain and redirects.</span></div>
-<div><b>Remind before day 15</b><span>What stops working, and what it costs to keep it.</span></div>
-<div><b>Day 15: pay, or drop to Free</b><span>They pick Pro or Lite. On Free the list stays, but a post reaches only 2,500 readers.</span></div>
+<div><i></i><b>Spot migrators</b><span>They pick "Migrating newsletter from another platform" in onboarding.</span></div>
+<div class="g"><i></i><b>Pro starts at import</b><span>Real Pro for 14 days, no card. Only once they start an import.</span></div>
+<div class="g"><i></i><b>Every wall opens</b><span>Full list, paid tiers, paying readers, domain, redirects.</span></div>
+<div><i></i><b>Reminder</b><span>Before day 15: what stops, and the price to keep it.</span></div>
+<div class="w"><i></i><b>Day 15</b><span>Pay for Pro or Lite. Or drop to Free: the list stays, posts reach 2,500.</span></div>
 </div>
 
 <h3>Expected lift</h3>
