@@ -1,4 +1,33 @@
-# Current published prototype · revision 5
+# Current published prototype · dynamic ads update
+
+Published 5 December 2026 at 08:09 UTC. Release `20261205.2`. The same owner-private Site and audience were preserved.
+
+[Live prototype](https://beehiiv-podcast-import.evgeny-shigol.chatgpt.site) · [GitHub implementation](https://github.com/shigol/beehiiv/commit/09bbc32426d339bb0110880b8c66975accaebe53)
+
+Dynamic ads now defaults to automatic ad-break placement, with the requested blue note and unticked manual opt-out. Optional step 2b is only a grey **Current upload process / Unchanged** placeholder. No CSV controls or upload implementation are included. Continue simulates returning from the existing completed process; production must retain that process and its success gate. Skip restores automatic placement. Automatic imports show a persistent deadline 24 hours after import completion and a future email promise. Emails remain local simulation placeholders.
+
+The final independent AI design review covered desktop and 320px; functional QA covered the final placeholder branches. All 52 model tests pass. These are scoped prototype reviews, not beehiiv employee endorsements or a guarantee of all possible cases.
+
+Hosted smoke verified the new browser title and release, silent Dynamic preselection, all three note bullets, the unticked opt-out, the blank step, Continue's manual summary without the automatic promise, Back, Skip's automatic summary, completed 312-episode import, the ready-by deadline and its persistence after reload. The captured warning/error console log was empty. Existing step 4 reassurance remains visible within its numbered row. All deployed runtime files match canonical `dist` byte for byte.
+
+- [Published blank placeholder](../qa/screenshots/dynamic-ads-20261205/hosted-placeholder.png)
+- [Published automatic note](../qa/screenshots/dynamic-ads-20261205/hosted-automatic-note.png)
+- [Published import completion](../qa/screenshots/dynamic-ads-20261205/hosted-automatic-import.png)
+- [Design review](../qa/design-dynamic-ads-20261205.md) · [QA review](../qa/dynamic-ads-qa-20261205.md)
+
+| Provenance | Value |
+| --- | --- |
+| GitHub implementation | `09bbc32426d339bb0110880b8c66975accaebe53` |
+| Sites source | `ebde93ed5a7cdee9a3da1088aefa628bb973f7dd` |
+| Deployment | `appgdep_6b13c653630881919160a8d29eba897c` |
+| Saved version | `appgprj_6b12bc9b904c81919690a830e2f7eedc~appgver_10e062b069b881918ef56497e0d3ec3b` |
+| Archive | `/tmp/beehiiv-podcast-import-dynamic-ads.tar.gz` |
+
+Later GitHub changes add these deployment receipts and hosted screenshots only. The separately pushed PRD update `820373c` was preserved; its contents navigation, explanatory logic and email table do not require changes to this placeholder boundary.
+
+---
+
+# Revision 5 historical deployment
 
 Published 4 December 2026 at 15:26 UTC. Restores the user-requested reassurance directly inside step 4, during idle, checking and waiting: checks every 60 seconds, redirects usually taking up to 24 hours, and email with next steps if still unconfirmed. The 10-second mock acceptance remains unchanged; its instructions are removed from customer-facing copy. Paused checks still explicitly say paused. This is proposed product messaging; the static prototype sends no emails.
 

@@ -32,3 +32,5 @@ The final test suite is **52 model tests**, including manual metadata gating, Ba
 Earlier CSV parser tests, format-checker observations and actual file-selection attempts concern an abandoned same-day UI. They do not describe the final shipped placeholder and must not be presented as current feature coverage. The Chrome extension's file-upload permission limitation is therefore irrelevant to this revision; no file selection is required for the placeholder flow.
 
 No real episode audio was analyzed, marker sheet uploaded, provider settings changed or email sent. This is a fictional local prototype.
+
+The Impeccable detector ran on the initial dynamic-ad UI before the final placeholder clarification and returned no findings. That intermediate scan is not a claim about the final revision; the final placeholder was visually and behaviorally rechecked as recorded above.
