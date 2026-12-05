@@ -92,16 +92,17 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="amb-ar" aria-hidden="true">→</div>
 <div><b>80%</b><span>the ambition: everyone who finishes onboarding (case)</span></div>
 </div></div>
-<p class="small">We get there in small steps, starting with a research proof of concept. No number for v1: we size it once we know the agent can do the move.</p>
+<p class="small">We get there in small steps, starting with a research proof of concept. No number for v1: we size it once we know the agent can do the move. The case's migrator numbers cover newsletter migrators only. It doesn't split out podcast movers, and the vision covers both.</p>
 </div></section>
 
 <section class="band" id="e3"><div class="wrap">
 
 <h3>The problem</h3>
 <p class="sub">A migrator moves a whole business, not just a newsletter.</p>
-<div class="dz" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+<div class="dz">
 <div><b>12 steps</b><span>in the board's migrator journey</span></div>
 <div><b>About 30</b><span>steps to move paying readers alone, through a new Stripe account</span></div>
+<div><b>20 hosts + "Other"</b><span>in beehiiv's podcast import, each with its own redirect page</span></div>
 <div><b>Up to 72 hours</b><span>of waiting after a switch, before the migrator sees it worked</span></div>
 </div>
 <p class="note"><b>Writing is not the problem.</b> Migrators write fastest of all: a median of 3 days to a first post. Yet 360 a week start a post and never publish it (case). <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
@@ -109,7 +110,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h3>Why it's set up this way today</h3>
 <ol class="l">
 <li>beehiiv has importers for posts, readers, paying readers and podcasts, and a help article for each platform. The migrator runs them all, in the right order.</li>
-<li>A person helps only some. Enterprise gets a migration team. Everyone else gets webinars, or pays an expert from beehiiv's directory.</li>
+<li>A person helps only some. Enterprise gets a migration team. Everyone else gets webinars, or pays an expert from beehiiv's directory. Each smooth move we found had a beehiiv person helping: three selected stories, not a rate. <a class="src" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers</a><a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">Stark Raving Dad</a><a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger</a></li>
 <li>The beehiiv MCP (beehiiv through an AI assistant) can't run the importers yet. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
 </ol>
 
@@ -123,18 +124,10 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Why it starts in the creator's AI assistant</h3>
 <ol class="l">
-<li>Very soon, most creators will start onboarding and their import from their own AI assistant, through the MCP.</li>
-<li>Users who finish onboarding with the beehiiv MCP are 3 times more likely to publish (case). Part of that is keen people choosing the MCP.</li>
+<li>We bet that very soon, most creators will start onboarding and their import from their own AI assistant. An early sign: users who finish onboarding with the beehiiv MCP are 3 times more likely to publish (case). Part of that is keen people choosing the MCP.</li>
+
 <li>In the creator's own assistant and browser, the agent acts as the creator, so beehiiv never holds a password. That matters: Substack's terms ban sharing a login. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
 </ol>
-
-<h3>What it gains</h3>
-<div class="cards">
-<div><b>No more work</b><span>The migrator approves steps instead of doing them.</span></div>
-<div><b>No more guessing</b><span>The steps they fear happen in the right order, with a check after each one.</span></div>
-<div><b>Help at scale</b><span>Each smooth move we found had a beehiiv person helping. The agent gives that to everyone. <a class="src" style="margin-left:0" href="https://www.fingers.email/p/fingers-has-moved-platforms-here-s-why">Fingers</a><a class="src" href="https://www.beehiiv.com/case-studies/stark-raving-dad">Stark Raving Dad</a><a class="src" href="https://nicheranger.beehiiv.com/p/i-moved-to-beehiiv">Niche Ranger</a></span></div>
-</div>
-<p class="small">Three selected stories, not a rate.</p>
 
 <h3>The bottom line</h3>
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent touches steps that can lose readers or income, so each one waits for the migrator's yes.</div>
@@ -169,7 +162,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <li>Where people hold back their yes, and what makes them give it.</li>
 <li>How long each step takes with the agent, against doing it alone.</li>
 </ol>
-<p class="small">Then we add the next step of the move, and the next, until the agent can do all of it.</p>
+<p class="note"><b>When v1 is done:</b> the agent finishes the redirect on the top 10 hosts without a person in most moves, and nothing is ever switched without a yes. Then we start priority 2, and add the next step of the move after that.</p>
 
 <h3>Risks</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
