@@ -171,14 +171,14 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <p class="small">Then we add the next step of the move, and the next, until the agent can do all of it.</p>
 
 <h3>Risks</h3>
-<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
-<tr><td><span class="lv lv-high">High</span></td><td><b>The host blocks the agent</b></td><td>Then we can't do the step at all.</td><td>The agent shows the migrator where to click.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>Dozens of hosts, each different</b></td><td>beehiiv's wizard names 20 plus "Other", and hosts change their pages.</td><td>Start with the top 10: 83% of podcasts (<a class="src" style="margin:0" href="https://www.listennotes.com/podcast-stats/">Listen Notes</a>). Add a host each time the agent gets lost.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td><b>A click that can't be undone</b><br><span class="c c-h">Priority 1</span></td><td>The redirect sits next to cancel or downgrade on Buzzsprout, Captivate and Acast.</td><td>The agent never cancels, deletes or downgrades. The approval says what the button also does.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Fear we take their login</b></td><td>The agent must be signed in on the old host.</td><td>The migrator signs in themselves. beehiiv never sees or stores the password, and says so.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The assistant can't use a browser</b></td><td>Many creators only chat with their AI assistant.</td><td>v1 counts how many can. The rest keep today's flow.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>A wrong redirect</b><br><span class="c c-h">Priority 1</span></td><td>Too early or to the wrong address, it cuts off listeners.</td><td>The agent checks the import and the address first. The migrator approves. Nothing switches without a yes.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Wrong ad breaks</b><br><span class="c c-h">Priority 2</span></td><td>A break lands in the wrong place.</td><td>Fixable any time in beehiiv's Ad Locator.</td></tr>
+<div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>What we do</th></tr></thead><tbody>
+<tr><td><span class="lv lv-high">High</span></td><td><b>The host blocks the agent, so it can't do the step.</b></td><td>The agent shows the migrator where to click.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>Hosts differ and change their pages, so the agent gets lost.</b></td><td>Start with the top 10 hosts, 83% of podcasts (<a class="src" style="margin:0" href="https://www.listennotes.com/podcast-stats/">Listen Notes</a>). Add a host each time the agent gets lost.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td><b>The agent clicks cancel or downgrade. On Buzzsprout, Captivate and Acast they sit next to the redirect.</b> <span class="c c-h">Priority 1</span></td><td>The agent never cancels, deletes or downgrades. The approval says what the button also does.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>Migrators fear we take their login.</b></td><td>The migrator signs in themselves. beehiiv never sees or stores the password, and says so.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The migrator's AI assistant can't use a browser, so the agent can't act.</b></td><td>v1 counts how many can. The rest keep today's flow.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>A redirect set too early or to the wrong address cuts off listeners.</b> <span class="c c-h">Priority 1</span></td><td>The agent checks the import and the address first. Nothing switches without a yes.</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td><b>An ad break lands in the wrong place.</b> <span class="c c-h">Priority 2</span></td><td>The migrator fixes it any time in beehiiv's Ad Locator.</td></tr>
 </tbody></table></div>
 
 
