@@ -116,7 +116,6 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
 <tr><td><span class="lv lv-high">High</span></td><td><b>We lose payments we get today</b></td><td>Today some migrators pay at the import because they have to. With two free weeks, some will send a few posts and never pay</td><td>Guardrails: still paying at day 90, and revenue per signup</td></tr>
 <tr><td><span class="lv lv-medium">Medium</span></td><td><b>Pro's price on day 15</b></td><td>At 5,000 readers, Pro costs almost twice Lite</td><td>Offer Lite first to anyone who used only Lite features</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td><b>The lift may be small</b></td><td>The case doesn't show how many stop at a wall. For the reader limit, at least about 145 migrators a week already send to more than 2,500 without paying, so that wall stops fewer than we assumed <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Our maths</a></td><td>Before building, beehiiv counts from its own data the migrators who hit any of the five walls and then never paid or published. That means a list held over 2,500, or a try at paid tiers, moving paying readers, a custom domain or redirects. Only they can gain. If they are few, we stop. The case has no data on this</td></tr>
 </tbody></table></div>
 <p class="small">Only risks the reverse trial creates are listed. Taken out because they already happen today: paying readers and a custom domain on an account that stops paying (any Pro account that lapses drops to Free the same way), spam from big old lists (paying releases a list with no check, and account reviews handle abuse), and repeat trials (Free already allows new accounts).</p>
 
@@ -158,12 +157,19 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <h3>Experiment design</h3>
 <p class="sub">An A/B experiment. It moves payment later, and only a control group shows whether people still pay.</p>
+<h3 style="margin-top:14px">First, a check with no build</h3>
+<ol class="l">
+<li>beehiiv counts, from its own data, the migrators who hit any of the five walls and then never paid or published.</li>
+<li>A wall here means a list held over 2,500, or a try at paid tiers, moving paying readers, a custom domain or redirects.</li>
+<li>Only these migrators can gain from the trial. If they are too few to give about 36 more publishers a week, we stop here.</li>
+<li>The case can't answer this. It has no data on who hits a wall.</li>
+</ol>
 <h3 style="margin-top:14px">Who gets it</h3>
 <ol class="l">
 <li>Only new accounts that say they're migrating in onboarding. beehiiv already asks this question. (case)</li>
 <li>Half of them get the Pro trial, starting at their first import from another platform. The other half get today's trial.</li>
 <li>Existing accounts and everyone else keep today's trial.</li>
-<li>If it wins, it ships to all new migrators. We don't plan it for others: their median first send goes to 12 to 250 readers, far under the limit. (case)</li>
+<li>If it wins, it ships to all new migrators. We don't plan it for others: their median first send goes to 12 to 250 readers, far under the limit (case), and they have no paying readers, domain or old links to move.</li>
 </ol>
 <h3>Size and length</h3>
 <div class="dz">
@@ -275,7 +281,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <h2>Which first</h2>
 <div class="tw"><table class="stack"><thead><tr><th>Experiment</th><th>Effort</th><th>When</th><th>Why then</th></tr></thead><tbody>
 <tr><td><b>1. Podcast import flow</b> <span class="tag t-safe">Safe</span></td><td>Medium</td><td>First</td><td>Ships without an experiment</td></tr>
-<tr><td><b>2. Reverse trial on Pro</b> <span class="tag t-mid">Medium</span></td><td>Medium</td><td>Week 1: count held imports. Then the A/B</td><td>The count can stop it before any build</td></tr>
+<tr><td><b>2. Reverse trial on Pro</b> <span class="tag t-mid">Medium</span></td><td>Medium</td><td>Week 1: count who hit a wall and stopped. Then the A/B</td><td>The count can stop it before any build</td></tr>
 <tr><td><b>3. beehiiv moves you</b> <span class="tag t-big">Big</span></td><td>Large</td><td>Trial run now. Build after experiment 2 reads</td><td>Lists over 2,500 need the Pro trial</td></tr>
 </tbody></table></div>
 <p class="small">Effort is our estimate. Lift and confidence for 1 and 2 are on the board.</p>
