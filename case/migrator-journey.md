@@ -259,7 +259,7 @@ What the good stories have in common: a person helped. A Kit mover got an onboar
 
 ## Challenged from four sides
 
-- **A CEO lens.** The cap is also why migrators pay: they bring 250 of the 447 paying accounts. Removing the pain at the import cap for free could remove the reason to pay. So the fix should move the payment later, not remove it. This is why opportunity 2 opens the walls by trust rather than for free ([trust for movers](trust-for-movers.md)).
+- **A CEO lens.** The cap is also why migrators pay: they bring 250 of the 447 paying accounts. Removing the pain at the import cap for free could remove the reason to pay. So the fix should move the payment later, not remove it. This is why experiment 2 moves payment to day 15 with a full reverse trial on Pro, rather than removing it ([experiment 2](experiments/opportunity-2-experiments.html)).
 - **A deliverability lens.** The friction at onboarding, the reader import and the first send protects every sender's reputation from bought or stale lists. Some of it is the product working as intended, not a bug.
 - **A data lens.** Most "felt" columns rest on fewer than 50 public stories, chosen by the people who wrote them. The ranking of pains is a judgement, not a measurement.
 - **A designer's lens.** beehiiv already asks list size at signup. Anyone answering 5-25k or more will certainly hit the cap, so for them the shock at the import is predictable on day one. But the smallest answer, 1-5k, straddles 2,500, and the median migrator at 4,800 sits inside it. So onboarding cannot see the cap coming for the most common migrator ([playing field](playing-field.md)). A finer size question, or one more question, would fix that.

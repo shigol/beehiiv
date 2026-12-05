@@ -1,5 +1,7 @@
 # The playing field: segments, their funnels, then levers
 
+> **Status, 5 December 2026:** the segment and lever map from 1 and 2 December. Eugene then picked migrators (2 December) and his own three experiments (3 December). The current plan is in [decisions](decisions.md).
+
 Revised 1 December 2026 after Eugene's challenge. Corrected 2 December 2026: the podcast redirect does block a mover's first new episode.
 
 > **Status, 5 December 2026:** Eugene chose migrators as the focus on 2 December, and on 4 December counted podcast movers as migrators (Eugene's assumption). The line below that said "newsletter is the focus, podcast only on the side" is replaced: experiment 1 is the podcast import flow. Current decisions: [decisions](decisions.md). The first version chose segments partly by whether a test could read them. That was the wrong order. This version works in three steps:

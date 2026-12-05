@@ -1,6 +1,6 @@
 # Can an AI agent do the whole move for a migrator?
 
-This is the big swing among Eugene's three experiments (3 December 2026, [decisions](decisions.md)). Experiment 1 already lists its first step as post-MVP: "Do it for me", where beehiiv sets the podcast redirect.
+> **Status, 5 December 2026:** this is the feasibility background for experiment 3, "beehiiv moves you", the big swing for hypothesis 1 ([experiment 3](experiments/experiment-3-beehiiv-moves-you.html), [decisions](decisions.md)). Experiment 3 is now a proof of concept with no sizing. Its v1 is two podcast steps: the agent sets the redirect on the old host, then copies the ad breaks. That v1 is the same feature as experiment 1's post-MVP "Do it for me". The whole-move analysis below is the long-term vision, not v1.
 
 Written 2 December 2026 after Eugene asked: "Assuming the creator gives you access to the accounts, can 'AI moves you over' be done, technically?" This is our analysis of feasibility, not a tested build. Step numbers follow [the migrator journey](migrator-journey.md).
 
@@ -55,7 +55,7 @@ Why it matters: the Substack part should run inside the creator's own browser, n
 
 ## Checked 2 December 2026: does "paste your old address, get your site" exist?
 
-> **Status, 5 December 2026:** Eugene dropped this medium bet on 3 December. The medium bet is now opening the trial walls by trust ([trust for movers](trust-for-movers.md)). The findings below are kept as facts.
+> **Status, 5 December 2026:** Eugene dropped this medium bet on 3 December. The medium bet is now experiment 2, a full reverse trial on Pro ([experiment 2](experiments/opportunity-2-experiments.html)). The findings below are kept as facts.
 
 Eugene's medium bet of 2 December: the creator gives a URL, and beehiiv analyses it and builds a site that looks the same.
 
@@ -63,8 +63,8 @@ Eugene's medium bet of 2 December: the creator gives a URL, and beehiiv analyses
 - **Mailchimp: partly.** Its [Brand Kit](https://mailchimp.com/help/use-brand-kit-creative-assistant/) "will automatically add fonts from your website or landing pages" and "automatically add colors from your website". That is brand tokens for emails, not a rebuilt website. Confidence: high for the wording.
 - **Outside newsletters:** general website builders already advertise generating a site from a URL ([Hostinger guide](https://www.hostinger.com/ph/tutorials/how-to-generate-website-from-url)). So the technology is ordinary. Among newsletter platforms we found nobody who rebuilds the old site. One extended search, not exhaustive.
 
-Why it matters: the idea is new for newsletter platforms but not new technology, so it is a medium bet, not a big swing. It also fixes a trap in the journey: imported posts take the default template, and styling can only be fixed post by post after import, so a look copied before the import saves every old post.
+Why it matters: the idea is new for newsletter platforms but not new technology. It also fixes a trap in the journey: imported posts take the default template, and styling can only be fixed post by post after import, so a look copied before the import saves every old post.
 
 ## Bottom line
 
-An agent with the creator's account access could do every step of the move except cancelling iPhone-app subscriptions, which only the reader can do. The creator would still give a few minutes of approvals: security codes, the plan payment, and the first send. The waits of up to 72 hours for the domain and up to 3 days for the Stripe copy would not shrink, but the creator's own work would drop from hours to minutes. beehiiv already owns the importers. What is missing is exposing them to its agent, browser control of the other platforms, and checks between steps. Substack's terms (6 October 2026) forbid letting someone else log in as the creator, so the Substack side is the weak point: the agent there should run in the creator's own browser, and beehiiv should never hold the Substack password.
+An agent with the creator's account access could do every step of the move except cancelling iPhone-app subscriptions, which only the reader can do. The creator would still give a few minutes of approvals: security codes, the plan payment, and the first send. The waits of up to 72 hours for the domain and up to 3 days for the Stripe copy would not shrink, but the creator's own work would drop from hours to minutes. beehiiv already owns the importers. What is missing is exposing them to its agent, browser control of the other platforms, and checks between steps. Substack's terms (6 October 2026) forbid letting someone else log in as the creator, so the Substack side is the weak point: the agent there should run in the creator's own browser, and beehiiv should never hold the Substack password. This page is background for experiment 3, whose v1 covers only two podcast steps: the redirect and the ad breaks.

@@ -17,17 +17,16 @@ Current work, in the order of the case's "what to bring":
 - [value-per-publisher.md](case/value-per-publisher.md): why one more migrator publishing is worth about $26.90 a month against $2.40 for a beginner, and why publishers are estimated to pay 4.68 times as often inside each segment.
 - [segment-tradeoffs.md](case/segment-tradeoffs.md): where the money comes from by segment and product, and the top three trade-offs between each pair of segments.
 - [segment-strategic-value.md](case/segment-strategic-value.md): which segment is worth most beyond plan revenue, and bets where one segment helps another.
-- [playing-field.md](case/playing-field.md): segments by value at stake, each segment's own funnel and weakest step, then the levers that fit. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md), outdated in parts.
+- [playing-field.md](case/playing-field.md): segments by value at stake, each segment's own funnel and weakest step, then the levers that fit. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md), outdated in parts. From before the experiments were chosen.
 - [migrator-journey.md](case/migrator-journey.md): the migrator journey in 12 steps, what beehiiv promises, what the trial blocks, where it hurts, and how it fits the case data.
 - [core-hypothesis.md](case/core-hypothesis.md): the two hypotheses and their opportunities, as on the board frame "Hypotheses and opportunities". Script: [migrator_chain.py](case/data/migrator_chain.py).
 - [experiments/opportunity-1-podcast-import.md](case/experiments/opportunity-1-podcast-import.md): opportunity 1 and experiment 1, the whole podcast import flow. Why podcasts matter, why movers get stuck, the host facts, every sizing step and the answers to likely challenges.
 - [experiments/podcast-import-flow.html](case/experiments/podcast-import-flow.html): the PRD for experiment 1, "Podcast import, without the fear and friction". The flow, emails, ad breaks, metrics with kill rules, experiment options, scope and risks. Live page: https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY. Live screens in [archive](archive/raw/product/podcast-import-wizard-20261204/README.md). Updated 5 December 2026.
-- [experiments/opportunity-2-experiments.html](case/experiments/opportunity-2-experiments.html): experiments 2 and 3 for opportunity 2, at a high level. A full reverse trial on Pro, with the problem, trade-offs and Lite or Pro, and beehiiv doing the move. Metrics with kill rules, design, scope, risks, open questions for engineering, which first. Live page: https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY. 5 December 2026.
-- [experiments/experiment-3-beehiiv-moves-you.html](case/experiments/experiment-3-beehiiv-moves-you.html): experiment 3, the big swing for opportunity 1: beehiiv does the move from the creator's own AI assistant. Split out of the opportunity 2 page on 5 December. Live: https://claude.ai/artifact/B22RvFxqPtT3XMtr4UEq24
+- [experiments/opportunity-2-experiments.html](case/experiments/opportunity-2-experiments.html): experiment 2, the medium bet for opportunity 2: a full reverse trial on Pro. The problem, why it is set up this way, Lite or Pro, risks, metrics with kill rules, the go or no-go check and the A/B design. Live page: https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY. 5 December 2026.
+- [experiments/experiment-3-beehiiv-moves-you.html](case/experiments/experiment-3-beehiiv-moves-you.html): experiment 3, the big swing for hypothesis 1: beehiiv moves you from the creator's own AI assistant. A proof of concept with no sizing; v1 is the podcast redirect, then the ad breaks. Live: https://claude.ai/artifact/B22RvFxqPtT3XMtr4UEq24
 - [experiments/podcast-ad-breaks-automation.md](case/experiments/podcast-ad-breaks-automation.md): how other hosts move ad breaks, and the current design: beehiiv places them by default within 24 hours, with an opt-out. The download test is in [podcast-ad-breaks-test](case/experiments/podcast-ad-breaks-test/README.md).
 - [experiments/podcast-experiment-sim/README.md](case/experiments/podcast-experiment-sim/README.md): the simulation behind the PRD's Bayesian option (6 weeks, up to 10).
-- [trust-for-movers.md](case/trust-for-movers.md): opportunity 2 and the medium experiment. Why the trial has limits, and how migrators can earn trust with steps the move already needs.
-- [ai-moves-you-over.md](case/ai-moves-you-over.md): the big swing. Can an AI agent do the whole move with the creator's account access? Yes for every step but iPhone-app payers.
+- [ai-moves-you-over.md](case/ai-moves-you-over.md): background for experiment 3. Can an AI agent do the whole move with the creator's account access? Yes for every step but iPhone-app payers.
 - [lenny-on-beehiiv.md](case/lenny-on-beehiiv.md): what Lenny's Newsletter would keep and lose by moving to beehiiv.
 - [ai-workflow.md](case/ai-workflow.md): how AI was used to do this case, by stage, with tools, examples and proof links, plus gaps to fill. Draft, 5 December 2026.
 
@@ -39,7 +38,7 @@ Background on the case numbers and research:
 - [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea from the research phase.
 - [open-questions.md](case/open-questions.md): questions about definitions, current behavior, eligibility and experiments.
 
-Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only write-up of experiment 1, the rejected polished prototype and the sizing history) is in [archive/superseded](archive/superseded/README.md).
+Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only write-up of experiment 1, the rejected polished prototype, the sizing history and "trust for movers") is in [archive/superseded](archive/superseded/README.md).
 
 ## knowledge/ (each area's README is the main file, and the rest is detail)
 - [product/README.md](knowledge/product/README.md): what the help center says about the steps to a first post.

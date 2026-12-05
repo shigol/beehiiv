@@ -15,7 +15,7 @@ The case's 8.44 paid-rate association is real arithmetic on its illustrative dat
 | Area | Main reference |
 |---|---|
 | Assignment and calculations | [Case data](case/data/README.md), [insights](case/insights.md), [open questions](case/open-questions.md) |
-| Solving the case (from 1 December) | [Decisions](case/decisions.md), [metric](case/metric.md), [value per publisher](case/value-per-publisher.md), [migrator journey](case/migrator-journey.md), [core hypothesis](case/core-hypothesis.md), [opportunity 1](case/experiments/opportunity-1-podcast-import.md), [the PRD](case/experiments/podcast-import-flow.html) |
+| Solving the case (from 1 December) | [Decisions](case/decisions.md), [metric](case/metric.md), [value per publisher](case/value-per-publisher.md), [migrator journey](case/migrator-journey.md), [core hypothesis](case/core-hypothesis.md), [opportunity 1](case/experiments/opportunity-1-podcast-import.md), [the PRD](case/experiments/podcast-import-flow.html), [experiment 2](case/experiments/opportunity-2-experiments.html), [experiment 3](case/experiments/experiment-3-beehiiv-moves-you.html), [AI workflow](case/ai-workflow.md) |
 | Replaced work | [Superseded](archive/superseded/README.md) |
 | Product and first-use experience | [Product](knowledge/product/README.md), [live account observation](knowledge/product/onboarding/live-account-observation-20261130.md) |
 | CEO and CMO | [Founder](knowledge/founder/README.md), [CMO](knowledge/cmo/README.md) |
@@ -39,4 +39,4 @@ Raw sources remain under [archive](archive/). Historical screenshots and prior c
 
 ## Bottom line
 
-This is a durable, shared knowledge base for a focused hiring project. The captured text and image pass is complete, with dated source checks and independent case calculations. Since 1 December 2026 the work has moved to solving the case: a settled metric, migrators as the focus, two hypotheses with one opportunity each, and Eugene's three experiments. The first, the whole podcast import flow, has a full PRD. The decision list, the brief and the audit give the current interpretation, and replaced work sits in the superseded archive.
+This is a durable, shared knowledge base for a focused hiring project. The captured text and image pass is complete, with dated source checks and independent case calculations. Since 1 December 2026 the work has moved to solving the case: a settled metric, migrators as the focus, two hypotheses with one opportunity each, and Eugene's three experiments. The first, the whole podcast import flow, has a full PRD and a prototype. The second, a reverse trial on Pro, and the third, an agent that does the move, are written up at a high level. The decision list, the brief and the audit give the current interpretation, and replaced work sits in the superseded archive.

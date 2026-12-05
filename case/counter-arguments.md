@@ -1,5 +1,7 @@
 # The critic's file: the strongest case against each likely idea
 
+> **Status, 5 December 2026:** written on 25 November, before the experiments were chosen. Some ideas argued against here were never picked. The current plan is in [decisions](decisions.md).
+
 Written 2026-11-25 so that Claude can argue against Eugene with evidence. This is not a list of answers, and it does not choose experiments. For each likely idea it gives the best arguments against it, the evidence behind each one, and the fact that would settle the argument. Sources link to the deep files.
 
 ## 1. AI that drafts the first post

@@ -13,6 +13,7 @@ Moved here on 5 December 2026, when the repository was checked end to end agains
 | [podcast-redirect-experiment-20261204.md](podcast-redirect-experiment-20261204.md) | The first write-up of experiment 1, aimed at the redirect only. Widened to the whole import flow on 4 December |
 | [core-hypothesis-history-20261204.md](core-hypothesis-history-20261204.md) | Every sizing round of the core hypothesis from 3 and 4 December |
 | [podcast-move-prototype-rejected-20261204/](podcast-move-prototype-rejected-20261204/) | The polished prototype Eugene rejected on 4 December: "The design looks very bad." |
+| [trust-for-movers.md](trust-for-movers.md) | Opportunity 2 as "open the trial walls to movers who earn trust" (3 December). Its premise, that the 2,500 cap is a spam rule, was wrong: the cap is the price meter. Replaced on 5 December by experiment 2, a full reverse trial on Pro |
 | [data/](data/) | Scripts behind the safe bets and runs A and F |
 
 Older summaries from before 24 November are in [archive/old-summaries](../old-summaries/).

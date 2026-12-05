@@ -1,5 +1,7 @@
 # Insight bank for the hiring project
 
+> **Status, 5 December 2026:** background research from before the experiments were chosen. The current plan is in [decisions](decisions.md): migrators, two hypotheses, three experiments.
+
 Updated 30 November 2026 after the [case](../knowledge/audit/case-audit.md), [product](../knowledge/audit/product-audit.md), [strategy](../knowledge/audit/strategy-audit.md) and [market](../knowledge/audit/market-methods-audit.md) audits. These are candidate explanations and decision questions. No experiment has been selected.
 
 Confidence in a source’s wording is different from confidence in its explanation. The case figures are illustrative. Help documentation describes intended behavior; screenshots show particular states; a live account shows that account at that time. Public reviews can reveal a failure without measuring its prevalence.

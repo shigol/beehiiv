@@ -32,11 +32,11 @@ Domain warming (6 to 8 weeks) runs on its own and holds no email back, so it is 
 |---|---|---|
 | The claim | Moving to beehiiv is too hard, whether the migrator paid or not | Asked to pay before they see the move work, migrators stop |
 | Case evidence | About 50 migrators a week pay and still never publish ([value per publisher](value-per-publisher.md), rows 9 and 10). Evidence only, no opportunity of its own | 360 migrators a week start a post but never publish (1,050 − 690, case table 1) |
-| Opportunity | Opportunity 1: fix the whole podcast import flow | Opportunity 2: open the trial walls to migrators who earn trust ([trust for movers](trust-for-movers.md)) |
+| Opportunity | Opportunity 1: fix the whole podcast import flow. Experiment 1 (safe bet), with experiment 3, "beehiiv moves you" (big swing, a proof of concept with no sizing) | Opportunity 2: let migrators move before they pay. Experiment 2 (medium bet), a full reverse trial on Pro ([experiment 2](experiments/opportunity-2-experiments.html)) |
 | Assumptions | 25% of 900 podcast signups bring a show, 25% of them get stuck, both Eugene's assumptions. Half of the stuck get through, our assumption. Podcast movers are migrators and are worth $26.90 each, Eugene's assumptions | 10% of the 360 stop because of the trial walls and would publish if they could finish the move first, Eugene's assumption |
 | Sizing | 28 more publishers. About $760 a month from each week's signups. Plus 1.9 points, 46% to about 47.9% of migrators | 36 more publishers. About $970 a month from each week's signups. Plus 2.4 points, 46% to about 48.4% |
 | Confidence on the board | Medium to high | Low to medium |
-| Full page | [Opportunity 1](experiments/opportunity-1-podcast-import.md) | [Trust for movers](trust-for-movers.md) |
+| Full page | [Opportunity 1](experiments/opportunity-1-podcast-import.md), [experiment 3](experiments/experiment-3-beehiiv-moves-you.html) | [Experiment 2](experiments/opportunity-2-experiments.html) |
 
 One extra migrator publisher is worth $26.90 a month in both ([value per publisher](value-per-publisher.md)). The two opportunities overlap, so they must not be added together: a stuck podcast mover may also be among the 360.
 

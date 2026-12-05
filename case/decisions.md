@@ -12,6 +12,7 @@ Started 5 December 2026, from the repository, the Miro board ([board](https://mi
 | 1 Dec | Digital products are out of scope. Our assumption, not the case's | | [Metric](metric.md) |
 | 3 Dec | Guardrail is the share still paying at day 90, not "paid at some point" | | [Metric](metric.md) |
 | 4 Dec | Imported posts and episodes don't count as published. Only the first new one does | An open question on imports | [Opportunity 1](experiments/opportunity-1-podcast-import.md) |
+| 5 Dec | We size in dollars, not only in points of the metric. On the headline metric (all 10,000 signups) experiment 1 adds about 0.28 points and experiment 2 about 0.36. What makes them worth it is the value: one extra migrator publisher is worth about $26.90 a month, about 11 beginners | Sizing in points only | [Value per publisher](value-per-publisher.md), board frame "A point of view on the metric" |
 
 ## Where to play
 
@@ -20,6 +21,7 @@ Started 5 December 2026, from the repository, the Miro board ([board](https://mi
 | 2 Dec | Focus segment: migrators. One extra migrator publisher is worth about $26.90 a month | Segments ranked without a pick | [Value per publisher](value-per-publisher.md), [segment trade-offs](segment-tradeoffs.md) |
 | 4 Dec | Podcast movers count as migrators, and are worth the same $26.90. Eugene's assumptions | "Newsletter is the focus, podcast only on the side" (2 December) | [Opportunity 1](experiments/opportunity-1-podcast-import.md) |
 | 2 Dec | Judge pain by fear of losing something for good, not by effort | | [Migrator journey](migrator-journey.md) |
+| 5 Dec | How we prioritise: the segment first (by value and strategy), then the problems inside it, then confidence. Experiments 1 and 2 were picked because confidence is higher. Their sizes ($760 and $970 a month) are close, and both rest on assumptions, so the size alone doesn't decide the order | No prioritisation written down | Board, segment frame |
 
 ## Hypotheses and opportunities
 
@@ -28,7 +30,7 @@ As on the board frame "Hypotheses and opportunities". Full page: [core hypothesi
 | Date | Decision | Replaced |
 |---|---|---|
 | 4 Dec | Hypothesis 1: the move is too hard, paid or not. Opportunity 1: fix the whole podcast import flow. About $760 a month from each week's signups, plus 1.9 points of migrator publishing. Confidence medium to high | "Opportunity 2: podcast redirect" (4 December morning). The 50 payers who never publish lost their own opportunity and are now evidence only |
-| 4 Dec | Hypothesis 2: the price comes before they see the move work. Opportunity 2: open the trial walls by trust. 10% of the 360 (Eugene's assumption), about $970 a month, plus 2.4 points. Confidence low to medium | The 60% and 80% "asked to pay" models, and the $9,500 and $7,600 sizes (3 December) |
+| 4 Dec | Hypothesis 2: the price comes before they see the move work. Opportunity 2: let migrators move before they pay (5 December wording; it was "open the trial walls by trust" until the spam premise fell). 10% of the 360 (Eugene's assumption), about $970 a month, plus 2.4 points. Confidence low to medium | The 60% and 80% "asked to pay" models, and the $9,500 and $7,600 sizes (3 December) |
 | 3 Dec | One sizing method for both: people won back, times $26.90 | Several methods with ranges |
 
 ## The three experiments
@@ -38,6 +40,7 @@ As on the board frame "Hypotheses and opportunities". Full page: [core hypothesi
 | 3 Dec | Eugene's own three. Safe bet: the podcast import flow, with a migrate-for-you agent as the next step. Medium: open the trial walls by trust ([trust for movers](trust-for-movers.md)). Big swing: AI moves you over, through the MCP connection (using beehiiv through an AI assistant) ([AI moves you over](ai-moves-you-over.md)) | The 2 December three (redirect help, copy the look, AI agent), the two safe bets (free first send, redirect help), nine bets, and runs A to F with their recommendation |
 | 3 Dec | "Copy the look from the old address" is dropped | Medium bet of 2 December |
 | 4 Dec | Experiment 1 covers the whole podcast import flow, not just the redirect | The redirect card and check of 3 December |
+| 5 Dec | The current three. Safe bet: experiment 1, the whole podcast import flow (opportunity 1). Medium bet: experiment 2, a full reverse trial on Pro (opportunity 2). Big swing: experiment 3, "beehiiv moves you", a proof of concept under hypothesis 1 with no sizing | The 3 December medium (open the walls by trust) and big swing (AI moves you over through the MCP). [Trust for movers](../archive/superseded/trust-for-movers.md) is archived |
 
 ## Experiment 1: the podcast import flow
 
@@ -51,13 +54,14 @@ The source of truth is the PRD: [podcast-import-flow.html](experiments/podcast-i
 | 5 Dec | For shows with dynamic ads, beehiiv places the ad breaks by default within 24 hours of the import. An unticked checkbox lets the creator do it by hand (today's sheet, step 2b). A gap of up to 24 hours without ads is accepted | "Ask after the import: let beehiiv do it, or do it myself" (4 December evening) |
 | 5 Dec | Our call: ship without an experiment. If beehiiv wants one: MDE +5 points (20% to 25%), about 32 import starters a day, only new accounts. Two-sided 12 weeks, one-sided 10 weeks, Bayesian 6 weeks up to 10 | "A one-sided A/B test, answer in about 10 weeks" (4 December) |
 | 5 Dec | The metrics table has a "Kill if" column. Support tickets and ad break timing are pointers, not kill rules | |
+| 5 Dec | The board's sizing (28 more publishers out of about 225 movers) means about +12 points among movers, 20% to about 32%. The experiment is designed to catch +5, the smallest lift worth catching. +5 is not the forecast | |
 | 5 Dec | Drop first if the estimate is too high: search by name, then the dynamic ads check. Post-MVP: "Do it for me" (beehiiv sets the redirect), breaks exactly where they were, video | |
 
-## Experiments 2 and 3: opportunity 2
+## Experiments 2 and 3
 
-First version, 5 December 2026: [opportunity-2-experiments.html](experiments/opportunity-2-experiments.html) ([live page](https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY)). High level, no screens, but every item the case asks for. Waiting for Eugene's review.
+Experiment 2: [opportunity-2-experiments.html](experiments/opportunity-2-experiments.html) ([live page](https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY)). Experiment 3: [experiment-3-beehiiv-moves-you.html](experiments/experiment-3-beehiiv-moves-you.html) ([live page](https://claude.ai/artifact/B22RvFxqPtT3XMtr4UEq24)). Both written on 5 December 2026, at a high level with no screens. The rows below are in order, and the last row for each experiment is current.
 
-| Date | Proposal, not yet approved | Replaced |
+| Date | Decision | Replaced |
 |---|---|---|
 | 5 Dec | Experiment 2, a full reverse trial on Pro: migrators get the real Pro plan for 14 days with no card, then pay or drop to Free (list kept, posts to 2,500 only). Pro over Lite: it removes all friction so we learn the most, it covers every move (unlimited redirects), and Lite stays as the cheaper plan on day 15. First a go or no-go count of migrators who hit a wall and stopped. A/B on new migrators (newsletter and podcast), 10% for 2 weeks then 50/50, MDE +2.4 points, publishing read at week 11, decision at week 13 (money at day 30), then a 10% holdout confirms money at day 90. The write-up starts with the problem, why the setup is as it is, gains, Lite or Pro, and risks (Eugene's ask) | "Open the cap to proven movers" and "import now, pay later" (same morning). The first rested on our 3 December inference that the cap is anti-spam. Eugene challenged it: Free has the same cap forever with unlimited sends, and paying releases a held import with no check |
 | 5 Dec | Experiment 3, "beehiiv moves you": v1 is Substack, free newsletters, posts, readers, look, first post drafted. A 30-person trial run with no build, pass at 18 or more publishing in 14 days. Placeholder sizing 15% of the 360 = 54, about $1,450 a month, +3.6 points, for Eugene to set | The first draft's 20% placeholder |
@@ -73,6 +77,7 @@ First version, 5 December 2026: [opportunity-2-experiments.html](experiments/opp
 | 4 Dec | "New episode" and Distribution stay locked until beehiiv detects the redirect | [Live wizard screens](../archive/raw/product/podcast-import-wizard-20261204/README.md) |
 | 5 Dec | Dynamic podcast ads work on the trial. After the trial they need Lite or above | Eugene checked his trial account |
 | 5 Dec | The pricing page shows "Try for free" under Lite and Pro, but the help article says a trial account is on the Free plan. beehiiv's automated reviews can pause sending at once on spam or bounce signals | [Saved articles](../archive/raw/product/trust-and-safety-20261205/README.md), [pricing](../archive/raw/product/pricing-20261205/README.md) |
+| 5 Dec | On the Free plan, and so on the trial (our inference), new podcast episodes pause above 5,000 downloads a month. After the redirect, the old listeners' downloads count. A show that big is expected to pay, so this is a risk line, not a design change | [Download billing](https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719-Understanding-usage-based-billing-for-podcast-downloads) |
 | 5 Dec | Experiment 2 sizing stays on the 360 a week who start a post and never publish (10% = 36, +2.4). 360 is the floor: some of the 450 who never start a post may also be helped, but we can't size them. Same 36 read within 14 days (39% to 41.4%) and 90 days (46% to 48.4%). Board "Why" stickies rewritten: the cap is the price meter, not a spam rule. | Open question on a wider 810 pool; spam and ownership-proof stickies |
 
 ## How we work
@@ -89,4 +94,4 @@ First version, 5 December 2026: [opportunity-2-experiments.html](experiments/opp
 
 ## Bottom line
 
-Eugene has settled the metric (share of new publication owners publishing a non-test post within 14 days, about 16% today), the focus segment (migrators, worth about $26.90 a month per extra publisher), two hypotheses with one opportunity each, and his own three experiments. Experiment 1, the whole podcast import flow, is sized at about $760 a month and 1.9 points of migrator publishing, and its PRD recommends shipping without an experiment. Opportunity 2, opening the trial walls by trust, is sized at about $970 a month and 2.4 points with lower confidence. Its two experiments are drafted for review: a full reverse trial on Pro, run as a 9-week A/B, and a 30-person trial run of beehiiv doing a Substack move. The free first send, copy the look, the nine bets, runs A to F and the rejected polished prototype are all replaced.
+Eugene has settled the metric (share of new publication owners publishing a non-test post within 14 days, about 16% today), the focus segment (migrators, worth about $26.90 a month per extra publisher), two hypotheses with one opportunity each, and his own three experiments. We size in dollars as well as points, because on the headline metric the experiments move only about 0.3 points. Experiment 1, the safe bet, is the whole podcast import flow, about $760 a month and 1.9 points of migrator publishing, shipped without an experiment. Experiment 2, the medium bet, is a full reverse trial on Pro, about $970 a month and 2.4 points with lower confidence, run as an A/B with a decision at week 13. Experiment 3, the big swing, is a proof of concept with no sizing: an agent does the podcast redirect, then the ad breaks.
