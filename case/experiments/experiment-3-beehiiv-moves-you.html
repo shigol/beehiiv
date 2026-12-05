@@ -122,16 +122,16 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's own AI assistant plans and does the move, and asks only before steps where readers or income could be lost, more migrators publish within 14 days, because the move stops being their work.<br><br><b>Trade-off</b>The agent acts on steps that can lose readers or income, so each of them waits for the migrator's yes.</div>
 
 <h3>What we change in v1: start small</h3>
-<p class="sub">The full agent is a big project, and the hard part is learning how people work with it. So v1 takes two steps of the podcast move from experiment 1, where the agent works on the old host for the migrator. Everything else in the move stays as it is.</p>
+<p class="sub">The full agent is a big project. v1 starts with two steps of experiment 1's podcast move, so we learn how people work with an agent.</p>
 <div class="v1">
 <div class="g"><span class="v1-n">1</span><b>The redirect</b>
-<p>The agent opens the old host's redirect page in the migrator's own browser and pastes beehiiv's feed address. It says what this host's button also does, such as Buzzsprout's downgrade to its Free plan. Then it asks: "Approve?"</p>
-<p class="why">Why here: it's the only step done outside beehiiv. New episodes stay locked in beehiiv until the redirect is detected.</p></div>
+<p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p>
+<p class="why">Why: it's the only step outside beehiiv, and new episodes stay locked until it's done.</p></div>
 <div class="g"><span class="v1-n">2</span><b>The ad breaks</b>
-<p>For shows that run dynamic ads: the agent reads where the ad breaks sit in the migrator's old host account, fills beehiiv's ad-break file and uploads it.</p>
-<p class="why">Why here: the breaks land exactly where they were, with no manual work. Today the migrator fills a sheet, one row per episode.</p></div>
+<p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv.</p>
+<p class="why">Why: the breaks stay where they were, and nobody fills a sheet by hand.</p></div>
 </div>
-<p class="small">Engineering: the agent works in the migrator's own browser on the old host. The MCP needs to give it the import status, the new feed address and the ad-break upload.</p>
+<p class="small">Engineering: the agent works in the migrator's own browser. The MCP must give it the import status, the new feed address and the ad-break upload.</p>
 
 <h3>Risks</h3>
 <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
