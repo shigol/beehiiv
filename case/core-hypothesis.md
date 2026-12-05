@@ -8,7 +8,8 @@ We walked the migrator journey step by step ([migrator journey](migrator-journey
 
 **Migrators must pay before they can move.** Until they pay, a migrator can't:
 - bring more than 2,500 readers. The whole list waits, not just the extra ([trial limit](../knowledge/product/subscriber-limit-on-trial.md))
-- bring paying readers, or charge anyone
+- create paid tiers, so they can't charge anyone
+- bring paying readers
 - keep paid posts paid. Without a paid tier, they import free to read
 - use their own web address, or keep old links working
 

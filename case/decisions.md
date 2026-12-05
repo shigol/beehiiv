@@ -8,7 +8,7 @@ Started 5 December 2026, from the repository, the Miro board ([board](https://mi
 
 | Date | Decision | Replaced | Where |
 |---|---|---|---|
-| 1 Dec | Primary metric: the share of new publication owners who publish a non-test post within 14 days of signup, read by segment. About 16% today | The case's plain "% who publish" | [Metric](metric.md), board frame "1. The metric: our point of view" |
+| 1 Dec | Primary metric: the share of new publication owners who publish a non-test post within 14 days of signup, read by segment. About 16% today (our estimate from the case: 19% × 85%) | The case's plain "% who publish" | [Metric](metric.md), board frame "1. The metric: our point of view" |
 | 1 Dec | Digital products are out of scope. Our assumption, not the case's | | [Metric](metric.md) |
 | 3 Dec | Guardrail is the share still paying at day 90, not "paid at some point" | | [Metric](metric.md) |
 | 4 Dec | Imported posts and episodes don't count as published. Only the first new one does | An open question on imports | [Opportunity 1](experiments/opportunity-1-podcast-import.md) |
