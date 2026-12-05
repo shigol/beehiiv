@@ -861,15 +861,15 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band" id="risks"><div class="wrap">
 <h2>Risks and open questions</h2>
-<p class="sub">What isn't settled yet.</p>
-<table class="rk risks"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th></tr></thead><tbody>
+<p class="sub">What isn't settled yet. Each risk carries the one question only an engineer can answer.</p>
+<table class="rk risks"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th><th>Question for engineering</th></tr></thead><tbody>
 
-<tr><td><span class="lv lv-high">High</span></td><td>The 24-hour promise</td><td>Unproven for big back catalogues: each episode needs a transcript and a scan.</td><td>Size the queue before launch.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted.</td></tr>
-<tr><td><span class="lv lv-high">High</span></td><td>Our spots earn less</td><td>The creator placed their old breaks by hand, knowing their show. Our breaks may land where listeners skip, or move a spot a sponsor already paid for.</td><td>Opt-out, and every break is editable.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Redirect timing</td><td>"Within an hour" is our assumption.</td><td>Measure after launch.</td></tr>
-<tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Support every host on that list, with its RSS and redirect steps.</td></tr>
-<tr><td><span class="lv lv-low">Low</span></td><td>Two ads in a row</td><td>Many hosts read a sponsor message as part of the episode. If our break lands right next to it, listeners hear two ads back to back. AI may miss a sponsor message the host mixed into the conversation.</td><td>Accepted. They can move any break.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td>The 24-hour promise</td><td>Unproven for big back catalogues: each episode needs a transcript and a scan.</td><td>Size the queue before launch.</td><td>How long do transcript and break scan take for a 500-episode show, and what do they cost per episode?</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted.</td><td>Can we place breaks in the newest episodes first, since they get most downloads, to shrink the gap?</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td>Our spots earn less</td><td>The creator placed their old breaks by hand, knowing their show. Our breaks may land where listeners skip, or move a spot a sponsor already paid for.</td><td>Opt-out, and every break is editable.</td><td>Can we find the old breaks in the audio (silence, music stings, sponsor words) well enough to reuse them?</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Redirect timing</td><td>"Within an hour" is our assumption.</td><td>Measure after launch.</td><td>How often can we re-read the old feed to spot the redirect, and what does that cost at 225 shows a week?</td></tr>
+<tr><td><span class="lv lv-medium">Medium</span></td><td>Unsupported hosts</td><td>The wizard knows 20 hosts, about 87% of podcasts on the top 100 hosts. Missing ones include Substack, Audioboom, iVoox and Ausha. <a href="https://www.listennotes.com/podcast-stats/">Listen Notes</a></td><td>Support every host on that list, with its RSS and redirect steps.</td><td>None. We can check each host ourselves.</td></tr>
+<tr><td><span class="lv lv-low">Low</span></td><td>Two ads in a row</td><td>Many hosts read a sponsor message as part of the episode. If our break lands right next to it, listeners hear two ads back to back. AI may miss a sponsor message the host mixed into the conversation.</td><td>Accepted. They can move any break.</td><td>Can the transcript scan flag a sponsor read inside the conversation, so we keep breaks away from it?</td></tr>
 </tbody></table>
 </div></section>
 
