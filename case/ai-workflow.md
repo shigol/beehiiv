@@ -2,7 +2,7 @@
 
 The case asks: "Show us how you used AI to do this work. Concrete tools and examples, not theory." ([case PDF](Growth_PM_Case_study.pdf), point 4.)
 
-Here is what I did, in four stages. Draft 4, 5 December 2026.
+Here is what I did, in four stages.
 
 ## Stage 1. Build a brain for the AI
 
