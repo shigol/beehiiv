@@ -85,7 +85,7 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <section class="band"><div class="wrap">
 <h1>Experiment 3: beehiiv moves you <span class="tag t-big">Big swing</span> <span class="tag t-safe">Proof of concept</span></h1>
-<p class="lead">The goal: moving to beehiiv is as easy as writing a new post where you already are.</p>
+<p class="lead">The goal: moving to beehiiv is as easy as writing a post.</p>
 <div class="amb" style="margin-top:20px"><span class="amb-k">Where the uplift can go</span><b>Every migrator who finishes onboarding finishes the move and publishes.</b>
 <div class="lift" style="margin-top:12px">
 <div><b>46%</b><span>of migrators publish today (case)</span></div>
@@ -103,34 +103,33 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <div><b>About 30</b><span>steps to move paying readers alone, through a new Stripe account</span></div>
 <div><b>Up to 72 hours</b><span>of waiting after a switch, before the migrator sees it worked</span></div>
 </div>
-<p class="note"><b>Writing is not the problem.</b> Migrators who publish do it fastest of all, in a median of 3 days. Yet 360 a week start a post and never publish it (case). <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/migrator-journey.md">Migrator journey</a></p>
 
 <h3>Why it's set up this way today</h3>
 <ol class="l">
-<li>beehiiv has importers for posts, readers, paying readers and podcasts, and a help article for each platform. The migrator runs them all, in the right order.</li>
-<li>A person helps only some. Enterprise gets a migration team. Everyone else gets webinars, or pays an expert.</li>
-<li>The beehiiv MCP (beehiiv through an AI assistant) can't run the importers yet. It can only recreate old posts one by one. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
+<li>The migrator runs each importer alone, in the right order.</li>
+<li>Only Enterprise gets a migration team.</li>
+<li>The beehiiv MCP (beehiiv through an AI assistant) can't run the importers yet. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/knowledge/product/migration-through-mcp.md">Our MCP check, 2 Dec</a></li>
 </ol>
 
 <h3>What I suggest</h3>
 <div class="seq s3">
-<div><i></i><b>You connect</b><span>In your AI assistant, such as Claude or ChatGPT. Say where your business lives today: Substack, Buzzsprout, Spotify, Stripe or elsewhere.</span></div>
-<div class="g"><i></i><b>The agent plans</b><span>The full plan for your move, shown before anything happens.</span></div>
+<div><i></i><b>You connect</b><span>In your AI assistant, say where your business lives today: Substack, Buzzsprout, Spotify, Stripe.</span></div>
+<div class="g"><i></i><b>The agent plans</b><span>The full plan, shown before anything happens.</span></div>
 <div class="w"><i></i><b>The agent moves you</b><span>Step by step, saying what it's doing. It stops for your yes before readers, paying readers, the web address, the podcast feed and the first send.</span></div>
 </div>
 
 <h3>Why it starts in the creator's AI assistant</h3>
 <ol class="l">
-<li>We bet that very soon, most creators will start onboarding and their import from their own AI assistant. An early sign: users who finish onboarding with the beehiiv MCP are 3 times more likely to publish (case). Part of that is keen people choosing the MCP.</li>
+<li>Most creators will soon start onboarding from their own AI assistant. MCP users already publish 3 times more (case), partly because keen people pick it.</li>
 
-<li>In the creator's own assistant and browser, the agent acts as the creator, so beehiiv never holds a password. That matters: Substack's terms ban sharing a login. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
+<li>The agent acts as the creator, in their own browser, so beehiiv never holds a password. Substack's terms ban sharing a login. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/ai-moves-you-over.md">AI moves you over</a></li>
 </ol>
 
-<h3>The bottom line</h3>
-<div class="hyp" style="font-size:16px;margin-top:0"><b>Hypothesis</b>If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.</div>
+<h3>Hypothesis</h3>
+<div class="hyp" style="font-size:16px;margin-top:0">If an agent in the migrator's AI assistant plans and does the move, asking only before steps that could lose readers or income, more migrators publish within 14 days, because the move stops being their work.</div>
 
 <h3>What we change in v1: one step at a time</h3>
-<p class="note"><b>Why zoom in so far?</b> The full move is too big to build in one go. Two things are still unknown: can an agent act on another platform, and will creators trust it to? So v1 takes the smallest steps that answer both: two steps of experiment 1's podcast move, one at a time. In short, v1 is experiment 1's "Do it for me" button, done by an agent. Each step that works becomes a building block of the full move.</p>
+<p class="note"><b>Why so small?</b> Two things are unknown: can an agent act on another platform, and will creators let it? v1 answers both with two steps of experiment 1's podcast move: its "Do it for me" button, done by an agent.</p>
 <div class="v1">
 <div class="g"><span class="pri">Priority 1</span><b>The redirect</b>
 <p>The agent opens the redirect page on the old host and pastes beehiiv's feed address. It warns what else the button does, such as Buzzsprout's downgrade. The migrator approves.</p>
@@ -138,15 +137,15 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 <ul class="l why-l">
 <li>Every podcast mover needs it.</li>
 <li>It unlocks publishing: new episodes stay locked in beehiiv until the redirect is detected.</li>
-<li>It's the step people fear: it sits next to cancel and downgrade buttons, and a mistake shows days later. The agent's value here is trust, not saved effort.</li>
+<li>People fear it: it sits next to cancel and downgrade buttons, and a mistake shows days later. The agent's value here is trust, not saved effort.</li>
 </ul></div>
 <div class="nx"><span class="pri">Priority 2</span><b>The ad breaks</b>
 <p>For shows with dynamic ads, the agent copies the ad breaks from the old host and uploads them to beehiiv.</p>
 <p class="why-h">Why second</p>
 <ul class="l why-l">
 <li>Only shows with dynamic ads need it.</li>
-<li>Experiment 1 already places the breaks automatically. The agent only makes them exact. In our test on 7 real shows, the old breaks could be found in 4. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Ad-break test</a></li>
-<li>A wrong break can be fixed later. But it can block publishing: a show that lives on ads may hold back its first new episode until the breaks are set (our assumption).</li>
+<li>Experiment 1 already places the breaks. The agent makes them exact. In our test on 7 real shows, the old breaks could be found in 4. <a class="src" href="https://github.com/shigol/beehiiv/blob/main/case/experiments/podcast-ad-breaks-test/README.md">Ad-break test</a></li>
+<li>A show that lives on ads may hold its first new episode until the breaks are set (our assumption).</li>
 </ul></div>
 </div>
 
@@ -169,10 +168,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:la
 
 <div class="bl" style="margin-top:22px"><b>Why this isn't an A/B experiment yet</b>
 <ol class="l" style="margin:8px 0 0">
-<li><b>Too few people can use it.</b> v1 works only for migrators on a desktop, with an assistant that can use a browser, who say yes. That is a small group, so an experiment would take months to give an answer.</li>
-<li><b>It changes every week.</b> We add hosts and fix steps as we learn. An experiment needs the same product from start to end.</li>
-<li><b>We ask a different question first.</b> Today the question is "can the agent do the move?", not "how much does it lift?".</li>
-<li><b>We run an experiment later.</b> Once the agent covers enough of the move, we can run one, for example behind a "Do it for me" button.</li>
+<li><b>Too few can use it.</b> Only migrators on a desktop, with an assistant that can use a browser. An experiment would take months.</li>
+<li><b>It changes every week.</b> An experiment needs the same product from start to end.</li>
+<li><b>The first question is "can the agent do it?"</b>, not "how much does it lift?". Once it can, we run an experiment behind a "Do it for me" button.</li>
 </ol></div>
 </div></section>
 
