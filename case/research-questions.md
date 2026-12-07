@@ -21,7 +21,7 @@ Ordered by how much money and order of work each answer can change.
 |---|---|---|---|---|
 | 1 | For migrators who pay, which comes first: paying or publishing? | Data | The $26.90 a month per extra migrator publisher | Whether we size everything in publishers at all |
 | 2 | Does the 2,500 cap really stop migrators? | Data | Eugene's assumption: 10% of the 360 stop at the walls | Go or no-go for experiment 2 ($970 a month) |
-| 3 | How many podcast signups bring a show, and where do they stop? | Data | Eugene's assumptions: 25% bring a show, 25% of them get stuck | The size of experiment 1 ($760 a month) and whether it stays first |
+| 3 | How many podcast signups bring a show, and where do they stop? | Data | Eugene's assumptions: 25% bring a show, 80% start the import, 20% of them get stuck | The size of experiment 1 ($250 a month) and whether it stays first |
 | 4 | Do migrators who pay to unlock their import keep paying? | Data | The $118 a month price we multiply by | How much revenue experiment 2 really puts at risk |
 | 5 | Is the MCP "3x more likely to publish" real, or just keen people? | Data | The case's 3x, which the board uses for experiment 3 | How strongly we argue the big swing |
 | 6 | What stopped the 360 stalled migrators, in their own account? | Talk and watch | Hypothesis 1 against hypothesis 2 | Which opportunity gets the next experiment |
@@ -58,7 +58,7 @@ The case gives one clue the other way: across all users, the median time from fi
 
 ### 3. How many podcast signups bring a show, and where do they stop?
 
-**Why we ask it.** Experiment 1 is worth about $760 a month. That comes from 900 podcast signups a week (case), times 25% who bring an existing show (Eugene's assumption), times 25% of those who get stuck (Eugene's assumption), times half of the stuck who get through after the fix (our assumption). Each assumption cut in half halves the value. Experiment 1 goes first because it is more certain than experiment 2. If both of Eugene's 25% numbers are really half that, the value falls to about $190, and the order is worth a second look.
+**Why we ask it.** Experiment 1 is worth about $250 a month. That comes from 900 podcast signups a week (case), times 25% who bring an existing show (Eugene's assumption), times 52% who finish onboarding (case), times 80% who start the import (Eugene's assumption), times 20% who get stuck (Eugene's assumption), times half of the stuck who get through after the fix (our assumption). Each assumption cut in half halves the value. Experiment 1 goes first because it is more certain than experiment 2, not because it is worth more.
 
 **How we answer it.** A funnel query on the podcast import. Count RSS imports started, imports finished, redirects detected and first new episodes, each within 14 days of signup. Add the time between import and redirect, and the share of imported shows over 5,000 downloads a month, because new episodes pause above that on the Free plan. Split by old host, to find the hosts where the redirect fails most.
 
@@ -146,4 +146,4 @@ None asks engineers anything we can check ourselves in the product or the help c
 
 ## Bottom line
 
-The most important question is the first: for migrators who pay, does paying come before publishing? The $26.90 a month per extra migrator publisher, and so the $760 and $970 sizes of experiments 1 and 2, all assume publishing causes paying. The second question is the go or no-go for experiment 2: the case already shows at least 95 migrators a week sending to big lists without paying, against a cap of 2,500. Questions 3 and 4 test Eugene's 25% and 25% for podcast movers and the $118 a month we multiply by. The five talk and watch questions decide which hypothesis gets the next experiment, and what the agent in experiment 3 does first.
+The most important question is the first: for migrators who pay, does paying come before publishing? The $26.90 a month per extra migrator publisher, and so the $250 and $970 sizes of experiments 1 and 2, all assume publishing causes paying. The second question is the go or no-go for experiment 2: the case already shows at least 95 migrators a week sending to big lists without paying, against a cap of 2,500. Questions 3 and 4 test Eugene's 25%, 80% and 20% for podcast movers and the $118 a month we multiply by. The five talk and watch questions decide which hypothesis gets the next experiment, and what the agent in experiment 3 does first.

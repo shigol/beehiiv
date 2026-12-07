@@ -8,7 +8,7 @@ This is hypothesis 1 and opportunity 1 on the Miro board, frame "4. Hypotheses a
 2. Our estimate from the case points to it: about 50 migrators a week pay and still never publish (case table 1, plus our [value per publisher](../value-per-publisher.md) table). The 50 are evidence only. They have no opportunity of their own.
 3. One hard step is moving a podcast: import, redirect, then the first new episode.
 4. Eugene, 4 December 2026: "We are not fixing the redirect. We are fixing the import itself, the whole flow."
-5. Opportunity 1 is worth about $760 a month from each week's signups and 1.9 points of migrator publishing. Confidence on the board: medium to high.
+5. Opportunity 1 is worth about $250 a month from each week's signups and 0.6 points of migrator publishing. Confidence on the board: medium to high.
 
 ## Why podcasts matter to beehiiv
 
@@ -55,8 +55,10 @@ Why it matters: the redirect is the moment a mover risks their stats, listeners 
 1. **Podcast movers are migrators.** Eugene's assumption. Anyone who answers "I have one" in onboarding, for a newsletter or a podcast, is a migrator. The case's row is named "Migrating newsletter from another platform", so the case does not say this.
 2. **A podcast migrator is worth the same as a newsletter migrator, $26.90 a month for each extra publisher.** Eugene's assumption: migration is migration. The case's podcast row is lower (3.8% pay, at $112), but it mixes movers with people starting from scratch. The case never crosses its intent table with its product table.
 3. **25% of podcast signups bring an existing show.** Eugene's assumption.
-4. **25% of them get stuck somewhere in the move.** Eugene's assumption.
-5. **The fix gets half of the stuck through to publishing.** Our assumption.
+4. **80% of those who finish onboarding start the import.** Eugene's assumption.
+5. **20% of them get stuck while importing the show.** Eugene's assumption.
+6. **Everyone who finishes the import publishes.** Eugene's assumption. It sets today's rate for the experiment, about 80%.
+7. **The fix gets half of the stuck through to publishing.** Our assumption.
 
 ## The calculation
 
@@ -64,34 +66,38 @@ Why it matters: the redirect is the moment a mover risks their stats, listeners 
 |---|---|---|---|---|
 | 1 | Podcast signups a week | | 900 | Case, table 2 |
 | 2 | Bring an existing show | 900 × 25% | 225 | Eugene's assumption |
-| 3 | Stuck somewhere in the move | 225 × 25% | about 56 | Eugene's assumption |
-| 4 | Get through after the fix | 56 ÷ 2 | about 28 | Our assumption |
-| 5 | Chance to pay, migrator who publishes | | 29.0% | [Value per publisher](../value-per-publisher.md), row 8 |
-| 6 | Chance to pay, migrator who doesn't publish | | 6.2% | Same table, row 7 |
-| 7 | Value of one extra publisher | (29.0% − 6.2%) × $118 | about $26.90 a month | $118 from case table 1 |
-| 8 | Money | 28 × $26.90 | about $760 a month from each week's signups | Steps 4 and 7 |
-| 9 | Publishing points | 28 ÷ 1,500 | plus 1.9 points, 46% to about 47.9% of migrators | Case table 1 |
+| 3 | Finish onboarding | 225 × 52% | about 117 | Case, table 2, podcast row |
+| 4 | Start the import | 117 × 80% | about 94 | Eugene's assumption |
+| 5 | Get stuck while importing | 94 × 20% | about 19 | Eugene's assumption |
+| 6 | Get through after the fix | 19 ÷ 2 | about 9 | Our assumption |
+| 7 | Chance to pay, migrator who publishes | | 29.0% | [Value per publisher](../value-per-publisher.md), row 8 |
+| 8 | Chance to pay, migrator who doesn't publish | | 6.2% | Same table, row 7 |
+| 9 | Value of one extra publisher | (29.0% − 6.2%) × $118 | about $26.90 a month | $118 from case table 1 |
+| 10 | Money | 9 × $26.90 | about $250 a month from each week's signups | Steps 6 and 9 |
+| 11 | Publishing points | 9 ÷ 1,500 | plus 0.6 points, 46% to about 46.6% of migrators | Case table 1 |
 
-Each 10 points of the stuck share is worth about 11 publishers and $300 a month.
+Each 10 points of the stuck share is worth about 5 publishers and $125 a month.
+
+The chain fits the case. Today 75 of the 94 import starters publish, under the case's 95 podcast publishers a week (table 2). The other 20 are new podcasters, about 3%. Eugene changed the chain on 7 December 2026, after the earlier one (225 movers, 56 stuck, 28 won back, $760) gave more mover publishers than the case allows.
 
 ## The experiment, in short
 
 Every detail is in the PRD. In one view, as of 5 December 2026:
 
-- **Our call: ship without an experiment.** The pain is clear, the new flow removes steps and takes nothing away, and an experiment holds half of the movers back for 6 to 12 weeks.
-- **Primary metric:** share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 75%, Eugene's assumption: everyone who finishes the move publishes, so 169 of 225 (225 minus the 56 stuck). MDE +5 points, to 80%. That is the smallest lift worth catching. We expect about +12 points (28 more of 225 movers). These numbers don't match the case: it has only 95 podcast publishers a week (10.6% of 900), fewer than 169. The case calls its data directionally representative, not exact.
-- **If beehiiv wants an experiment anyway:** about 32 import starters a day (Eugene's assumption, 225 a week). Two-sided classic: 12 weeks, 1,100 per group. One-sided classic: 10 weeks, 860 per group. Bayesian: 6 weeks, up to 10, checked weekly from week 4. Only new accounts that start a podcast import are in it.
+- **Our call: ship without an experiment.** The pain is clear, the new flow removes steps and takes nothing away, and an experiment holds half of the movers back for 7 to 21 weeks.
+- **Primary metric:** share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 80% (Eugene's assumptions: 75 of 94 import starters, since everyone who finishes the import publishes). MDE +5 points, to 85%. That is the smallest lift worth catching. We expect about +10 points (9 more of 94).
+- **If beehiiv wants an experiment anyway:** about 13 import starters a day (94 a week, from Eugene's assumptions). Two-sided classic: 21 weeks, 905 per group. One-sided classic: 17 weeks, 713 per group. Bayesian: 7 weeks, up to 17, checked weekly from week 4. Only new accounts that open the podcast import are in it, and the coin flips before step 1.
 - **Ad breaks:** for shows with dynamic ads, beehiiv places the breaks by default within 24 hours of the import. An unticked checkbox lets the creator do it by hand instead. Details in [ad breaks](podcast-ad-breaks-automation.md).
 - **Post-MVP:** "Do it for me" (beehiiv sets the redirect, the first step towards a migrate-for-you agent), breaks exactly where they were, and video.
 
 ## Where it can be attacked, and the answer
 
-1. **"Are podcast movers migrators?"** Eugene's definition says yes. If the panel rejects it, the money stays, and the 1.9 points become 0.3 points of all 10,000 signups.
-2. **"Is 25% of all 225?"** Yes. The fix covers the whole flow, from the start of the import to the first new episode. A fix aimed only at the redirect would reach fewer: with the case's 52% podcast onboarding rate as a stand-in, about 117 movers, 29 stuck, about 15 won back and about $390 a month.
-3. **"Is 28 realistic?"** Only 95 podcasters a week publish today (case table 2). 28 more is about 30% more podcast publishers.
+1. **"Are podcast movers migrators?"** Eugene's definition says yes. If the panel rejects it, the money stays, and the 0.6 points become about 0.1 points of all 10,000 signups.
+2. **"Does the chain fit the case?"** Yes: 75 movers publish today, under the case's 95 podcast publishers. It needs movers to finish onboarding at the podcast rate, 52%. At the migrator rate, 80%, the chain gives more mover publishers than the case allows.
+3. **"Is 9 realistic?"** Only 95 podcasters a week publish today (case table 2). 9 more is about 10% more podcast publishers.
 4. **"Is $26.90 right for podcasts?"** It is the newsletter migrator value. In the podcast row only 34 of 900 pay (3.8%), at $112. So it is probably on the high side for podcasts.
 5. **"Can you add it to opportunity 2?"** No. A stuck podcast mover may also be among the 360 migrators who start a post and never publish, which opportunity 2 counts.
 
 ## Bottom line
 
-About 225 podcast movers a week (Eugene's assumption, 25% of the case's 900 podcast signups) must import their show and set a redirect on the old host before beehiiv unlocks "New episode". If 25% get stuck (Eugene's assumption) and a fix to the whole import flow gets half of them through (our assumption), that is about 28 more publishers, about $760 a month from each week's signups, and 1.9 points of migrator publishing. Our call is to ship it without an experiment. If beehiiv wants one, a Bayesian experiment answers in 6 to 10 weeks.
+Of the case's 900 podcast signups a week, about 225 bring a show (Eugene's assumption), 117 finish onboarding (case, 52%) and 94 start the import (Eugene's assumption, 80%). If 20% of them get stuck (Eugene's assumption) and a fix to the whole import flow gets half of those through (our assumption), that is about 9 more publishers, about $250 a month from each week's signups, and 0.6 points of migrator publishing. The chain fits the case's 95 podcast publishers. Our call is to ship it without an experiment. If beehiiv wants one, a Bayesian experiment answers in 7 to 17 weeks.
