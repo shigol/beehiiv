@@ -7,7 +7,7 @@ Sources read in full for this page: every line of the [case PDF](Growth_PM_Case_
 How the list was made. A long list was cut in three passes. Each pass looked at every question as four people would:
 
 - **The CEO** asks: does the answer move money or the order of the work? Questions that only polish a screen were cut.
-- **The PM** asks: is there a clear "if we learn A, we do X; if B, we do Y"? Questions without a fork were cut.
+- **The PM** asks: is there a clear "if we learn A, we do X, and if we learn B, we do Y"? Questions without a fork were cut.
 - **The engineer** asks: does the data already exist, and can it be pulled in a day? Questions that need new tracking first were rewritten to use events beehiiv already has (signup, import, plan change, first send, redirect detected).
 - **The designer** asks: do we watch what people do, or only ask what they think? Every qualitative question watches a real account or a real task. None asks "would you use this?"
 
