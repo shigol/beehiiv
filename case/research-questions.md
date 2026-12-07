@@ -1,6 +1,6 @@
 # The ten research questions I would run first
 
-Written 7 December 2026, for the question "if I worked at beehiiv, what would I research first to make better strategy and experiment decisions?" Five are data questions (quantitative) and five are conversations and observation (qualitative).
+Written 7 December 2026, and updated the same day after Eugene set the podcast mover chain (40% get stuck, a 60% baseline). For the question "if I worked at beehiiv, what would I research first to make better strategy and experiment decisions?" Five are data questions (quantitative) and five are conversations and observation (qualitative).
 
 Sources read in full for this page: every line of the [case PDF](Growth_PM_Case_study.pdf), every number in Eugene's [Google Sheet](https://docs.google.com/spreadsheets/d/1O7uj_YCrlu0KzTm7x5SIJ-v-cX7nWGsya0jONHnh-Xo/edit) (tabs "Signup Funnel", "Step-to-Step Funnel" and "Eugene's Lab"), every frame of the [Miro board](https://miro.com/app/board/uXjVEI1dZWQ=/) (frames 0 to 7), and [decisions](decisions.md).
 
@@ -13,20 +13,30 @@ How the list was made. A long list was cut in three passes. Each pass looked at 
 
 Every migrator question covers newsletter and podcast movers together, as one segment.
 
+## The top three
+
+Run these first. Each one can change the money or the order of the work, and each is one query on data beehiiv already logs.
+
+1. **Question 1, paying or publishing first.** Every dollar we quote, $500 for experiment 1 and $970 for experiment 2, multiplies by $26.90 a month per extra migrator publisher. That number assumes publishing causes paying.
+2. **Question 2, the 2,500 cap.** It is the go or no-go for experiment 2. The case already shows at least 95 migrators a week sending to big lists without paying.
+3. **Question 3, the podcast mover funnel.** Four of the six numbers behind experiment 1 are Eugene's assumptions. The same query gives its real baseline (60% today, assumed) and how many enter it each week (94, assumed), which decides whether an A/B experiment is even possible.
+
+The first talk and watch question to run is question 8. Experiment 1 ships without an experiment, so watching podcasters at the redirect is our only check before launch.
+
 ## The ten at a glance
 
-Ordered by how much money and order of work each answer can change.
+Ordered by how much money and order of work each answer can change. ★ marks the top three and the first talk and watch question.
 
 | # | Question | Type | What it tests | Decision it changes |
 |---|---|---|---|---|
-| 1 | For migrators who pay, which comes first: paying or publishing? | Data | The $26.90 a month per extra migrator publisher | Whether we size everything in publishers at all |
-| 2 | Does the 2,500 cap really stop migrators? | Data | Eugene's assumption: 10% of the 360 stop at the walls | Go or no-go for experiment 2 ($970 a month) |
-| 3 | How many podcast signups bring a show, and where do they stop? | Data | Eugene's assumptions: 25% bring a show, 80% start the import, 40% of them get stuck | The size of experiment 1 ($500 a month) and whether it stays first |
+| ★ 1 | For migrators who pay, which comes first: paying or publishing? | Data | The $26.90 a month per extra migrator publisher | Whether we size everything in publishers at all |
+| ★ 2 | Does the 2,500 cap really stop migrators? | Data | Eugene's assumption: 10% of the 360 stop at the walls | Go or no-go for experiment 2 ($970 a month) |
+| ★ 3 | How many podcast signups bring a show, and where do they stop? | Data | Eugene's assumptions: 25% bring a show, 80% start the import, 40% get stuck, everyone who finishes publishes | The size of experiment 1 ($500 a month), its baseline, and whether an A/B experiment fits |
 | 4 | Do migrators who pay to unlock their import keep paying? | Data | The $118 a month price we multiply by | How much revenue experiment 2 really puts at risk |
 | 5 | Is the MCP "3x more likely to publish" real, or just keen people? | Data | The case's 3x, which the board uses for experiment 3 | How strongly we argue the big swing |
 | 6 | What stopped the 360 stalled migrators, in their own account? | Talk and watch | Hypothesis 1 against hypothesis 2 | Which opportunity gets the next experiment |
 | 7 | The 50 a week who paid and never published: what still blocks them? | Talk and watch | Hypothesis 1: the move is too hard, paid or not | Which step the agent in experiment 3 does first |
-| 8 | Where exactly do podcast movers freeze at the redirect? | Watch | The core idea of experiment 1 | What goes into version 1 of experiment 1 |
+| ★ 8 | Where exactly do podcast movers freeze at the redirect? | Watch | The core idea of experiment 1 | What goes into version 1 of experiment 1 |
 | 9 | What did migrators who published in 3 days do differently? | Talk and watch | That the move must be done all at once | The order of steps the agent plans |
 | 10 | Which steps will a migrator hand to an agent, and which never? | Watch | That people trust an agent at the scary steps | The scope of experiment 3 |
 
@@ -58,13 +68,31 @@ The case gives one clue the other way: across all users, the median time from fi
 
 ### 3. How many podcast signups bring a show, and where do they stop?
 
-**Why we ask it.** Experiment 1 is worth about $500 a month. That comes from 900 podcast signups a week (case), times 25% who bring an existing show (Eugene's assumption), times 52% who finish onboarding (case), times 80% who start the import (Eugene's assumption), times 40% who get stuck (Eugene's assumption), times half of the stuck who get through after the fix (our assumption). Each assumption cut in half halves the value. Experiment 1 goes first because it is more certain than experiment 2, not because it is worth more.
+**Why we ask it.** Experiment 1 is worth about $500 a month. The chain:
 
-**How we answer it.** A funnel query on the podcast import. Count RSS imports started, imports finished, redirects detected and first new episodes, each within 14 days of signup. Add the time between import and redirect, and the share of imported shows over 5,000 downloads a month, because new episodes pause above that on the Free plan. Split by old host, to find the hosts where the redirect fails most.
+- 900 podcast signups a week (case).
+- 25% bring an existing show, so 225 (Eugene's assumption).
+- 52% finish onboarding, so 117 (case, podcast row).
+- 80% of them start the import, so 94. They enter the experiment (Eugene's assumption).
+- 40% get stuck, so 37 (Eugene's assumption).
+- Everyone who finishes the import publishes, so 56 of 94 today, a 60% baseline (Eugene's assumption).
+- The fix gets half of the stuck through, so 19 more publishers (our assumption).
+
+Each assumption cut in half halves the value. Three things in the chain are weak:
+
+1. **It fits the case only if movers onboard like other podcasters.** At the podcast rate (52%), 56 movers publish, under the case's 95 podcast publishers. At the migrators' rate (80%), 86 movers would publish. That leaves 9 of the 95 for 675 new podcasters, about 1%, which is not believable.
+2. **"Everyone who finishes publishes" is untested for movers.** Most active podcasts publish weekly (median gap 7 days, [CastFox, Oct 2026](https://www.castfox.net/research/how-often-podcasts-publish-2026)). But a mover's first 14 days may be spent on the move. If fewer publish, the baseline and the 19 both shrink.
+3. **The biggest loss is before the import, not in it.** 131 of the 225 with a show never start the import: 108 don't finish onboarding and 23 finish but don't start. Experiment 1 only reaches the 94 who start.
+
+Experiment 1 goes first because it is more certain than experiment 2, not because it is worth more.
+
+**How we answer it.** A funnel query on the podcast import. Start from podcast signups who answer "I have one" in onboarding. Count onboarding finished, RSS imports started, imports finished, redirects detected and first new episodes, each within 14 days of signup. Add the time between import and redirect, and the share of imported shows over 5,000 downloads a month, because new episodes pause above that on the Free plan. Split by old host, to find the hosts where the redirect fails most.
 
 **What changes.**
 - Near or above Eugene's numbers: experiment 1 stays first, and we write the host guides for the hosts that fail most.
 - Far below: experiment 1 shrinks, and experiment 2 may go first if question 2 supports it.
+- Far more than 94 a week start the import: an A/B experiment gets short enough to run. At 200 a week a two-sided experiment takes about 17 weeks, not 33.
+- Many with a show never start the import: the import moves into onboarding, as the next version of experiment 1.
 - Many big shows hitting the 5,000-download pause: that wall joins the design of experiment 1, not only its risks list.
 
 ### 4. Do migrators who pay to unlock their import keep paying?
@@ -98,7 +126,7 @@ The case gives one clue the other way: across all users, the median time from fi
 **What changes.**
 - Most point to a wall they would pay through later: hypothesis 2 gains weight, and Eugene's 10% is raised.
 - Most point to a scary step (paid readers, redirect, domain): hypothesis 1 gains weight, and experiment 3 grows.
-- Many are parked on purpose: we take them out of the pool, and test a reminder timed to their old plan's renewal date instead.
+- Many are parked on purpose: we take them out of the pool, and try a reminder timed to their old plan's renewal date instead.
 
 ### 7. The 50 a week who paid and never published: what still blocks them?
 
@@ -112,7 +140,7 @@ The case gives one clue the other way: across all users, the median time from fi
 
 ### 8. Where exactly do podcast movers freeze at the redirect?
 
-**Why we ask it.** We plan to ship experiment 1 without an A/B test. That makes watching real people before launch our only check. We assume the fear is losing listeners. It may instead be not finding the redirect setting at the old host, or not trusting the "Check now" result.
+**Why we ask it.** We plan to ship experiment 1 without an A/B experiment. That makes watching real people before launch our only check. We assume the fear is losing listeners. It may instead be not finding the redirect setting at the old host, or not trusting the "Check now" result.
 
 **How we answer it.** Moderated sessions with 6 to 8 podcasters who host elsewhere today. They go through the experiment 1 flow, then open their real old host and find the redirect setting, but stop before saving it. Note every pause, every "what's going on?" moment, and every time they leave to search.
 
@@ -146,4 +174,4 @@ None asks engineers anything we can check ourselves in the product or the help c
 
 ## Bottom line
 
-The most important question is the first: for migrators who pay, does paying come before publishing? The $26.90 a month per extra migrator publisher, and so the $500 and $970 sizes of experiments 1 and 2, all assume publishing causes paying. The second question is the go or no-go for experiment 2: the case already shows at least 95 migrators a week sending to big lists without paying, against a cap of 2,500. Questions 3 and 4 test Eugene's 25%, 80% and 40% for podcast movers and the $118 a month we multiply by. The five talk and watch questions decide which hypothesis gets the next experiment, and what the agent in experiment 3 does first.
+The top three are data questions. Question 1 asks whether migrators pay before they publish: the $26.90 a month per extra migrator publisher, and so the $500 and $970 sizes of experiments 1 and 2, assume publishing causes paying. Question 2 is the go or no-go for experiment 2: the case already shows at least 95 migrators a week sending to big lists without paying, against a cap of 2,500. Question 3 tests Eugene's 25%, 80%, 40% and "everyone who finishes publishes" for podcast movers, which set experiment 1's $500, its 60% baseline and its 94 a week. Question 8 is the first talk and watch question, because experiment 1 ships without an experiment. The five talk and watch questions decide which hypothesis gets the next experiment, and what the agent in experiment 3 does first.

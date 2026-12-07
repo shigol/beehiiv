@@ -93,7 +93,7 @@ Every detail is in the PRD. In one view, as of 5 December 2026:
 ## Where it can be attacked, and the answer
 
 1. **"Are podcast movers migrators?"** Eugene's definition says yes. If the panel rejects it, the money stays, and the 1.2 points become about 0.2 points of all 10,000 signups.
-2. **"Does the chain fit the case?"** Yes: 56 movers publish today, under the case's 95 podcast publishers. It needs movers to finish onboarding at the podcast rate, 52%. At the migrator rate, 80%, the chain gives more mover publishers than the case allows.
+2. **"Does the chain fit the case?"** Yes: 56 movers publish today, under the case's 95 podcast publishers. It needs movers to finish onboarding at the podcast rate, 52%. At the migrators' rate, 80%, 86 movers would publish today. That leaves 9 of the 95 for 675 new podcasters, about 1%, which is not believable.
 3. **"Is 19 realistic?"** Only 95 podcasters a week publish today (case table 2). 19 more is about 20% more podcast publishers.
 4. **"Is $26.90 right for podcasts?"** It is the newsletter migrator value. In the podcast row only 34 of 900 pay (3.8%), at $112. So it is probably on the high side for podcasts.
 5. **"Can you add it to opportunity 2?"** No. A stuck podcast mover may also be among the 360 migrators who start a post and never publish, which opportunity 2 counts.
