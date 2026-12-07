@@ -21,3 +21,5 @@ Scope: host-settings placeholder, direct external help link, notification center
 ## Remaining boundaries
 
 This is a fictional, browser-local prototype. Notification preferences and existing downstream publishing/app-connection workflows are handoffs. Emails are placeholders. No production host changes or real redirect requests occur. Existing saved imports are not retroactively assigned a fabricated import-completion event.
+
+Final visual review passed all three desktop/mobile captures. The minor settings-icon fidelity difference was corrected to a gear. Published Chrome confirmation is in `screenshots/notifications-20261207/hosted-desktop.png`; there were no captured hosted warnings/errors.

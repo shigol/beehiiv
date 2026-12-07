@@ -1,3 +1,13 @@
+# 7 December 2026 · Notifications and redirect handoffs
+
+Published release `20261207.2` to the existing public URL. GitHub implementation `c07d35f`; Sites source `3c14584a94a370d9244763fa79b855d966c837c7`; saved version 8; deployment `appgdep_6b16d8d335f48191bdf0ada04e3b4a9f` succeeded at 16:03 UTC. Existing public audience preserved.
+
+Chrome verified the updated host-retention callout and 384px bell popover on the published site. The first post-deployment load briefly combined fresh JavaScript with the old stylesheet; a reload fetched the complete release. The final inspected page uses `app.js?v=20261207.2`, a 384px notification panel and the expected amber callout surface. Hosted warning/error log was empty. Screenshot: `qa/screenshots/notifications-20261207/hosted-desktop.png`.
+
+58 automated tests pass. Independent AI design review passed the desktop and 320px screenshots after findings were fixed; parent browser QA verified keyboard dismissal, read state, notification navigation and import/check/cancel/restart behavior. Detailed evidence and remaining prototype boundaries: `qa/NOTIFICATIONS-20261207.md`.
+
+---
+
 # Current published prototype · Reset experience
 
 Published 5 December 2026 at 08:38 UTC. Release `20261205.3`, GitHub implementation `91fb8b4`, Sites source `20611fd2acbc546d1e9ea5912d459d44abfeaf17`, deployment `appgdep_6b13cd90c2448191984b7a12d684a4c3`. The same public URL and user-authorized anyone-with-link audience were preserved.
