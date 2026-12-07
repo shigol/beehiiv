@@ -41,7 +41,7 @@ The live onboarding lets one person pick several products ("Pick everything that
 
 ## How experiment 1 reads it
 
-The podcast import PRD reads the same metric for podcast movers: the share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 20%, an assumption. See [the PRD](experiments/podcast-import-flow.html).
+The podcast import PRD reads the same metric for podcast movers: the share who publish a new episode within 14 days of starting the import. Imports don't count. Today about 75%, Eugene's assumption (it doesn't match the case's 95 podcast publishers). See [the PRD](experiments/podcast-import-flow.html).
 
 ## Bottom line
 
