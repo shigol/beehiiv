@@ -36,6 +36,7 @@ Background on the case numbers and research:
 - [insights.md](case/insights.md): the insight bank from the research phase, ten evidence-qualified themes.
 - [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth.
 - [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea from the research phase.
+- [research-questions.md](case/research-questions.md): the ten research questions to run first (five data, five talk and watch), each with why we ask it, how we answer it and what it changes. 7 December 2026.
 - [open-questions.md](case/open-questions.md): questions about definitions, current behavior, eligibility and experiments.
 
 Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only write-up of experiment 1, the rejected polished prototype, the sizing history and "trust for movers") is in [archive/superseded](archive/superseded/README.md).

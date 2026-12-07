@@ -1,6 +1,6 @@
 # Questions that could change the case
 
-> **Status, 5 December 2026:** research questions from before the experiments were chosen. They still hold as questions for beehiiv's data. The current plan is in [decisions](decisions.md).
+> **Status, 5 December 2026:** research questions from before the experiments were chosen. They still hold as questions for beehiiv's data. The current plan is in [decisions](decisions.md). The ten questions to run first, as of 7 December 2026, are in [research questions](research-questions.md).
 
 Updated 30 November 2026, with answered items marked on 2 December 2026. The sharpest current questions, from the segment work of 1 December, are in the [playing field](playing-field.md#questions-that-change-the-field). Ask the few questions that change eligibility, prioritization or experiment design; do not bring an exhaustive interrogation to the panel. Public research cannot answer internal telemetry questions.
 
