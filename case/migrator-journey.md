@@ -1,6 +1,6 @@
 # The migrator journey
 
-Written 2 December 2026, after Eugene chose migrators as the focus. A migrator is someone who already runs a newsletter on another platform (Mailchimp, Kit, Substack and others) and moves it to beehiiv. The question: what are the steps, where does it hurt, how do they feel at each step, and does the case data agree?
+Written 2 December 2026, after Eugene chose migrators as the focus. A migrator is someone who already runs a newsletter or a podcast on another platform (Mailchimp, Kit, Substack, Buzzsprout and others) and moves it to beehiiv. Newsletter and podcast movers are one segment, and the case's migrator numbers cover both (Eugene's assumption, 4 December; see [decisions](decisions.md)). The question: what are the steps, where does it hurt, how do they feel at each step, and does the case data agree?
 
 How to read it:
 
