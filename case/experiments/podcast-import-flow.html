@@ -559,7 +559,7 @@ a{color:inherit;text-underline-offset:3px}
 <li>While we read the RSS, we download a few 1 MB slices of one episode, twice. It takes seconds. <span class="src s-ours">Our proposal</span></li>
 <li>If the audio differs between the two downloads, we pre-select "Dynamic". If it's the same, we pre-select nothing.</li>
 <li>It can miss a show with only one ad running. Based on <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/dai-download-test.md">our test</a>.</li>
-<li>The check only pre-selects. It shows no message, and the answer is always theirs.</li>
+<li>The check only sets the default answer, without a message. The user can change it.</li>
 <li class="grp">Ad breaks</li>
 <li>When "Dynamic" is on, beehiiv places the ad breaks by default. See <a href="#ad-breaks">How beehiiv places ad breaks</a>. <span class="src s-ours">Eugene's decision</span></li>
 <li>The checkbox starts unticked. Ticking it adds the manual ad break step before step 3.</li>
