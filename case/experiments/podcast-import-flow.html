@@ -463,7 +463,7 @@ a{color:inherit;text-underline-offset:3px}
 <li><b>The redirect blocks publishing.</b> "New episode" stays locked until the RSS on the old host is redirected. On Buzzsprout and Captivate, redirecting means downgrading or cancelling the show, so movers may put it off. <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/README.md">Screens</a> <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout</a> <a href="https://help.captivate.fm/en/articles/3385348-how-do-i-cancel-a-podcast">Captivate</a></li>
 <li><b>Paying doesn't fix it.</b> About 50 migrators a week pay and never publish (our estimate). <a href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Core hypothesis</a></li>
 <li><b>It fits the strategy.</b> beehiiv is moving from text-first to all long-form creators, and audio hosts like Buzzsprout and Transistor are rivals to neutralize now. Podcasts are already 9% of signups. <a href="https://product.beehiiv.com/p/podcasts">Launch</a></li>
-<li><b>Size.</b> About 19 movers a week get stuck in the import (Eugene's assumptions). If half get through: +0.6 points, about $250 a month. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/opportunity-1-podcast-import.md">Sizing</a></li>
+<li><b>Size.</b> About 37 movers a week get stuck in the import (Eugene's assumptions). If half get through: +1.2 points, about $500 a month. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/opportunity-1-podcast-import.md">Sizing</a></li>
 </ol>
 </div></section>
 
@@ -801,7 +801,7 @@ a{color:inherit;text-underline-offset:3px}
 <ul>
 <li>The pain is clear: "New episode" stays locked until beehiiv sees the redirect.</li>
 <li>The new flow removes steps and takes nothing away.</li>
-<li>An experiment holds half of the migrators back for 7 to 21 weeks.</li>
+<li>An experiment holds half of the migrators back for 9 to 33 weeks.</li>
 </ul></div>
 
 <h3 class="wh">Metrics, with an experiment or without</h3>
@@ -810,35 +810,35 @@ a{color:inherit;text-underline-offset:3px}
 <li>If a "Kill if" limit is hit, we go back to today's flow.</li>
 <li>The limits are our proposal.</li>
 <li>With an experiment, "below today" means below the group that keeps today's flow.</li>
-<li>Without one, it means a drop of about 6 points or more, over 4 weeks of import starters. A smaller drop can be chance.</li>
+<li>Without one, it means a drop of about 7 points or more, over 4 weeks of import starters. A smaller drop can be chance.</li>
 <li>Metrics with a 14-day window count 2 weeks later.</li>
 </ul>
-<div class="etw"><table class="et mt"><thead><tr><th>Role</th><th>Metric</th><th>How we measure</th><th>Today</th><th>Goal</th><th>Kill if</th></tr></thead><tbody><tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>Share who publish a new episode within 14 days of starting the import. Imports don't count</td><td>About 80%*. Eugene's assumptions</td><td>Up. MDE: +5 points</td><td>Below today, 6 weeks in</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Import finished</b></td><td>Share whose episodes all reach beehiiv</td><td>X%</td><td>Up</td><td>Below today, 4 weeks in</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Redirect found</b></td><td>Share whose old RSS points to beehiiv within 14 days</td><td>X%</td><td>Up</td><td>Below today, 6 weeks in</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>Median days from import start to first new episode</td><td>Migrators: 3 days from signup (case)</td><td>Fewer</td><td>Never</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Support tickets</b></td><td>Tickets about the move per 100 import starters</td><td>X per 100</td><td>Fewer</td><td>Never</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Ad breaks on time</b></td><td>Share of dynamic ads shows with breaks live within 24 hours of the import</td><td>New</td><td>95% or more</td><td>Never. Under 90%, we work on making breaks faster</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Breaks moved</b></td><td>Share of beehiiv's breaks the creator moves or deletes within 30 days</td><td>New</td><td>Low</td><td>Never. If many get moved, we improve the placement rules</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Second episode</b></td><td>Share of first-time publishers who publish again within 30 days</td><td>X%</td><td>No drop</td><td>Below today, 10 weeks in</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying</b></td><td>Share with an active paid plan at day 90</td><td>X%. All podcast signups: 3.8% (case)</td><td>No drop</td><td>Below today at day 90</td></tr></tbody></table></div>
-<p class="small" style="margin:14px 0 4px"><b>* How we got the 80% baseline</b></p>
+<div class="etw"><table class="et mt"><thead><tr><th>Role</th><th>Metric</th><th>How we measure</th><th>Today</th><th>Goal</th><th>Kill if</th></tr></thead><tbody><tr><td><span class="role rp">Primary</span></td><td><b>Publish within 14 days</b></td><td>Share who publish a new episode within 14 days of starting the import. Imports don't count</td><td>About 60%*. Eugene's assumptions</td><td>Up. MDE: +5 points</td><td>Below today, 6 weeks in</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Import finished</b></td><td>Share whose episodes all reach beehiiv</td><td>X%</td><td>Up</td><td>Below today, 4 weeks in</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Redirect found</b></td><td>Share whose old RSS points to beehiiv within 14 days</td><td>X%</td><td>Up</td><td>Below today, 6 weeks in</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Days to first post</b></td><td>Median days from import start to first new episode</td><td>Migrators: 3 days from signup (case)</td><td>Fewer</td><td>Never</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Support tickets</b></td><td>Tickets about the move per 100 import starters</td><td>X per 100</td><td>Fewer</td><td>Never</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Ad breaks on time</b></td><td>Share of dynamic ads shows with breaks live within 24 hours of the import</td><td>New</td><td>95% or more</td><td>Never. Under 90%, we work on making breaks faster</td></tr><tr><td><span class="role rs">Secondary</span></td><td><b>Breaks moved</b></td><td>Share of beehiiv's breaks the creator moves or deletes within 30 days</td><td>New</td><td>Low</td><td>Never. If many get moved, we improve the placement rules</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Second episode</b></td><td>Share of first-time publishers who publish again within 30 days</td><td>X%</td><td>No drop</td><td>Below today, 10 weeks in</td></tr><tr><td><span class="role rg">Guardrail</span></td><td><b>Still paying</b></td><td>Share with an active paid plan at day 90</td><td>X%. All podcast signups: 3.8% (case)</td><td>No drop</td><td>Below today at day 90</td></tr></tbody></table></div>
+<p class="small" style="margin:14px 0 4px"><b>* How we got the 60% baseline</b></p>
 <ol class="small">
 <li>900 podcast signups a week (case). Eugene's assumption: 25% have a show, so 225.</li>
 <li>52% finish onboarding (case, podcast row), so 117. Eugene's assumption: 80% of them start the import, so 94. They enter the experiment.</li>
-<li>Eugene's assumption: 20% of them get stuck while importing the show, so 19.</li>
-<li>Eugene's assumption: everyone who finishes the import publishes. So 75 of 94 publish today, about 80%. Most active podcasts publish weekly: the median gap is 7 days. <a href="https://www.castfox.net/research/how-often-podcasts-publish-2026">CastFox, Oct 2026</a></li>
-<li>With the new flow, half of the 19 get through (our assumption): 84 of 94 publish, about 90%. That's about +10 points.</li>
-<li>This fits the case: 75 movers publish, under the case's 95 podcast publishers a week. The other 20 are new podcasters, about 3%. <a href="https://github.com/shigol/beehiiv/blob/main/case/funnel.md">Case</a></li>
+<li>Eugene's assumption: 40% of them get stuck while importing the show, so 37.</li>
+<li>Eugene's assumption: everyone who finishes the import publishes. So 56 of 94 publish today, about 60%. Most active podcasts publish weekly: the median gap is 7 days. <a href="https://www.castfox.net/research/how-often-podcasts-publish-2026">CastFox, Oct 2026</a></li>
+<li>With the new flow, half of the 37 get through (our assumption): 75 of 94 publish, about 80%. That's about +20 points.</li>
+<li>This fits the case: 56 movers publish, under the case's 95 podcast publishers a week. The other 39 are new podcasters, about 6%. <a href="https://github.com/shigol/beehiiv/blob/main/case/funnel.md">Case</a></li>
 </ol>
 
 <h3 class="wh">If beehiiv wants an experiment anyway</h3>
 <div class="inputs">
-<div><b>80%*</b><span>today's primary metric. Eugene's assumptions</span></div>
-<div><b>+5 points</b><span>MDE, the smallest lift worth catching: to 85%. We expect more, about +10 points (9 more of 94 import starters)</span></div>
+<div><b>60%*</b><span>today's primary metric. Eugene's assumptions</span></div>
+<div><b>+5 points</b><span>MDE, the smallest lift worth catching: to 65%. We expect more, about +20 points (19 more of 94 import starters)</span></div>
 <div><b>2 groups</b><span>new flow and today's wizard. We flip the coin when a new account opens the podcast import, before step 1</span></div>
 <div><b>13 a day</b><span>entering the experiment: 94 a week, from Eugene's assumptions</span></div>
 <div><b>+14 days</b><span>for the last people to publish</span></div>
 </div>
 
 <div class="opts">
-<div class="xopt"><div class="ot">Two-sided, classic</div><div class="ow">21<small> weeks</small></div><div class="oq">Better or worse?</div><div class="om">905 per group</div><div class="oc">Slowest.</div></div>
-<div class="xopt"><div class="ot">One-sided, classic</div><div class="ow">17<small> weeks</small></div><div class="oq">Better?</div><div class="om">713 per group</div><div class="oc">Can't say "worse". Guardrails watch for harm.</div></div>
-<div class="xopt best"><div class="ot">Bayesian <span class="tag">If we experiment</span></div><div class="ow">7<small> weeks, up to 17</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">Riskier. If the new flow doesn't help, 1 in 6 experiments still say "ship". Classic experiments: 1 in 20.</div></div>
+<div class="xopt"><div class="ot">Two-sided, classic</div><div class="ow">33<small> weeks</small></div><div class="oq">Better or worse?</div><div class="om">1,470 per group</div><div class="oc">Slowest.</div></div>
+<div class="xopt"><div class="ot">One-sided, classic</div><div class="ow">27<small> weeks</small></div><div class="oq">Better?</div><div class="om">1,158 per group</div><div class="oc">Can't say "worse". Guardrails watch for harm.</div></div>
+<div class="xopt best"><div class="ot">Bayesian <span class="tag">If we experiment</span></div><div class="ow">9<small> weeks, up to 24</small></div><div class="oq">What's the chance it's better?</div><div class="om">Checked weekly, stops when clear</div><div class="oc">Riskier. If the new flow doesn't help, 1 in 5 experiments still say "ship". Classic experiments: 1 in 20.</div></div>
 </div>
-<p class="small">Classic: 80% power, 5% chance of a false win. Bayesian: 2,000 simulated runs of the setup below.</p>
+<p class="small">Classic: 80% power, 5% chance of a false win. Bayesian: 1,500 simulated runs of the setup below.</p>
 
 <h3 class="wh">The Bayesian setup</h3>
 <p class="sub">A Bayesian experiment updates every week with the chance the new flow is better, and stops once that chance crosses the bar.</p>
@@ -848,7 +848,7 @@ a{color:inherit;text-underline-offset:3px}
 <dt>Check</dt><dd>Daily, that each group gets about half of the import starters. If not, the setup is broken: stop and fix.</dd>
 <dt>Ship</dt><dd>At least a 95% chance the new flow is better, and no guardrail worse.</dd>
 <dt>Look</dt><dd>Weekly, from week 4.</dd>
-<dt>Stop</dt><dd>At week 17 with no answer. At once if any "Kill if" limit is hit.</dd>
+<dt>Stop</dt><dd>At week 24 with no answer. At once if any "Kill if" limit is hit.</dd>
 </dl>
 </div></section>
 
@@ -876,7 +876,7 @@ a{color:inherit;text-underline-offset:3px}
 <p class="sub">What isn't settled yet. Each risk carries the one question only an engineer can answer.</p>
 <table class="rk risks"><thead><tr><th>Level</th><th>Risk</th><th>Why</th><th>What we do</th><th>Question for engineering</th></tr></thead><tbody>
 
-<tr><td><span class="lv lv-high">High</span></td><td>The mover numbers are guesses</td><td>The case has no numbers for podcast movers. 25% have a show, 80% start the import and 20% get stuck are Eugene's assumptions. The chain fits the case's 95 podcast publishers only if movers finish onboarding no more often than other podcasters (52%).</td><td>Check beehiiv's onboarding answers and import starts before launch.</td><td>None. beehiiv's data answers it.</td></tr>
+<tr><td><span class="lv lv-high">High</span></td><td>The mover numbers are guesses</td><td>The case has no numbers for podcast movers. 25% have a show, 80% start the import and 40% get stuck are Eugene's assumptions. The chain fits the case's 95 podcast publishers only if movers finish onboarding no more often than other podcasters (52%).</td><td>Check beehiiv's onboarding answers and import starts before launch.</td><td>None. beehiiv's data answers it.</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td>The 24-hour promise</td><td>Unproven for big back catalogues: each episode needs a transcript and a scan.</td><td>Size the queue before launch.</td><td>How long do transcript and break scan take for a 500-episode show, and what do they cost per episode?</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td>Ad revenue gap</td><td>If they redirect before we finish placing breaks, episodes play with no ads for up to 24 hours. Their old host stops serving ads at the redirect. <a href="https://www.beehiiv.com/support/article/44479745846295">beehiiv help</a></td><td>Accepted.</td><td>Can we place breaks in the newest episodes first, since they get most downloads, to shrink the gap?</td></tr>
 <tr><td><span class="lv lv-high">High</span></td><td>Our spots earn less</td><td>The creator placed their old breaks by hand, knowing their show. Our breaks may land where listeners skip, or move a spot a sponsor already paid for.</td><td>Opt-out, and every break is editable.</td><td>Can we find the old breaks in the audio (silence, music stings, sponsor words) well enough to reuse them?</td></tr>
