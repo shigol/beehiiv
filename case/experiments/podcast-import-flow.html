@@ -453,18 +453,18 @@ a{color:inherit;text-underline-offset:3px}
 
 <section class="band"><div class="wrap">
 <h1>Podcast import, without the fear and friction</h1>
-<p class="lead"><b>Experiment 1, the safe bet.</b> More people who start a podcast import should finish it, without worrying they'll lose their show, and without manual work. Updated 5 December 2026.</p>
+<p class="lead"><b>Experiment 1, the safe bet.</b> More people who start a podcast import should finish it, without worrying they'll lose their show, and without manual work. We redesign the whole import flow, not only the redirect step. Updated 7 December 2026.</p>
 <nav class="toc" aria-label="Contents"><a href="#why">Why</a><a href="#today">Today</a><a href="#flow">The new flow</a><a href="#mcp">MCP</a><a href="#emails">Emails</a><a href="#ad-breaks">Ad breaks</a><a href="#test">Experiment</a><a href="#scope">Scoping considerations</a><a href="#risks">Risks</a></nav>
 </div></section>
 
 <section class="band" id="why"><div class="wrap">
 <h2>Why</h2>
 <ol class="why">
-<li>We redesign the whole podcast import flow, not only the redirect step.</li>
-<li>Our hypothesis: moving to beehiiv is too hard, whether the migrator paid or not. Our estimate from the case: about 50 migrators a week pay and still never publish. <a href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Core hypothesis</a></li>
-<li>Moving a podcast is one of the hard steps. "New episode" stays locked until the migrator sets a redirect on the old host.</li>
-<li>Podcasts matter. They launched in April 2026, are already 9% of signups (900 a week), and earn beyond the plan from extra downloads and ads. <a href="https://product.beehiiv.com/p/podcasts">Launch</a> <a href="https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719-Understanding-usage-based-billing-for-podcast-downloads">Downloads</a></li>
-<li>The prize: 1.9 more points of migrators publishing, worth about $760 a month from each week's signups. Confidence: medium to high. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/opportunity-1-podcast-import.md">Sizing</a></li>
+<li><b>Movers can't publish until the redirect works.</b> "New episode" stays locked until beehiiv sees the redirect, yet the last import screen says "You're all set to create and publish all future episodes". <a href="https://github.com/shigol/beehiiv/blob/main/archive/raw/product/podcast-import-wizard-20261204/README.md">Screens</a></li>
+<li><b>The redirect feels like a step you can't take back.</b> It's done on the old host, outside beehiiv. On Buzzsprout the button says "Redirect RSS Feed and Downgrade". On Captivate it sits inside "Cancel Show". <a href="https://www.buzzsprout.com/help/9-transfer-away-from-buzzsprout">Buzzsprout</a> <a href="https://help.captivate.fm/en/articles/3385348-how-do-i-cancel-a-podcast">Captivate</a></li>
+<li><b>The move is the wall, not only the price.</b> About 50 migrators a week pay and still never publish. Our estimate from the case. <a href="https://github.com/shigol/beehiiv/blob/main/case/core-hypothesis.md">Core hypothesis</a></li>
+<li><b>Podcasts are worth it.</b> They launched in April 2026, are already 9% of signups (900 a week), and earn beyond the plan from downloads and ads. <a href="https://product.beehiiv.com/p/podcasts">Launch</a> <a href="https://beehiivhelp.zendesk.com/hc/en-us/articles/44993555085719-Understanding-usage-based-billing-for-podcast-downloads">Downloads</a></li>
+<li><b>The prize.</b> Eugene's assumption: about 56 podcast movers a week get stuck in the move. If half get through, migrators publishing rises 1.9 points, worth about $760 a month from each week's signups. Confidence: medium to high. <a href="https://github.com/shigol/beehiiv/blob/main/case/experiments/opportunity-1-podcast-import.md">Sizing</a></li>
 </ol>
 </div></section>
 
