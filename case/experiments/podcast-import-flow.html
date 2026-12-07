@@ -827,7 +827,7 @@ a{color:inherit;text-underline-offset:3px}
 <div class="inputs">
 <div><b>20%*</b><span>today's primary metric. Our assumption</span></div>
 <div><b>+5 points</b><span>MDE, the smallest lift worth catching: to 25%. We expect more, about +12 points (28 more of 225 movers)</span></div>
-<div><b>2 groups</b><span>new flow and today's wizard. We flip the coin when a new account starts a podcast import</span></div>
+<div><b>2 groups</b><span>new flow and today's wizard. We flip the coin when a new account opens the podcast import, before step 1</span></div>
 <div><b>32 a day</b><span>entering the experiment. Eugene's assumption: 225 a week</span></div>
 <div><b>+14 days</b><span>for the last people to publish</span></div>
 </div>
@@ -842,7 +842,7 @@ a{color:inherit;text-underline-offset:3px}
 <h3 class="wh">The Bayesian setup</h3>
 <p class="sub">A Bayesian experiment updates every week with the chance the new flow is better, and stops once that chance crosses the bar.</p>
 <dl class="setup">
-<dt>Who</dt><dd>New accounts that start a podcast import, split half and half. Existing beehiiv users moving a second show are left out.</dd>
+<dt>Who</dt><dd>New accounts that open the podcast import, split half and half before step 1, the first screen that differs. Existing beehiiv users moving a second show are left out.</dd>
 <dt>Metrics</dt><dd>The table above.</dd>
 <dt>Check</dt><dd>Daily, that each group gets about half of the import starters. If not, the setup is broken: stop and fix.</dd>
 <dt>Ship</dt><dd>At least a 95% chance the new flow is better, and no guardrail worse.</dd>
