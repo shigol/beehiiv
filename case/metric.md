@@ -37,7 +37,7 @@ Digital products are out of scope. This is an assumption, not something the case
 2. Migrators are too few to read small changes fast.
 3. Onboarding changes can change how people answer the segment question, which moves people between segments.
 
-The live onboarding lets one person pick several products ("Pick everything that fits"), while the case gives each user one product and one intent ([playing field](playing-field.md)). So "by segment" needs a rule for people who pick several. One open proposal from the playing field: count a first post only if it reaches at least one reader who is not the owner.
+The live onboarding lets one person pick several products ("Pick everything that fits"), while the case gives each user one product and one intent ([playing field](../archive/superseded/playing-field.md)). So "by segment" needs a rule for people who pick several. One open proposal from the playing field: count a first post only if it reaches at least one reader who is not the owner.
 
 ## How experiment 1 reads it
 

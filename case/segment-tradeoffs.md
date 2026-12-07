@@ -2,7 +2,7 @@
 
 > **Status, 5 December 2026:** The two safe bets quoted on this page (the free first send and the podcast redirect, sized on 1 and 2 December) were replaced on 3 December by Eugene's own three experiments. Their numbers are kept below as they were, marked "replaced". Current sizing: opportunity 1, the podcast import flow, about $500 a month and 1.2 points of migrator publishing ([opportunity 1](experiments/opportunity-1-podcast-import.md)). Current decisions: [decisions](decisions.md).
 
-Written 2 December 2026 for Eugene's question: where does the money come from, which segments bring it, which segments are the biggest opportunity, and what are the top three trade-offs between them? It uses everything gathered so far. That covers tables 1 to 3 of the [case PDF](Growth_PM_Case_study.pdf), the [onboarding screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md), the [2,500 cap during the trial](../knowledge/product/subscriber-limit-on-trial.md), the [podcast move](../knowledge/segments/SUBSTACK-MIGRATION-JOURNEY.md), the [playing field](playing-field.md) and the [safe-bet sizing, replaced](../archive/superseded/safe-bets-sizing.md). It was challenged from the revenue, activation, data, Tyler and skeptical-panel viewpoints used in the [panel notes](../archive/process/pm-panel-playing-field-20261201.md).
+Written 2 December 2026 for Eugene's question: where does the money come from, which segments bring it, which segments are the biggest opportunity, and what are the top three trade-offs between them? It uses everything gathered so far. That covers tables 1 to 3 of the [case PDF](Growth_PM_Case_study.pdf), the [onboarding screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md), the [2,500 cap during the trial](../knowledge/product/subscriber-limit-on-trial.md), the [podcast move](../knowledge/segments/SUBSTACK-MIGRATION-JOURNEY.md), the [playing field](../archive/superseded/playing-field.md) and the [safe-bet sizing, replaced](../archive/superseded/safe-bets-sizing.md). It was challenged from the revenue, activation, data, Tyler and skeptical-panel viewpoints used in the [panel notes](../archive/process/pm-panel-playing-field-20261201.md).
 
 "Monthly revenue" below means the new monthly plan revenue that one week of signups brings once it converts within 90 days: paid accounts times average revenue per paying account. The case calls its numbers "directionally representative".
 
@@ -24,7 +24,7 @@ By product: newsletter brings $34,580 (81%), digital products $4,125 (10%) and p
 What this says:
 
 - **Most of the money is migrators.** 15% of signups bring 70% of new revenue. One migrator signup is worth about 20 times one beginner signup ($19.67 against $0.98).
-- **They pay more because their lists are bigger.** Prices rise with subscriber count. The median migrator sends their first post to 4,800 subscribers, which is over the 2,500 Free cap ([case page 3](Growth_PM_Case_study.pdf), [pricing check](../knowledge/product/subscriber-limit-on-trial.md)). So the cap is likely one of the things that turns migrators into payers. Confidence: medium. The case's own numbers strain it: at least 95 migrators sent above the cap without paying ([playing field](playing-field.md)).
+- **They pay more because their lists are bigger.** Prices rise with subscriber count. The median migrator sends their first post to 4,800 subscribers, which is over the 2,500 Free cap ([case page 3](Growth_PM_Case_study.pdf), [pricing check](../knowledge/product/subscriber-limit-on-trial.md)). So the cap is likely one of the things that turns migrators into payers. Confidence: medium. The case's own numbers strain it: at least 95 migrators sent above the cap without paying ([playing field](../archive/superseded/playing-field.md)).
 - **Payment does not always follow publishing.** 150 of 447 paying accounts never published ([case table 3](Growth_PM_Case_study.pdf)). In our model, about 50 of the 250 paying migrators never published. Why it matters: some money arrives at the import or plan step, before any post.
 - **Podcast is small in money but not cheap per person.** A podcast signup is worth about as much as a newsletter signup. Podcast is small only because it has 900 signups a week.
 - **Onboarding already sorts people by money.** The live screen asks "I have one" for each product, and then list size (1-5k up to 250k+), podcast downloads, or digital product revenue ([screens](../archive/raw/product/onboarding-what-are-you-building-20261201/README.md)). So beehiiv knows on day one who is likely to be worth $118 a month.
@@ -39,7 +39,7 @@ We rank segments by value at stake: the money that would follow if the people wh
 | 2 | Experienced writers | 408 | about $8.60 | about $3,500 | None sized yet |
 | 3 | Beginners | 1,562 | about $2.40 | about $3,700 | None sized yet |
 
-Sources: [playing field](playing-field.md), [safe-bet sizing, replaced](../archive/superseded/safe-bets-sizing.md).
+Sources: [playing field](../archive/superseded/playing-field.md), [safe-bet sizing, replaced](../archive/superseded/safe-bets-sizing.md).
 
 Business and exploring stay off. Together they hold less than $1,000 a month at stake.
 

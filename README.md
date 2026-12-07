@@ -14,9 +14,9 @@ The case's 8.44 paid-rate association is real arithmetic on its illustrative dat
 
 | Area | Main reference |
 |---|---|
-| Assignment and calculations | [Case data](case/data/README.md), [insights](case/insights.md), [open questions](case/open-questions.md) |
+| Assignment and calculations | [Case data](case/data/README.md), [funnel](case/funnel.md), [assumptions and research questions](case/research-questions.md) |
 | Solving the case (from 1 December) | [Decisions](case/decisions.md), [metric](case/metric.md), [value per publisher](case/value-per-publisher.md), [migrator journey](case/migrator-journey.md), [core hypothesis](case/core-hypothesis.md), [opportunity 1](case/experiments/opportunity-1-podcast-import.md), [the PRD](case/experiments/podcast-import-flow.html), [experiment 2](case/experiments/opportunity-2-experiments.html), [experiment 3](case/experiments/experiment-3-beehiiv-moves-you.html), [AI workflow](case/ai-workflow.md) |
-| Replaced work | [Superseded](archive/superseded/README.md) |
+| Replaced work | [Superseded](archive/superseded/README.md), including the research-phase insights, counterarguments, open questions and playing field |
 | Product and first-use experience | [Product](knowledge/product/README.md), [live account observation](knowledge/product/onboarding/live-account-observation-20261130.md) |
 | CEO and CMO | [Founder](knowledge/founder/README.md), [CMO](knowledge/cmo/README.md) |
 | Product evolution | [Releases](knowledge/releases/README.md) |
@@ -24,7 +24,7 @@ The case's 8.44 paid-rate association is real arithmetic on its illustrative dat
 | Competitors and market | [Market](knowledge/market/README.md), [differentiation](knowledge/market/competitors/DIFFERENTIATION.md) |
 | Customer evidence | [Sentiment](knowledge/market/sentiment/README.md) |
 | Conversion patterns elsewhere | [Conversion](knowledge/conversion/README.md) |
-| Experiment design | [Methods](knowledge/methods/README.md), [counterarguments](case/counter-arguments.md) |
+| Experiment design | [Methods](knowledge/methods/README.md) |
 | Evidence corrections and review coverage | [Audit](knowledge/audit/README.md), [coverage](knowledge/audit/COVERAGE.md) |
 | Remaining research | [Next work](knowledge/audit/NEXT.md) |
 

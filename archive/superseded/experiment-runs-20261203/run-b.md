@@ -76,13 +76,13 @@ For hypothesis 2, "publishers" means payers who now publish and stay. They count
 ### Medium bets
 
 **4. Pay after it works, card on file.**
-- Insight: the trial needs no card, so it blocks everything that reaches other people's inboxes or money ([trust for movers](../../../case/trust-for-movers.md)). A card makes abuse expensive.
+- Insight: the trial needs no card, so it blocks everything that reaches other people's inboxes or money ([trust for movers](../trust-for-movers.md)). A card makes abuse expensive.
 - Change: a migrator who adds a card gets the full import, paid tiers, the domain and redirects in the trial. The card is charged at the first send to more than 2,500, or at trial end, whichever comes first. Cancel any time before.
 - Why it's not obvious: the charge moves to the moment the move has visibly worked: the first full send.
 - Guess 10%: this is the full fix the board's 1 in 10 assumed.
 
 **5. Prove you're a real mover, skip the walls.**
-- Insight: a migrator already gives strong proof during the move: a Stripe account with payout history, and DNS ownership of their domain ([trust for movers](../../../case/trust-for-movers.md)).
+- Insight: a migrator already gives strong proof during the move: a Stripe account with payout history, and DNS ownership of their domain ([trust for movers](../trust-for-movers.md)).
 - Change: verified movers get the walls lifted for the trial with no card.
 - Why it's not obvious: run next to number 4, it answers our core hypothesis's own test: is the wall the price, or just its timing ([core hypothesis](../../../case/core-hypothesis.md), section 8)?
 - Guess 10%: the same as number 4 on purpose, because the test is which of the two wins.
@@ -211,7 +211,7 @@ To design end to end, we would pick number 4. It is a real product surface with 
 ### Medium: pay after it works
 
 - **Hypothesis:** if migrators can move everything before they are charged, more will publish within 14 days, with no fewer still paying at day 90.
-- **Insight:** the trial holds a list over 2,500 whole, and blocks paid tiers, the domain and redirects ([trial limit](../../../knowledge/product/subscriber-limit-on-trial.md)). The trial needs no card, which is likely why it blocks what reaches other people ([trust for movers](../../../case/trust-for-movers.md)). The price appears only at the last import step.
+- **Insight:** the trial holds a list over 2,500 whole, and blocks paid tiers, the domain and redirects ([trial limit](../../../knowledge/product/subscriber-limit-on-trial.md)). The trial needs no card, which is likely why it blocks what reaches other people ([trust for movers](../trust-for-movers.md)). The price appears only at the last import step.
 - **What we'd change:** migrators who add a card unlock the full import, paid tiers, the domain and redirects in the trial. The card is charged at the first send to more than 2,500 readers, or at trial end. A second arm, if possible: verified movers (Stripe or DNS) get the same with no card.
 - **Primary metric:** share of migrators who publish a non-test post within 14 days of signup, read only on migrators who meet a wall. beehiiv can count them.
 - **Guardrails:** share still paying at day 90 (people may now pay later or not at all). Spam reports, bounces and paused accounts in the first 14 days. Chargebacks.

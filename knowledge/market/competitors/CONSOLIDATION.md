@@ -126,7 +126,7 @@ So there are two signals that conflict. beehiiv is hiring someone to own activat
 
 ### 5.6 What would settle it
 
-One number would answer the question: **what share of beehiiv's paying customers at $150 a month or more started on beehiiv with no list?** If it is high, beginners are where future revenue comes from, and the case metric matters a lot. If it is near zero, beehiiv's revenue really comes from switchers, and first-post work is mostly a hedge. This is not public. It is a question for the panel or the data team, added to [open-questions.md](../../../case/open-questions.md).
+One number would answer the question: **what share of beehiiv's paying customers at $150 a month or more started on beehiiv with no list?** If it is high, beginners are where future revenue comes from, and the case metric matters a lot. If it is near zero, beehiiv's revenue really comes from switchers, and first-post work is mostly a hedge. This is not public. It is a question for the panel or the data team, added to [open-questions.md](../../../archive/superseded/open-questions.md).
 
 ## 6. Testing this from several points of view
 

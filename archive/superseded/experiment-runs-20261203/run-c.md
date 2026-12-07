@@ -49,7 +49,7 @@ The thing that makes the price hurt is not the amount. It is paying before the m
 **2. A card on file unlocks the whole move, charged when the trial ends.**
 - Today: the trial needs no card and blocks the full import, paid tiers and the custom domain ([trial article](https://beehiivhelp.zendesk.com/hc/en-us/articles/22101553752471), updated 19 October 2026).
 - Change: movers can add a card on day one. That lifts the three blocks at once. The charge comes at day 14 unless they cancel.
-- Why it could work: a card makes abuse expensive, which is likely why the trial has limits at all ([trust for movers](../../../case/trust-for-movers.md)). It also answers our own test of the hypothesis: if a card that is not yet charged works as well as no payment at all, the wall is timing, not price ([core hypothesis](../../../case/core-hypothesis.md), section 8).
+- Why it could work: a card makes abuse expensive, which is likely why the trial has limits at all ([trust for movers](../trust-for-movers.md)). It also answers our own test of the hypothesis: if a card that is not yet charged works as well as no payment at all, the wall is timing, not price ([core hypothesis](../../../case/core-hypothesis.md), section 8).
 - Fear it removes: "I have to commit before I've seen it."
 
 **3. A move guarantee: no first send by day 14, your money back.**
@@ -63,7 +63,7 @@ The thing that makes the price hurt is not the amount. It is paying before the m
 **4. Prove you own the old newsletter, and the move unlocks.**
 - Today: every mover gets the same anonymous trial as someone just exploring.
 - Change: the writer proves ownership. A code on the old About page, a DNS record they will need later anyway, or a connected Stripe account with payout history. Proof unlocks the full import and paid tiers on the trial, with no card.
-- Why it could work: a migrator already gives these trust signals during a normal move ([trust for movers](../../../case/trust-for-movers.md)). Migrators are 15% of signups and 70% of new revenue, so a separate trust path is worth its build ([value per publisher](../../../case/value-per-publisher.md)).
+- Why it could work: a migrator already gives these trust signals during a normal move ([trust for movers](../trust-for-movers.md)). Migrators are 15% of signups and 70% of new revenue, so a separate trust path is worth its build ([value per publisher](../../../case/value-per-publisher.md)).
 - Fear it removes: being treated like a spammer before doing anything.
 
 **5. Try it on a slice of your readers.**
@@ -76,7 +76,7 @@ The thing that makes the price hurt is not the amount. It is paying before the m
 **6. A clean first send releases the rest of the list.**
 - Today: a held import stays held until payment, whatever the first send shows.
 - Change: builds on idea 1. After the first send to the most engaged 2,500, beehiiv checks bounces and spam reports. If both are under its limits, the rest of the list is released for the trial. Payment comes at day 14, after they have seen it work.
-- Why it could work: a clean send is the strongest trust signal, and it is earned inside the product ([trust for movers](../../../case/trust-for-movers.md)). It also makes the first big send safer: a median list of 4,800 crosses beehiiv's 0.30% spam line at about 5 visible reports ([migrator journey](../../../case/migrator-journey.md), "Hard work against real risk"). beehiiv's new sending engine, Hex, paces each inbox provider and screens lists ([Hex note](../../../knowledge/releases/notes/2026-11-11_meet-beehiiv-hex.md), 11 November 2026), so the staged send fits how beehiiv already sends.
+- Why it could work: a clean send is the strongest trust signal, and it is earned inside the product ([trust for movers](../trust-for-movers.md)). It also makes the first big send safer: a median list of 4,800 crosses beehiiv's 0.30% spam line at about 5 visible reports ([migrator journey](../../../case/migrator-journey.md), "Hard work against real risk"). beehiiv's new sending engine, Hex, paces each inbox provider and screens lists ([Hex note](../../../knowledge/releases/notes/2026-11-11_meet-beehiiv-hex.md), 11 November 2026), so the staged send fits how beehiiv already sends.
 - Fear it removes: "Please let this work" at the first send.
 
 ### Big bets (1 in 5 of the 360)
@@ -168,7 +168,7 @@ The common shape of every scary step is a one-way click on another platform, the
 
 ## Our three, in the case's format
 
-We pick one per tier and build them as one ladder. The safe bet tests the doubtful hypothesis cheaply. The medium is the trust layer the big swing needs, because an agent cannot finish a move the trial blocks ([trust for movers](../../../case/trust-for-movers.md)).
+We pick one per tier and build them as one ladder. The safe bet tests the doubtful hypothesis cheaply. The medium is the trust layer the big swing needs, because an agent cannot finish a move the trial blocks ([trust for movers](../trust-for-movers.md)).
 
 | | Safe bet | Medium | Big swing |
 |---|---|---|---|

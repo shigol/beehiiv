@@ -6,26 +6,25 @@ One line for each file or folder. Start with [BRIEF.md](BRIEF.md). Come here whe
 - [README.md](README.md): the start page, with the map and the sharpest findings.
 - [BRIEF.md](BRIEF.md): all the essential facts, numbers and quotes in one file. Read this first.
 - [CLAUDE.md](CLAUDE.md): rules for any Claude session that works in this repo.
-- [CHANGES.md](CHANGES.md): what moved where when we reorganised the repo on 2026-11-24.
+- [CHANGES.md](CHANGES.md): what moved where in each clean-up (24 November, 5 December, 7 December 2026).
 
 ## case/ (the assignment)
 - [Growth_PM_Case_study.pdf](case/Growth_PM_Case_study.pdf): the case itself.
-- [decisions.md](case/decisions.md): every decision Eugene has made for the case, with the date and what it replaced. If another page disagrees, this page wins. 5 December 2026.
+- [decisions.md](case/decisions.md): every decision Eugene has made for the case, with the date and what it replaced. If another page disagrees, this page wins. Checked against every chat on 7 December 2026.
 
 Current work, in the order of the case's "what to bring":
 - [metric.md](case/metric.md): our point of view on the metric, settled 1 December 2026. The primary metric, secondaries, guardrails, scope and risks.
 - [value-per-publisher.md](case/value-per-publisher.md): why one more migrator publishing is worth about $26.90 a month against $2.40 for a beginner, and why publishers are estimated to pay 4.68 times as often inside each segment.
 - [segment-tradeoffs.md](case/segment-tradeoffs.md): where the money comes from by segment and product, and the top three trade-offs between each pair of segments.
 - [segment-strategic-value.md](case/segment-strategic-value.md): which segment is worth most beyond plan revenue, and bets where one segment helps another.
-- [playing-field.md](case/playing-field.md): segments by value at stake, each segment's own funnel and weakest step, then the levers that fit. Panel notes in [archive/process](archive/process/pm-panel-playing-field-20261201.md), outdated in parts. From before the experiments were chosen.
 - [migrator-journey.md](case/migrator-journey.md): the migrator journey in 12 steps, what beehiiv promises, what the trial blocks, where it hurts, and how it fits the case data.
-- [core-hypothesis.md](case/core-hypothesis.md): the two hypotheses and their opportunities, as on the board frame "4. Hypotheses and the three experiments". Script: [migrator_chain.py](case/data/migrator_chain.py).
+- [core-hypothesis.md](case/core-hypothesis.md): the two hypotheses and their opportunities, as on the board frame "4. Hypotheses and the three experiments". Updated 7 December 2026: the podcast chain at 40% stuck, and the 95 as a mismatch in the case.
 - [experiments/opportunity-1-podcast-import.md](case/experiments/opportunity-1-podcast-import.md): opportunity 1 and experiment 1, the whole podcast import flow. Why podcasts matter, why movers get stuck, the host facts, every sizing step and the answers to likely challenges.
-- [experiments/podcast-import-flow.html](case/experiments/podcast-import-flow.html): the PRD for experiment 1, "Podcast import, without the fear and friction". The flow, emails, ad breaks, metrics with kill rules, experiment options, scope and risks. Live page: https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY. Live screens in [archive](archive/raw/product/podcast-import-wizard-20261204/README.md). Updated 5 December 2026.
-- [experiments/opportunity-2-experiments.html](case/experiments/opportunity-2-experiments.html): experiment 2, the medium bet for opportunity 2: a full reverse trial on Pro. The problem, why it is set up this way, Lite or Pro, risks, metrics with kill rules, the go or no-go check and the A/B design. Live page: https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY. 5 December 2026.
+- [experiments/podcast-import-flow.html](case/experiments/podcast-import-flow.html): the PRD for experiment 1, "Podcast import, without the fear and friction". The flow, emails, ad breaks, metrics with kill rules, experiment options, scope and risks. Live page: https://claude.ai/artifact/Md8V7iVGeshEjfXhqhH4xY. Live screens in [archive](archive/raw/product/podcast-import-wizard-20261204/README.md). Updated 7 December 2026: baseline 60%, MDE to 65%, about 94 import starters a week.
+- [experiments/opportunity-2-experiments.html](case/experiments/opportunity-2-experiments.html): experiment 2, the medium bet for opportunity 2: a full reverse trial on Pro. The problem, why it is set up this way, Lite or Pro, risks, metrics with kill rules, the go or no-go check and the A/B design. Live page: https://claude.ai/artifact/98hCaEbSVgkdhH4Vi8znxY. Updated 7 December 2026: today's trial setup with every wall open, 14 days from signup.
 - [experiments/experiment-3-beehiiv-moves-you.html](case/experiments/experiment-3-beehiiv-moves-you.html): experiment 3, the big swing for hypothesis 1: beehiiv moves you from the creator's own AI assistant. A proof of concept with no sizing; v1 is the podcast redirect, then the ad breaks. Live: https://claude.ai/artifact/B22RvFxqPtT3XMtr4UEq24
 - [experiments/podcast-ad-breaks-automation.md](case/experiments/podcast-ad-breaks-automation.md): how other hosts move ad breaks, and the current design: beehiiv places them by default within 24 hours, with an opt-out. The download test is in [podcast-ad-breaks-test](case/experiments/podcast-ad-breaks-test/README.md).
-- [experiments/podcast-experiment-sim/README.md](case/experiments/podcast-experiment-sim/README.md): the simulation behind the PRD's Bayesian option (6 weeks, up to 10).
+- [experiments/podcast-experiment-sim/README.md](case/experiments/podcast-experiment-sim/README.md): the simulation behind the PRD's Bayesian option (9 weeks, up to 24), re-run on 7 December 2026.
 - [ai-moves-you-over.md](case/ai-moves-you-over.md): background for experiment 3. Can an AI agent do the whole move with the creator's account access? Yes for every step but iPhone-app payers.
 - [lenny-on-beehiiv.md](case/lenny-on-beehiiv.md): what Lenny's Newsletter would keep and lose by moving to beehiiv.
 - [ai-workflow.md](case/ai-workflow.md): how AI was used to do this case, by stage, with tools, examples and proof links, plus gaps to fill. Draft, 5 December 2026.
@@ -33,13 +32,10 @@ Current work, in the order of the case's "what to bring":
 Background on the case numbers and research:
 - [funnel.md](case/funnel.md): every number in the case, split by user group, with what-if sums.
 - [data/README.md](case/data/README.md): a deep read of the case numbers. Event counts, the 8.44 paid-rate association, explicit models, data limits, and seven corrected charts. The math is in [data/CALCULATIONS.md](case/data/CALCULATIONS.md).
-- [insights.md](case/insights.md): the insight bank from the research phase, ten evidence-qualified themes.
 - [role.md](case/role.md): beehiiv's public job post for Senior PM, Growth.
-- [counter-arguments.md](case/counter-arguments.md): the strongest case against each likely idea from the research phase.
 - [research-questions.md](case/research-questions.md): two lists. 13 data assumptions behind our sizes, each with the query that checks it, and ten research questions (five data, five talk and watch), each with why, how and what it changes. Top ones starred. 7 December 2026.
-- [open-questions.md](case/open-questions.md): questions about definitions, current behavior, eligibility and experiments.
 
-Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only write-up of experiment 1, the rejected polished prototype, the sizing history and "trust for movers") is in [archive/superseded](archive/superseded/README.md).
+Replaced work (the two safe bets, nine bets, runs A to F, the redirect-only write-up of experiment 1, the rejected polished prototype, the sizing history, "trust for movers", and since 7 December the research-phase insights, counterarguments, open questions and playing field) is in [archive/superseded](archive/superseded/README.md).
 
 ## knowledge/ (each area's README is the main file, and the rest is detail)
 - [product/README.md](knowledge/product/README.md): what the help center says about the steps to a first post.

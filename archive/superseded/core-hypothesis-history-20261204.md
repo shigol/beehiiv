@@ -3,7 +3,7 @@
 > **Status, 5 December 2026:** History only. This is the core hypothesis page as it stood on 4 December 2026, with every sizing round from 3 and 4 December. Many numbers here contradict each other on purpose: each round replaced the one before. The current page is [core hypothesis](../../case/core-hypothesis.md).
 
 
-Written 3 December 2026 with Eugene. This is the backbone for every migrator experiment. The math is in [migrator_chain.py](../../case/data/migrator_chain.py).
+Written 3 December 2026 with Eugene. This is the backbone for every migrator experiment. The math is in [migrator_chain.py](data/migrator_chain.py).
 
 ## 1. Background
 
@@ -52,7 +52,7 @@ Not everyone follows this path. A small free newsletter on a platform address is
 Why 51%: 5 points is about the smallest lift a two-week test on all migrators can detect ([panel notes](../process/pm-panel-playing-field-20261201.md)).
 
 Which bet fixes which drop-out:
-- **At the price:** unlock the move by trust, pay after it works ([trust for movers](../../case/trust-for-movers.md)).
+- **At the price:** unlock the move by trust, pay after it works ([trust for movers](trust-for-movers.md)).
 - **After paying:** podcast redirect help, copying the look from the old address, and AI moves you over ([AI moves you over](../../case/ai-moves-you-over.md)).
 
 ## 4. Questions, with our best-guess answers

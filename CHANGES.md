@@ -1,3 +1,15 @@
+# CHANGES: 2026-12-07 clean-up to the latest decisions
+
+Goal: case/ holds only current pages, and every number matches Eugene's latest decisions in the chats. Nothing was deleted.
+
+- Moved out of case/ to [archive/superseded](archive/superseded/README.md), each with a status line: `insights.md`, `counter-arguments.md`, `open-questions.md` and `playing-field.md` (research phase, before migrators and the three experiments were chosen), and `data/migrator_chain.py` (the 3 December "60% asked to pay" model). Links across the repo point to the new places.
+- `case/test-data/` (a test subscriber list for trying the import) moved to [archive/process/test-data](archive/process/test-data/README.md). It is a working tool, not part of the case.
+- [core-hypothesis.md](case/core-hypothesis.md): the podcast chain now reads 25%, 52%, 80%, 40% stuck, everyone who finishes publishes (was "25% of them get stuck"). The 95 who send past 2,500 without paying are a mismatch in the case, not evidence against hypothesis 2.
+- [decisions.md](case/decisions.md): new rows for the 7 December podcast chain (with every number it replaced), the share of new paid revenue (1.2%, 2.3%, about 3.5% together as an upper bound), the case row's "Migrating newsletter" label, and working rules from 5 and 7 December.
+- [BRIEF.md](BRIEF.md): the 95 reframed as a mismatch, the revenue shares added, links moved to [research questions](case/research-questions.md).
+- [Bayesian simulation](case/experiments/podcast-experiment-sim/README.md) re-run for the current setup: 87% ships a real +5 points, median week 9, 1 in 5 false ships, stop at week 24. It matches the PRD.
+- README and INDEX brought in line.
+
 # CHANGES: 2026-12-05 consistency pass
 
 Goal: one current version of every decision, nothing outdated presented as current. Nothing was deleted.

@@ -1,6 +1,6 @@
 # Next research that can improve our judgment
 
-Updated 30 November 2026. Status note, 2 December 2026: the knowledge phase is over. Eugene started solving the case on 1 December 2026, with the [metric](../../case/metric.md) and the [playing field](../../case/playing-field.md). Current case decisions are in [decisions](../../case/decisions.md). Use this page as the evidence backlog, not as the project plan. The trial-state question below was partly answered by the [trial cap check](../product/subscriber-limit-on-trial.md). This is an ordered backlog, not a claim that the work below is complete.
+Updated 30 November 2026. Status note, 2 December 2026: the knowledge phase is over. Eugene started solving the case on 1 December 2026, with the [metric](../../case/metric.md) and the [playing field](../../archive/superseded/playing-field.md). Current case decisions are in [decisions](../../case/decisions.md). Use this page as the evidence backlog, not as the project plan. The trial-state question below was partly answered by the [trial cap check](../product/subscriber-limit-on-trial.md). This is an ordered backlog, not a claim that the work below is complete.
 
 ## Work added and executed in this audit
 
@@ -39,7 +39,7 @@ The existing account observation does not authorize sending a newsletter, alteri
 
 ## A compact data request
 
-If the panel can answer only a few questions, ask for the first-publication definition and window, the current target-segment journey and largest observed failure categories, and overlap with experiments already running. Additional cuts should match the selected hypothesis. See [case/open-questions.md](../../case/open-questions.md).
+If the panel can answer only a few questions, ask for the first-publication definition and window, the current target-segment journey and largest observed failure categories, and overlap with experiments already running. Additional cuts should match the selected hypothesis. See [case/open-questions.md](../../archive/superseded/open-questions.md).
 
 Do not demand internal financial disclosures to propose a useful small experiment. When exact economics are unavailable, present a transparent scenario with sensitivity to lift, retention and cost, and state what would make it unattractive.
 
