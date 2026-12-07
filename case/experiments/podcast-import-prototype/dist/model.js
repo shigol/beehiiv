@@ -124,7 +124,7 @@ export function createState(scenario = 'happy') {
     feedBlock: scenario === 'feed-block', feedBlockUpdated: false, imported: 0, importedIds: [],
     excluded: 0, failed: false, hasInterrupted: false, batchId: null, importGeneration: 0, importOrigin: null,
     redirect: 'idle', redirectPaused: false, redirectDemoDeadline: null, redirectChecks: 0, redirectCheckId: 0, hostConfirmed: false, lastRedirectCheckAt: null, targetFeed: null,
-    redirectStartedAt: null, clockMinutes: 0, notifications: [], plan: 'Free', resolvedErrors: [],
+    redirectStartedAt: null, clockMinutes: 0, notifications: [], notificationReadIds: [], plan: 'Free', resolvedErrors: [],
     issues: [...(ELIGIBILITY.includes(scenario) ? [scenario] : []), ...(['youtube', 'no-results'].includes(scenario) ? [scenario] : [])],
     connectedApps: [], sourceUnchanged: true
   };
@@ -216,6 +216,9 @@ export function restoreState(raw) {
     }
     if (!Array.isArray(state.notifications) || !state.notifications.every(item => record(item)
       && ['id', 'type', 'subject', 'body'].every(key => typeof item[key] === 'string') && number(item.atMinute))) return null;
+    if (!Array.isArray(state.notificationReadIds)
+      || !state.notificationReadIds.every(id => typeof id === 'string' && state.notifications.some(item => item.id === id))
+      || new Set(state.notificationReadIds).size !== state.notificationReadIds.length) return null;
     if (state.error !== null) {
       if (!record(state.error) || !Object.hasOwn(ERRORS, state.error.code)) return null;
       state.error = errorFor(state.error.code);
@@ -273,7 +276,7 @@ function completeImport(state, at) {
   } else if (derived(state).hasDynamicAds && validAdBreaksUpload(state.adBreaksUpload)) {
     state.adBreaksStatus = 'ready';
   }
-  if (!state.dialogOpen) notification(state, 'import-complete', 'Your episodes are on beehiiv', `${state.imported} episodes were imported in this simulation. Your show is still live on ${state.selected.host}. Next: set up the redirect.`);
+  notification(state, 'import-complete', 'Your episodes are on beehiiv', `${state.imported} episodes were imported in this simulation. Your show is still live on ${state.selected.host}. Next: set up the redirect.`);
   state.dialogOpen = false;
 }
 
@@ -305,6 +308,9 @@ export function transition(previous, input) {
   }
   const state = clone(previous);
   switch (event.type) {
+    case 'READ_NOTIFICATIONS':
+      state.notificationReadIds = [...new Set(state.notifications.map(item => item.id))];
+      break;
     case 'QUERY':
       if (state.phase !== 'find') break;
       if (String(event.value ?? '') === state.query) break;

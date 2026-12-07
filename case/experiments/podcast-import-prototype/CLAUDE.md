@@ -46,7 +46,7 @@ Publish only the `dist` contents as the static site. GitHub remains the source o
 
 ## Manual redirect demo override · 4 December 2026
 
-The user explicitly requested a mock check that succeeds after 10 seconds. Manual Check redirect (including the check after simulated host settings) now records a wall-clock deadline and emits a simulated expected-target success at that deadline. This is a presentation shortcut, not real verification. Automatic scenario polling retains its waiting/error behavior.
+The user explicitly requested a mock check that succeeds after 10 seconds. Manual Check redirect now records a wall-clock deadline and emits a simulated expected-target success at that deadline. This is a presentation shortcut, not real verification. Automatic scenario polling retains its waiting/error behavior.
 
 Cancel clears the deadline, invalidates the token and pauses polling. Start new check always receives a fresh full 10 seconds. Reload during a pending check preserves its original deadline and waits only the remaining time; no result is accepted before that deadline. Deleting or resetting invalidates the operation. Legacy saves have no timed-demo deadline.
 
@@ -69,3 +69,9 @@ The user explicitly requires step 2b to remain a blank grey placeholder labelled
 ## Reset experience · 5 December 2026
 
 The sticky prototype toolbar includes a prominent **Reset experience** button. It immediately starts the default happy flow at Find your podcast, clears demo progress and answers, cancels pending callbacks, clears scenario URL parameters, saves the fresh state and focuses the podcast search. This is a reviewer control for fictional browser data, separate from Delete podcast and Restart this scenario. No confirmation dialog is needed. The public preview allows anyone with its link, as explicitly requested by the user on 5 December.
+
+## External host page placeholder · 7 December 2026
+
+Open Buzzsprout represents the external Buzzsprout redirect settings page, where the creator sets up the redirect. It is not a help article or a recreated host form. The same boundary uses the selected host name and logo for Libsyn. Show a neutral external-page placeholder and Back to beehiiv only. No destination field, validation, Save action, host confirmation or automatic verification is triggered by opening or closing it. The separate Check redirect action retains the user-requested 10-second simulation. The Open the guide action remains separate. This supersedes the earlier simulated host-settings form and its save-triggered check.
+
+Open the guide links directly to the selected host’s official support article in a new tab, without an intermediate beehiiv instructions dialog. Buzzsprout and Libsyn support destinations were text-verified on 7 December 2026. Opening a guide does not change redirect state.

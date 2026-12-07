@@ -23,7 +23,7 @@ Six genuine platform marks are bundled under `dist/assets/platforms`. [The asset
 | Manual ad breaks (2b) | Only when the Dynamic manual opt-out is checked; show the unchanged existing upload process as a grey placeholder | Back preserves the choice. Continue represents completion of the existing process. Skip chooses automatic placement and opens Review. |
 | Review | Eligible count, exclusions, analytics/video limits, rights statement | Explicit Import creates the batch. Zero eligible episodes replace Import with a recovery action. Back edits answers. |
 | Import | Count, progress, Back to podcasts option | Success opens the show when viewing the workflow; if on the list, the completed show becomes available there. A partial failure preserves copied episodes and offers retry for the remaining set. |
-| Show, redirect pending | Copy new RSS, open simulated host, Check now | Only expected-target verification unlocks downstream actions. Missing redirect remains neutral before 24 hours. |
+| Show, redirect pending | Copy new RSS, preview external host settings, Check redirect | Only expected-target verification unlocks downstream actions. Missing redirect remains neutral before 24 hours. |
 | Show, redirect found | Two of three setup steps complete | Existing publication and app flows are boundary dialogs. The third checklist item never falsely completes. |
 
 Podcasts/Shows navigation and the breadcrumb open the workspace list without changing the saved migration phase. Resume returns to that phase; completed records use View show. `workspaceList` and `menuOpen` are local view state, separate from the serialized migration model. They persist across rerenders but not reload. The historical model name `dialogOpen` now means primary-workflow visibility, not a modal. Cancel and Back to podcasts hide it without deleting progress. Escape dismisses a secondary dialog or open mobile menu; it does not close the inline primary workflow. Local ticks continue while the page stays open. Completion while the workflow is hidden creates a local notification. Closing the browser pauses the simulation; reopening restores its last serialized state and schedules the pending operation again.
@@ -178,7 +178,7 @@ The local demonstration is intended to make the proposal reviewable and implemen
 
 ## Manual redirect demo override · 4 December 2026
 
-The user explicitly requested a mock check that succeeds after 10 seconds. Manual Check redirect (including the check after simulated host settings) now records a wall-clock deadline and emits a simulated expected-target success at that deadline. This is a presentation shortcut, not real verification. Automatic scenario polling retains its waiting/error behavior.
+The user explicitly requested a mock check that succeeds after 10 seconds. Manual Check redirect now records a wall-clock deadline and emits a simulated expected-target success at that deadline. This is a presentation shortcut, not real verification. Automatic scenario polling retains its waiting/error behavior.
 
 Cancel clears the deadline, invalidates the token and pauses polling. Start new check always receives a fresh full 10 seconds. Reload during a pending check preserves its original deadline and waits only the remaining time; no result is accepted before that deadline. Deleting or resetting invalidates the operation. Legacy saves have no timed-demo deadline.
 
@@ -203,3 +203,17 @@ Validation receipts: `qa/design-dynamic-ads-20261205.md` and `qa/dynamic-ads-qa-
 ## Reset experience · 5 December 2026
 
 The sticky prototype toolbar includes a prominent **Reset experience** button. It immediately starts the default happy flow at Find your podcast, clears demo progress and answers, cancels pending callbacks, clears scenario URL parameters, saves the fresh state and focuses the podcast search. This is a reviewer control for fictional browser data, separate from Delete podcast and Restart this scenario. No confirmation dialog is needed. The public preview allows anyone with its link, as explicitly requested by the user on 5 December.
+
+## External host page placeholder · 7 December 2026
+
+Open Buzzsprout represents the external Buzzsprout redirect settings page, where the creator sets up the redirect. It is not a help article or a recreated host form. The same boundary uses the selected host name and logo for Libsyn. Show a neutral external-page placeholder and Back to beehiiv only. No destination field, validation, Save action, host confirmation or automatic verification is triggered by opening or closing it. The separate Check redirect action retains the user-requested 10-second simulation. The Open the guide action remains separate. This supersedes the earlier simulated host-settings form and its save-triggered check.
+
+Open the guide links directly to the selected host’s official support article in a new tab, without an intermediate beehiiv instructions dialog. Buzzsprout and Libsyn support destinations were text-verified on 7 December 2026. Opening a guide does not change redirect state.
+
+## Notification center and host-retention reminder · 7 December 2026
+
+The header bell opens a compact, non-modal popover aligned beneath it. Import completion always creates an inbox item, whether the import screen stays open or the user leaves it. Redirect completion creates a separate item. Opening the inbox marks existing items read; later arrivals remain unread. Seen IDs survive reload and reset clears them. Rows return to the show overview. Escape, outside click and keyboard traversal dismiss the panel; Escape and keyboard-edge dismissal return focus to the bell. Preferences is an explicitly out-of-scope handoff, not a functional settings screen.
+
+After redirect confirmation, a distinct amber callout says “Keep Buzzsprout active for at least 3 weeks after the redirect.” Its body asks users to confirm their podcast app listings have updated before closing their account. Other hosts use qualified retention guidance instead of inheriting Buzzsprout’s three-week requirement.
+
+Evidence: the live beehiiv empty notification inbox was inspected on 7 December 2026. It uses a right-aligned bell popover, white surface, 6px corners, a compact Notifications header and settings control, without a dimmed backdrop. Populated row treatment was visually inspected in `archive/raw/product/articles/13062132039959/img04.png`, associated with the official “How to manage your notifications from beehiiv” article, updated 22 September 2026. That article date does not establish the screenshot capture date. The live account had no populated notifications; podcast-specific copy and icons are our extension of the observed pattern, not a claim that these exact notifications already exist in production.

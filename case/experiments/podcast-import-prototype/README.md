@@ -32,7 +32,7 @@ The test command runs the deterministic state model with Node's built-in test ru
 2. Confirm premium content and advertising. Both baked-in and dynamic advertising can be selected; None is exclusive. A dynamic-ad suggestion is correctable.
 3. Review what moves. Import creates a copy. Historical analytics and video remain at the old host.
 4. Start the import. Select **Back to podcasts**, or use Podcasts/Shows in the workspace, to view the list while local work continues. Resume returns to the saved step; a completed show has a View show action. Reload resumes locally saved progress.
-5. On the show page, copy the demo RSS. Open the simulated host settings, paste that exact destination, and save. **Check now** shows a spinner and disabled action, then a result message and last-check time. The detector must confirm the redirect before publishing and app connections unlock.
+5. On the show page, copy the demo RSS. Open host shows a placeholder for the external redirect settings page. Return to beehiiv and select **Check redirect** to run the separate confirmation simulation. The detector must confirm the redirect before publishing and app connections unlock.
 
 **Scenarios & controls** exposes 25 fixtures. Change scenarios to explore gates, errors, exclusions, retries, and redirect outcomes. This resets the local demo. **Simulate blocker resolved** represents the source host or feed being repaired; it does not repair a real source. Advance the demo clock to test the one-minute check and 24-hour reminder without waiting.
 
@@ -70,3 +70,5 @@ The fake show names, episode titles, artwork, counts, plan allowances, and notif
 ## Reset experience · 5 December 2026
 
 The sticky prototype toolbar includes a prominent **Reset experience** button. It immediately starts the default happy flow at Find your podcast, clears demo progress and answers, cancels pending callbacks, clears scenario URL parameters, saves the fresh state and focuses the podcast search. This is a reviewer control for fictional browser data, separate from Delete podcast and Restart this scenario. No confirmation dialog is needed. The public preview allows anyone with its link, as explicitly requested by the user on 5 December.
+
+Open the guide links directly to the selected host’s official support article in a new tab, without an intermediate beehiiv instructions dialog. Buzzsprout and Libsyn support destinations were text-verified on 7 December 2026. Opening a guide does not change redirect state.

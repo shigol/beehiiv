@@ -159,3 +159,28 @@ html[data-input=keyboard] #toast{transition:none}
 #toast{bottom:88px}
 @media(max-width:760px){.workspace-footer>div{gap:12px;flex-wrap:wrap}.workspace-footer .bh-button{margin-left:auto}#toast{bottom:132px}}
 @media(max-width:380px){.workspace-footer>div>button:not(.bh-button){flex:1;text-align:left}.workspace-footer .bh-button{width:100%;margin-left:0}#toast{bottom:180px}}
+
+.host-page-placeholder{min-height:180px}.host-page-placeholder .host-brand{font-size:18px;gap:8px}.host-page-placeholder .host-brand img{width:24px;height:24px}.host-page-placeholder .fine-note{margin-top:8px}
+.host-page-placeholder+p{margin-top:16px}
+
+/* Notification shell: observed beehiiv bell popover, December 7, 2026. */
+#notification-center{position:fixed;inset:auto;margin:0;padding:0;width:384px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 100px);overflow:auto;border:0;border-radius:var(--bh-radius-sm);background:var(--bh-surface);color:var(--bh-ink);box-shadow:0 0 0 1px #0000000d,0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a}
+#notification-center::backdrop{background:transparent}
+.notification-header{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:8px 12px 8px 16px;border-bottom:1px solid var(--bh-border)}
+.notification-header h2{margin:0;font-size:16px;font-weight:500;letter-spacing:0}
+.notification-header .icon-control{border:0;box-shadow:none;width:36px;height:36px}
+.notification-row{display:flex;align-items:flex-start;gap:12px;width:100%;padding:16px;background:transparent;border:0;text-align:left;color:var(--bh-ink);cursor:pointer;font:inherit}
+.notification-row:hover{background:var(--bh-hover)}
+.notification-row:focus-visible{outline:2px solid var(--bh-violet);outline-offset:-3px}
+.notification-icon{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--bh-hover);color:var(--bh-muted)}
+.notification-icon svg{width:18px;height:18px}
+.notification-copy{display:grid;gap:4px;min-width:0;font-size:14px;line-height:1.5;color:var(--bh-muted)}
+.notification-copy strong{font-size:14px;font-weight:600;color:var(--bh-ink)}
+.notification-copy small{font-size:12px;margin-top:4px}
+.notification-empty{padding:36px 24px;text-align:center;color:var(--bh-muted);font-size:14px}
+.notification-empty>svg{width:28px;height:28px;margin-bottom:12px}
+.retention-callout{display:flex;align-items:flex-start;gap:12px;padding:20px 24px;margin:16px 0 24px;border:1px solid #e4cd96;border-radius:var(--bh-radius);background:var(--bh-warning-bg);color:#704b0c}
+.retention-callout>svg{flex:0 0 20px;width:20px;height:20px;margin-top:2px}
+.retention-callout h2{margin:0 0 4px;font-size:16px;line-height:1.5;font-weight:600;letter-spacing:0;color:#573b0c}
+.retention-callout p{margin:0;font-size:14px;line-height:1.6;max-width:85ch;color:inherit}
+@media(max-width:600px){.retention-callout{padding:16px;gap:10px}.retention-callout h2{font-size:15px}}

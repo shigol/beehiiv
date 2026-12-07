@@ -602,3 +602,91 @@ test('restore rejects invalid manual-marker branches and processing metadata', (
   const done = transition(importing(), {type:'TICK',count:312,at:1000});
   for (const delta of [{adBreaksReadyAt:-1}, {adBreaksReadyClockMinutes:null}, {adBreaksStatus:'failed'}]) assert.equal(restoreState({...done,...delta}), null);
 });
+
+
+test('active and background import completion both create one persistent inbox item', () => {
+  const activeImport = importing();
+  assert.equal(activeImport.dialogOpen, true);
+  const active = finish(activeImport);
+  const background = finish(transition(activeImport, 'CLOSE'));
+  const completed = state => state.notifications.filter(item=>item.type==='import-complete');
+  assert.equal(completed(active).length, 1);
+  assert.deepEqual(completed(active), completed(background));
+  const restored = restoreState(JSON.stringify(active));
+  assert.ok(restored);
+  const afterLateCallbacks = apply(restored, {type:'TICK',batchId:activeImport.batchId,count:312}, 'RETRY_IMPORT', 'RESUME');
+  assert.deepEqual(completed(afterLateCallbacks), completed(active));
+  assert.equal(afterLateCallbacks.imported, 312);
+});
+
+test('interruption does not announce completion and retry creates exactly one completion item', () => {
+  let state = finish(importing('interrupted'));
+  assert.equal(state.notifications.some(item=>item.type==='import-complete'), false);
+  state = restoreState(JSON.stringify(state));
+  state = finish(transition(state, 'RETRY_IMPORT'));
+  assert.equal(state.notifications.filter(item=>item.type==='import-interrupted').length, 1);
+  assert.equal(state.notifications.filter(item=>item.type==='import-complete').length, 1);
+  const ids = state.notifications.map(item=>item.id);
+  state = apply(restoreState(JSON.stringify(state)), 'RETRY_IMPORT', 'TICK');
+  assert.deepEqual(state.notifications.map(item=>item.id), ids);
+});
+
+test('import and accepted redirect completion remain separate single inbox items across reloads', () => {
+  let state = finish(importing());
+  assert.equal(state.notifications.filter(item=>item.type==='import-complete').length, 1);
+  state = transition(state, {type:'CHECK_REDIRECT',demoStartedAt:1000});
+  const result = redirectOperation(state, 11000).event;
+  state = transition(state, {...result,at:10999});
+  assert.equal(state.notifications.some(item=>item.type==='redirect-found'), false);
+  state = transition(restoreState(JSON.stringify(state)), {...result,at:11000});
+  assert.deepEqual(state.notifications.map(item=>item.type), ['import-complete','redirect-found']);
+  const persisted = restoreState(JSON.stringify(state));
+  state = apply(persisted, {...result,at:11001}, 'CHECK_REDIRECT', 'REDIRECT_RESULT', 'TICK');
+  assert.deepEqual(state.notifications, persisted.notifications);
+  assert.equal(derived(state).canPublish, true);
+});
+
+
+test('reading notifications persists seen IDs without deleting items or marking future notifications', () => {
+  let state = finish(importing());
+  const first = state.notifications[0];
+  assert.deepEqual(state.notificationReadIds, []);
+  state = transition(state, 'READ_NOTIFICATIONS');
+  assert.deepEqual(state.notificationReadIds, [first.id]);
+  assert.deepEqual(state.notifications, [first]);
+  state = restoreState(JSON.stringify(state));
+  assert.deepEqual(state.notificationReadIds, [first.id]);
+  state = apply(state, 'HOST_CONFIRMED', 'CHECK_REDIRECT', 'REDIRECT_RESULT');
+  const unread = state.notifications.filter(item=>!state.notificationReadIds.includes(item.id));
+  assert.deepEqual(unread.map(item=>item.type), ['redirect-found']);
+  assert.deepEqual(state.notificationReadIds, [first.id]);
+  state = transition(state, 'READ_NOTIFICATIONS');
+  assert.equal(state.notificationReadIds.length, 2);
+  assert.equal(state.notifications.length, 2);
+  assert.deepEqual(transition(state, 'READ_NOTIFICATIONS'), state);
+  assert.deepEqual(restoreState(JSON.stringify(state)), state);
+});
+
+test('legacy notification saves default unread and malformed read markers are rejected', () => {
+  const legacy = createState('complete'); delete legacy.notificationReadIds;
+  assert.deepEqual(restoreState(JSON.stringify(legacy)).notificationReadIds, []);
+  const id = legacy.notifications[0].id;
+  for (const notificationReadIds of [null, 'all', [123], ['unknown-notification'], [id, id]]) {
+    assert.equal(restoreState({...legacy,notificationReadIds}), null);
+  }
+  assert.deepEqual(restoreState({...legacy,notificationReadIds:[id]}).notificationReadIds, [id]);
+});
+
+test('reading an empty inbox cannot premark future items and reset clears read history', () => {
+  let state = transition(importing(), 'READ_NOTIFICATIONS');
+  assert.deepEqual(state.notificationReadIds, []);
+  state = finish(state);
+  assert.equal(state.notifications.length, 1); assert.deepEqual(state.notificationReadIds, []);
+  state = transition(state, 'READ_NOTIFICATIONS');
+  const oldRead = state.notificationReadIds[0];
+  state = transition(state, {type:'RESET',scenario:'complete'});
+  assert.deepEqual(state.notificationReadIds, []);
+  assert.equal(state.notifications.length, 1);
+  assert.notEqual(state.notifications[0].id, oldRead);
+  assert.deepEqual(restoreState(JSON.stringify(state)), state);
+});
